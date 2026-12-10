@@ -1,0 +1,14 @@
+{
+ "persona": "Ejemplo (ficticio)",
+ "fecha": "2020-01-15",
+ "fuente": "",
+ "texto": "La población ha crecido un 1 % en un año. El PP votó en contra del decreto de alquileres 27/2026, y el decreto de vivienda 29/2026 cambia la Ley de Arrendamientos Urbanos.",
+ "cifras": [
+  {"cita": "La población ha crecido un 1 % en un año", "dato": "población", "valor": 1, "unidad": "%", "tipo": "variacion", "sentido": "sube", "desde": "hace un año"}
+ ],
+ "afirmaciones": [
+  {"tipo": "votacion", "cita": "El PP votó en contra del decreto de alquileres 27/2026", "consulta": "27/2026", "grupo": "PP", "voto": "no"},
+  {"tipo": "ley", "cita": "el decreto de vivienda 29/2026 cambia la Ley de Arrendamientos Urbanos", "ley": "Real Decreto-ley 29/2026",
+   "veredicto": "coincide", "explicacion": "Entre las 12 normas que modifica está la Ley 29/1994, de Arrendamientos Urbanos."}
+ ]
+}

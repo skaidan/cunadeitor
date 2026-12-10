@@ -1,0 +1,121 @@
+# Plan de Cuñadeitor
+
+## 1. Qué ofrece `https://comovaespana.es/mcp` (explorado el 10-12-2026)
+
+- MCP por HTTP (streamable, respuestas SSE), **sin autenticación** y sin sesión: basta con hacer `POST` de JSON-RPC.
+- **49 tools**, 2 resources (`comovaespana://guia`, `comovaespana://indicadores`) y varios prompts.
+- Tools útiles para informes periódicos:
+  - `resumen_de_espana`, `ultimos_datos`, `proximas_publicaciones`: el núcleo de un informe diario o semanal.
+  - `consultar_indicador`, `comparar_territorios`, `informe_de_lugar`, `consultar_territorio`: informes temáticos o por lugar.
+  - `encuestas_electorales`, `barometro_cis`, `buscar_votaciones`, `en_directo` (BOE del día): política.
+  - `consultar_ine`, `consultar_eurostat`, `consultar_bde`: datos crudos de las fuentes originales.
+- Datos: 551 indicadores. Se descargan cada noche, y los que tienen hora de publicación, a los pocos minutos de salir. Licencia **CC BY 4.0**: se pueden reutilizar citando la fuente.
+
+## 2. Informes
+
+Un script (Python, sin dependencias) que llama a las tools y genera Markdown/HTML estático:
+
+- **Diario**: `ultimos_datos` + `proximas_publicaciones`.
+- **Semanal**: `resumen_de_espana` + la evolución de los indicadores que elijamos.
+
+Se ejecuta por cron después de la descarga nocturna del sitio (por ejemplo, a las 08:00).
+
+## 3. Mirror: recomendación
+
+`robots.txt` lo permite todo (`Allow: /`), y los sitemaps tienen unas 13.000 URL (4.972 municipios y 8.192 informes).
+
+**Recomiendo no hacer un mirror del HTML.** Duplica una web que ya funciona, no añade datos y sería un uso de su servidor poco amable. En su lugar propongo un **mirror de datos**: guardar cada noche en el repo, como JSON, las respuestas de las tools clave (catálogo de indicadores y resumen). Así tenemos un **histórico propio** que el sitio no ofrece y, con git, podemos ver qué ha cambiado de un día a otro.
+
+## 4. Despliegue: Amplify o Oracle
+
+| | AWS Amplify | Oracle Always Free |
+|---|---|---|
+| ¿Gratis para siempre? | **No para cuentas nuevas**: desde julio de 2025, el plan gratuito de AWS funciona con créditos que caducan a los 6 meses. Las cuentas antiguas tenían 12 meses. | **Sí**, sin fecha de caducidad |
+| Cron para los informes | Habría que montar EventBridge + Lambda aparte | Cron normal en la VM |
+| Mantenimiento | Ninguno (hosting gestionado) | Hay que mantener la VM (actualizaciones, servidor web) |
+| Riesgo | Que se acaben los créditos o el periodo gratuito y empiece a cobrar | Oracle **recupera las VM inactivas** (uso de CPU muy bajo durante 7 días). Si la cuenta pasa a pago por uso, algo mal configurado sí cobraría. |
+
+**Recomendación inicial: Oracle Always Free.** Es el único de los dos que sigue siendo gratis indefinidamente, y una sola VM ARM con cron + Caddy sirviendo los HTML estáticos lo resuelve todo.
+
+**Decisión del 10-12-2026: GitHub Actions + GitHub Pages**, por la complejidad de la consola de Oracle; además resuelve la copia de `data/` fuera de la máquina. El repo es público y la web se sirve en https://skaidan.github.io/cunadeitor/ (por eso los enlaces internos son relativos). Workflow: `.github/workflows/diario.yml` (diario a las 09:00 UTC, manual y en cada push a `main`: tests, los tres scripts, commit de `data/` y `resultados/`, y publicación de `site/`). Sin dependencias: se usa el `python3` de ubuntu-latest (3.12). El código no usa `match` ni `|` en tipos y su sintaxis parsea como 3.8, pero solo se ha ejecutado con 3.14.
+
+## 5. Vigilancia de que sigue saliendo gratis
+
+Ya no hace falta: GitHub Actions y Pages son gratis en repos públicos.
+
+## 6. Estado
+
+- [x] Plataforma: **GitHub Actions + Pages** (decidido el 10-12-2026; sustituye a Oracle).
+- [x] `.github/workflows/diario.yml`: tests, scripts, commit de `data/` y publicación. Copia de `data/` en el propio repo.
+- [ ] Hacer público el repo, activar Pages (Settings → Pages → Source: GitHub Actions) y comprobar la primera ejecución.
+- [x] `cunadeitor.py`: informe diario (`site/`) + snapshot de datos (`data/AAAA-MM-DD/`). Tests: `python3 -m unittest test_cunadeitor`.
+- [ ] Elegir temas para informes adicionales.
+
+## 7. Verificación de declaraciones
+
+El MCP tiene `comprobar_cifras`: coteja cifras con el dato publicado **en la fecha de la declaración**. Limitaciones que cubrimos desde el repo:
+
+- [x] No guarda quién lo dice → `declaraciones/*.json` con persona, fecha y fuente; índice por persona en `site/verificaciones/`.
+- [x] "No comprobable" si no hay edición archivada de esa fecha → contraste **orientativo** con el dato actual (`contraste_actual`).
+- [x] Resultados fijados en `resultados/` (no se vuelven a pedir: el cotejo es con los datos de esa fecha).
+- [x] Necesita las cifras ya extraídas → la extracción la hace Claude en la sesión, siguiendo [CLAUDE.md](CLAUDE.md).
+- [x] Solo comprueba cifras de indicadores → `afirmaciones`: votaciones (veredicto automático con `buscar_votaciones`) y leyes (evidencia de `consultar_ley`; el veredicto lo fija quien revisa).
+- [x] Contraste orientativo también para variaciones (con `consultar_indicador` y `desde`) y unidades "mil", "mil millones", "billones" y singulares, escalando también el dato oficial.
+- [ ] Variaciones de lugares distintos de España en el contraste orientativo (`consultar_indicador` solo da la serie nacional).
+
+## 8. Hoja de ruta
+
+Lo que nos distingue de comovaespana.es: el sitio da el dato de hoy, y nosotros **guardamos la historia** (qué se publicó cada día, qué se dijo y qué se prometió) y **cruzamos** los datos con la política. Cada bloque se publica como páginas estáticas en `site/`.
+
+### Fase 1: Informe de la legislatura (línea base 29-N, actualizado cada día)
+
+**Decidido el 10-12-2026:** el informe se actualiza cada día y compara el último dato con una **línea base**: el valor publicado el 29-11-2026. El archivo del MCP (`publicado_el`) empieza el 30-11-2026, así que cada indicador usa la edición archivada más cercana al 29-N (hasta el 06-12); en la práctica van del 30-11 al 05-12 y la edición usada se guarda y se muestra. La línea base de **todos** los indicadores se fija una sola vez en `data/legislatura/linea-base.json` (los que no tienen historial se registran en `sin-linea-base.json` y se reintentan). El balance de la legislatura XV (17-11-2023 → día de la consulta) va como contexto de cada indicador.
+
+Implementación: `legislatura.py` → `site/legislatura/`. Cron diario después de `cunadeitor.py`.
+
+**Hecho (10-12-2026):** `legislatura.py` con línea base de todos los indicadores, contexto XV por área, dato actual diario, UE y comunidades (solo indicadores principales), bloque político, histórico acumulado y novedades del día, gráficas SVG, `datos.csv` e `historico.csv`; tests en `test_legislatura.py`. Los indicadores con `mejor_si` nulo o neutral se muestran y se cuentan aparte como «sin valorar».
+
+- **Base (MCP):** `balance_presidente` con `presidente: Sánchez`, `desde_gobierno: "2023"` y `todos: true`, pedido **área por área**, porque entero es demasiado grande. Son 13 áreas y 494 indicadores (165 mejoran, 67 empeoran, 42 sin cambio apreciable y 220 sin valorar). Cada indicador trae su valor al empezar y al acabar, la valoración y la comparación con la media de la UE. Su método evita los efectos estacionales: compara la media de 4 trimestres o de 12 meses al principio y al final, no un mes suelto.
+- **Lo que añadimos nosotros:**
+  1. **Corte el día de las elecciones**: para todos los indicadores, `consultar_indicador` con `publicado_el: 2026-11-29` (o la edición archivada más cercana) da los datos que se conocían al votar. Así se ve lo que las revisiones posteriores han cambiado.
+  2. **España frente a la UE**: con `comparar_territorios` (nivel `paises_ue`, periodo inicial y final) se ve en qué puesto de los 27 estaba España al empezar y en cuál al acabar.
+  3. **Comunidades autónomas**: con `comparar_territorios` (nivel `comunidades`) se ve si se han acercado o alejado entre sí, y en qué comunidad ha ido el indicador más y menos en la dirección que se considera mejor (solo en los indicadores con «mejor si sube» o «mejor si baja»).
+  4. **La parte política**:
+     - Leyes aprobadas (`buscar_leyes`), proyectos y proposiciones de ley (`iniciativas_legislativas`) y decretos-ley convalidados o derogados (`buscar_votaciones`).
+     - Presupuestos prorrogados (`presupuestos_del_estado`).
+     - Qué preocupaba al empezar y al acabar según el CIS (`barometro_cis`).
+  5. **Gráficas**: una línea pequeña por indicador (SVG en línea, sin dependencias) y un CSV descargable con todos los datos.
+- **Reglas:**
+  - Se pone delante el aviso de contexto del MCP: los datos dicen qué pasó, no por qué ni quién gobernó mejor.
+  - Lo que el MCP deja "sin valorar" (o con `mejor_si` neutral) se muestra y se cuenta aparte, nunca como mejor ni peor.
+  - Siempre se cita la fuente (CC BY 4.0).
+- **Salida:** `site/legislatura/` (`index.html` con aviso, recuento y principales; una página por sección del catálogo; `datos.csv` e `historico.csv`). Datos fijados en `data/legislatura/` (línea base, contexto XV, política XV, territorios base) y copia diaria en `data/AAAA-MM-DD/`: no se vuelven a pedir.
+
+### Fase 2: Contador de la legislatura XVI (desde el 29-11-2026)
+
+El mismo balance, pero en marcha: la referencia es el día de las elecciones y se actualiza cada día con el cron.
+
+- `seguimiento_del_gobierno`: los pasos hasta tener Gobierno (constitución de las Cortes, investidura, toma de posesión).
+- **Promesas electorales**: los compromisos con cifra de los programas del 29-N, cada uno ligado a un indicador o a una ley. Se siguen con las mismas herramientas que las declaraciones.
+
+### Fase 3: Verificación a escala
+
+- **Titulares con cifras**: cada día, `titulares_de_prensa` → seleccionar los que llevan cifras → `comprobar_cifras`. Con eso, un recuento por medio (y su orientación según el CIS, de `medios_de_comunicacion`).
+- **Declaraciones**: la extracción en la sesión (CLAUDE.md) más un modo por lotes para debates y entrevistas largas.
+- **Contraste de variaciones por territorio**: lo que falta en el contraste orientativo (ver la sección 7).
+
+### Fase 4: Memoria propia (lo que solo podemos dar nosotros)
+
+- **Revisiones de los datos**: comparando las copias diarias de `data/` se detecta cuándo un organismo revisa una cifra ya publicada, y se lleva la cuenta de cuánto y en qué dirección.
+- **Previsiones frente a lo que pasó**: guardar `previsiones_economicas` (FMI, Comisión Europea, OCDE, Banco de España) cada vez que cambian. Cuando salga el dato real, se ve quién acertó más.
+- **Encuestas frente al 29-N**: `encuestas_electorales` frente a `resultados_elecciones` para ver cuánto se equivocó cada encuestadora, en voto y en escaños.
+
+### Fase 5: Territorio y difusión
+
+- **Un balance de la legislatura por comunidad y por provincia** (`informe_de_lugar` y `consultar_territorio`). Solo comunidades y provincias: no copiar los 8.100 municipios.
+- **Avisos**: fuente RSS o Atom con los récords (`contexto_historico`) y los datos del día. Un bot de redes sociales, solo si se decide publicar fuera.
+
+### Calidad (transversal)
+
+- Tests en CI (GitHub Actions).
+- **Vigilar el MCP**: guardar cada día la lista de tools y sus esquemas (`tools/list`) y avisar si cambian, antes de que algo se rompa en silencio.

@@ -1,0 +1,1374 @@
+{
+ "consulta": "2026-12-10",
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "indicadores": [
+  {
+   "indicador": "tasa-paro",
+   "nombre": "Tasa de paro",
+   "area": "Empleo",
+   "al_empezar": "12,2 %",
+   "al_acabar": "10,2 %",
+   "cambio": "−2,0 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "6,1 % → 6,0 % (Medias de doce meses hasta T4 2023 → T2 2026)",
+   "frente_a_la_ue": "Se acerca. De 6,1 a 4,2 puntos por encima. España: 12,2 → 10,3 %; UE: 6,1 → 6,0 % (Medias de doce meses hasta T4 2023 → T2 2026).",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "afiliados-ss-ultimo-dia",
+   "nombre": "Afiliados a la Seguridad Social el último día del mes",
+   "area": "Empleo",
+   "al_empezar": "20,50 M",
+   "al_acabar": "22,12 M",
+   "cambio": "+7,9 %",
+   "detalle": "1,62 millones más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Inclusión, Seguridad Social y Migraciones (el último mes, de su banco de datos; la serie larga, vía Banco de España, Boletín Estadístico 24.19)"
+  },
+  {
+   "indicador": "salario-medio",
+   "nombre": "Salario medio anual",
+   "area": "Empleo",
+   "al_empezar": "28.050 €",
+   "al_acabar": "29.540 €",
+   "cambio": "+5,3 %",
+   "detalle": "+2,5 % descontando precios",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Encuesta Anual de Estructura Salarial"
+  },
+  {
+   "indicador": "salario-medio-epa",
+   "nombre": "Salario medio mensual (EPA)",
+   "area": "Empleo",
+   "unidad": "Al mes",
+   "al_empezar": "2.273 €",
+   "al_acabar": "2.497 €",
+   "cambio": "+9,9 %",
+   "detalle": "+4,1 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Población Activa (salarios del empleo principal)"
+  },
+  {
+   "indicador": "coste-salarial-trabajador",
+   "nombre": "Coste salarial por trabajador al mes",
+   "area": "Empleo",
+   "unidad": "Al mes",
+   "al_empezar": "2.217 €",
+   "al_acabar": "2.429 €",
+   "cambio": "+9,6 %",
+   "detalle": "+2,4 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta Trimestral de Coste Laboral"
+  },
+  {
+   "indicador": "discapacidad-tasa-actividad",
+   "nombre": "Tasa de actividad de las personas con discapacidad",
+   "area": "Empleo",
+   "al_empezar": "35,5 %",
+   "al_acabar": "35,4 %",
+   "cambio": "−0,1 puntos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, El Empleo de las Personas con Discapacidad"
+  },
+  {
+   "indicador": "discapacidad-tasa-empleo",
+   "nombre": "Tasa de empleo de las personas con discapacidad",
+   "area": "Empleo",
+   "al_empezar": "28,5 %",
+   "al_acabar": "28,9 %",
+   "cambio": "+0,4 puntos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, El Empleo de las Personas con Discapacidad"
+  },
+  {
+   "indicador": "discapacidad-tasa-paro",
+   "nombre": "Tasa de paro de las personas con discapacidad",
+   "area": "Empleo",
+   "al_empezar": "19,7 %",
+   "al_acabar": "18,5 %",
+   "cambio": "−1,2 puntos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, El Empleo de las Personas con Discapacidad"
+  },
+  {
+   "indicador": "sin-discapacidad-tasa-paro",
+   "nombre": "Tasa de paro de las personas sin discapacidad",
+   "area": "Empleo",
+   "al_empezar": "12,0 %",
+   "al_acabar": "11,2 %",
+   "cambio": "−0,8 puntos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, El Empleo de las Personas con Discapacidad"
+  },
+  {
+   "indicador": "discapacidad-salario-medio",
+   "nombre": "Salario medio anual de las personas con discapacidad",
+   "area": "Empleo",
+   "al_empezar": "23.160 €",
+   "al_acabar": "24.740 €",
+   "cambio": "+6,8 %",
+   "detalle": "+3,9 % descontando precios",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Salario de las Personas con Discapacidad"
+  },
+  {
+   "indicador": "discapacidad-salario-ratio",
+   "nombre": "Salario de las personas con discapacidad frente a las que no la tienen",
+   "area": "Empleo",
+   "unidad": "% del salario sin discapacidad",
+   "al_empezar": "82,1 %",
+   "al_acabar": "83,3 %",
+   "cambio": "+1,2 puntos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Salario de las Personas con Discapacidad"
+  },
+  {
+   "indicador": "tasa-paro-juvenil",
+   "nombre": "Paro juvenil (menores de 25)",
+   "area": "Empleo",
+   "al_empezar": "28,7 %",
+   "al_acabar": "23,7 %",
+   "cambio": "−5,0 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "14,6 % → 15,5 % (Medias de doce meses hasta T4 2023 → T2 2026)",
+   "frente_a_la_ue": "Se acerca. De 14,1 a 8,7 puntos por encima. España: 28,7 → 24,2 %; UE: 14,6 → 15,5 % (Medias de doce meses hasta T4 2023 → T2 2026).",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "paro-registrado",
+   "nombre": "Paro registrado",
+   "area": "Empleo",
+   "al_empezar": "2,78 M",
+   "al_acabar": "2,38 M",
+   "cambio": "−14,3 %",
+   "detalle": "397.094 menos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "SEPE (el último mes, de sus datos de avance; la serie larga, vía Banco de España, Boletín Estadístico 24.15)"
+  },
+  {
+   "indicador": "tasa-paro-municipios",
+   "nombre": "Tasa de paro de los municipios grandes",
+   "area": "Empleo",
+   "al_empezar": "12,2 %",
+   "al_acabar": "10,5 %",
+   "cambio": "−1,7 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Indicadores Urbanos"
+  },
+  {
+   "indicador": "salario-minimo",
+   "nombre": "Salario mínimo (SMI)",
+   "area": "Empleo",
+   "unidad": "Al mes",
+   "al_empezar": "1.080 €",
+   "al_acabar": "1.221 €",
+   "cambio": "+13,1 %",
+   "como_se_compara": "nov 2023 → dic 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-12",
+     "hasta": "2026-12",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Lo fija el Gobierno por decreto.",
+   "fuente": "Ministerio de Trabajo (vía Banco de España, Boletín Estadístico 24.25); los meses más recientes, cuantía vigente del real decreto del año (BOE)"
+  },
+  {
+   "indicador": "prestaciones-desempleo",
+   "nombre": "Personas que cobran el paro",
+   "area": "Empleo",
+   "al_empezar": "1,77 M",
+   "al_acabar": "1,80 M",
+   "cambio": "+1,4 %",
+   "detalle": "24.290 más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Trabajo, estadística de Prestaciones por Desempleo (datos del SEPE)"
+  },
+  {
+   "indicador": "prestaciones-desempleo-contributiva",
+   "nombre": "Personas que cobran la prestación contributiva",
+   "area": "Empleo",
+   "al_empezar": "800.946",
+   "al_acabar": "898.375",
+   "cambio": "+12,2 %",
+   "detalle": "97.429 más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Trabajo, estadística de Prestaciones por Desempleo (datos del SEPE)"
+  },
+  {
+   "indicador": "prestaciones-desempleo-cobertura",
+   "nombre": "Tasa de cobertura del paro",
+   "area": "Empleo",
+   "al_empezar": "68,0 %",
+   "al_acabar": "81,3 %",
+   "cambio": "+13,3 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Trabajo, estadística de Prestaciones por Desempleo (datos del SEPE)"
+  },
+  {
+   "indicador": "convenios-subida-salarial",
+   "nombre": "Subida salarial pactada en convenio",
+   "area": "Empleo",
+   "al_empezar": "3,61 %",
+   "al_acabar": "3,06 %",
+   "cambio": "−0,55 puntos",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Trabajo, Estadística de Convenios Colectivos de Trabajo (avance mensual)"
+  },
+  {
+   "indicador": "convenios-jornada",
+   "nombre": "Jornada anual pactada en convenio",
+   "area": "Empleo",
+   "unidad": "Horas/año",
+   "al_empezar": "1.743",
+   "al_acabar": "1.741",
+   "cambio": "−0,1 %",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Trabajo, Estadística de Convenios Colectivos de Trabajo (avance mensual)"
+  },
+  {
+   "indicador": "despidos-colectivos",
+   "nombre": "Trabajadores afectados por despidos colectivos",
+   "area": "Empleo",
+   "al_empezar": "2.812",
+   "al_acabar": "3.525",
+   "cambio": "+25,4 %",
+   "detalle": "713 más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-11",
+     "observaciones": 11
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Ministerio de Trabajo, Estadística de Regulación de Empleo"
+  },
+  {
+   "indicador": "erte-trabajadores",
+   "nombre": "Trabajadores afectados por nuevos ERTE",
+   "area": "Empleo",
+   "al_empezar": "11.373",
+   "al_acabar": "5.809",
+   "cambio": "−48,9 %",
+   "detalle": "5.564 menos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-11",
+     "observaciones": 11
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Trabajo, Estadística de Regulación de Empleo"
+  },
+  {
+   "indicador": "huelgas-jornadas",
+   "nombre": "Jornadas de trabajo perdidas por huelgas",
+   "area": "Empleo",
+   "unidad": "Jornadas",
+   "al_empezar": "85.448",
+   "al_acabar": "66.264",
+   "cambio": "−22,5 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-09",
+     "hasta": "2026-08",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Trabajo, Estadística de Huelgas y Cierres Patronales"
+  },
+  {
+   "indicador": "huelgas-participantes",
+   "nombre": "Trabajadores que hicieron huelga",
+   "area": "Empleo",
+   "al_empezar": "29.504",
+   "al_acabar": "28.682",
+   "cambio": "−2,8 %",
+   "detalle": "822 menos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-09",
+     "hasta": "2026-08",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Trabajo, Estadística de Huelgas y Cierres Patronales"
+  },
+  {
+   "indicador": "huelgas-numero",
+   "nombre": "Huelgas",
+   "area": "Empleo",
+   "unidad": "Huelgas",
+   "al_empezar": "96",
+   "al_acabar": "89",
+   "cambio": "−6,5 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-09",
+     "hasta": "2026-08",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Trabajo, Estadística de Huelgas y Cierres Patronales"
+  },
+  {
+   "indicador": "accidentes-trabajo-mortales",
+   "nombre": "Muertos en accidente de trabajo",
+   "area": "Empleo",
+   "al_empezar": "619",
+   "al_acabar": "614",
+   "cambio": "−0,8 %",
+   "detalle": "5 menos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "Ministerio de Trabajo, Estadística de Accidentes de Trabajo (datos anuales definitivos)"
+  },
+  {
+   "indicador": "accidentes-trabajo-mortales-incidencia",
+   "nombre": "Muertes en el trabajo por 100.000 trabajadores",
+   "area": "Empleo",
+   "unidad": "Por 100.000 trabajadores",
+   "al_empezar": "3,11",
+   "al_acabar": "2,95",
+   "cambio": "−5,1 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "Ministerio de Trabajo, Estadística de Accidentes de Trabajo (datos anuales definitivos)"
+  },
+  {
+   "indicador": "accidentes-trabajo-incidencia",
+   "nombre": "Accidentes de trabajo por 100.000 trabajadores",
+   "area": "Empleo",
+   "unidad": "Por 100.000 trabajadores",
+   "al_empezar": "2.812",
+   "al_acabar": "2.627",
+   "cambio": "−6,6 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Trabajo, Estadística de Accidentes de Trabajo (datos anuales definitivos)"
+  },
+  {
+   "indicador": "tasa-empleo",
+   "nombre": "Tasa de empleo (20 a 64 años)",
+   "area": "Empleo",
+   "al_empezar": "70,5 %",
+   "al_acabar": "72,4 %",
+   "cambio": "+1,9 puntos",
+   "detalle": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes.",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "75,3 % → 76,1 % (2023 → 2025)",
+   "metodologia_eurostat": {
+    "espana": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    },
+    "espana_periodo_comun": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    }
+   },
+   "nota": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "paro-larga-duracion",
+   "nombre": "Paro de larga duración",
+   "area": "Empleo",
+   "al_empezar": "4,3 %",
+   "al_acabar": "3,4 %",
+   "cambio": "−0,9 puntos",
+   "detalle": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes.",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "2,1 % → 1,9 % (2023 → 2025)",
+   "metodologia_eurostat": {
+    "espana": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    },
+    "espana_periodo_comun": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    }
+   },
+   "nota": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "temporalidad",
+   "nombre": "Empleo temporal",
+   "area": "Empleo",
+   "al_empezar": "17,3 %",
+   "al_acabar": "15,4 %",
+   "cambio": "−1,9 puntos",
+   "detalle": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes.",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "13,4 % → 12,6 % (2023 → 2025)",
+   "metodologia_eurostat": {
+    "espana": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    },
+    "espana_periodo_comun": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    }
+   },
+   "nota": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes. La reforma laboral de 2022 limitó los contratos temporales: parte del cambio viene de la propia norma.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "ninis",
+   "nombre": "Jóvenes que ni estudian ni trabajan",
+   "area": "Empleo",
+   "al_empezar": "12,3 %",
+   "al_acabar": "11,5 %",
+   "cambio": "−0,8 puntos",
+   "detalle": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes.",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "11,3 % → 11,0 % (2023 → 2025)",
+   "metodologia_eurostat": {
+    "espana": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    },
+    "espana_periodo_comun": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    }
+   },
+   "nota": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "tasa-paro-hombres",
+   "nombre": "Tasa de paro de los hombres",
+   "area": "Empleo",
+   "al_empezar": "10,7 %",
+   "al_acabar": "9,1 %",
+   "cambio": "−1,6 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "tasa-paro-mujeres",
+   "nombre": "Tasa de paro de las mujeres",
+   "area": "Empleo",
+   "al_empezar": "13,9 %",
+   "al_acabar": "11,5 %",
+   "cambio": "−2,4 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "tasa-paro-25-54",
+   "nombre": "Tasa de paro de 25 a 54 años",
+   "area": "Empleo",
+   "al_empezar": "10,9 %",
+   "al_acabar": "9,0 %",
+   "cambio": "−1,9 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "tasa-paro-mayores-55",
+   "nombre": "Tasa de paro de los mayores de 55",
+   "area": "Empleo",
+   "al_empezar": "11,1 %",
+   "al_acabar": "9,4 %",
+   "cambio": "−1,7 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "subempleo",
+   "nombre": "Ocupados que querrían trabajar más horas",
+   "area": "Empleo",
+   "unidad": "% de los ocupados",
+   "al_empezar": "7,8 %",
+   "al_acabar": "7,3 %",
+   "cambio": "−0,5 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "hogares-todos-parados",
+   "nombre": "Hogares con todos sus activos en paro",
+   "area": "Empleo",
+   "unidad": "% de los hogares",
+   "al_empezar": "6,85 %",
+   "al_acabar": "5,49 %",
+   "cambio": "−1,4 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "paro-estudios-superiores",
+   "nombre": "Tasa de paro con estudios superiores",
+   "area": "Empleo",
+   "al_empezar": "7,39 %",
+   "al_acabar": "6,56 %",
+   "cambio": "−0,83 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "paro-estudios-basicos",
+   "nombre": "Tasa de paro con estudios hasta la ESO",
+   "area": "Empleo",
+   "al_empezar": "17,7 %",
+   "al_acabar": "14,7 %",
+   "cambio": "−3,0 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "ocupados",
+   "nombre": "Personas con empleo",
+   "area": "Empleo",
+   "unidad": "Personas",
+   "al_empezar": "21,18 M",
+   "al_acabar": "22,60 M",
+   "cambio": "+6,7 %",
+   "detalle": "1,41 millones más",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "ocupados-agricultura",
+   "nombre": "Ocupados en la agricultura",
+   "area": "Empleo",
+   "unidad": "Personas",
+   "al_empezar": "767.275",
+   "al_acabar": "772.425",
+   "cambio": "+0,7 %",
+   "detalle": "5.150 más",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "ocupados-industria",
+   "nombre": "Ocupados en la industria",
+   "area": "Empleo",
+   "unidad": "Personas",
+   "al_empezar": "2,81 M",
+   "al_acabar": "3,06 M",
+   "cambio": "+8,7 %",
+   "detalle": "243.850 más",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "ocupados-construccion",
+   "nombre": "Ocupados en la construcción",
+   "area": "Empleo",
+   "unidad": "Personas",
+   "al_empezar": "1,40 M",
+   "al_acabar": "1,59 M",
+   "cambio": "+13,7 %",
+   "detalle": "192.100 más",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "ocupados-servicios",
+   "nombre": "Ocupados en los servicios",
+   "area": "Empleo",
+   "unidad": "Personas",
+   "al_empezar": "16,20 M",
+   "al_acabar": "17,18 M",
+   "cambio": "+6,0 %",
+   "detalle": "973.575 más",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "empleados-publicos",
+   "nombre": "Asalariados del sector público",
+   "area": "Empleo",
+   "unidad": "Personas",
+   "al_empezar": "3,52 M",
+   "al_acabar": "3,67 M",
+   "cambio": "+4,2 %",
+   "detalle": "148.975 más",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "personal-administraciones",
+   "nombre": "Personal de las administraciones públicas",
+   "area": "Empleo",
+   "al_empezar": "2,98 M",
+   "al_acabar": "3,07 M",
+   "cambio": "+3,3 %",
+   "detalle": "98.077 más",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-07",
+     "observaciones": 2
+    },
+    "al_acabar": {
+     "desde": "2025-07",
+     "hasta": "2026-01",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio para la Transformación Digital y de la Función Pública, Registro Central de Personal"
+  },
+  {
+   "indicador": "personal-administraciones-por-mil",
+   "nombre": "Personal de las administraciones por cada 1.000 habitantes",
+   "area": "Empleo",
+   "unidad": "Por cada 1.000 habitantes",
+   "al_empezar": "61,8",
+   "al_acabar": "62,1",
+   "cambio": "+0,6 %",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-07",
+     "observaciones": 2
+    },
+    "al_acabar": {
+     "desde": "2025-07",
+     "hasta": "2026-01",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio para la Transformación Digital y de la Función Pública, Registro Central de Personal; INE, Estadística Continua de Población"
+  },
+  {
+   "indicador": "contratos-firmados",
+   "nombre": "Contratos de trabajo firmados",
+   "area": "Empleo",
+   "al_empezar": "1,29 M",
+   "al_acabar": "1,35 M",
+   "cambio": "+4,8 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "La reforma laboral de 2022 limitó los contratos temporales: parte del cambio viene de la propia norma.",
+   "fuente": "SEPE, Estadística de contratos (el último mes, de sus datos de avance; la serie larga, vía Banco de España)"
+  },
+  {
+   "indicador": "contratos-indefinidos",
+   "nombre": "Contratos indefinidos firmados",
+   "area": "Empleo",
+   "al_empezar": "555.881",
+   "al_acabar": "566.052",
+   "cambio": "+1,8 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "La reforma laboral de 2022 limitó los contratos temporales: parte del cambio viene de la propia norma.",
+   "fuente": "SEPE, Estadística de contratos (el último mes, de sus datos de avance; la serie larga, vía Banco de España)"
+  },
+  {
+   "indicador": "contratos-temporales",
+   "nombre": "Contratos temporales firmados",
+   "area": "Empleo",
+   "al_empezar": "737.283",
+   "al_acabar": "788.864",
+   "cambio": "+7,0 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "La reforma laboral de 2022 limitó los contratos temporales: parte del cambio viene de la propia norma.",
+   "fuente": "SEPE, Estadística de contratos (el último mes, de sus datos de avance; la serie larga, vía Banco de España)"
+  },
+  {
+   "indicador": "contratos-indefinidos-pct",
+   "nombre": "Contratos que son indefinidos",
+   "area": "Empleo",
+   "al_empezar": "43,0 %",
+   "al_acabar": "41,7 %",
+   "cambio": "−1,3 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La reforma laboral de 2022 limitó los contratos temporales: parte del cambio viene de la propia norma.",
+   "fuente": "SEPE, Estadística de contratos (el último mes, de sus datos de avance; la serie larga, vía Banco de España)"
+  },
+  {
+   "indicador": "demandas-despido",
+   "nombre": "Demandas por despido",
+   "area": "Empleo",
+   "al_empezar": "35.096",
+   "al_acabar": "42.623",
+   "cambio": "+21,4 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales"
+  }
+ ]
+}

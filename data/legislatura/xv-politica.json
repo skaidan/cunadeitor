@@ -1,0 +1,45 @@
+{
+ "leyes": {
+  "ley": 21,
+  "ley-organica": 13,
+  "real-decreto-ley": 76
+ },
+ "iniciativas_aprobadas": {
+  "encontradas": 33,
+  "devueltas": 33,
+  "por_autor": {
+   "Grupo Socialista": 6,
+   "Gobierno": 22,
+   "Varios grupos juntos": 2,
+   "Una comisión del Congreso": 1,
+   "Grupo Junts": 1,
+   "Parlamentos autonómicos": 1
+  }
+ },
+ "votaciones_decretos_ley": {
+  "aprobada": 43,
+  "rechazada": 13
+ },
+ "presupuestos": [
+  {
+   "ano": 2023,
+   "situacion": "Aprobado (Ley 31/2022, de 23 de diciembre).",
+   "total_texto": "485.986 millones de euros"
+  },
+  {
+   "ano": 2024,
+   "situacion": "Prorrogado: sigue en vigor el de 2023.",
+   "total_texto": "277.088 millones de euros"
+  },
+  {
+   "ano": 2025,
+   "situacion": "Prorrogado: sigue en vigor el de 2023.",
+   "total_texto": "277.088 millones de euros"
+  },
+  {
+   "ano": 2026,
+   "situacion": "Prorrogado: sigue en vigor el de 2023.",
+   "total_texto": "277.088 millones de euros"
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "consulta": "2026-12-10",
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "indicadores": [
+  {
+   "indicador": "euribor-12m",
+   "nombre": "Euríbor a 12 meses",
+   "area": "Bolsa y mercados",
+   "al_empezar": "3,81 %",
+   "al_acabar": "2,77 %",
+   "cambio": "−1,0 punto",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Depende de los tipos de interés del BCE, no del Gobierno.",
+   "fuente": "Banco Central Europeo"
+  },
+  {
+   "indicador": "ibex-35",
+   "nombre": "IBEX 35",
+   "area": "Bolsa y mercados",
+   "unidad": "Puntos",
+   "al_empezar": "9.285",
+   "al_acabar": "18.369",
+   "cambio": "+97,8 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Depende de los resultados de las empresas y de los mercados internacionales.",
+   "fuente": "Bolsa de Madrid (BME y Banco de España, Boletín Estadístico 22.25)"
+  },
+  {
+   "indicador": "prima-riesgo",
+   "nombre": "Prima de riesgo",
+   "area": "Bolsa y mercados",
+   "unidad": "Puntos básicos",
+   "al_empezar": "104",
+   "al_acabar": "48",
+   "cambio": "−56 puntos básicos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Es la distancia con el bono alemán: depende de España, pero también de Alemania y del BCE.",
+   "fuente": "Banco Central Europeo (rendimiento del bono a 10 años de España menos el de Alemania)"
+  },
+  {
+   "indicador": "tipo-bce",
+   "nombre": "Tipo de interés del BCE",
+   "area": "Bolsa y mercados",
+   "al_empezar": "4,00 %",
+   "al_acabar": "2,50 %",
+   "cambio": "−1,5 puntos",
+   "como_se_compara": "16 nov 2023 → 9 dic 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11-16",
+     "hasta": "2023-11-16",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-12-09",
+     "hasta": "2026-12-09",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Depende de los tipos de interés del BCE, no del Gobierno.",
+   "fuente": "Banco Central Europeo"
+  },
+  {
+   "indicador": "tipo-hipotecas-nuevas",
+   "nombre": "Tipo de interés de las hipotecas nuevas",
+   "area": "Bolsa y mercados",
+   "al_empezar": "3,68 %",
+   "al_acabar": "2,82 %",
+   "cambio": "−0,86 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Banco de España, tipos de interés de las entidades de crédito (Boletín Estadístico, capítulo 19)"
+  },
+  {
+   "indicador": "tipo-credito-consumo",
+   "nombre": "Tipo de interés del crédito al consumo",
+   "area": "Bolsa y mercados",
+   "al_empezar": "7,86 %",
+   "al_acabar": "6,83 %",
+   "cambio": "−1,0 punto",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Banco de España, tipos de interés de las entidades de crédito (Boletín Estadístico, capítulo 19)"
+  },
+  {
+   "indicador": "tipo-credito-empresas",
+   "nombre": "Tipo de interés de los préstamos a empresas",
+   "area": "Bolsa y mercados",
+   "al_empezar": "4,50 %",
+   "al_acabar": "3,47 %",
+   "cambio": "−1,0 punto",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Banco de España, tipos de interés de las entidades de crédito (Boletín Estadístico, capítulo 19)"
+  },
+  {
+   "indicador": "tipo-depositos-plazo",
+   "nombre": "Tipo de interés de los depósitos a plazo",
+   "area": "Bolsa y mercados",
+   "al_empezar": "1,80 %",
+   "al_acabar": "1,89 %",
+   "cambio": "+0,09 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "Banco de España, tipos de interés de las entidades de crédito (Boletín Estadístico, capítulo 19)"
+  },
+  {
+   "indicador": "morosidad-credito",
+   "nombre": "Morosidad del crédito",
+   "area": "Bolsa y mercados",
+   "al_empezar": "3,55 %",
+   "al_acabar": "2,64 %",
+   "cambio": "−0,91 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Banco de España, balance de las entidades de crédito y establecimientos financieros de crédito (Boletín Estadístico, cuadro 4.3)"
+  },
+  {
+   "indicador": "reclamaciones-bancos-10mil",
+   "nombre": "Reclamaciones a los bancos por habitante",
+   "area": "Bolsa y mercados",
+   "unidad": "Por cada 10.000 habitantes",
+   "al_empezar": "6,9",
+   "al_acabar": "6,3",
+   "cambio": "−8,7 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Banco de España, Memoria de Reclamaciones (cuadro A1.1, reclamaciones presentadas por provincia)"
+  },
+  {
+   "indicador": "reclamaciones-bancos",
+   "nombre": "Reclamaciones a los bancos",
+   "area": "Bolsa y mercados",
+   "unidad": "Reclamaciones",
+   "al_empezar": "33.191",
+   "al_acabar": "30.970",
+   "cambio": "−6,7 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Banco de España, Memoria de Reclamaciones (cuadro A1.1, reclamaciones presentadas por provincia)"
+  },
+  {
+   "indicador": "credito-hogares-empresas",
+   "nombre": "Crédito de los bancos a familias y empresas",
+   "area": "Bolsa y mercados",
+   "al_empezar": "1,14 billones €",
+   "al_acabar": "1,18 billones €",
+   "cambio": "+3,2 %",
+   "detalle": "−3,6 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Banco de España, crédito de las entidades de depósito por comunidades y provincias (Boletín Estadístico, cuadros 4.28 y 4.29)"
+  },
+  {
+   "indicador": "depositos-hogares-empresas",
+   "nombre": "Depósitos de familias y empresas en los bancos",
+   "area": "Bolsa y mercados",
+   "al_empezar": "1,39 billones €",
+   "al_acabar": "1,56 billones €",
+   "cambio": "+12,4 %",
+   "detalle": "+5,0 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Banco de España, depósitos en las entidades de depósito por comunidades y provincias (Boletín Estadístico, cuadros 4.28 y 4.29)"
+  },
+  {
+   "indicador": "oficinas-bancarias",
+   "nombre": "Oficinas bancarias",
+   "area": "Bolsa y mercados",
+   "unidad": "Oficinas",
+   "al_empezar": "17.616",
+   "al_acabar": "17.107",
+   "cambio": "−2,9 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Banco de España, número de oficinas de las entidades de crédito y establecimientos financieros de crédito (Boletín Estadístico, cuadros 4.48 y 4.49)"
+  },
+  {
+   "indicador": "euro-dolar",
+   "nombre": "Cambio euro-dólar",
+   "area": "Bolsa y mercados",
+   "unidad": "Dólares por euro",
+   "al_empezar": "1,0767",
+   "al_acabar": "1,1519",
+   "cambio": "+7,0 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-11-18",
+     "hasta": "2023-11-16",
+     "observaciones": 256
+    },
+    "al_acabar": {
+     "desde": "2025-12-10",
+     "hasta": "2026-12-08",
+     "observaciones": 254
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Es un precio internacional: no depende de España.",
+   "fuente": "Banco Central Europeo, tipos de cambio de referencia"
+  },
+  {
+   "indicador": "bono-10-anos",
+   "nombre": "Bono del Estado a 10 años",
+   "area": "Bolsa y mercados",
+   "al_empezar": "3,47 %",
+   "al_acabar": "3,48 %",
+   "cambio": "+0,01 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "3,53 % → 3,73 % (Medias de doce meses hasta nov 2023 → oct 2026)",
+   "frente_a_la_ue": "Casi igual. De 0,1 a 0,2 puntos por debajo. España: 3,47 → 3,48 %; UE: 3,53 → 3,73 % (Medias de doce meses hasta nov 2023 → oct 2026).",
+   "nota": "Sigue a los tipos de interés del BCE y a la confianza de los mercados.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "letras-12-meses",
+   "nombre": "Letras del Tesoro a 12 meses",
+   "area": "Bolsa y mercados",
+   "al_empezar": "3,32 %",
+   "al_acabar": "2,44 %",
+   "cambio": "−0,88 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Sigue a los tipos de interés del BCE y a la confianza de los mercados.",
+   "fuente": "Banco de España, Boletín Estadístico (mercado secundario de deuda)"
+  },
+  {
+   "indicador": "brent",
+   "nombre": "Petróleo Brent",
+   "area": "Bolsa y mercados",
+   "unidad": "Por barril",
+   "al_empezar": "82,7 $",
+   "al_acabar": "93,5 $",
+   "cambio": "+13,0 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Es un precio internacional: no depende de España.",
+   "fuente": "Administración de Información Energética de Estados Unidos (EIA)"
+  }
+ ]
+}

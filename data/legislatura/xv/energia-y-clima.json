@@ -1,0 +1,942 @@
+{
+ "consulta": "2026-12-10",
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "indicadores": [
+  {
+   "indicador": "renovables",
+   "nombre": "Energía renovable",
+   "area": "Energía y clima",
+   "al_empezar": "25,0 %",
+   "al_acabar": "26,0 %",
+   "cambio": "+1,0 punto",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "24,6 % → 26,2 % (2023 → 2025)",
+   "frente_a_la_ue": "Cruza la media. De 0,4 puntos por encima a 0,2 por debajo. España: 25,0 → 26,0 %; UE: 24,6 → 26,2 % (2023 → 2025).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "precio-electricidad",
+   "nombre": "Precio de la electricidad (mercado mayorista)",
+   "area": "Energía y clima",
+   "al_empezar": "90,17 €/MWh",
+   "al_acabar": "93,90 €/MWh",
+   "cambio": "+4,1 %",
+   "detalle": "−4,8 % descontando precios",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-11-18",
+     "hasta": "2023-11-16",
+     "observaciones": 364
+    },
+    "al_acabar": {
+     "desde": "2025-12-11",
+     "hasta": "2026-12-09",
+     "observaciones": 364
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Es el precio mayorista: depende sobre todo del gas y del peso de las renovables.",
+   "fuente": "OMIE, operador del mercado ibérico de electricidad"
+  },
+  {
+   "indicador": "precio-luz-pvpc",
+   "nombre": "Precio de la luz regulada (PVPC)",
+   "area": "Energía y clima",
+   "al_empezar": "155,00 €/MWh",
+   "al_acabar": "155,69 €/MWh",
+   "cambio": "+0,4 %",
+   "detalle": "−8,2 % descontando precios",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-11-18",
+     "hasta": "2023-11-16",
+     "observaciones": 364
+    },
+    "al_acabar": {
+     "desde": "2025-12-11",
+     "hasta": "2026-12-09",
+     "observaciones": 364
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Red Eléctrica, REData: precio voluntario para el pequeño consumidor (PVPC)"
+  },
+  {
+   "indicador": "precio-luz-hogares",
+   "nombre": "Precio de la luz para los hogares",
+   "area": "Energía y clima",
+   "unidad": "€/kWh",
+   "al_empezar": "0,2401",
+   "al_acabar": "0,2589",
+   "cambio": "+7,9 %",
+   "detalle": "+0,7 % descontando precios",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-S1",
+     "hasta": "2023-S2",
+     "observaciones": 2
+    },
+    "al_acabar": {
+     "desde": "2025-S2",
+     "hasta": "2026-S1",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "0,2867 → 0,2864 (Medias de doce meses hasta S2 2023 → S1 2026)",
+   "frente_a_la_ue": "Reduce la ventaja. De 16 a 10 % por debajo. España: 0,2401 → 0,2589; UE: 0,2867 → 0,2864 (Medias de doce meses hasta S2 2023 → S1 2026).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "precio-gas-hogares",
+   "nombre": "Precio del gas natural para los hogares",
+   "area": "Energía y clima",
+   "unidad": "€/kWh",
+   "al_empezar": "0,1044",
+   "al_acabar": "0,0871",
+   "cambio": "−16,5 %",
+   "detalle": "−22,0 % descontando precios",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-S1",
+     "hasta": "2023-S2",
+     "observaciones": 2
+    },
+    "al_acabar": {
+     "desde": "2025-S2",
+     "hasta": "2026-S1",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "0,1152 → 0,1166 (Medias de doce meses hasta S2 2023 → S1 2026)",
+   "frente_a_la_ue": "Amplía la ventaja. De 9 a 25 % por debajo. España: 0,1044 → 0,0871; UE: 0,1152 → 0,1166 (Medias de doce meses hasta S2 2023 → S1 2026).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "emisiones-gei",
+   "nombre": "Emisiones de gases de efecto invernadero",
+   "area": "Energía y clima",
+   "unidad": "Toneladas por habitante",
+   "al_empezar": "4,5",
+   "al_acabar": "4,5",
+   "cambio": "Sin cambio",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "Eurostat; el último año, avance del inventario del MITECO y población del INE"
+  },
+  {
+   "indicador": "emisiones-gei-trimestre",
+   "nombre": "Emisiones de gases de efecto invernadero en el trimestre",
+   "area": "Energía y clima",
+   "unidad": "Toneladas de CO₂ equivalente",
+   "al_empezar": "70,21 M",
+   "al_acabar": "70,92 M",
+   "cambio": "+1,0 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "INE, Cuentas de emisiones a la atmósfera trimestrales"
+  },
+  {
+   "indicador": "dependencia-energetica",
+   "nombre": "Dependencia energética del exterior",
+   "area": "Energía y clima",
+   "al_empezar": "68,3 %",
+   "al_acabar": "68,9 %",
+   "cambio": "+0,61 puntos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "58,3 % → 57,3 % (2023 → 2024)",
+   "frente_a_la_ue": "Se aleja. De 9,9 a 11,6 puntos por encima. España: 68,3 → 68,9 %; UE: 58,3 → 57,3 % (2023 → 2024).",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "consumo-agua-hogares",
+   "nombre": "Consumo de agua de los hogares",
+   "area": "Energía y clima",
+   "unidad": "Litros por habitante y día",
+   "al_empezar": "128",
+   "al_acabar": "128",
+   "cambio": "Sin cambio",
+   "como_se_compara": "2022 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022",
+     "hasta": "2022",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Estadística sobre el suministro y saneamiento del agua"
+  },
+  {
+   "indicador": "precio-agua",
+   "nombre": "Precio del agua",
+   "area": "Energía y clima",
+   "unidad": "€ por m³",
+   "al_empezar": "1,92",
+   "al_acabar": "2,02",
+   "cambio": "+5,2 %",
+   "detalle": "−1,1 % descontando precios",
+   "como_se_compara": "2022 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022",
+     "hasta": "2022",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo. El último dato publicado es de 2024.",
+   "fuente": "INE, Estadística sobre el suministro y saneamiento del agua"
+  },
+  {
+   "indicador": "residuos-municipales-hab",
+   "nombre": "Residuos municipales por habitante",
+   "area": "Energía y clima",
+   "unidad": "Kg por habitante y año",
+   "al_empezar": "464",
+   "al_acabar": "456",
+   "cambio": "−1,7 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "510 → 513 (2023 → 2024)",
+   "frente_a_la_ue": "Amplía la ventaja. De 9 a 11 % por debajo. España: 464 → 456; UE: 510 → 513 (2023 → 2024).",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "reciclaje-residuos-municipales",
+   "nombre": "Reciclaje de residuos municipales",
+   "area": "Energía y clima",
+   "unidad": "% de los residuos",
+   "al_empezar": "43,3 %",
+   "al_acabar": "42,5 %",
+   "cambio": "−0,8 puntos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "47,9 % → 49,4 % (2023 → 2024)",
+   "frente_a_la_ue": "Se aleja. De 4,6 a 6,9 puntos por debajo. España: 43,3 → 42,5 %; UE: 47,9 → 49,4 % (2023 → 2024).",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "residuos-mezclados-hab",
+   "nombre": "Basura sin separar por habitante",
+   "area": "Energía y clima",
+   "unidad": "Kg por habitante y año",
+   "al_empezar": "352,7",
+   "al_acabar": "347,5",
+   "cambio": "−1,5 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Estadística sobre la recogida y tratamiento de residuos urbanos"
+  },
+  {
+   "indicador": "superficie-quemada",
+   "nombre": "Superficie quemada en incendios forestales",
+   "area": "Energía y clima",
+   "unidad": "Hectáreas",
+   "al_empezar": "91.220",
+   "al_acabar": "302.096",
+   "cambio": "+231,2 %",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Comisión Europea, Copernicus, Sistema Europeo de Información sobre Incendios Forestales (EFFIS)"
+  },
+  {
+   "indicador": "particulas-pm25",
+   "nombre": "Partículas finas en el aire (PM2,5)",
+   "area": "Energía y clima",
+   "unidad": "Μg/m³",
+   "al_empezar": "9,0",
+   "al_acabar": "8,6",
+   "cambio": "−4,4 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio para la Transición Ecológica, datos oficiales de calidad del aire (redes de las comunidades y los ayuntamientos); media de las estaciones, cálculo propio"
+  },
+  {
+   "indicador": "particulas-pm10",
+   "nombre": "Partículas en el aire (PM10)",
+   "area": "Energía y clima",
+   "unidad": "Μg/m³",
+   "al_empezar": "19,1",
+   "al_acabar": "17,6",
+   "cambio": "−7,9 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio para la Transición Ecológica, datos oficiales de calidad del aire (redes de las comunidades y los ayuntamientos); media de las estaciones, cálculo propio"
+  },
+  {
+   "indicador": "consumo-gasolina",
+   "nombre": "Consumo de gasolina",
+   "area": "Energía y clima",
+   "unidad": "Toneladas",
+   "al_empezar": "504.957",
+   "al_acabar": "614.629",
+   "cambio": "+21,7 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)"
+  },
+  {
+   "indicador": "consumo-gasoleo-a",
+   "nombre": "Consumo de gasóleo de automoción",
+   "area": "Energía y clima",
+   "unidad": "Toneladas",
+   "al_empezar": "1,81 M",
+   "al_acabar": "1,80 M",
+   "cambio": "−0,6 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)"
+  },
+  {
+   "indicador": "consumo-gas-natural",
+   "nombre": "Consumo de gas natural",
+   "area": "Energía y clima",
+   "al_empezar": "26.794",
+   "al_acabar": "27.990",
+   "cambio": "+4,5 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)"
+  },
+  {
+   "indicador": "consumo-gas-generacion",
+   "nombre": "Gas natural para generar electricidad",
+   "area": "Energía y clima",
+   "al_empezar": "8.216",
+   "al_acabar": "9.450",
+   "cambio": "+15,0 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)"
+  },
+  {
+   "indicador": "importaciones-gas",
+   "nombre": "Importaciones de gas natural",
+   "area": "Energía y clima",
+   "al_empezar": "33.945",
+   "al_acabar": "30.693",
+   "cambio": "−9,6 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)"
+  },
+  {
+   "indicador": "importaciones-crudo",
+   "nombre": "Importaciones de petróleo crudo",
+   "area": "Energía y clima",
+   "unidad": "Toneladas",
+   "al_empezar": "5,16 M",
+   "al_acabar": "5,08 M",
+   "cambio": "−1,7 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)"
+  },
+  {
+   "indicador": "agua-embalsada",
+   "nombre": "Agua embalsada",
+   "area": "Energía y clima",
+   "unidad": "% de la capacidad",
+   "al_empezar": "44,3 %",
+   "al_acabar": "70,0 %",
+   "cambio": "+25,7 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-11-22",
+     "hasta": "2023-11-14",
+     "observaciones": 52
+    },
+    "al_acabar": {
+     "desde": "2025-12-09",
+     "hasta": "2026-12-01",
+     "observaciones": 52
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Depende sobre todo de la lluvia.",
+   "fuente": "Ministerio para la Transición Ecológica, Boletín Hidrológico"
+  },
+  {
+   "indicador": "agua-embalsada-consumo",
+   "nombre": "Agua embalsada para consumo y riego",
+   "area": "Energía y clima",
+   "unidad": "% de la capacidad",
+   "al_empezar": "36,1 %",
+   "al_acabar": "69,3 %",
+   "cambio": "+33,2 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-11-22",
+     "hasta": "2023-11-14",
+     "observaciones": 52
+    },
+    "al_acabar": {
+     "desde": "2025-12-09",
+     "hasta": "2026-12-01",
+     "observaciones": 52
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Depende sobre todo de la lluvia.",
+   "fuente": "Ministerio para la Transición Ecológica, Boletín Hidrológico"
+  },
+  {
+   "indicador": "agua-embalsada-hidroelectrica",
+   "nombre": "Agua embalsada para producir electricidad",
+   "area": "Energía y clima",
+   "unidad": "% de la capacidad",
+   "al_empezar": "62,5 %",
+   "al_acabar": "71,8 %",
+   "cambio": "+9,3 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-11-22",
+     "hasta": "2023-11-14",
+     "observaciones": 52
+    },
+    "al_acabar": {
+     "desde": "2025-12-09",
+     "hasta": "2026-12-01",
+     "observaciones": 52
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Depende sobre todo de la lluvia.",
+   "fuente": "Ministerio para la Transición Ecológica, Boletín Hidrológico"
+  },
+  {
+   "indicador": "electricidad-renovables",
+   "nombre": "Electricidad renovables",
+   "area": "Energía y clima",
+   "unidad": "% de la generación",
+   "al_empezar": "50,0 %",
+   "al_acabar": "56,4 %",
+   "cambio": "+6,4 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "44,0 % → 48,6 % (Medias de doce meses hasta nov 2023 → ago 2026)",
+   "frente_a_la_ue": "Amplía la ventaja. De 6,0 a 8,0 puntos por encima. España: 50,0 → 56,6 %; UE: 44,0 → 48,6 % (Medias de doce meses hasta nov 2023 → ago 2026).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "electricidad-eolica",
+   "nombre": "Electricidad eólica",
+   "area": "Energía y clima",
+   "unidad": "% de la generación",
+   "al_empezar": "23,4 %",
+   "al_acabar": "21,0 %",
+   "cambio": "−2,4 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "peor",
+   "media_ue": "17,7 % → 18,1 % (Medias de doce meses hasta nov 2023 → ago 2026)",
+   "frente_a_la_ue": "Reduce la ventaja. De 5,6 a 3,2 puntos por encima. España: 23,4 → 21,4 %; UE: 17,7 → 18,1 % (Medias de doce meses hasta nov 2023 → ago 2026).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "electricidad-solar",
+   "nombre": "Electricidad solar",
+   "area": "Energía y clima",
+   "unidad": "% de la generación",
+   "al_empezar": "15,4 %",
+   "al_acabar": "21,9 %",
+   "cambio": "+6,5 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "9,4 % → 14,6 % (Medias de doce meses hasta nov 2023 → ago 2026)",
+   "frente_a_la_ue": "Casi igual. De 6,1 a 7,0 puntos por encima. España: 15,4 → 21,6 %; UE: 9,4 → 14,6 % (Medias de doce meses hasta nov 2023 → ago 2026).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "electricidad-hidraulica",
+   "nombre": "Electricidad hidráulica",
+   "area": "Energía y clima",
+   "unidad": "% de la generación",
+   "al_empezar": "11,0 %",
+   "al_acabar": "11,9 %",
+   "cambio": "+0,9 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "13,2 % → 12,2 % (Medias de doce meses hasta nov 2023 → ago 2026)",
+   "frente_a_la_ue": "Se acerca. De 2,2 a 0,3 puntos por debajo. España: 11,0 → 12,0 %; UE: 13,2 → 12,2 % (Medias de doce meses hasta nov 2023 → ago 2026).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "electricidad-nuclear",
+   "nombre": "Electricidad nuclear",
+   "area": "Energía y clima",
+   "unidad": "% de la generación",
+   "al_empezar": "20,4 %",
+   "al_acabar": "18,4 %",
+   "cambio": "−2,0 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "22,8 % → 22,3 % (Medias de doce meses hasta nov 2023 → ago 2026)",
+   "frente_a_la_ue": "Se aleja. De 2,4 a 3,9 puntos por debajo. España: 20,4 → 18,4 %; UE: 22,8 → 22,3 % (Medias de doce meses hasta nov 2023 → ago 2026).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "electricidad-gas",
+   "nombre": "Electricidad con gas natural",
+   "area": "Energía y clima",
+   "unidad": "% de la generación",
+   "al_empezar": "22,2 %",
+   "al_acabar": "20,4 %",
+   "cambio": "−1,8 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "17,3 % → 16,7 % (Medias de doce meses hasta nov 2023 → ago 2026)",
+   "frente_a_la_ue": "Casi igual. De 4,9 a 3,5 puntos por encima. España: 22,2 → 20,1 %; UE: 17,3 → 16,7 % (Medias de doce meses hasta nov 2023 → ago 2026).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "electricidad-carbon",
+   "nombre": "Electricidad con carbón",
+   "area": "Energía y clima",
+   "unidad": "% de la generación",
+   "al_empezar": "1,6 %",
+   "al_acabar": "0,1 %",
+   "cambio": "−1,5 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "12,1 % → 8,9 % (Medias de doce meses hasta nov 2023 → ago 2026)",
+   "frente_a_la_ue": "Reduce la ventaja. De 10,4 a 8,8 puntos por debajo. España: 1,6 → 0,1 %; UE: 12,1 → 8,9 % (Medias de doce meses hasta nov 2023 → ago 2026).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "electricidad-generada",
+   "nombre": "Electricidad generada",
+   "area": "Energía y clima",
+   "al_empezar": "22.168",
+   "al_acabar": "23.976",
+   "cambio": "+8,2 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "generacion-electrica-ree",
+   "nombre": "Electricidad producida, según Red Eléctrica",
+   "area": "Energía y clima",
+   "al_empezar": "21.921",
+   "al_acabar": "23.629",
+   "cambio": "+7,8 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Red Eléctrica, REData: estructura de la generación por tecnologías"
+  },
+  {
+   "indicador": "generacion-renovable-ree",
+   "nombre": "Electricidad renovable, según Red Eléctrica",
+   "area": "Energía y clima",
+   "unidad": "% de la generación",
+   "al_empezar": "50,4 %",
+   "al_acabar": "55,9 %",
+   "cambio": "+5,5 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Red Eléctrica, REData: estructura de la generación por tecnologías"
+  },
+  {
+   "indicador": "demanda-electrica",
+   "nombre": "Consumo de electricidad",
+   "area": "Energía y clima",
+   "al_empezar": "20.471",
+   "al_acabar": "21.886",
+   "cambio": "+6,9 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Red Eléctrica, REData: evolución de la demanda eléctrica"
+  },
+  {
+   "indicador": "demanda-electrica-hab",
+   "nombre": "Consumo de electricidad por habitante",
+   "area": "Energía y clima",
+   "unidad": "MWh por habitante al año",
+   "al_empezar": "5,10",
+   "al_acabar": "5,19",
+   "cambio": "+1,8 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Red Eléctrica, REData: evolución de la demanda eléctrica"
+  }
+ ]
+}

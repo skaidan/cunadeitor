@@ -1,0 +1,1273 @@
+{
+ "consulta": "2026-12-10",
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "indicadores": [
+  {
+   "indicador": "deuda-pib",
+   "nombre": "Deuda pública",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "107,6 %",
+   "al_acabar": "101,6 %",
+   "cambio": "−6,0 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "81,3 % → 82,2 % (Medias de doce meses hasta T4 2023 → T2 2026)",
+   "frente_a_la_ue": "Se acerca. De 26,3 a 19,4 puntos por encima. España: 107,6 → 101,6 %; UE: 81,3 → 82,2 % (Medias de doce meses hasta T4 2023 → T2 2026).",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deficit-pib",
+   "nombre": "Déficit público",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "−3,3 %",
+   "al_acabar": "−2,4 %",
+   "cambio": "+0,9 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "−3,4 % → −3,1 % (2023 → 2025)",
+   "frente_a_la_ue": "Amplía la ventaja. De 0,1 a 0,7 puntos por encima. España: −3,3 → −2,4 %; UE: −3,4 → −3,1 % (2023 → 2025).",
+   "fuente": "Eurostat (notificación del Protocolo de Déficit Excesivo); el último año, IGAE (contabilidad nacional trimestral de las administraciones públicas)"
+  },
+  {
+   "indicador": "gasto-publico-pib",
+   "nombre": "Gasto público",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "45,5 %",
+   "al_acabar": "45,3 %",
+   "cambio": "−0,2 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "48,8 % → 49,4 % (2023 → 2025)",
+   "frente_a_la_ue": "Se aleja. De 3,3 a 4,1 puntos por debajo. España: 45,5 → 45,3 %; UE: 48,8 → 49,4 % (2023 → 2025).",
+   "nota": "Recaudar o gastar más no es mejor ni peor por sí mismo: depende de lo que cada cual prefiera.",
+   "fuente": "Eurostat; el último año, IGAE (contabilidad nacional trimestral de las administraciones públicas)"
+  },
+  {
+   "indicador": "ingresos-publicos-pib",
+   "nombre": "Ingresos públicos",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "42,1 %",
+   "al_acabar": "42,9 %",
+   "cambio": "+0,8 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "45,4 % → 46,3 % (2023 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 3,3 a 3,4 puntos por debajo. España: 42,1 → 42,9 %; UE: 45,4 → 46,3 % (2023 → 2025).",
+   "nota": "Recaudar o gastar más no es mejor ni peor por sí mismo: depende de lo que cada cual prefiera.",
+   "fuente": "Eurostat; el último año, IGAE (contabilidad nacional trimestral de las administraciones públicas)"
+  },
+  {
+   "indicador": "gasto-pensiones-proteccion-pib",
+   "nombre": "Gasto en protección social",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "18,5 %",
+   "al_acabar": "18,7 %",
+   "cambio": "+0,2 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "19,1 % → 19,5 % (2023 → 2024)",
+   "frente_a_la_ue": "Se aleja. De 0,6 a 0,8 puntos por debajo. España: 18,5 → 18,7 %; UE: 19,1 → 19,5 % (2023 → 2024).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat; para los años que adelanta la IGAE, gasto por funciones de la IGAE y PIB del INE"
+  },
+  {
+   "indicador": "gasto-defensa-pib",
+   "nombre": "Gasto en defensa",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "0,9 %",
+   "al_acabar": "1,0 %",
+   "cambio": "+0,1 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "1,3 % → 1,5 % (2023 → 2024)",
+   "frente_a_la_ue": "Se aleja. De 0,4 a 0,6 puntos por debajo. España: 0,9 → 0,9 %; UE: 1,3 → 1,5 % (2023 → 2024).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat; para los años que adelanta la IGAE, gasto por funciones de la IGAE y PIB del INE"
+  },
+  {
+   "indicador": "ue-saldo-presupuesto",
+   "nombre": "Saldo con el presupuesto de la UE",
+   "area": "Cuentas públicas",
+   "unidad": "% de la RNB",
+   "al_empezar": "−0,07 %",
+   "al_acabar": "−0,24 %",
+   "cambio": "−0,17 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, DG de Presupuestos (EU spending and revenue)"
+  },
+  {
+   "indicador": "ue-saldo-con-ngeu",
+   "nombre": "Saldo con la UE, contando el Next Generation EU",
+   "area": "Cuentas públicas",
+   "unidad": "% de la RNB",
+   "al_empezar": "0,57 %",
+   "al_acabar": "0,20 %",
+   "cambio": "−0,37 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, DG de Presupuestos (EU spending and revenue)"
+  },
+  {
+   "indicador": "ue-gasto-espana",
+   "nombre": "Lo que gasta la UE en España",
+   "area": "Cuentas públicas",
+   "unidad": "Millones de euros",
+   "al_empezar": "12.122",
+   "al_acabar": "11.511",
+   "cambio": "−5,0 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, DG de Presupuestos (EU spending and revenue)"
+  },
+  {
+   "indicador": "ue-ngeu-espana",
+   "nombre": "Next Generation EU recibido por España",
+   "area": "Cuentas públicas",
+   "unidad": "Millones de euros",
+   "al_empezar": "9.268",
+   "al_acabar": "7.471",
+   "cambio": "−19,4 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, DG de Presupuestos (EU spending and revenue)"
+  },
+  {
+   "indicador": "ue-aportacion-espana",
+   "nombre": "Lo que aporta España a la UE",
+   "area": "Cuentas públicas",
+   "unidad": "Millones de euros",
+   "al_empezar": "13.107",
+   "al_acabar": "15.560",
+   "cambio": "+18,7 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, DG de Presupuestos (EU spending and revenue)"
+  },
+  {
+   "indicador": "fondos-cohesion-pagado",
+   "nombre": "Fondos de cohesión 2021-2027 cobrados",
+   "area": "Cuentas públicas",
+   "unidad": "Millones de euros",
+   "al_empezar": "880",
+   "al_acabar": "7.745",
+   "cambio": "+779,7 %",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, DG de Política Regional (Cohesion Open Data Platform)"
+  },
+  {
+   "indicador": "fondos-cohesion-pagado-pct",
+   "nombre": "Fondos de cohesión 2021-2027 cobrados, sobre lo asignado",
+   "area": "Cuentas públicas",
+   "unidad": "% de lo asignado",
+   "al_empezar": "2,5 %",
+   "al_acabar": "21,8 %",
+   "cambio": "+19,3 puntos",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Comisión Europea, DG de Política Regional (Cohesion Open Data Platform)"
+  },
+  {
+   "indicador": "presion-fiscal",
+   "nombre": "Presión fiscal",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "37,1 %",
+   "al_acabar": "38,1 %",
+   "cambio": "+1,0 punto",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "39,9 % → 40,7 % (2023 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 2,8 a 2,6 puntos por debajo. España: 37,1 → 38,1 %; UE: 39,9 → 40,7 % (2023 → 2025).",
+   "nota": "Recaudar o gastar más no es mejor ni peor por sí mismo: depende de lo que cada cual prefiera.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "pensiones-numero",
+   "nombre": "Pensiones contributivas",
+   "area": "Cuentas públicas",
+   "al_empezar": "10,04 M",
+   "al_acabar": "10,50 M",
+   "cambio": "+4,6 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Seguridad Social (la serie nacional, vía Banco de España, Boletín Estadístico 24.20; el último mes y los territorios, de su estadística mensual)"
+  },
+  {
+   "indicador": "pensiones-jubilacion",
+   "nombre": "Pensiones de jubilación",
+   "area": "Cuentas públicas",
+   "al_empezar": "6,36 M",
+   "al_acabar": "6,71 M",
+   "cambio": "+5,6 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Seguridad Social (la serie nacional, vía Banco de España, Boletín Estadístico 24.20; el último mes y los territorios, de su estadística mensual)"
+  },
+  {
+   "indicador": "pension-media",
+   "nombre": "Pensión media",
+   "area": "Cuentas públicas",
+   "unidad": "Al mes",
+   "al_empezar": "1.186 €",
+   "al_acabar": "1.367 €",
+   "cambio": "+15,2 %",
+   "detalle": "+5,5 % descontando precios",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Depende de la subida anual que fija la ley y de que las pensiones nuevas son más altas que las que se dan de baja.",
+   "fuente": "Seguridad Social (la serie nacional, vía Banco de España, Boletín Estadístico 24.21; el último mes y los territorios, de su estadística mensual)"
+  },
+  {
+   "indicador": "pension-media-jubilacion",
+   "nombre": "Pensión media de jubilación",
+   "area": "Cuentas públicas",
+   "unidad": "Al mes",
+   "al_empezar": "1.365 €",
+   "al_acabar": "1.567 €",
+   "cambio": "+14,9 %",
+   "detalle": "+5,1 % descontando precios",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Depende de la subida anual que fija la ley y de que las pensiones nuevas son más altas que las que se dan de baja.",
+   "fuente": "Seguridad Social (la serie nacional, vía Banco de España, Boletín Estadístico 24.21; el último mes y los territorios, de su estadística mensual)"
+  },
+  {
+   "indicador": "gasto-pensiones-pib",
+   "nombre": "Gasto en prestaciones monetarias de pensiones (ESSPROS)",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "13,2 %",
+   "al_acabar": "13,2 %",
+   "cambio": "+0,02 puntos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "12,3 % → 12,6 % (2023 → 2024)",
+   "frente_a_la_ue": "Se acerca. De 0,9 a 0,6 puntos por encima. España: 13,2 → 13,2 %; UE: 12,3 → 12,6 % (2023 → 2024).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo. El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "deuda-publica-euros",
+   "nombre": "Deuda pública en euros",
+   "area": "Cuentas públicas",
+   "al_empezar": "1,57 billones €",
+   "al_acabar": "1,73 billones €",
+   "cambio": "+10,4 %",
+   "detalle": "+3,1 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "En euros casi siempre sube; lo habitual es medirla sobre el tamaño de la economía.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deuda-estado-euros",
+   "nombre": "Deuda del Estado y sus organismos",
+   "area": "Cuentas públicas",
+   "al_empezar": "1,42 billones €",
+   "al_acabar": "1,59 billones €",
+   "cambio": "+11,7 %",
+   "detalle": "+4,4 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "En euros casi siempre sube; lo habitual es medirla sobre el tamaño de la economía.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deuda-estado-pib",
+   "nombre": "Deuda del Estado y sus organismos (% del PIB)",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "97,7 %",
+   "al_acabar": "93,4 %",
+   "cambio": "−4,3 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deuda-estado-tipo-medio",
+   "nombre": "Interés medio de la deuda del Estado",
+   "area": "Cuentas públicas",
+   "al_empezar": "1,92 %",
+   "al_acabar": "2,42 %",
+   "cambio": "+0,50 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Tesoro Público, estadísticas mensuales de la deuda del Estado"
+  },
+  {
+   "indicador": "deuda-estado-coste-emisiones",
+   "nombre": "Interés de la deuda nueva del Estado",
+   "area": "Cuentas públicas",
+   "al_empezar": "3,37 %",
+   "al_acabar": "2,96 %",
+   "cambio": "−0,41 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Tesoro Público, estadísticas mensuales de la deuda del Estado"
+  },
+  {
+   "indicador": "deuda-estado-no-residentes",
+   "nombre": "Deuda del Estado en manos de no residentes",
+   "area": "Cuentas públicas",
+   "unidad": "% de la deuda",
+   "al_empezar": "40,4 %",
+   "al_acabar": "49,8 %",
+   "cambio": "+9,4 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Tesoro Público, estadísticas mensuales de la deuda del Estado"
+  },
+  {
+   "indicador": "deuda-estado-banco-espana",
+   "nombre": "Deuda del Estado en manos del Banco de España",
+   "area": "Cuentas públicas",
+   "unidad": "% de la deuda",
+   "al_empezar": "31,9 %",
+   "al_acabar": "21,6 %",
+   "cambio": "−10,3 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Tesoro Público, estadísticas mensuales de la deuda del Estado"
+  },
+  {
+   "indicador": "deuda-comunidades-euros",
+   "nombre": "Deuda de las comunidades autónomas",
+   "area": "Cuentas públicas",
+   "al_empezar": "325 mil M€",
+   "al_acabar": "346 mil M€",
+   "cambio": "+6,3 %",
+   "detalle": "−0,7 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "Es deuda de las comunidades autónomas, no del Gobierno central.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deuda-comunidades-pib",
+   "nombre": "Deuda de las comunidades autónomas (% del PIB)",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "22,4 %",
+   "al_acabar": "20,3 %",
+   "cambio": "−2,1 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Es deuda de las comunidades autónomas, no del Gobierno central.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deficit-comunidades-pib",
+   "nombre": "Déficit de las comunidades autónomas (% del PIB)",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "−0,82 %",
+   "al_acabar": "−0,42 %",
+   "cambio": "+0,40 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "IGAE, contabilidad nacional de la administración regional (operaciones no financieras, trimestral por comunidad)"
+  },
+  {
+   "indicador": "deuda-ayuntamientos-euros",
+   "nombre": "Deuda de ayuntamientos y diputaciones",
+   "area": "Cuentas públicas",
+   "al_empezar": "23,3 mil M€",
+   "al_acabar": "21,4 mil M€",
+   "cambio": "−8,4 %",
+   "detalle": "−14,4 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Es deuda de los ayuntamientos, no del Gobierno central.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deuda-ayuntamientos-pib",
+   "nombre": "Deuda de ayuntamientos y diputaciones (% del PIB)",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "1,6 %",
+   "al_acabar": "1,3 %",
+   "cambio": "−0,3 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Es deuda de los ayuntamientos, no del Gobierno central.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deuda-seguridad-social-euros",
+   "nombre": "Deuda de la Seguridad Social",
+   "area": "Cuentas públicas",
+   "al_empezar": "109 mil M€",
+   "al_acabar": "134 mil M€",
+   "cambio": "+23,0 %",
+   "detalle": "+14,9 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Son sobre todo préstamos del Estado a la Seguridad Social para pagar las pensiones.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deuda-seguridad-social-pib",
+   "nombre": "Deuda de la Seguridad Social (% del PIB)",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "7,5 %",
+   "al_acabar": "7,9 %",
+   "cambio": "+0,4 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Son sobre todo préstamos del Estado a la Seguridad Social para pagar las pensiones.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deuda-publica-exterior",
+   "nombre": "Deuda pública en manos extranjeras",
+   "area": "Cuentas públicas",
+   "al_empezar": "656 mil M€",
+   "al_acabar": "855 mil M€",
+   "cambio": "+30,4 %",
+   "detalle": "+21,8 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "recaudacion-total",
+   "nombre": "Recaudación de impuestos",
+   "area": "Cuentas públicas",
+   "al_empezar": "269 mil M€",
+   "al_acabar": "354 mil M€",
+   "cambio": "+31,8 %",
+   "detalle": "+21,0 % descontando precios",
+   "como_se_compara": "nov 2023 → oct 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-10",
+     "hasta": "2026-10",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Agencia Tributaria, Informe mensual de recaudación tributaria"
+  },
+  {
+   "indicador": "recaudacion-irpf",
+   "nombre": "Recaudación por IRPF",
+   "area": "Cuentas públicas",
+   "al_empezar": "119 mil M€",
+   "al_acabar": "158 mil M€",
+   "cambio": "+32,0 %",
+   "detalle": "+21,2 % descontando precios",
+   "como_se_compara": "nov 2023 → oct 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-10",
+     "hasta": "2026-10",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Agencia Tributaria, Informe mensual de recaudación tributaria"
+  },
+  {
+   "indicador": "recaudacion-iva",
+   "nombre": "Recaudación por IVA",
+   "area": "Cuentas públicas",
+   "al_empezar": "83,3 mil M€",
+   "al_acabar": "107 mil M€",
+   "cambio": "+28,4 %",
+   "detalle": "+17,9 % descontando precios",
+   "como_se_compara": "nov 2023 → oct 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-10",
+     "hasta": "2026-10",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Agencia Tributaria, Informe mensual de recaudación tributaria"
+  },
+  {
+   "indicador": "recaudacion-sociedades",
+   "nombre": "Recaudación por el impuesto de sociedades",
+   "area": "Cuentas públicas",
+   "al_empezar": "33,4 mil M€",
+   "al_acabar": "48,7 mil M€",
+   "cambio": "+45,8 %",
+   "detalle": "+33,9 % descontando precios",
+   "como_se_compara": "nov 2023 → oct 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-10",
+     "hasta": "2026-10",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Agencia Tributaria, Informe mensual de recaudación tributaria"
+  },
+  {
+   "indicador": "recaudacion-especiales",
+   "nombre": "Recaudación por impuestos especiales",
+   "area": "Cuentas públicas",
+   "al_empezar": "20,7 mil M€",
+   "al_acabar": "21,3 mil M€",
+   "cambio": "+2,9 %",
+   "detalle": "−5,5 % descontando precios",
+   "como_se_compara": "nov 2023 → oct 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-10",
+     "hasta": "2026-10",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Agencia Tributaria, Informe mensual de recaudación tributaria"
+  },
+  {
+   "indicador": "ayto-gasto-habitante",
+   "nombre": "Gasto del ayuntamiento por habitante",
+   "area": "Cuentas públicas",
+   "unidad": "€ por habitante",
+   "al_empezar": "1.349",
+   "al_acabar": "1.451",
+   "cambio": "+7,5 %",
+   "detalle": "+1,9 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Hacienda, liquidaciones de los presupuestos de las entidades locales (CONPREL)"
+  },
+  {
+   "indicador": "ayto-ingresos-habitante",
+   "nombre": "Ingresos del ayuntamiento por habitante",
+   "area": "Cuentas públicas",
+   "unidad": "€ por habitante",
+   "al_empezar": "1.380",
+   "al_acabar": "1.534",
+   "cambio": "+11,2 %",
+   "detalle": "+5,4 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Hacienda, liquidaciones de los presupuestos de las entidades locales (CONPREL)"
+  },
+  {
+   "indicador": "ayto-saldo-habitante",
+   "nombre": "Superávit o déficit del ayuntamiento por habitante",
+   "area": "Cuentas públicas",
+   "unidad": "€ por habitante",
+   "al_empezar": "25",
+   "al_acabar": "124",
+   "cambio": "+403,7 %",
+   "detalle": "+377,3 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Hacienda, liquidaciones de los presupuestos de las entidades locales (CONPREL)"
+  },
+  {
+   "indicador": "ayto-impuestos-habitante",
+   "nombre": "Impuestos y tasas municipales por habitante",
+   "area": "Cuentas públicas",
+   "unidad": "€ por habitante",
+   "al_empezar": "709",
+   "al_acabar": "767",
+   "cambio": "+8,2 %",
+   "detalle": "+2,5 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Hacienda, liquidaciones de los presupuestos de las entidades locales (CONPREL)"
+  },
+  {
+   "indicador": "ayto-personal-habitante",
+   "nombre": "Gasto del ayuntamiento en personal por habitante",
+   "area": "Cuentas públicas",
+   "unidad": "€ por habitante",
+   "al_empezar": "453",
+   "al_acabar": "474",
+   "cambio": "+4,7 %",
+   "detalle": "−0,8 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Hacienda, liquidaciones de los presupuestos de las entidades locales (CONPREL)"
+  },
+  {
+   "indicador": "ayto-inversion-habitante",
+   "nombre": "Inversión del ayuntamiento por habitante",
+   "area": "Cuentas públicas",
+   "unidad": "€ por habitante",
+   "al_empezar": "205",
+   "al_acabar": "197",
+   "cambio": "−4,0 %",
+   "detalle": "−9,0 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Hacienda, liquidaciones de los presupuestos de las entidades locales (CONPREL)"
+  },
+  {
+   "indicador": "ayto-gasto-social-habitante",
+   "nombre": "Gasto social del ayuntamiento por habitante",
+   "area": "Cuentas públicas",
+   "unidad": "€ por habitante",
+   "al_empezar": "166",
+   "al_acabar": "177",
+   "cambio": "+6,4 %",
+   "detalle": "+0,9 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Hacienda, liquidaciones de los presupuestos de las entidades locales (CONPREL)"
+  },
+  {
+   "indicador": "ibi-tipo-urbana",
+   "nombre": "Tipo del IBI urbano",
+   "area": "Cuentas públicas",
+   "al_empezar": "0,60 %",
+   "al_acabar": "0,62 %",
+   "cambio": "+0,02 puntos",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Hacienda, consulta de información impositiva municipal"
+  },
+  {
+   "indicador": "ivtm-turismo",
+   "nombre": "Impuesto de circulación de un coche de 12 a 16 caballos fiscales",
+   "area": "Cuentas públicas",
+   "unidad": "€ al año",
+   "al_empezar": "122,20",
+   "al_acabar": "122,63",
+   "cambio": "+0,4 %",
+   "detalle": "−8,1 % descontando precios",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Hacienda, consulta de información impositiva municipal"
+  },
+  {
+   "indicador": "icio-tipo",
+   "nombre": "Tipo del impuesto de construcciones y obras (ICIO)",
+   "area": "Cuentas públicas",
+   "al_empezar": "3,49 %",
+   "al_acabar": "3,53 %",
+   "cambio": "+0,04 puntos",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Hacienda, consulta de información impositiva municipal"
+  },
+  {
+   "indicador": "deuda-publica-por-habitante",
+   "nombre": "Deuda pública por habitante",
+   "area": "Cuentas públicas",
+   "al_empezar": "32.423 €",
+   "al_acabar": "34.865 €",
+   "cambio": "+7,5 %",
+   "detalle": "+0,4 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "En euros casi siempre sube; lo habitual es medirla sobre el tamaño de la economía.",
+   "fuente": "Banco de España (deuda según el Protocolo de Déficit Excesivo) e INE (población)"
+  }
+ ]
+}

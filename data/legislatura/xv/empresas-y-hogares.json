@@ -1,0 +1,1090 @@
+{
+ "consulta": "2026-12-10",
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "indicadores": [
+  {
+   "indicador": "sociedades-creadas",
+   "nombre": "Empresas creadas",
+   "area": "Empresas y hogares",
+   "al_empezar": "9.036",
+   "al_acabar": "11.219",
+   "cambio": "+24,2 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Estadística de Sociedades Mercantiles"
+  },
+  {
+   "indicador": "turistas-internacionales",
+   "nombre": "Visitantes internacionales",
+   "area": "Empresas y hogares",
+   "al_empezar": "10,34 M",
+   "al_acabar": "12,44 M",
+   "cambio": "+20,3 %",
+   "detalle": "2,10 millones más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Movimientos Turísticos en Fronteras (FRONTUR)"
+  },
+  {
+   "indicador": "renta-agraria",
+   "nombre": "Renta agraria",
+   "area": "Empresas y hogares",
+   "unidad": "Millones de euros",
+   "al_empezar": "33.806",
+   "al_acabar": "39.050",
+   "cambio": "+15,5 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Agricultura, Pesca y Alimentación, Cuentas Económicas de la Agricultura"
+  },
+  {
+   "indicador": "precio-tierra",
+   "nombre": "Precio de la tierra agraria",
+   "area": "Empresas y hogares",
+   "unidad": "€ por hectárea",
+   "al_empezar": "9.967",
+   "al_acabar": "10.367",
+   "cambio": "+4,0 %",
+   "detalle": "−1,4 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Agricultura, Pesca y Alimentación, Encuesta de Precios de la Tierra"
+  },
+  {
+   "indicador": "cabezas-porcino",
+   "nombre": "Cerdos en las granjas",
+   "area": "Empresas y hogares",
+   "unidad": "Cabezas",
+   "al_empezar": "33,83 M",
+   "al_acabar": "33,38 M",
+   "cambio": "−1,3 %",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-05",
+     "hasta": "2023-11",
+     "observaciones": 2
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-05",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Agricultura, Pesca y Alimentación, Encuestas ganaderas"
+  },
+  {
+   "indicador": "cabezas-bovino",
+   "nombre": "Vacas y terneros",
+   "area": "Empresas y hogares",
+   "unidad": "Cabezas",
+   "al_empezar": "6,42 M",
+   "al_acabar": "6,48 M",
+   "cambio": "+0,8 %",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-05",
+     "hasta": "2023-11",
+     "observaciones": 2
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-05",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Agricultura, Pesca y Alimentación, Encuestas ganaderas"
+  },
+  {
+   "indicador": "cabezas-ovino",
+   "nombre": "Ovejas",
+   "area": "Empresas y hogares",
+   "unidad": "Cabezas",
+   "al_empezar": "13,60 M",
+   "al_acabar": "12,81 M",
+   "cambio": "−5,8 %",
+   "como_se_compara": "nov 2023 → nov 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2025-11",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Agricultura, Pesca y Alimentación, Encuestas ganaderas"
+  },
+  {
+   "indicador": "cabezas-caprino",
+   "nombre": "Cabras",
+   "area": "Empresas y hogares",
+   "unidad": "Cabezas",
+   "al_empezar": "2,29 M",
+   "al_acabar": "2,21 M",
+   "cambio": "−3,7 %",
+   "como_se_compara": "nov 2023 → nov 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2025-11",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Agricultura, Pesca y Alimentación, Encuestas ganaderas"
+  },
+  {
+   "indicador": "autonomos",
+   "nombre": "Afiliación de autónomos al RETA el último día del mes",
+   "area": "Empresas y hogares",
+   "al_empezar": "3,33 M",
+   "al_acabar": "3,46 M",
+   "cambio": "+3,8 %",
+   "detalle": "127.038 más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Seguridad Social (el último mes, de su banco de datos; la serie larga, vía Banco de España)"
+  },
+  {
+   "indicador": "matriculaciones-turismos",
+   "nombre": "Coches matriculados",
+   "area": "Empresas y hogares",
+   "unidad": "Turismos en 12 meses",
+   "al_empezar": "1,03 M",
+   "al_acabar": "1,37 M",
+   "cambio": "+33,2 %",
+   "como_se_compara": "nov 2023 → oct 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-10",
+     "hasta": "2026-10",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Dirección General de Tráfico (vía Banco de España)"
+  },
+  {
+   "indicador": "matriculaciones-electrificados",
+   "nombre": "Vehículos eléctricos e híbridos matriculados",
+   "area": "Empresas y hogares",
+   "unidad": "Vehículos en 12 meses",
+   "al_empezar": "437.336",
+   "al_acabar": "889.642",
+   "cambio": "+103,4 %",
+   "como_se_compara": "nov 2023 → oct 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-10",
+     "hasta": "2026-10",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Dirección General de Tráfico (vía Banco de España)"
+  },
+  {
+   "indicador": "turismos-por-mil-habitantes",
+   "nombre": "Turismos por cada 1.000 habitantes",
+   "area": "Empresas y hogares",
+   "unidad": "Turismos por 1.000 habitantes",
+   "al_empezar": "528,0",
+   "al_acabar": "524,9",
+   "cambio": "−0,6 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Dirección General de Tráfico, datos municipales de información general (parque de vehículos a 31 de diciembre y población del padrón a 1 de enero)"
+  },
+  {
+   "indicador": "parque-etiqueta-cero-pct",
+   "nombre": "Vehículos con etiqueta Cero",
+   "area": "Empresas y hogares",
+   "unidad": "% del parque",
+   "al_empezar": "1,18 %",
+   "al_acabar": "2,16 %",
+   "cambio": "+0,98 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Dirección General de Tráfico, datos municipales de información general (parque de vehículos a 31 de diciembre y población del padrón a 1 de enero)"
+  },
+  {
+   "indicador": "turismos-15-anos-pct",
+   "nombre": "Coches con 15 años o más",
+   "area": "Empresas y hogares",
+   "unidad": "% de los turismos",
+   "al_empezar": "46,8 %",
+   "al_acabar": "46,5 %",
+   "cambio": "−0,3 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Dirección General de Tráfico, datos municipales de información general (parque de vehículos a 31 de diciembre y población del padrón a 1 de enero)"
+  },
+  {
+   "indicador": "comercio-minorista",
+   "nombre": "Ventas del comercio minorista",
+   "area": "Empresas y hogares",
+   "media_del_mandato": "2,4 % al año",
+   "recorrido": "Entre −1,5 % y 6,3 %",
+   "detalle": "Mínimo en sep 2026 y máximo en jun 2025",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2023-12",
+     "hasta": "2026-10",
+     "observaciones": 35
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "INE, Índices de Comercio al por Menor"
+  },
+  {
+   "indicador": "cifra-negocios-servicios",
+   "nombre": "Ventas de las empresas de servicios",
+   "area": "Empresas y hogares",
+   "al_empezar": "3,4 %",
+   "al_acabar": "5,6 %",
+   "cambio": "+2,2 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Indicadores de Actividad del Sector Servicios"
+  },
+  {
+   "indicador": "gasto-turistico",
+   "nombre": "Gasto de los turistas extranjeros",
+   "area": "Empresas y hogares",
+   "al_empezar": "8.911 M€",
+   "al_acabar": "11.967 M€",
+   "cambio": "+34,3 %",
+   "detalle": "+23,3 % descontando precios",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Gasto Turístico (EGATUR)"
+  },
+  {
+   "indicador": "gasto-turista-medio",
+   "nombre": "Gasto medio por turista",
+   "area": "Empresas y hogares",
+   "al_empezar": "1.267 €",
+   "al_acabar": "1.423 €",
+   "cambio": "+12,3 %",
+   "detalle": "+3,1 % descontando precios",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Encuesta de Gasto Turístico (EGATUR)"
+  },
+  {
+   "indicador": "pernoctaciones-hoteleras",
+   "nombre": "Noches en hoteles",
+   "area": "Empresas y hogares",
+   "unidad": "Pernoctaciones",
+   "al_empezar": "28,77 M",
+   "al_acabar": "30,92 M",
+   "cambio": "+7,5 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Coyuntura Turística Hotelera (EOH)"
+  },
+  {
+   "indicador": "viajeros-hoteles",
+   "nombre": "Viajeros en hoteles",
+   "area": "Empresas y hogares",
+   "al_empezar": "9,29 M",
+   "al_acabar": "10,04 M",
+   "cambio": "+8,1 %",
+   "detalle": "756.049 más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Coyuntura Turística Hotelera (EOH)"
+  },
+  {
+   "indicador": "viajes-residentes",
+   "nombre": "Viajes de los residentes",
+   "area": "Empresas y hogares",
+   "unidad": "Viajes",
+   "al_empezar": "46,47 M",
+   "al_acabar": "43,67 M",
+   "cambio": "−6,0 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "INE, Encuesta de Turismo de Residentes (ETR)"
+  },
+  {
+   "indicador": "personas-viajeras",
+   "nombre": "Personas que viajan por ocio",
+   "area": "Empresas y hogares",
+   "al_empezar": "68,8 %",
+   "al_acabar": "70,0 %",
+   "cambio": "+1,2 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "INE, Encuesta de Turismo de Residentes (ETR)"
+  },
+  {
+   "indicador": "ocupacion-hotelera",
+   "nombre": "Ocupación de los hoteles",
+   "area": "Empresas y hogares",
+   "unidad": "% de habitaciones",
+   "al_empezar": "66,6 %",
+   "al_acabar": "69,0 %",
+   "cambio": "+2,4 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Coyuntura Turística Hotelera (EOH)"
+  },
+  {
+   "indicador": "precio-habitacion-hotel",
+   "nombre": "Precio medio de una habitación de hotel",
+   "area": "Empresas y hogares",
+   "unidad": "€ por noche",
+   "al_empezar": "109,43",
+   "al_acabar": "130,54",
+   "cambio": "+19,3 %",
+   "detalle": "+9,5 % descontando precios",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Indicadores de Rentabilidad del Sector Hotelero"
+  },
+  {
+   "indicador": "ahorro-hogares",
+   "nombre": "Ahorro de los hogares",
+   "area": "Empresas y hogares",
+   "unidad": "% de la renta",
+   "al_empezar": "11,4 %",
+   "al_acabar": "11,6 %",
+   "cambio": "+0,2 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "13,7 % → 14,0 % (Medias de doce meses hasta T4 2023 → T2 2026)",
+   "frente_a_la_ue": "Casi igual. De 2,3 a 2,5 puntos por debajo. España: 11,4 → 11,6 %; UE: 13,7 → 14,0 % (Medias de doce meses hasta T4 2023 → T2 2026).",
+   "fuente": "INE, Cuentas Trimestrales no Financieras de los Sectores Institucionales"
+  },
+  {
+   "indicador": "deuda-hogares",
+   "nombre": "Deuda de los hogares",
+   "area": "Empresas y hogares",
+   "unidad": "% de la renta",
+   "al_empezar": "73,7 %",
+   "al_acabar": "68,4 %",
+   "cambio": "−5,3 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "83,5 % → 79,8 % (2023 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 9,8 a 11,4 puntos por debajo. España: 73,7 → 68,4 %; UE: 83,5 → 79,8 % (2023 → 2025).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "margen-empresas",
+   "nombre": "Margen de las empresas",
+   "area": "Empresas y hogares",
+   "unidad": "% del valor añadido",
+   "al_empezar": "40,1 %",
+   "al_acabar": "38,7 %",
+   "cambio": "−1,4 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "41,5 % → 39,6 % (Medias de doce meses hasta T4 2023 → T2 2026)",
+   "frente_a_la_ue": "Se acerca. De 1,3 a 0,9 puntos por debajo. España: 40,1 → 38,7 %; UE: 41,5 → 39,6 % (Medias de doce meses hasta T4 2023 → T2 2026).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Cuentas Trimestrales no Financieras de los Sectores Institucionales"
+  },
+  {
+   "indicador": "inversion-empresas",
+   "nombre": "Inversión de las empresas",
+   "area": "Empresas y hogares",
+   "unidad": "% del valor añadido",
+   "al_empezar": "24,3 %",
+   "al_acabar": "24,4 %",
+   "cambio": "+0,1 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "23,1 % → 22,8 % (Medias de doce meses hasta T4 2023 → T2 2026)",
+   "frente_a_la_ue": "Casi igual. De 1,2 a 1,6 puntos por encima. España: 24,3 → 24,4 %; UE: 23,1 → 22,8 % (Medias de doce meses hasta T4 2023 → T2 2026).",
+   "fuente": "INE, Cuentas Trimestrales no Financieras de los Sectores Institucionales"
+  },
+  {
+   "indicador": "quiebras-empresas",
+   "nombre": "Quiebras de empresas",
+   "area": "Empresas y hogares",
+   "unidad": "Índice (2021 = 100)",
+   "al_empezar": "117,3",
+   "al_acabar": "152,2",
+   "cambio": "+29,8 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "media_ue": "150,2 → 191,3 (Medias de doce meses hasta T4 2023 → T3 2026)",
+   "frente_a_la_ue": "Casi igual. De 22 a 20 % por debajo. España: 117,3 → 152,2; UE: 150,2 → 191,3 (Medias de doce meses hasta T4 2023 → T3 2026).",
+   "nota": "La reforma concursal de 2022 facilitó que particulares y pequeñas empresas se declaren en concurso: parte de la subida viene de la norma.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "sociedades-disueltas",
+   "nombre": "Empresas disueltas",
+   "area": "Empresas y hogares",
+   "al_empezar": "2.113",
+   "al_acabar": "2.252",
+   "cambio": "+6,6 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "INE, Estadística de Sociedades Mercantiles"
+  },
+  {
+   "indicador": "confianza-consumidor",
+   "nombre": "Confianza del consumidor",
+   "area": "Empresas y hogares",
+   "unidad": "Puntos",
+   "al_empezar": "−7,4",
+   "al_acabar": "−3,8",
+   "cambio": "+3,6 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "−17,3 → −15,7 (Medias de doce meses hasta nov 2023 → nov 2026)",
+   "frente_a_la_ue": "Amplía la ventaja. De 57 a 76 % por encima. España: −7,4 → −3,8; UE: −17,3 → −15,7 (Medias de doce meses hasta nov 2023 → nov 2026).",
+   "fuente": "Comisión Europea (DG ECFIN), encuesta a los consumidores, vía Eurostat"
+  },
+  {
+   "indicador": "sentimiento-economico",
+   "nombre": "Indicador de sentimiento económico",
+   "area": "Empresas y hogares",
+   "unidad": "Puntos",
+   "al_empezar": "100,1",
+   "al_acabar": "103,7",
+   "cambio": "+3,6 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "95,2 → 96,7 (Medias de doce meses hasta nov 2023 → nov 2026)",
+   "frente_a_la_ue": "Amplía la ventaja. De 5 a 7 % por encima. España: 100,1 → 103,7; UE: 95,2 → 96,7 (Medias de doce meses hasta nov 2023 → nov 2026).",
+   "fuente": "Comisión Europea (DG ECFIN), encuestas a empresas y consumidores, vía Eurostat"
+  },
+  {
+   "indicador": "empresas-activas",
+   "nombre": "Empresas activas",
+   "area": "Empresas y hogares",
+   "unidad": "Empresas",
+   "al_empezar": "3,21 M",
+   "al_acabar": "3,31 M",
+   "cambio": "+3,2 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Directorio Central de Empresas (DIRCE)"
+  },
+  {
+   "indicador": "concursos-acreedores",
+   "nombre": "Concursos de acreedores presentados",
+   "area": "Empresas y hogares",
+   "al_empezar": "10.611",
+   "al_acabar": "19.185",
+   "cambio": "+80,8 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La reforma concursal de 2022 facilitó que particulares y pequeñas empresas se declaren en concurso: parte de la subida viene de la norma.",
+   "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales"
+  },
+  {
+   "indicador": "concursos-empresas",
+   "nombre": "Concursos de empresas",
+   "area": "Empresas y hogares",
+   "al_empezar": "1.362",
+   "al_acabar": "1.369",
+   "cambio": "+0,5 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "La reforma concursal de 2022 facilitó que particulares y pequeñas empresas se declaren en concurso: parte de la subida viene de la norma.",
+   "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales"
+  },
+  {
+   "indicador": "concursos-personas",
+   "nombre": "Concursos de personas sin actividad empresarial",
+   "area": "Empresas y hogares",
+   "al_empezar": "8.317",
+   "al_acabar": "17.169",
+   "cambio": "+106,4 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La reforma concursal de 2022 facilitó que particulares y pequeñas empresas se declaren en concurso: parte de la subida viene de la norma.",
+   "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales"
+  },
+  {
+   "indicador": "monitorios",
+   "nombre": "Reclamaciones de deudas (monitorios)",
+   "area": "Empresas y hogares",
+   "al_empezar": "265.918",
+   "al_acabar": "155.272",
+   "cambio": "−41,6 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales"
+  },
+  {
+   "indicador": "cine-espectadores",
+   "nombre": "Espectadores de cine",
+   "area": "Empresas y hogares",
+   "unidad": "Millones de espectadores",
+   "al_empezar": "76,7",
+   "al_acabar": "66,9",
+   "cambio": "−12,8 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Cultura, Instituto de la Cinematografía y de las Artes Audiovisuales (ICAA), en CULTURAbase"
+  },
+  {
+   "indicador": "cine-cuota-espanola",
+   "nombre": "Cuota del cine español",
+   "area": "Empresas y hogares",
+   "unidad": "% de los espectadores",
+   "al_empezar": "17,5 %",
+   "al_acabar": "18,6 %",
+   "cambio": "+1,1 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Cultura, Instituto de la Cinematografía y de las Artes Audiovisuales (ICAA), en CULTURAbase"
+  },
+  {
+   "indicador": "libros-editados",
+   "nombre": "Libros editados",
+   "area": "Empresas y hogares",
+   "unidad": "Títulos",
+   "al_empezar": "87.122",
+   "al_acabar": "91.172",
+   "cambio": "+4,6 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Cultura (CULTURAbase)"
+  },
+  {
+   "indicador": "museos-visitantes",
+   "nombre": "Visitantes de los museos",
+   "area": "Empresas y hogares",
+   "unidad": "Millones de visitantes",
+   "al_empezar": "51,6",
+   "al_acabar": "64,0",
+   "cambio": "+23,9 %",
+   "como_se_compara": "2022 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022",
+     "hasta": "2022",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo. El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Cultura (CULTURAbase)"
+  },
+  {
+   "indicador": "gasto-cultura-ccaa-habitante",
+   "nombre": "Gasto de las comunidades en cultura por habitante",
+   "area": "Empresas y hogares",
+   "unidad": "€ por habitante",
+   "al_empezar": "36,5",
+   "al_acabar": "36,3",
+   "cambio": "−0,5 %",
+   "detalle": "−3,2 % descontando precios",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo. El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Cultura (CULTURAbase)"
+  },
+  {
+   "indicador": "licencias-federadas",
+   "nombre": "Licencias deportivas federadas",
+   "area": "Empresas y hogares",
+   "unidad": "Licencias",
+   "al_empezar": "4,33 M",
+   "al_acabar": "4,38 M",
+   "cambio": "+1,3 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Educación, Formación Profesional y Deportes, Estadística de Deporte Federado (DEPORTEbase)"
+  },
+  {
+   "indicador": "licencias-federadas-por-mil",
+   "nombre": "Licencias deportivas federadas por cada 1.000 habitantes",
+   "area": "Empresas y hogares",
+   "unidad": "Por 1.000 habitantes",
+   "al_empezar": "89,5",
+   "al_acabar": "88,8",
+   "cambio": "−0,8 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Educación, Formación Profesional y Deportes, Estadística de Deporte Federado (DEPORTEbase), e INE"
+  }
+ ]
+}

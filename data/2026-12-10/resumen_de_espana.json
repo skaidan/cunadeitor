@@ -1,0 +1,322 @@
+{
+ "que_es": "¿Cómo va España? reúne los datos oficiales de España (INE, Eurostat, Banco de España, BCE, Seguridad Social, BOE, Congreso, CIS...) sin opinión: cada cifra lleva su fuente y su fecha.",
+ "cifras_principales": [
+  {
+   "id": "tasa-paro",
+   "nombre": "Tasa de paro",
+   "ultimo_dato": "10,18 % (tercer trimestre de 2026)",
+   "en_un_anio": "Baja 0,27 puntos en un año",
+   "fuente": "INE, Encuesta de Población Activa",
+   "enlace": "https://comovaespana.es/indicador/tasa-paro/"
+  },
+  {
+   "id": "pib-variacion-anual",
+   "nombre": "Crecimiento del PIB",
+   "ultimo_dato": "2,7 % (tercer trimestre de 2026, provisional)",
+   "unidad": "%",
+   "fuente": "INE, Contabilidad Nacional Trimestral; por comunidad, estimación de la AIReF (METCAP)",
+   "enlace": "https://comovaespana.es/indicador/pib-variacion-anual/"
+  },
+  {
+   "id": "ipc-general",
+   "nombre": "Inflación (IPC)",
+   "ultimo_dato": "4,1 % (noviembre de 2026, avance)",
+   "unidad": "%",
+   "fuente": "INE, Índice de Precios de Consumo",
+   "enlace": "https://comovaespana.es/indicador/ipc-general/"
+  },
+  {
+   "id": "deuda-pib",
+   "nombre": "Deuda pública",
+   "ultimo_dato": "101,4 % del PIB (segundo trimestre de 2026)",
+   "en_un_anio": "Baja 1,8 puntos en un año",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo",
+   "enlace": "https://comovaespana.es/indicador/deuda-pib/"
+  },
+  {
+   "id": "deficit-pib",
+   "nombre": "Déficit público",
+   "ultimo_dato": "-2,4 % del PIB (2025)",
+   "en_un_anio": "El déficit se reduce 0,8 puntos en un año",
+   "contexto_historico": "Es el dato más alto desde 2007, cuando fue de 1,9 % del PIB.",
+   "fuente": "Eurostat (notificación del Protocolo de Déficit Excesivo); el último año, IGAE (contabilidad nacional trimestral de las administraciones públicas)",
+   "enlace": "https://comovaespana.es/indicador/deficit-pib/"
+  },
+  {
+   "id": "precio-vivienda",
+   "nombre": "Precio de la vivienda",
+   "ultimo_dato": "11,9 % (tercer trimestre de 2026)",
+   "unidad": "%",
+   "fuente": "INE, Índice de Precios de Vivienda",
+   "enlace": "https://comovaespana.es/indicador/precio-vivienda/"
+  },
+  {
+   "id": "euribor-12m",
+   "nombre": "Euríbor a 12 meses",
+   "ultimo_dato": "3,314 % (noviembre de 2026)",
+   "en_un_anio": "Sube 1,10 puntos en un año",
+   "contexto_historico": "Es el dato más alto desde julio de 2024, cuando fue de 3,526 %.",
+   "fuente": "Banco Central Europeo",
+   "enlace": "https://comovaespana.es/indicador/euribor-12m/"
+  },
+  {
+   "id": "ibex-35",
+   "nombre": "IBEX 35",
+   "ultimo_dato": "18.652,9 puntos (octubre de 2026)",
+   "en_un_anio": "Sube 16,3 % en un año",
+   "fuente": "Bolsa de Madrid (BME y Banco de España, Boletín Estadístico 22.25)",
+   "enlace": "https://comovaespana.es/indicador/ibex-35/"
+  },
+  {
+   "id": "prima-riesgo",
+   "nombre": "Prima de riesgo",
+   "ultimo_dato": "65 puntos básicos (octubre de 2026)",
+   "en_un_anio": "Sube 12 puntos en un año",
+   "fuente": "Banco Central Europeo (rendimiento del bono a 10 años de España menos el de Alemania)",
+   "enlace": "https://comovaespana.es/indicador/prima-riesgo/"
+  },
+  {
+   "id": "poblacion",
+   "nombre": "Población residente",
+   "ultimo_dato": "49.935.642 personas (1 de octubre de 2026, provisional)",
+   "en_un_anio": "Sube 0,8 % en un año",
+   "contexto_historico": "Es el dato más alto de toda la serie, que empieza el 1 de enero de 1971.",
+   "fuente": "INE, Estadística Continua de Población",
+   "enlace": "https://comovaespana.es/indicador/poblacion/"
+  },
+  {
+   "id": "afiliados-ss",
+   "nombre": "Afiliados a la Seguridad Social",
+   "ultimo_dato": "22.613.129 personas (noviembre de 2026)",
+   "en_un_anio": "Sube 3,6 % en un año",
+   "contexto_historico": "Es el dato más alto en un mes de noviembre de toda la serie, que empieza en 2001.",
+   "fuente": "Ministerio de Inclusión, Seguridad Social y Migraciones, serie de afiliación media por regímenes",
+   "enlace": "https://comovaespana.es/indicador/afiliados-ss/"
+  },
+  {
+   "id": "salario-medio",
+   "nombre": "Salario medio anual",
+   "ultimo_dato": "29.540,26 € (2024)",
+   "en_un_anio": "Sube 5,3 % en un año",
+   "contexto_historico": "Es el dato más alto de toda la serie, que empieza en 2008.",
+   "fuente": "INE, Encuesta Anual de Estructura Salarial",
+   "enlace": "https://comovaespana.es/indicador/salario-medio/"
+  }
+ ],
+ "secciones": [
+  {
+   "id": "empleo",
+   "nombre": "Empleo",
+   "de_que_va": "Cuánta gente trabaja, cuánta busca trabajo y cuánto se cobra.",
+   "enlace": "https://comovaespana.es/empleo/"
+  },
+  {
+   "id": "economia",
+   "nombre": "Economía",
+   "de_que_va": "Cuánto produce el país y cómo evoluciona frente a Europa.",
+   "enlace": "https://comovaespana.es/economia/"
+  },
+  {
+   "id": "empresas-hogares",
+   "nombre": "Empresas y hogares",
+   "de_que_va": "La economía de cerca: las empresas, lo que ahorran y gastan los hogares y el turismo.",
+   "enlace": "https://comovaespana.es/empresas-hogares/"
+  },
+  {
+   "id": "precios",
+   "nombre": "Precios",
+   "de_que_va": "Lo que cuesta vivir: la inflación, qué sube y qué baja, la cesta de básicos y los carburantes.",
+   "enlace": "https://comovaespana.es/precios/"
+  },
+  {
+   "id": "vivienda",
+   "nombre": "Vivienda",
+   "de_que_va": "Comprar, alquilar y construir: precios por zona, hipotecas y leyes.",
+   "enlace": "https://comovaespana.es/vivienda/"
+  },
+  {
+   "id": "cuentas-publicas",
+   "nombre": "Cuentas públicas",
+   "de_que_va": "Lo que el Estado ingresa, gasta y debe.",
+   "enlace": "https://comovaespana.es/cuentas-publicas/"
+  },
+  {
+   "id": "presupuestos",
+   "nombre": "Presupuestos",
+   "de_que_va": "Los Presupuestos Generales del Estado, partida a partida.",
+   "herramienta": "presupuestos_del_estado",
+   "enlace": "https://comovaespana.es/presupuestos/"
+  },
+  {
+   "id": "contratos-subvenciones",
+   "nombre": "Contratos y subvenciones",
+   "de_que_va": "A quién subvenciona y qué sale a concurso en el sector público.",
+   "herramienta": "contratos_y_subvenciones",
+   "enlace": "https://comovaespana.es/contratos-subvenciones/"
+  },
+  {
+   "id": "infraestructuras",
+   "nombre": "Infraestructuras",
+   "de_que_va": "Cuánto se invierte en carreteras y ferrocarril, cuánto se acaba ejecutando y cuánta gente usa el transporte público, los aeropuertos y los puertos.",
+   "enlace": "https://comovaespana.es/infraestructuras/"
+  },
+  {
+   "id": "gobierno",
+   "nombre": "Gobierno y política",
+   "de_que_va": "Quién gobierna, con qué apoyos y cómo se compara con gobiernos anteriores.",
+   "herramienta": "gobierno",
+   "enlace": "https://comovaespana.es/gobierno/"
+  },
+  {
+   "id": "balance",
+   "nombre": "Balance de mandato",
+   "de_que_va": "Qué España deja cada presidente: el antes y el después de su mandato, con las mismas reglas para todos.",
+   "herramienta": "balance_presidente",
+   "enlace": "https://comovaespana.es/balance/"
+  },
+  {
+   "id": "leyes",
+   "nombre": "Leyes",
+   "de_que_va": "Las leyes que se aprueban, se modifican y se derogan.",
+   "herramienta": "buscar_leyes",
+   "enlace": "https://comovaespana.es/leyes/"
+  },
+  {
+   "id": "encuestas",
+   "nombre": "Encuestas",
+   "de_que_va": "Lo que dicen los sondeos electorales, lo que acaba pasando y qué empresa se acerca más.",
+   "herramienta": "encuestas_electorales",
+   "enlace": "https://comovaespana.es/encuestas/"
+  },
+  {
+   "id": "noticias",
+   "nombre": "Noticias",
+   "de_que_va": "La misma noticia, contada por cada medio: titular, enlace y orientación del medio.",
+   "herramienta": "titulares_de_prensa",
+   "enlace": "https://comovaespana.es/noticias/"
+  },
+  {
+   "id": "mercados",
+   "nombre": "Bolsa y mercados",
+   "de_que_va": "El IBEX 35, la deuda del Estado y el euro.",
+   "enlace": "https://comovaespana.es/mercados/"
+  },
+  {
+   "id": "demografia",
+   "nombre": "Demografía",
+   "de_que_va": "Cuántos somos, cuántos nacen, cuántos llegan y cuánto vivimos.",
+   "enlace": "https://comovaespana.es/demografia/"
+  },
+  {
+   "id": "desigualdad",
+   "nombre": "Desigualdad y bienestar",
+   "de_que_va": "Pobreza, renta y reparto de la riqueza.",
+   "enlace": "https://comovaespana.es/desigualdad/"
+  },
+  {
+   "id": "servicios-publicos",
+   "nombre": "Servicios públicos",
+   "de_que_va": "Sanidad, educación, justicia y seguridad.",
+   "enlace": "https://comovaespana.es/servicios-publicos/"
+  },
+  {
+   "id": "energia-clima",
+   "nombre": "Energía y clima",
+   "de_que_va": "Con qué se produce la electricidad y lo que cuesta, el agua de los embalses y la del grifo, la basura y el reciclaje, las emisiones y la dependencia del exterior.",
+   "enlace": "https://comovaespana.es/energia-clima/"
+  },
+  {
+   "id": "territorios",
+   "nombre": "Territorios",
+   "de_que_va": "La ficha de cada comunidad autónoma y cada provincia.",
+   "herramienta": "consultar_territorio",
+   "enlace": "https://comovaespana.es/territorios/"
+  },
+  {
+   "id": "europa",
+   "nombre": "España en Europa",
+   "de_que_va": "La posición de España en la Unión Europea.",
+   "herramienta": "comparar_territorios",
+   "enlace": "https://comovaespana.es/europa/"
+  },
+  {
+   "id": "mundo",
+   "nombre": "España en el mundo",
+   "de_que_va": "España frente a la OCDE y el G20, y lo que prevé el FMI.",
+   "enlace": "https://comovaespana.es/mundo/"
+  }
+ ],
+ "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
+ "datos_actualizados": "2026-12-09T19:03:30.000Z",
+ "enlace": "https://comovaespana.es",
+ "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
+ "lo_ultimo": {
+  "titular": "La variación interanual del precio de la vivienda fue del 11,9 % en el tercer trimestre de 2026",
+  "metodo": "plantillas",
+  "version_editorial": 3,
+  "generado": "2026-12-10T08:57:57.614Z",
+  "puntos": [
+   {
+    "texto": "La variación interanual del precio de la vivienda fue del 11,9 % en el tercer trimestre de 2026. En el tercer trimestre de 2025, el dato era del 12,8 %. El índice del INE mide el precio de compra de vivienda nueva y usada; no mide el alquiler ni el precio de los anuncios.",
+    "indicador": "precio-vivienda",
+    "periodo": "2026-Q3",
+    "texto_periodo": "tercer trimestre de 2026",
+    "fuente": {
+     "name": "INE, Índice de Precios de Vivienda",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=80270"
+    },
+    "estado": null,
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-04",
+    "recogido": "2026-12-09T04:44:05.059Z",
+    "valido_hasta": "2026-12-11T00:00:00.000Z"
+   },
+   {
+    "texto": "La subida salarial pactada en convenio fue del 3,06 % en 2026 (avance). El avance recoge los convenios registrados hasta el último mes disponible, antes de las revisiones por garantía salarial. No abarca todos los salarios.",
+    "indicador": "convenios-subida-salarial",
+    "periodo": "2026",
+    "texto_periodo": "2026",
+    "fuente": {
+     "name": "Ministerio de Trabajo, Estadística de Convenios Colectivos de Trabajo (avance mensual)",
+     "url": "https://www.mites.gob.es/es/estadisticas/condiciones_trabajo_relac_laborales/CCT/welcome.htm"
+    },
+    "estado": "avance",
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-05",
+    "recogido": "2026-12-04T18:35:40.000Z",
+    "valido_hasta": "2026-12-12T00:00:00.000Z"
+   },
+   {
+    "texto": "El precio mayorista de la electricidad fue de 210,12 €/MWh el 9 de diciembre de 2026. El 9 de diciembre de 2025, el dato era de 63,17 €/MWh. Es la media diaria del mercado diario peninsular, zona española de OMIE. No es el precio de la factura doméstica, que incluye otros componentes.",
+    "indicador": "precio-electricidad",
+    "periodo": "2026-12-09",
+    "texto_periodo": "9 de diciembre de 2026",
+    "fuente": {
+     "name": "OMIE, operador del mercado ibérico de electricidad",
+     "url": "https://www.omie.es/es/market-results/daily/daily-market/daily-hourly-price"
+    },
+    "estado": null,
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-09T05:09:39.000Z",
+    "recogido": "2026-12-09T04:44:05.059Z",
+    "valido_hasta": "2026-12-12T00:00:00.000Z"
+   },
+   {
+    "texto": "España tenía 19.953.529 hogares el 1 de octubre de 2026 (provisional). El 1 de octubre de 2025, el dato era de 19.709.515 hogares (provisional). Cuenta grupos de personas que viven en la misma vivienda familiar al inicio del trimestre.",
+    "indicador": "hogares",
+    "periodo": "2026-Q4",
+    "texto_periodo": "1 de octubre de 2026",
+    "fuente": {
+     "name": "INE, Estadística Continua de Población",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=60131"
+    },
+    "estado": "provisional",
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-05",
+    "recogido": "2026-12-09T04:44:05.059Z",
+    "valido_hasta": "2026-12-12T00:00:00.000Z"
+   }
+  ],
+  "nota": "Selección automática mediante reglas y plantillas; cada titular cuenta un hecho con su periodo y fuente. La recogida no acredita la fecha de publicación de la fuente."
+ }
+}

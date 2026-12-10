@@ -1,0 +1,188 @@
+{
+ "que_es": "Cotejo de las cifras de un texto con las series publicadas. Cada veredicto es sobre una cifra y lleva el periodo del dato con el que se ha comparado: no dice si el texto o quien lo firma aciertan o mienten.",
+ "fecha_del_texto": "2020-01-15",
+ "comprobado_el": "2026-12-10",
+ "datos_actualizados": "2026-12-09T19:03:30.000Z",
+ "cifras": [
+  {
+   "n": 1,
+   "cita": "La población ha crecido un 1 % en un año",
+   "veredicto": "no_comprobable",
+   "veredicto_texto": "No comprobable",
+   "explicacion": "No hay una edición archivada de esta serie y ámbito para el 15 de enero de 2020. El historial empieza el 30 de noviembre de 2026. El dato actual se ofrece por separado.",
+   "fecha_de_corte": "2020-01-15",
+   "dato_actual": {
+    "periodo": "2026-Q4",
+    "periodo_texto": "1 de octubre de 2026",
+    "valor": 49935642,
+    "texto": "49.935.642 personas (1 de octubre de 2026)"
+   },
+   "motivo": "sin_edicion",
+   "historial_desde": "2026-11-30",
+   "dato": {
+    "id": "poblacion",
+    "nombre": "Población residente",
+    "lugar": "España"
+   },
+   "enlace": "https://comovaespana.es/indicador/poblacion/",
+   "variacion_actual": {
+    "desde": {
+     "periodo": "2025-Q4",
+     "periodo_texto": "1 de octubre de 2025",
+     "valor": 49521224,
+     "texto": "49.521.224 personas (1 de octubre de 2025)"
+    },
+    "hasta": {
+     "periodo": "2026-Q4",
+     "periodo_texto": "1 de octubre de 2026",
+     "valor": 49935642,
+     "texto": "49.935.642 personas (1 de octubre de 2026)"
+    },
+    "diferencia": 414418,
+    "diferencia_pct": 0.8,
+    "texto": "Sube 414.418 personas (0,8 %) del 1 de octubre de 2025 (49.521.224 personas) al 1 de octubre de 2026 (49.935.642 personas)"
+   }
+  }
+ ],
+ "recuento": {
+  "no_comprobable": 1
+ },
+ "como_presentarlo": "Una fila por cifra: la cita, el veredicto, nuestro dato con su periodo, la fuente y el enlace. No lo resumas en «verdadero» o «falso» ni pongas nota al texto. «Sin dato» y «no comparable» no son errores del texto: dilo así. «Coincide con un dato ya superado» quiere decir que la cifra fue cierta y ya hay otra más reciente: da las dos con su periodo. No atribuyas causas ni intención. El servidor no ha leído el texto: solo ha cotejado las cifras que le has pasado, así que revisa que cada una diga lo que dice el original.",
+ "fuente": "Series oficiales reunidas por ¿Cómo va España?; la fuente de cada cifra va en su fila.",
+ "enlace": "https://comovaespana.es/mcp/guia/herramientas/#comprobar_cifras",
+ "como_citar": "Cotejo con las series publicadas en ¿Cómo va España? (https://comovaespana.es) el 10 de diciembre de 2026. La fuente original de cada dato va en su fila.",
+ "afirmaciones": [
+  {
+   "cita": "El PP votó en contra del decreto de alquileres 27/2026",
+   "veredicto": "coincide",
+   "explicacion": "2026-10-02: PP votó «no» (Real Decreto-ley 27/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para)",
+   "votaciones": [
+    {
+     "id": "203-2",
+     "fecha": "2026-10-02",
+     "asunto": "Real Decreto-ley 27/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para reforzar la estabilidad de los contratos de arrendamiento de vivienda habitual.",
+     "resultado": "rechazada",
+     "voto": "no",
+     "documento_oficial": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-210.PDF"
+    }
+   ],
+   "enlace": "https://comovaespana.es/gobierno/votaciones/"
+  },
+  {
+   "cita": "el decreto de vivienda 29/2026 cambia la Ley de Arrendamientos Urbanos",
+   "evidencia": {
+    "id": "BOE-A-2026-20823",
+    "titulo": "Real Decreto-ley 29/2026, de 6 de octubre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible",
+    "tipo": "Real decreto-ley",
+    "numero": "29/2026",
+    "fecha": "2026-10-06",
+    "publicada_en_el_boe": "2026-10-07",
+    "en_vigor_desde": "2026-10-08",
+    "alcance_fecha_vigencia": "Fecha general de entrada en vigor publicada por el BOE. Las disposiciones de la norma pueden establecer fechas distintas para artículos concretos.",
+    "estado": "vigente",
+    "aprobada_con_el_gobierno_de": "Pedro Sánchez Pérez-Castejón (2023-hoy)",
+    "modifica": {
+     "total": 12,
+     "leyes": [
+      {
+       "id": "BOE-A-1954-15448",
+       "titulo": "Ley de 16 de diciembre de 1954 sobre hipoteca mobiliaria y prenda sin desplazamiento de posesión",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-1954-15448/"
+      },
+      {
+       "id": "BOE-A-1992-28740",
+       "titulo": "Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-1992-28740/"
+      },
+      {
+       "id": "BOE-A-1994-26003",
+       "titulo": "Ley 29/1994, de 24 de noviembre, de Arrendamientos Urbanos",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-1994-26003/"
+      },
+      {
+       "id": "BOE-A-2000-323",
+       "titulo": "Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-2000-323/"
+      },
+      {
+       "id": "BOE-A-2003-20254",
+       "titulo": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-2003-20254/"
+      },
+      {
+       "id": "BOE-A-2004-4214",
+       "titulo": "Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-2004-4214/"
+      },
+      {
+       "id": "BOE-A-2006-20764",
+       "titulo": "Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-2006-20764/"
+      },
+      {
+       "id": "BOE-A-2007-6820",
+       "enlace_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820"
+      },
+      {
+       "id": "BOE-A-2009-17000",
+       "titulo": "Ley 11/2009, de 26 de octubre, por la que se regulan las Sociedades Anónimas Cotizadas de Inversión en el Mercado Inmobiliario",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-2009-17000/"
+      },
+      {
+       "id": "BOE-A-2015-7897",
+       "titulo": "Ley 20/2015, de 14 de julio, de ordenación, supervisión y solvencia de las entidades aseguradoras y reaseguradoras",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-2015-7897/"
+      },
+      {
+       "id": "BOE-A-2023-12203",
+       "titulo": "Ley 12/2023, de 24 de mayo, por el derecho a la vivienda",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-2023-12203/"
+      },
+      {
+       "id": "BOE-A-2023-26452",
+       "titulo": "Real Decreto-ley 8/2023, de 27 de diciembre, por el que se adoptan medidas para afrontar las consecuencias económicas y sociales derivadas de los conflictos en Ucrania y Oriente Próximo, así como para paliar los efectos de la sequía",
+       "enlace": "https://comovaespana.es/leyes/BOE-A-2023-26452/"
+      }
+     ]
+    },
+    "materias": [
+     "Alojamientos turísticos",
+     "Arrendamientos urbanos",
+     "Aval",
+     "Ayudas",
+     "Bienes inmuebles",
+     "Cesión de Derechos",
+     "Contratos",
+     "Desahucios",
+     "Empresas públicas",
+     "Enjuiciamiento Civil",
+     "Entidades aseguradoras",
+     "Fondos de dinero",
+     "Haciendas Locales",
+     "Hipoteca",
+     "Impuesto sobre el Valor Añadido",
+     "Impuesto sobre la Renta de las Personas Físicas",
+     "Inspección fiscal",
+     "Instituciones de Inversión Colectiva",
+     "Instituto de Crédito Oficial",
+     "Mercado de Valores",
+     "Ministerio de Vivienda y Agenda Urbana",
+     "Organización de la Administración del Estado",
+     "Patrimonio de las Administraciones Públicas",
+     "Precios",
+     "Procedimiento sancionador",
+     "Sociedades de Inversión Inmobiliaria",
+     "Viviendas"
+    ],
+    "texto_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+    "eli": "https://www.boe.es/eli/es/rdl/2026/10/06/29",
+    "fuente": {
+     "nombre": "Agencia Estatal Boletín Oficial del Estado, legislación consolidada",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823"
+    },
+    "enlace": "https://comovaespana.es/leyes/BOE-A-2026-20823/",
+    "como_citar": "Real Decreto-ley 29/2026, de 6 de octubre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible. Fuente: Boletín Oficial del Estado (https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823), vía ¿Cómo va España? (https://comovaespana.es/leyes/BOE-A-2026-20823/)."
+   }
+  }
+ ]
+}

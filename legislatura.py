@@ -1,0 +1,542 @@
+#!/usr/bin/env python3
+"""Informe de la legislatura: último dato de cada indicador frente a la línea base del 29-11-2026.
+
+Fija en data/legislatura/ lo que no cambia (línea base, contexto XV, política XV), guarda
+cada día en data/AAAA-MM-DD/ el dato actual y genera site/legislatura/ (index, una página
+por área y datos.csv). Es incremental e idempotente: solo pide lo que falta.
+Uso: python3 legislatura.py
+"""
+import csv
+import datetime
+import io
+import json
+import os
+import pathlib
+import sys
+import re
+import unicodedata
+from collections import Counter
+from html import escape
+
+from cunadeitor import call_tool, read_resource
+
+BASE_DIA = "2026-11-29"
+BASE_LIMITE = "2026-12-06"  # una edición posterior a esta ya no es «la del 29-N»
+XV_DESDE, XV_HASTA = "2023-11-17", "2026-11-28"
+BALANCE = {"presidente": "Sánchez", "desde_gobierno": "2023"}
+RE_EMPIEZA = re.compile(r"empieza el (\d{4}-\d{2}-\d{2})")
+SIN_DATOS = re.compile(r"Sin observaciones|no tiene datos")
+RE_ERROR = re.compile(r'"error":"(.*?)"')
+NIVELES = ("paises_ue", "comunidades")
+CATEGORIAS = [("mejor", "mejor"), ("peor", "peor"), ("sin_cambio", "sin cambio"),
+              ("sin_dato_nuevo", "sin dato nuevo"), ("sin_valorar", "sin valorar"), ("sin_datos", "sin datos")]
+HIST_COLS = ["fecha_vista", "id", "periodo", "valor", "revisado"]
+CSV_COLS = ["id", "nombre", "seccion", "unidad", "base_periodo", "base_valor", "edicion_base", "actual_periodo",
+            "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion"]
+
+PAGE = """<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>
+<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
+table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
+article{{border-top:1px solid #ccc;padding:.5rem 0}}svg{{max-width:100%;height:auto}}
+.mejor{{color:#060}}.peor{{color:#a00}}.sin_cambio,.sin_dato_nuevo,.sin_valorar,.sin_datos{{color:#666}}
+.aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
+</head><body><nav><a href="../">Inicio</a></nav>
+{body}
+<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0); cada indicador cita su fuente.
+<a href="index.html">Informe de la legislatura</a> · <a href="datos.csv">datos.csv</a></p></footer></body></html>
+"""
+
+
+def valorar(base, actual, mejor_si, decimales):
+    if base["periodo"] == actual["periodo"]:
+        return "sin_dato_nuevo"
+    if base["valor"] is None or actual["valor"] is None:
+        return "sin_valorar"
+    if round(base["valor"], decimales) == round(actual["valor"], decimales):
+        return "sin_cambio"
+    if mejor_si not in ("sube", "baja"):  # nulo o «neutral»
+        return "sin_valorar"
+    sube = actual["valor"] > base["valor"]
+    return "mejor" if sube == (mejor_si == "sube") else "peor"
+
+
+def slug(texto):
+    t = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def leer(path):
+    return json.loads(path.read_text()) if path.exists() else {}
+
+
+def guardar(path, datos):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(datos, ensure_ascii=False, indent=1))
+    os.replace(tmp, path)  # un corte no deja el fichero fijado a medias
+
+
+def motivo(e):
+    m = RE_ERROR.search(str(e))
+    return m.group(1) if m else str(e)[:200]
+
+
+def completar(path, claves, fetch):
+    """Pide solo las claves que faltan en path (nunca sobrescribe) y devuelve (datos, fallos)."""
+    datos, fallos, nuevos = leer(path), {}, 0
+    try:
+        for k in [k for k in claves if k not in datos]:
+            try:
+                datos[k] = fetch(k)
+                nuevos += 1
+            except Exception as e:  # el fallo se reintenta en la siguiente ejecución
+                fallos[k] = motivo(e)
+                print("fallo", k, fallos[k])
+            if nuevos and nuevos % 25 == 0:
+                guardar(path, datos)
+    finally:
+        if nuevos:
+            guardar(path, datos)
+    return datos, fallos
+
+
+def fijar(path, fetch, fallos):
+    """Devuelve lo guardado en path, o lo pide una vez y lo guarda. None si falla (y lo anota en fallos)."""
+    if path.exists():
+        return leer(path)
+    try:
+        datos = fetch()
+    except Exception as e:
+        fallos[path.name] = motivo(e)
+        print("fallo", path.name, fallos[path.name])
+        return None
+    guardar(path, datos)
+    return datos
+
+
+def consultar_base(id_):
+    """La edición del 29-N; si el historial empieza después (pero dentro del margen), esa."""
+    dia = BASE_DIA
+    while True:
+        try:
+            return dia, call_tool("consultar_indicador", {"indicador": id_, "publicado_el": dia})
+        except RuntimeError as e:
+            m = RE_EMPIEZA.search(str(e))
+            if dia != BASE_DIA or not m or not BASE_DIA <= m.group(1) <= BASE_LIMITE:
+                raise
+            dia = m.group(1)
+
+
+def base_indicador(c):
+    dia, r = consultar_base(c["id"])
+    mejor_si = call_tool("consultar_indicador", {"indicador": c["id"], "max_puntos": 2}).get("mejor_si")
+    u = r["ultimo_dato"]
+    return {"id": c["id"], "nombre": c["nombre"], "seccion": c["seccion"], "unidad": c["unidad"],
+            "mejor_si": mejor_si, "decimales": 2 if r["indicador"].get("decimales") is None else r["indicador"]["decimales"], "edicion": dia,
+            "periodo": u["periodo"], "valor": u["valor"], "texto": u["texto"]}
+
+
+def dato_actual(id_):
+    r = call_tool("consultar_indicador", {"indicador": id_, "desde": "2023", "max_puntos": 60})
+    u = r["ultimo_dato"]
+    return {"periodo": u["periodo"], "valor": u["valor"], "texto": u["texto"], "serie": r["serie"]["puntos"]}
+
+
+def contexto_xv(leg):
+    """Balance XV: principales (sin todos) y, por área, todos. Devuelve (principales, {id: entrada}, fallos)."""
+    fallos = {}
+    principales = fijar(leg / "xv-principales.json", lambda: call_tool("balance_presidente", BALANCE), fallos)
+    por_id = {}
+    for area in (principales or {}).get("areas", []):
+        def pedir(area=area):
+            r = call_tool("balance_presidente", {**BALANCE, "area": area, "todos": True})
+            return {"consulta": datetime.date.today().isoformat(), "periodo_analizado": r["periodo_analizado"],
+                    "aviso_de_contexto": r["aviso_de_contexto"], "indicadores": r["indicadores"]}
+        d = fijar(leg / "xv" / f"{slug(area)}.json", pedir, fallos)
+        por_id.update({i["indicador"]: {**i, "consulta": d["consulta"]} for i in (d or {}).get("indicadores", [])})
+    return principales, por_id, fallos
+
+
+def periodo_anterior(p):
+    if m := re.fullmatch(r"(\d{4})-Q([1-4])", p):
+        y, q = int(m[1]), int(m[2])
+        return f"{y}-Q{q - 1}" if q > 1 else f"{y - 1}-Q4"
+    if m := re.fullmatch(r"(\d{4})-(\d{2})", p):
+        y, mes = int(m[1]), int(m[2])
+        return f"{y}-{mes - 1:02d}" if mes > 1 else f"{y - 1}-12"
+    return str(int(p) - 1) if re.fullmatch(r"\d{4}", p) else None
+
+
+def territorio(id_, nivel, periodo):
+    """Eurostat va por detrás del dato nacional: para la UE se prueban hasta 2 periodos anteriores."""
+    for _ in range(3 if nivel == "paises_ue" else 1):
+        try:
+            r = call_tool("comparar_territorios", {"indicador": id_, "nivel": nivel, "periodo": periodo})
+            break
+        except RuntimeError as e:
+            if not SIN_DATOS.search(str(e)):
+                raise
+            periodo = periodo_anterior(periodo) if "Sin observaciones" in str(e) else None
+            if periodo is None:
+                return None
+    else:
+        return None
+    if nivel == "paises_ue":
+        es = next((x for x in r["clasificacion"] if x.get("es_espana")), None)
+        return {"periodo": periodo, "puesto": es["puesto"], "de": r["territorios_con_dato"],
+                "orden": r["orden"]} if es else None
+    return {"periodo": periodo, "valores": {x["nombre"]: x["valor"] for x in r["clasificacion"]
+                                            if not x.get("referencia") and x.get("valor") is not None}}
+
+
+def territorios(id_, periodo):
+    return {n: territorio(id_, n, periodo) for n in NIVELES}
+
+
+def n_leyes(tipo):
+    return call_tool("buscar_leyes", {"desde": XV_DESDE, "hasta": XV_HASTA, "tipo": tipo, "limite": 1})["encontradas"]
+
+
+def iniciativas_aprobadas():
+    r = call_tool("iniciativas_legislativas", {"desde": XV_DESDE, "hasta": XV_HASTA, "estado": "aprobada", "limite": 50})
+    return {"encontradas": r["encontradas"], "devueltas": len(r["iniciativas"]),
+            "por_autor": dict(Counter(i["autor"] for i in r["iniciativas"]))}
+
+
+def votaciones_decretos(resultado):
+    """Votaciones de convalidación o derogación, sin las de tramitación como proyecto de ley.
+    Todas comparten `tipo`; se distinguen por el asunto. Se pide por años porque el máximo es 50."""
+    n = 0
+    for desde, hasta in [(XV_DESDE, "2023-12-31"), ("2024-01-01", "2024-12-31"), ("2025-01-01", "2025-12-31"), ("2026-01-01", XV_HASTA)]:
+        r = call_tool("buscar_votaciones", {"desde": desde, "hasta": hasta, "tipo": "decretos-leyes", "resultado": resultado, "limite": 50})
+        if r["encontradas"] > len(r["votaciones"]):
+            raise RuntimeError(f"hay {r['encontradas']} votaciones entre {desde} y {hasta} y solo se devuelven {len(r['votaciones'])}")
+        n += sum(not v["asunto"].startswith("Tramitación") for v in r["votaciones"])
+    return n
+
+
+def presupuesto(ano):
+    r = call_tool("presupuestos_del_estado", {"ano": ano, "limite": 1})
+    return {"ano": ano, "situacion": r["situacion"], "total_texto": r["total_texto"]}
+
+
+def normas_desde_29n():
+    r = call_tool("buscar_leyes", {"desde": BASE_DIA, "limite": 50})
+    return {"encontradas": r["encontradas"], "normas": [{k: n.get(k) for k in ("titulo", "fecha", "enlace")} for n in r["leyes"]]}
+
+
+def seguimiento():
+    r = call_tool("seguimiento_del_gobierno", {})
+    return {"situacion": r["situacion"], "pasos": [{k: p.get(k) for k in ("paso", "fecha", "estado")} for p in r["pasos_hasta_el_gobierno"]]}
+
+
+def cis(**args):
+    r = call_tool("barometro_cis", args)
+    return {"barometro": r["barometro"], "problemas": r["principales_problemas_de_espana"]}
+
+
+def cis_base():
+    lista = call_tool("barometro_cis", {"ver": "lista"})["barometros"]
+    antes = [b for b in lista if b["fecha"] < BASE_DIA and b["titulo"].startswith("Barómetro")]
+    return cis(estudio=max(antes, key=lambda b: b["fecha"])["estudio"])
+
+
+POLITICA_XV = {
+    "leyes": lambda: {t: n_leyes(t) for t in ("ley", "ley-organica", "real-decreto-ley")},
+    "iniciativas_aprobadas": iniciativas_aprobadas,
+    "votaciones_decretos_ley": lambda: {r: votaciones_decretos(r) for r in ("aprobada", "rechazada")},
+    "presupuestos": lambda: [presupuesto(a) for a in range(2023, 2027)],
+}
+POLITICA_HOY = {"seguimiento": seguimiento, "normas": normas_desde_29n, "cis_actual": cis}
+
+
+def cambio(b, a):
+    if b["periodo"] == a["periodo"] or b["valor"] is None or a["valor"] is None:
+        return ""
+    d = a["valor"] - b["valor"]
+    return f"{d:+.{b['decimales']}f} {b['unidad']}".replace(".", ",")
+
+
+def historico(snapshots):
+    """snapshots: [(fecha, {id: {periodo, valor}})] por orden de fecha, la línea base la primera.
+    Devuelve {id: [{fecha, periodo, valor, revisado}]} con solo lo que cambia: periodo nuevo o valor revisado."""
+    ultimo, periodos, out = {}, {}, {}
+    for fecha, snap in snapshots:
+        for id_, d in snap.items():
+            if ultimo.get(id_) == (d["periodo"], d["valor"]):  # igual que la copia inmediatamente anterior
+                continue
+            vistos = periodos.setdefault(id_, set())
+            out.setdefault(id_, []).append({"fecha": fecha, "periodo": d["periodo"], "valor": d["valor"],
+                                            "revisado": d["periodo"] in vistos})
+            vistos.add(d["periodo"])
+            ultimo[id_] = (d["periodo"], d["valor"])
+    return out
+
+
+def novedades(anterior, actual):
+    """Ids cuyo periodo o valor ha cambiado entre dos copias: [(id, antes, ahora)]."""
+    return [(i, anterior[i], a) for i, a in actual.items()
+            if i in anterior and (anterior[i]["periodo"], anterior[i]["valor"]) != (a["periodo"], a["valor"])]
+
+
+def cargar_copias(root):
+    return [(p.parent.name, leer(p)) for p in sorted((root / "data").glob("????-??-??/indicadores.json"))]
+
+
+def filas(catalogo, base, actual, xv, hist=None):
+    out = []
+    for c in catalogo:
+        b, a = base.get(c["id"]), actual.get(c["id"])
+        val = valorar(b, a, b["mejor_si"], b["decimales"]) if b and a else "sin_datos"
+        out.append({"c": c, "b": b, "a": a, "xv": xv.get(c["id"]), "val": val, "cambio": cambio(b, a) if b and a else "",
+                    "hist": (hist or {}).get(c["id"], [])})
+    return out
+
+
+def grafica(serie, periodo_base, titulo):
+    pts = [(str(p[0]), p[1]) for p in serie if len(p) > 1 and p[1] is not None]
+    if not pts:
+        return ""
+    ancho, alto, m = 300, 80, 6
+    lo, hi = min(v for _, v in pts), max(v for _, v in pts)
+    xs = [(round(m + (ancho - 2 * m) * (i / (len(pts) - 1) if len(pts) > 1 else .5), 1),
+           round(alto - m - (alto - 2 * m) * ((v - lo) / (hi - lo) if hi > lo else .5), 1)) for i, (_, v) in enumerate(pts)]
+    i_base = max((i for i, (p, _) in enumerate(pts) if p <= periodo_base), default=None) if periodo_base else None
+    marca = f'<line x1="{xs[i_base][0]}" x2="{xs[i_base][0]}" y1="0" y2="{alto}" stroke="#a60" stroke-dasharray="3"/>' if i_base is not None else ""
+    desc = f"{titulo}: de {pts[0][1]} ({pts[0][0]}) a {pts[-1][1]} ({pts[-1][0]})"
+    if i_base is not None:
+        desc += f"; la marca señala la línea base ({pts[i_base][0]})"
+    linea = " ".join(f"{x},{y}" for x, y in xs)
+    return (f'<svg role="img" viewBox="0 0 {ancho} {alto}" width="{ancho}" height="{alto}"><title>{escape(desc)}</title>'
+            f'<polyline points="{linea}" fill="none" stroke="#036" stroke-width="1.5"/>{marca}'
+            f'<circle cx="{xs[-1][0]}" cy="{xs[-1][1]}" r="2.5" fill="#036"/></svg>')
+
+
+def dispersion(t):
+    v = list((t or {}).get("valores", {}).values())
+    return max(v) - min(v) if v else None
+
+
+def bloque_territorios(tb, th, mejor_si):
+    out = ""
+    ue = [(t or {}) for t in (tb["paises_ue"], th["paises_ue"])] if tb and th else []
+    if ue and any(ue):
+        txt = " → ".join(f"{t['puesto']} de {t['de']} (UE: {escape(t['periodo'])}, {escape(t['orden'])})" if t else "sin dato" for t in ue)
+        out += f"<li>Puesto de España entre los países de la UE: {txt}</li>"
+    cc = [(t or {}) for t in (tb["comunidades"], th["comunidades"])] if tb and th else []
+    d0, d1 = (dispersion(t) for t in cc) if cc and all(cc) else (None, None)
+    if d0 is not None and d1 is not None:
+        out += f"<li>Dispersión entre comunidades (máximo menos mínimo): {d0:.2f} → {d1:.2f}</li>".replace(".", ",")
+        comunes = set(cc[0]["valores"]) & set(cc[1]["valores"])
+        if mejor_si in ("sube", "baja") and comunes and cc[0]["periodo"] != cc[1]["periodo"]:
+            signo = 1 if mejor_si == "sube" else -1
+            mejora = {n: signo * (cc[1]["valores"][n] - cc[0]["valores"][n]) for n in comunes}
+            mas, menos = max(mejora, key=mejora.get), min(mejora, key=mejora.get)
+            out += f"<li>Mejora más: {escape(mas)}. Mejora menos: {escape(menos)}.</li>"
+    return f"<ul>{out}</ul>" if out else ""
+
+
+def render_indicador(f, terr=None):
+    c, b, a, x = f["c"], f["b"], f["a"], f["xv"]
+    cuerpo = f'<h3><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></h3>'
+    if b and a:
+        cuerpo += (f"<p>Línea base (edición {escape(b['edicion'])}): {escape(b['texto'])} → ahora: {escape(a['texto'])}. "
+                   f"{('Cambio: ' + escape(f['cambio']) + '. ') if f['cambio'] else ''}"
+                   f"Valoración del indicador: <strong class=\"{f['val']}\">{escape(f['val'].replace('_', ' '))}</strong></p>")
+    else:
+        cuerpo += f"<p class=\"sin_datos\">Sin datos suficientes (línea base: {'sí' if b else 'no'}, dato actual: {'sí' if a else 'no'}).</p>"
+    if x:
+        cuerpo += (f"<p>Legislatura XV, hasta el día de la consulta ({escape(x['consulta'])}): {escape(x['al_empezar'] + ' → ' + x['al_acabar'] if 'al_empezar' in x else 'media ' + x.get('media_del_mandato', ''))}"
+                   f" ({escape(x['valoracion'])}). {escape(x.get('frente_a_la_ue', ''))}</p>")
+    if a:
+        cuerpo += grafica(a["serie"], b["periodo"] if b else None, c["nombre"])
+    if terr:
+        cuerpo += terr
+    if f["hist"]:
+        filas_ = "".join(f"<tr><td>{escape(h['fecha'])}</td><td>{escape(h['periodo'])}</td><td>{escape(str(h['valor']))}</td>"
+                         f"<td>{'revisado' if h['revisado'] else ''}</td></tr>" for h in f["hist"])
+        cuerpo += (f"<details><summary>Histórico desde la línea base ({len(f['hist'])} valores)</summary>"
+                   f"<table><tr><th>Visto el</th><th>Periodo</th><th>Valor</th><th></th></tr>{filas_}</table></details>")
+    return f'<article id="{escape(c["id"])}">{cuerpo}<p>Fuente: {escape(c.get("fuente", ""))}</p></article>'
+
+
+def texto_recuento(vals):
+    n = Counter(vals)
+    return " · ".join(f"{label}: {n[k]}" for k, label in CATEGORIAS)
+
+
+def render_politica(xv, hoy, cis_b):
+    out = f"<h2>Política</h2><h3>Legislatura XV ({XV_DESDE} a {XV_HASTA})</h3><ul>"
+    if "leyes" in xv:
+        L = xv["leyes"]
+        out += f"<li>Leyes: {L['ley']}; leyes orgánicas: {L['ley-organica']}; reales decretos-ley: {L['real-decreto-ley']}.</li>"
+    if "iniciativas_aprobadas" in xv:
+        i = xv["iniciativas_aprobadas"]
+        por = ", ".join(f"{escape(a)}: {n}" for a, n in sorted(i["por_autor"].items(), key=lambda t: -t[1]))
+        dev = i.get("devueltas", sum(i["por_autor"].values()))
+        parcial = f" (por autor, de las {dev} primeras)" if i["encontradas"] > dev else ""
+        out += f"<li>Iniciativas legislativas aprobadas (presentadas en el periodo): {i['encontradas']}. Por autor{parcial}: {por}.</li>"
+    if "votaciones_decretos_ley" in xv:
+        v = xv["votaciones_decretos_ley"]
+        out += (f"<li>Votaciones del Pleno de convalidación o derogación de decretos-ley (sin las de tramitación como proyecto de ley): aprobadas {v['aprobada']}, "
+                f"rechazadas {v['rechazada']}.</li>")
+    for p in xv.get("presupuestos", []):
+        out += f"<li>Presupuestos {p['ano']}: {escape(p['situacion'])} ({escape(p['total_texto'])})</li>"
+    out += f"</ul><h3>Desde el 29-N ({BASE_DIA})</h3><ul>"
+    if "seguimiento" in hoy:
+        s = hoy["seguimiento"]
+        pasos = "".join(f"<li>{escape(p['paso'])}{(' (' + escape(p['fecha']) + ')') if p['fecha'] else ''}: {escape(p['estado'])}</li>" for p in s["pasos"])
+        out += f"<li>Seguimiento del Gobierno: {escape(s['situacion'])}<ol>{pasos}</ol></li>"
+    if "normas" in hoy:
+        n = hoy["normas"]
+        lista = "".join(f'<li>{escape(x["fecha"] or "")} · <a href="{escape(x["enlace"] or "")}">{escape(x["titulo"])}</a></li>' for x in n["normas"][:20])
+        out += f"<li>Normas publicadas desde el 29-11-2026: {n['encontradas']}<ul>{lista}</ul></li>"
+    out += "</ul>"
+    if cis_b and "cis_actual" in hoy:
+        base = {p["problema"]: p["lo_citan_pct"] for p in cis_b["problemas"]}
+        act = {p["problema"]: p["lo_citan_pct"] for p in hoy["cis_actual"]["problemas"]}
+        filas_ = "".join(f"<tr><td>{escape(p)}</td><td>{base.get(p, '–')}</td><td>{act.get(p, '–')}</td></tr>" for p in [*base, *(q for q in act if q not in base)])
+        out += (f"<h3>Principales problemas según el CIS (% que los cita)</h3><p>Base: {escape(cis_b['barometro']['titulo'])}; "
+                f"actual: {escape(hoy['cis_actual']['barometro']['titulo'])}.</p>"
+                f"<table><tr><th>Problema</th><th>Base</th><th>Actual</th></tr>{filas_}</table>")
+    return out
+
+
+def render_novedades(nov, fs, dia):
+    if nov is None:
+        return f"<h2>Novedades de hoy ({escape(dia)})</h2><p>Primera copia diaria: aún no hay una anterior con la que comparar.</p>"
+    por_id = {f["c"]["id"]: f for f in fs}
+    filas_ = "".join(f"<tr><td><a href=\"{slug(por_id[i]['c']['seccion'])}.html#{escape(i)}\">{escape(por_id[i]['c']['nombre'])}</a></td>"
+                     f"<td>{escape(antes['texto'])} → {escape(ahora['texto'])}</td>"
+                     f"<td class=\"{por_id[i]['val']}\">{escape(por_id[i]['val'].replace('_', ' '))}</td></tr>"
+                     for i, antes, ahora in nov if i in por_id)
+    if not filas_:
+        return f"<h2>Novedades de hoy ({escape(dia)})</h2><p>Ningún indicador ha cambiado desde la copia anterior.</p>"
+    return (f"<h2>Novedades de hoy ({escape(dia)})</h2><p>Indicadores cuyo dato ha cambiado desde la copia anterior; "
+            f"la valoración es frente a la línea base.</p>"
+            f"<table><tr><th>Indicador</th><th>Antes → ahora</th><th>Valoración</th></tr>{filas_}</table>")
+
+
+def render_historico_csv(hist):
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(HIST_COLS)
+    for id_, rows in hist.items():
+        for h in rows:
+            w.writerow([h["fecha"], id_, h["periodo"], h["valor"], "sí" if h["revisado"] else "no"])
+    return buf.getvalue()
+
+
+def render_csv(fs):
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(CSV_COLS)
+    for f in fs:
+        c, b, a, x = f["c"], f["b"] or {}, f["a"] or {}, f["xv"] or {}
+        w.writerow([c["id"], c["nombre"], c["seccion"], c["unidad"], b.get("periodo"), b.get("valor"), b.get("edicion"),
+                    a.get("periodo"), a.get("valor"), f["val"], x.get("al_empezar"), x.get("al_acabar"), x.get("valoracion")])
+    return buf.getvalue()
+
+
+def render_sin_base(sin_base, fs):
+    if not sin_base:
+        return ""
+    nombres = {f["c"]["id"]: f["c"]["nombre"] for f in fs}
+    li = "".join(f"<li>{escape(nombres.get(i, i))}: {escape(m)}</li>" for i, m in sin_base.items())
+    return f"<h2>Indicadores sin línea base ({len(sin_base)})</h2><p>Se muestran sin valorar y se reintentan en cada ejecución.</p><ul>{li}</ul>"
+
+
+def render_area(area, fs, aviso, consulta):
+    body = (f"<h1>{escape(area)}</h1><p><a href=\"index.html\">Volver al resumen</a></p>"
+            f"<p class=\"aviso\">{escape(aviso)}</p><p>{texto_recuento(f['val'] for f in fs)}</p>"
+            f"<p>Contexto de la legislatura XV: desde 2023-11-17 hasta el día de la consulta ({escape(consulta)}).</p>"
+            + "".join(render_indicador(f) for f in fs))
+    return PAGE.format(title=escape(f"{area} · Legislatura"), body=body)
+
+
+def render_index(fs, principales, base, aviso, consulta, politica, terr_base, terr_hoy, novedades_html="", sin_base=None):
+    areas = {}
+    for f in fs:
+        areas.setdefault(f["c"]["seccion"], []).append(f)
+    ediciones = ", ".join(f"{escape(e)}: {n} indicadores" for e, n in sorted(Counter(b["edicion"] for b in base.values()).items()))
+    por_area = "".join(f"<tr><td><a href=\"{slug(a)}.html\">{escape(a)}</a></td><td>{texto_recuento(f['val'] for f in v)}</td></tr>"
+                       for a, v in sorted(areas.items()))
+    ids = [i["indicador"] for i in (principales or {}).get("indicadores", [])]
+    por_id = {f["c"]["id"]: f for f in fs}
+    prin = "".join(render_indicador(por_id[i], bloque_territorios(terr_base.get(i), terr_hoy.get(i), (por_id[i]["b"] or {}).get("mejor_si")))
+                   for i in ids if i in por_id)
+    body = (f"<h1>Informe de la legislatura: último dato frente a la línea base del 29-11-2026</h1>"
+            f"<p class=\"aviso\">{escape(aviso)}</p>{novedades_html}"
+            f"<h2>Qué es la línea base</h2><p>El valor de cada indicador tal como estaba publicado el {BASE_DIA} (día de las elecciones). "
+            f"Cada indicador usa la edición archivada más cercana al 29-N (la primera disponible, hasta el {BASE_LIMITE}); "
+            f"las ediciones van del {min(b['edicion'] for b in base.values())} al {max(b['edicion'] for b in base.values())}. "
+            f"Ediciones usadas: {ediciones}. Se compara con el último dato publicado; «mejor» y «peor» dicen cómo se movió el indicador, "
+            f"según lo que la web considera mejor, y no se atribuyen a nadie.</p>"
+            f"<p>Contexto de la legislatura XV: el balance va desde 2023-11-17 hasta el día de la consulta ({escape(consulta)}); "
+            f"su «al acabar» es ese día.</p>"
+            f"<h2>Recuento desde el 29-N</h2><p>Total: {texto_recuento(f['val'] for f in fs)}</p>"
+            f"<table><tr><th>Área</th><th>Recuento</th></tr>{por_area}</table>"
+            f"{render_sin_base(sin_base or {}, fs)}"
+            f"<h2>Indicadores principales</h2>{prin}{politica}")
+    return PAGE.format(title="Informe de la legislatura", body=body)
+
+
+def main(root=pathlib.Path(".")):
+    t0 = datetime.datetime.now()
+    day = datetime.date.today().isoformat()
+    leg, hoy = root / "data" / "legislatura", root / "data" / day
+    catalogo = read_resource("comovaespana://indicadores")["indicadores"]
+    por_cat = {c["id"]: c for c in catalogo}
+    ids = list(por_cat)
+    base, f_base = completar(leg / "linea-base.json", ids, lambda i: base_indicador(por_cat[i]))
+    principales, xv, f_ctx = contexto_xv(leg)
+    actual, f_act = completar(hoy / "indicadores.json", ids, dato_actual)
+    ids_p = [i["indicador"] for i in (principales or {}).get("indicadores", []) if i["indicador"] in base and i["indicador"] in actual]
+    terr_base, f_tb = completar(leg / "territorios-base.json", ids_p, lambda i: territorios(i, base[i]["periodo"]))
+    terr_hoy, f_th = completar(hoy / "territorios.json", ids_p, lambda i: territorios(i, actual[i]["periodo"]))
+    pol_xv, f_px = completar(leg / "xv-politica.json", POLITICA_XV, lambda k: POLITICA_XV[k]())
+    pol_hoy, f_ph = completar(hoy / "politica.json", POLITICA_HOY, lambda k: POLITICA_HOY[k]())
+    cis_b = fijar(leg / "cis-base.json", cis_base, f_ctx)
+
+    copias = cargar_copias(root)
+    ediciones = sorted({b["edicion"] for b in base.values()})
+    hist = historico(sorted([(e, {i: b for i, b in base.items() if b["edicion"] == e}) for e in ediciones] + copias, key=lambda t: t[0]))
+    anterior = copias[-2][1] if len(copias) > 1 else None  # la primera copia no tiene con qué compararse
+    fs = filas(catalogo, base, actual, xv, hist)
+    xv_area = {a: leer(p) for a, p in ((p.stem, p) for p in (leg / "xv").glob("*.json"))}
+    primero = next(iter(xv_area.values()), {})
+    aviso, consulta = primero.get("aviso_de_contexto", ""), primero.get("consulta", "")
+    out = root / "site" / "legislatura"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(render_index(fs, principales, base, aviso, consulta, render_politica(pol_xv, pol_hoy, cis_b),
+                                                 terr_base, terr_hoy, render_novedades(novedades(anterior, actual) if anterior else None, fs, day), f_base))
+    guardar(leg / "sin-linea-base.json", f_base)  # no es un fichero fijado: se reescribe cada vez
+    areas = {}
+    for f in fs:
+        areas.setdefault(f["c"]["seccion"], []).append(f)
+    for area, v in areas.items():
+        (out / f"{slug(area)}.html").write_text(render_area(area, v, aviso, consulta))
+    (out / "datos.csv").write_text(render_csv(fs))
+    (out / "historico.csv").write_text(render_historico_csv(hist))
+    fallos = {"linea_base": f_base, "actual": f_act, "territorios_base": f_tb, "territorios_hoy": f_th,
+              "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
+    print(f"ok {day}: {len(base)} con línea base, {len(actual)} con dato actual, {len(fs)} indicadores, {out}")
+    print("recuento:", texto_recuento(f["val"] for f in fs))
+    print("fallos:", {k: len(v) for k, v in fallos.items() if v} or "ninguno", f"({datetime.datetime.now() - t0})")
+    return fallos
+
+
+CRITICOS = ("actual", "politica_xv", "politica_hoy", "contexto")  # linea_base y territorios fallan de forma esperada
+
+
+def codigo_salida(fallos):
+    graves = {k: fallos[k] for k in CRITICOS if fallos.get(k)}
+    for k, v in graves.items():
+        print(f"error en {k}: {v}", file=sys.stderr)
+    return 1 if graves else 0
+
+
+if __name__ == "__main__":
+    sys.exit(codigo_salida(main()))

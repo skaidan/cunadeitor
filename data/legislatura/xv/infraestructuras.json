@@ -1,0 +1,929 @@
+{
+ "consulta": "2026-12-10",
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "indicadores": [
+  {
+   "indicador": "inversion-publica-pib",
+   "nombre": "Inversión pública",
+   "area": "Infraestructuras",
+   "unidad": "% del PIB",
+   "al_empezar": "3,0 %",
+   "al_acabar": "3,0 %",
+   "cambio": "Sin cambio",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "3,6 % → 3,9 % (2023 → 2025)",
+   "frente_a_la_ue": "Se aleja. De 0,6 a 0,9 puntos por debajo. España: 3,0 → 3,0 %; UE: 3,6 → 3,9 % (2023 → 2025).",
+   "fuente": "Eurostat; el último año, IGAE (contabilidad nacional trimestral de las administraciones públicas)"
+  },
+  {
+   "indicador": "viajeros-transporte-urbano",
+   "nombre": "Viajeros del transporte urbano",
+   "area": "Infraestructuras",
+   "unidad": "Viajeros",
+   "al_empezar": "262,93 M",
+   "al_acabar": "306,62 M",
+   "cambio": "+16,6 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros"
+  },
+  {
+   "indicador": "viajeros-metro",
+   "nombre": "Viajeros del metro",
+   "area": "Infraestructuras",
+   "unidad": "Viajeros",
+   "al_empezar": "109,08 M",
+   "al_acabar": "125,10 M",
+   "cambio": "+14,7 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros"
+  },
+  {
+   "indicador": "viajeros-autobus-urbano",
+   "nombre": "Viajeros del autobús urbano",
+   "area": "Infraestructuras",
+   "unidad": "Viajeros",
+   "al_empezar": "153,84 M",
+   "al_acabar": "181,52 M",
+   "cambio": "+18,0 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros"
+  },
+  {
+   "indicador": "viajeros-cercanias",
+   "nombre": "Viajeros de Cercanías",
+   "area": "Infraestructuras",
+   "unidad": "Viajeros",
+   "al_empezar": "47,63 M",
+   "al_acabar": "47,56 M",
+   "cambio": "−0,1 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros"
+  },
+  {
+   "indicador": "viajeros-alta-velocidad",
+   "nombre": "Viajeros de alta velocidad",
+   "area": "Infraestructuras",
+   "unidad": "Viajeros",
+   "al_empezar": "2,60 M",
+   "al_acabar": "3,35 M",
+   "cambio": "+28,7 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros"
+  },
+  {
+   "indicador": "pasajeros-aeropuertos",
+   "nombre": "Pasajeros de los aeropuertos",
+   "area": "Infraestructuras",
+   "unidad": "Pasajeros",
+   "al_empezar": "23,41 M",
+   "al_acabar": "27,73 M",
+   "cambio": "+18,4 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "AENA, informes mensuales de tráfico"
+  },
+  {
+   "indicador": "pasajeros-puertos",
+   "nombre": "Pasajeros de los puertos",
+   "area": "Infraestructuras",
+   "unidad": "Pasajeros",
+   "al_empezar": "3,26 M",
+   "al_acabar": "3,52 M",
+   "cambio": "+8,3 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Puertos del Estado, cuadros resumen mensuales"
+  },
+  {
+   "indicador": "cruceristas",
+   "nombre": "Cruceristas",
+   "area": "Infraestructuras",
+   "unidad": "Pasajeros",
+   "al_empezar": "995.530",
+   "al_acabar": "1,20 M",
+   "cambio": "+20,3 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Puertos del Estado, cuadros resumen mensuales"
+  },
+  {
+   "indicador": "mercancias-puertos",
+   "nombre": "Mercancías de los puertos",
+   "area": "Infraestructuras",
+   "unidad": "Toneladas",
+   "al_empezar": "45,49 M",
+   "al_acabar": "46,74 M",
+   "cambio": "+2,7 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Puertos del Estado, cuadros resumen mensuales"
+  },
+  {
+   "indicador": "inversion-transporte-pib",
+   "nombre": "Inversión pública en transporte",
+   "area": "Infraestructuras",
+   "unidad": "% del PIB",
+   "al_empezar": "0,7 %",
+   "al_acabar": "0,7 %",
+   "cambio": "Sin cambio",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "0,9 % → 1,0 % (2023 → 2024)",
+   "frente_a_la_ue": "Casi igual. De 0,2 a 0,3 puntos por debajo. España: 0,7 → 0,7 %; UE: 0,9 → 1,0 % (2023 → 2024).",
+   "fuente": "Eurostat; para los años que adelanta la IGAE, gasto por funciones de la IGAE y PIB del INE"
+  },
+  {
+   "indicador": "gasto-transporte-pib",
+   "nombre": "Gasto público en transporte",
+   "area": "Infraestructuras",
+   "unidad": "% del PIB",
+   "al_empezar": "1,9 %",
+   "al_acabar": "1,7 %",
+   "cambio": "−0,2 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "2,5 % → 2,5 % (2023 → 2024)",
+   "frente_a_la_ue": "Casi igual. De 0,6 a 0,7 puntos por debajo. España: 1,9 → 1,8 %; UE: 2,5 % (2023 → 2024).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat; para los años que adelanta la IGAE, gasto por funciones de la IGAE y PIB del INE"
+  },
+  {
+   "indicador": "inversion-ferrocarril",
+   "nombre": "Inversión en ferrocarril",
+   "area": "Infraestructuras",
+   "al_empezar": "3.848 M€",
+   "al_acabar": "4.891 M€",
+   "cambio": "+27,1 %",
+   "detalle": "+23,7 % descontando precios",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo. El último dato publicado es de 2024.",
+   "fuente": "OCDE, Foro Internacional del Transporte (datos comunicados por España)"
+  },
+  {
+   "indicador": "inversion-carreteras",
+   "nombre": "Inversión en carreteras",
+   "area": "Infraestructuras",
+   "al_empezar": "5.443 M€",
+   "al_acabar": "5.312 M€",
+   "cambio": "−2,4 %",
+   "detalle": "−5,0 % descontando precios",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo. El último dato publicado es de 2024.",
+   "fuente": "OCDE, Foro Internacional del Transporte (datos comunicados por España)"
+  },
+  {
+   "indicador": "inversion-ferrocarril-real",
+   "nombre": "Inversión en ferrocarril, descontando la inflación",
+   "area": "Infraestructuras",
+   "unidad": "Millones de euros de 2015",
+   "al_empezar": "2.560",
+   "al_acabar": "3.379",
+   "cambio": "+32,0 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Las obras tardan años: parte de lo que se invierte o se abre en un mandato se decidió en mandatos anteriores. El último dato publicado es de 2024.",
+   "fuente": "OCDE, Foro Internacional del Transporte (datos comunicados por España)"
+  },
+  {
+   "indicador": "inversion-carreteras-real",
+   "nombre": "Inversión en carreteras, descontando la inflación",
+   "area": "Infraestructuras",
+   "unidad": "Millones de euros de 2015",
+   "al_empezar": "3.622",
+   "al_acabar": "3.670",
+   "cambio": "+1,3 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "Las obras tardan años: parte de lo que se invierte o se abre en un mandato se decidió en mandatos anteriores. El último dato publicado es de 2024.",
+   "fuente": "OCDE, Foro Internacional del Transporte (datos comunicados por España)"
+  },
+  {
+   "indicador": "red-alta-velocidad",
+   "nombre": "Red de alta velocidad",
+   "area": "Infraestructuras",
+   "unidad": "Km",
+   "al_empezar": "3.190",
+   "al_acabar": "3.192",
+   "cambio": "+0,1 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "Las obras tardan años: parte de lo que se invierte o se abre en un mandato se decidió en mandatos anteriores. El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "red-ferroviaria",
+   "nombre": "Red ferroviaria",
+   "area": "Infraestructuras",
+   "unidad": "Km",
+   "al_empezar": "16.252",
+   "al_acabar": "16.257",
+   "cambio": "Sin cambio",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "Las obras tardan años: parte de lo que se invierte o se abre en un mandato se decidió en mandatos anteriores. El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "red-autovias",
+   "nombre": "Autopistas y autovías",
+   "area": "Infraestructuras",
+   "unidad": "Km",
+   "al_empezar": "15.892",
+   "al_acabar": "15.886",
+   "cambio": "Sin cambio",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "Las obras tardan años: parte de lo que se invierte o se abre en un mandato se decidió en mandatos anteriores. El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "inversion-ferrocarril-km",
+   "nombre": "Inversión en ferrocarril por kilómetro de red",
+   "area": "Infraestructuras",
+   "unidad": "Euros de 2015 por km",
+   "al_empezar": "157.549",
+   "al_acabar": "207.836",
+   "cambio": "+31,9 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Las obras tardan años: parte de lo que se invierte o se abre en un mandato se decidió en mandatos anteriores. El último dato publicado es de 2024.",
+   "fuente": "OCDE, Foro Internacional del Transporte (inversión) y Eurostat (kilómetros de red)"
+  },
+  {
+   "indicador": "inversion-ferrocarril-km-av",
+   "nombre": "Inversión en ferrocarril por kilómetro de alta velocidad",
+   "area": "Infraestructuras",
+   "unidad": "Millones de euros de 2015 por km",
+   "al_empezar": "0,80",
+   "al_acabar": "1,06",
+   "cambio": "+31,9 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Las obras tardan años: parte de lo que se invierte o se abre en un mandato se decidió en mandatos anteriores. El último dato publicado es de 2024.",
+   "fuente": "OCDE, Foro Internacional del Transporte (inversión) y Eurostat (kilómetros de alta velocidad)"
+  },
+  {
+   "indicador": "inversion-ferrocarril-habitante",
+   "nombre": "Inversión en ferrocarril por habitante",
+   "area": "Infraestructuras",
+   "unidad": "Euros de 2015 por habitante",
+   "al_empezar": "53",
+   "al_acabar": "69",
+   "cambio": "+30,5 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Las obras tardan años: parte de lo que se invierte o se abre en un mandato se decidió en mandatos anteriores. El último dato publicado es de 2024.",
+   "fuente": "OCDE, Foro Internacional del Transporte (inversión) y Eurostat (población a 1 de enero)"
+  },
+  {
+   "indicador": "inversion-carreteras-habitante",
+   "nombre": "Inversión en carreteras por habitante",
+   "area": "Infraestructuras",
+   "unidad": "Euros de 2015 por habitante",
+   "al_empezar": "75",
+   "al_acabar": "75",
+   "cambio": "+0,2 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "Las obras tardan años: parte de lo que se invierte o se abre en un mandato se decidió en mandatos anteriores. El último dato publicado es de 2024.",
+   "fuente": "OCDE, Foro Internacional del Transporte (inversión) y Eurostat (población a 1 de enero)"
+  },
+  {
+   "indicador": "inversion-carreteras-km",
+   "nombre": "Inversión en carreteras por kilómetro de autovía",
+   "area": "Infraestructuras",
+   "unidad": "Euros de 2015 por km",
+   "al_empezar": "227.901",
+   "al_acabar": "230.997",
+   "cambio": "+1,4 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "Las obras tardan años: parte de lo que se invierte o se abre en un mandato se decidió en mandatos anteriores. El último dato publicado es de 2024.",
+   "fuente": "OCDE, Foro Internacional del Transporte (inversión) y Eurostat (kilómetros de autopistas y autovías)"
+  },
+  {
+   "indicador": "inversion-transportes-ejecutada-real",
+   "nombre": "Inversiones del Ministerio de Transportes ejecutadas, descontando la inflación",
+   "area": "Infraestructuras",
+   "unidad": "Millones de euros de 2025",
+   "al_empezar": "3.329",
+   "al_acabar": "3.149",
+   "cambio": "−5,4 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "IGAE, Estadísticas de ejecución del presupuesto del Estado, e INE (IPC)"
+  },
+  {
+   "indicador": "inversion-transportes-presupuesto",
+   "nombre": "Inversiones del Ministerio de Transportes: presupuesto",
+   "area": "Infraestructuras",
+   "al_empezar": "3.482 M€",
+   "al_acabar": "3.598 M€",
+   "cambio": "+3,3 %",
+   "detalle": "−2,1 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "IGAE, Estadísticas de ejecución del presupuesto del Estado"
+  },
+  {
+   "indicador": "inversion-transportes-ejecutada",
+   "nombre": "Inversiones del Ministerio de Transportes: ejecutado",
+   "area": "Infraestructuras",
+   "al_empezar": "3.155 M€",
+   "al_acabar": "3.149 M€",
+   "cambio": "−0,2 %",
+   "detalle": "−5,4 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "IGAE, Estadísticas de ejecución del presupuesto del Estado"
+  },
+  {
+   "indicador": "inversion-transportes-ejecucion",
+   "nombre": "Inversiones del Ministerio de Transportes: parte ejecutada",
+   "area": "Infraestructuras",
+   "al_empezar": "90,6 %",
+   "al_acabar": "87,5 %",
+   "cambio": "−3,1 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "IGAE, Estadísticas de ejecución del presupuesto del Estado"
+  },
+  {
+   "indicador": "inversion-estado-ejecucion",
+   "nombre": "Inversiones del Estado: parte ejecutada",
+   "area": "Infraestructuras",
+   "al_empezar": "82,0 %",
+   "al_acabar": "89,2 %",
+   "cambio": "+7,2 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "IGAE, Estadísticas de ejecución del presupuesto del Estado"
+  },
+  {
+   "indicador": "cobertura-fibra",
+   "nombre": "Hogares con fibra óptica disponible",
+   "area": "Infraestructuras",
+   "unidad": "% de los hogares",
+   "al_empezar": "95,1 %",
+   "al_acabar": "95,9 %",
+   "cambio": "+0,8 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio para la Transformación Digital y de la Función Pública, informe de cobertura de banda ancha (situación a 30 de junio)"
+  },
+  {
+   "indicador": "cobertura-1gbps",
+   "nombre": "Hogares con internet de 1 Gbps disponible",
+   "area": "Infraestructuras",
+   "unidad": "% de los hogares",
+   "al_empezar": "92,5 %",
+   "al_acabar": "94,9 %",
+   "cambio": "+2,4 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio para la Transformación Digital y de la Función Pública, informe de cobertura de banda ancha (situación a 30 de junio)"
+  },
+  {
+   "indicador": "cobertura-5g",
+   "nombre": "Hogares con cobertura 5G",
+   "area": "Infraestructuras",
+   "unidad": "% de los hogares",
+   "al_empezar": "92,3 %",
+   "al_acabar": "99,3 %",
+   "cambio": "+7,0 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio para la Transformación Digital y de la Función Pública, informe de cobertura de banda ancha (situación a 30 de junio)"
+  },
+  {
+   "indicador": "internet-fijo-100hab",
+   "nombre": "Líneas de internet fijo por cada 100 habitantes",
+   "area": "Infraestructuras",
+   "unidad": "Líneas por 100 hab.",
+   "al_empezar": "35,3",
+   "al_acabar": "39,8",
+   "cambio": "+12,8 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Comisión Nacional de los Mercados y la Competencia (CNMC), estadísticas de telecomunicaciones (CNMCData, licencia CC BY-SA 4.0)"
+  },
+  {
+   "indicador": "fibra-lineas-pct",
+   "nombre": "Líneas de internet fijo que son de fibra",
+   "area": "Infraestructuras",
+   "unidad": "% de las líneas",
+   "al_empezar": "83,7 %",
+   "al_acabar": "91,3 %",
+   "cambio": "+7,6 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Comisión Nacional de los Mercados y la Competencia (CNMC), estadísticas de telecomunicaciones (CNMCData, licencia CC BY-SA 4.0)"
+  },
+  {
+   "indicador": "moviles-100hab",
+   "nombre": "Líneas de móvil por cada 100 habitantes",
+   "area": "Infraestructuras",
+   "unidad": "Líneas por 100 hab.",
+   "al_empezar": "121,2",
+   "al_acabar": "127,1",
+   "cambio": "+4,9 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Nacional de los Mercados y la Competencia (CNMC), estadísticas de telecomunicaciones (CNMCData, licencia CC BY-SA 4.0)"
+  },
+  {
+   "indicador": "portabilidades-movil",
+   "nombre": "Números de móvil que se cambian de compañía",
+   "area": "Infraestructuras",
+   "unidad": "Portabilidades al mes",
+   "al_empezar": "495.628",
+   "al_acabar": "521.252",
+   "cambio": "+5,2 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Nacional de los Mercados y la Competencia (CNMC), estadísticas de telecomunicaciones (CNMCData, licencia CC BY-SA 4.0)"
+  },
+  {
+   "indicador": "antenas-5g",
+   "nombre": "Antenas de 5G",
+   "area": "Infraestructuras",
+   "unidad": "Estaciones base",
+   "al_empezar": "31.767",
+   "al_acabar": "67.681",
+   "cambio": "+113,1 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Comisión Nacional de los Mercados y la Competencia (CNMC), estadísticas de telecomunicaciones (CNMCData, licencia CC BY-SA 4.0)"
+  }
+ ]
+}
