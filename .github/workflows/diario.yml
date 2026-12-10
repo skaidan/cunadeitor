@@ -30,7 +30,7 @@ jobs:
 
       - name: Tests
         id: tests
-        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura
+        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares
 
       - name: cunadeitor.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
@@ -44,12 +44,24 @@ jobs:
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 verificar.py
 
-      - name: Commit de data/ y resultados/
+      - name: promesas.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 promesas.py
+
+      - name: memoria.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 memoria.py
+
+      - name: titulares.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 titulares.py
+
+      - name: Commit de data/, resultados/ y promesas/
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data resultados
+          git add data resultados promesas
           if ! git diff --cached --quiet; then
             git commit -m "Datos $(date +%F)"
             git push || { git pull --rebase && git push; }

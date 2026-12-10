@@ -1,0 +1,224 @@
+import json
+import pathlib
+import tempfile
+import unittest
+from unittest import mock
+
+import titulares as T
+
+HOY = "2026-12-10"
+
+
+def cand(i, titular, fecha=HOY, medio="M", orient=3.5, url="https://u/"):
+    return {"id": i, "medio": medio, "orientacion": orient, "titular": titular, "url": url, "hora": "h", "noticia": "n", "tema": "Economía", "fecha": fecha}
+
+
+def cifra(cita="el paro sube un 2 %"):
+    return {"cita": cita, "dato": "paro", "valor": 2, "unidad": "%", "tipo": "variacion"}
+
+
+def respuesta(veredictos):
+    return {"cifras": [{"cita": f"c{i}", "veredicto": v, "veredicto_texto": v.capitalize(), "explicacion": "e", "nuestro_dato": {"texto": "10 %"}, "enlace": "https://e"}
+                       for i, v in enumerate(veredictos)]}
+
+
+class Filtro(unittest.TestCase):
+    def test_cifras(self):
+        p = T.puntuacion_cifras
+        self.assertEqual(p("El paro baja un 5 % en noviembre"), 2)
+        self.assertEqual(p("Detenidos 14 hombres en Cartagena"), 1)
+        self.assertEqual(p("El PIB crece 2,5 puntos"), 2)
+        self.assertEqual(p("Rajoy en 2026"), 0)
+        self.assertEqual(p("Sánchez comparece el 10 de diciembre de 2026"), 0)
+        self.assertEqual(p("Actualizado a las 09:16"), 0)
+        self.assertEqual(p("Real Decreto-ley 27/2026 aprobado"), 0)
+        self.assertEqual(p("PP y Vox impugnan el 29N y el 29-N"), 0)
+        for falso in ("Muere Frank Miller a los 69 años", "Se reunirán el lunes 14 en Moncloa", "Ganan 2-1 al Madrid", "15 minutos de silencio",
+                      "Comparece a las 10 en el Congreso"):
+            self.assertEqual(p(falso), 0, falso)
+        self.assertEqual(p("Sube un 3-4 % el paro"), 2)
+        self.assertEqual(p("Condenado a 10 años y multa de 5.000 euros"), 2)
+        self.assertEqual(p("Se subasta por 5,8 millones de dólares"), 2)
+        self.assertEqual(p("Indemnizan con 820.000 euros"), 2)
+        self.assertEqual(p("Ford negocia un ERTE para 4.200 trabajadores"), 1)
+        self.assertEqual(p("Sin números aquí"), 0)
+        self.assertEqual(p("En 2026 se pierden 3 millones de euros"), 2)
+
+    def test_id_estable(self):
+        self.assertEqual(T.id_titular("M", "t", "https://u"), T.id_titular("Otro", "otro", "https://u"))
+        self.assertEqual(T.id_titular("M", "t", None), T.id_titular("M", "t", ""))
+        self.assertNotEqual(T.id_titular("M", "t", None), T.id_titular("M", "u", None))
+        self.assertEqual(len(T.id_titular("M", "t", None)), 12)
+
+    def test_aplanar(self):
+        r = {"noticias": [{"noticia": "N", "tema": "Economía", "titulares": [{"medio": "A", "orientacion": 3.0, "titular": "T 5 %", "url": "u", "hora": "h"}]}]}
+        self.assertEqual(T.aplanar(r, HOY)[0], {"id": T.id_titular("A", "T 5 %", "u"), "medio": "A", "orientacion": 3.0, "titular": "T 5 %",
+                                                "url": "u", "hora": "h", "noticia": "N", "tema": "Economía", "fecha": HOY})
+
+    def test_candidatos_nuevos_deduplica_y_ordena(self):
+        ts = [cand("a", "Detenidos 14"), cand("b", "Sube un 5 %"), cand("c", "Sin cifra"), cand("d", "ya visto 9 %"), cand("b", "Sube un 5 %")]
+        out = T.candidatos_nuevos(ts, {"d"})
+        self.assertEqual([c["id"] for c in out], ["b", "a"])
+
+
+class Datos(unittest.TestCase):
+    def setUp(self):
+        self._t = tempfile.TemporaryDirectory()
+        self.root = pathlib.Path(self._t.name)
+        self.addCleanup(self._t.cleanup)
+
+    def test_recoger_no_repite_entre_dias(self):
+        r = {"noticias": [{"noticia": "N", "tema": "x", "titulares": [{"medio": "A", "titular": "Sube un 5 %", "url": "u1"}]}]}
+        with mock.patch("titulares.call_tool", return_value=r) as m, mock.patch("builtins.print"):
+            nuevos, fallos = T.recoger(self.root, "2026-12-10")
+            self.assertEqual((len(nuevos), fallos), (1, 0))  # 4 temas devuelven lo mismo: un solo candidato
+            pedidas = [c.args for c in m.call_args_list if c.args[0] == "titulares_de_prensa"]
+            self.assertEqual(len(pedidas), 4)
+            self.assertEqual(T.recoger(self.root, "2026-12-11")[0], [])
+            self.assertEqual(T.recoger(self.root, "2026-12-10")[0], [])
+        self.assertEqual(len(T.cargar_candidatos(self.root)), 1)
+        self.assertEqual(pedidas[3][1], {"tema": "actualidad", "limite": 25, "titulares_por_noticia": 30})
+
+    def test_recoger_fallo_da_codigo_1(self):
+        with mock.patch("titulares.call_tool", side_effect=RuntimeError("caído")), mock.patch("builtins.print"), mock.patch("sys.stderr"):
+            self.assertEqual(T.main([], self.root), 1)
+        self.assertTrue((self.root / "site" / "titulares" / "index.html").exists())
+
+    def test_fusion_no_pisa(self):
+        e, nuevos = T.fusionar({"a": {"cifras": [], "motivo": "x"}}, {"a": {"cifras": [cifra()]}, "b": {"cifras": [], "motivo": "y"}})
+        self.assertEqual(nuevos, ["b"])
+        self.assertEqual(e["a"]["motivo"], "x")
+
+    def test_extraer_reparte_por_fecha_y_pendientes(self):
+        T.guardar(self.root / "data/titulares/candidatos/2026-12-09.json", [cand("a", "Sube un 5 %", "2026-12-09")])
+        T.guardar(self.root / "data/titulares/candidatos/2026-12-10.json", [cand("b", "Baja un 3 %"), cand("c", "Detenidos 14")])
+        self.assertEqual([c["id"] for c in T.pendientes(self.root)], ["b", "c", "a"])
+        txt = T.texto_pendientes(T.pendientes(self.root))
+        self.assertTrue(txt.startswith("# 2026-12-10\n"))
+        self.assertIn("b | M | Baja un 3 %", txt)
+        self.assertEqual(T.extraer(self.root, {"a": {"cifras": [cifra()]}, "zz": {"cifras": [], "motivo": "m"}}), (1, ["zz"]))
+        self.assertEqual(T.extraer(self.root, {"a": {"cifras": [], "motivo": "otro"}}), (0, []))  # no pisa
+        self.assertEqual([c["id"] for c in T.pendientes(self.root)], ["b", "c"])
+        self.assertEqual(T.texto_pendientes([]), "Sin pendientes.")
+
+    def test_validar_extraccion(self):
+        ok = {"cita": "c", "dato": "paro", "valor": 2.5, "unidad": "%", "tipo": "nivel", "matiz": "mas_de"}
+        self.assertEqual(T.validar_extraccion({"a": {"cifras": [ok]}, "b": {"cifras": [], "motivo": "m"}, "c": {"cifras": [{**ok, "tipo": "otra", "valor": None}]}}), {})
+        malas = {"sin_lista": {}, "sin_motivo": {"cifras": []}, "max": {"cifras": [ok] * 6}, "sin_cita": {"cifras": [{**ok, "cita": ""}]},
+                 "tipo": {"cifras": [{**ok, "tipo": "x"}]}, "matiz": {"cifras": [{**ok, "matiz": "casi"}]},
+                 "valor": {"cifras": [{**ok, "valor": "2"}]}, "bool": {"cifras": [{**ok, "valor": True}]}, "unidad": {"cifras": [{**ok, "unidad": 3}]},
+                 "ids": {"cifras": [], "motivo": "m", "ids": "x"}, "dato": {"cifras": [{**ok, "dato": 5}]}}
+        r = T.validar_extraccion(malas)
+        self.assertEqual(set(r), set(malas))
+        self.assertIn("máximo es 5", r["max"])
+        self.assertIn("cifra 1", r["valor"])
+        self.assertEqual(list(T.validar_extraccion([1])), ["(fichero)"])
+
+    def test_extraer_guarda_las_validas_y_sale_con_1(self):
+        T.guardar(self.root / "data/titulares/candidatos/2026-12-10.json", [cand("a", "Sube un 5 %"), cand("b", "Sube 5 %", medio="N"), cand("c", "x 3 %")])
+        tanda = self.root / "t.json"
+        tanda.write_text(json.dumps({"a": {"cifras": [], "motivo": "m", "ids": ["b"]}, "c": {"cifras": [{"cita": "x"}]}}))
+        with mock.patch("sys.stderr"), mock.patch("builtins.print"):
+            self.assertEqual(T.main(["--extraer", str(tanda)], self.root), 1)
+        guardado = T.cargar_mapa(self.root, "extraccion")
+        self.assertEqual(guardado, {"a": {"cifras": [], "motivo": "m"}, "b": {"cifras": [], "motivo": "m"}})  # `ids` aplicado y quitado
+
+    def test_pendientes_agrupa_por_noticia(self):
+        cs = [cand("a", "T1 5 %", medio="A"), cand("b", "T2 5 %", medio="B"), cand("c", "Otra 4 %")]
+        cs[0]["noticia"] = cs[1]["noticia"] = "N1"
+        cs[2]["noticia"] = "N2"
+        txt = T.texto_pendientes(cs)
+        self.assertEqual(txt.splitlines(), ["# 2026-12-10", "a | A | T1 5 %", "  + b | B | T2 5 %", "c | M | Otra 4 %"])
+        self.assertIn("quedan 1 grupos más", T.texto_pendientes(cs, 1))  # el límite cuenta grupos
+
+    def test_verificar_una_sola_vez_y_por_lotes(self):
+        T.guardar(self.root / "data/titulares/extraccion/2026-12-10.json",
+                  {"a": {"cifras": [cifra()] * 12}, "b": {"cifras": [cifra()] * 12}, "c": {"cifras": [], "motivo": "deporte"}, "d": {"cifras": [cifra()]}})
+        llamadas = []
+
+        def falso(nombre, args):
+            llamadas.append(args)
+            return respuesta(["coincide"] * len(args["cifras"]))
+        with mock.patch("titulares.call_tool", side_effect=falso):
+            self.assertEqual(T.verificar(self.root), 0)
+            self.assertEqual([len(a["cifras"]) for a in llamadas], [20, 5])  # 12 + 12 + 1 cifras, de 20 en 20
+            self.assertEqual({a["fecha_del_texto"] for a in llamadas}, {"2026-12-10"})
+            self.assertEqual(T.verificar(self.root), 0)
+        self.assertEqual(len(llamadas), 2)
+        self.assertEqual(sorted(T.cargar_mapa(self.root, "verificados")), ["a", "b", "d"])
+
+    def test_verificar_no_recorta_y_marca_solo_si_esta_completo(self):
+        T.guardar(self.root / "data/titulares/extraccion/2026-12-10.json", {"a": {"cifras": [cifra()] * 25}})
+        resp = [respuesta(["coincide"] * 20), RuntimeError("caído")]
+        with mock.patch("titulares.call_tool", side_effect=resp), mock.patch("sys.stderr"):
+            self.assertEqual(T.verificar(self.root), 1)
+        self.assertEqual(T.cargar_mapa(self.root, "verificados"), {})  # 20 de 25: aún no
+        with mock.patch("titulares.call_tool", side_effect=[respuesta(["coincide"] * 20), respuesta(["no_coincide"] * 5)]):
+            self.assertEqual(T.verificar(self.root), 0)
+        self.assertEqual(len(T.cargar_mapa(self.root, "verificados")["a"]["cifras"]), 25)
+
+    def test_verificar_respuesta_de_otro_tamano_es_fallo(self):
+        T.guardar(self.root / "data/titulares/extraccion/2026-12-10.json", {"a": {"cifras": [cifra(), cifra()]}})
+        with mock.patch("titulares.call_tool", return_value=respuesta(["coincide"])), mock.patch("sys.stderr"):
+            self.assertEqual(T.main(["--verificar"], self.root), 1)
+        self.assertEqual(T.cargar_mapa(self.root, "verificados"), {})
+
+    def test_extraer_rechaza_ids_repetidos(self):
+        T.guardar(self.root / "data/titulares/candidatos/2026-12-10.json", [cand("a", "x 5 %"), cand("b", "y 5 %"), cand("c", "z 5 %")])
+        e = {"cifras": [], "motivo": "m"}
+        for tanda in ({"a": e, "b": {**e, "ids": ["a"]}}, {"a": {**e, "ids": ["b"]}, "c": {**e, "ids": ["b"]}}):
+            f = self.root / "t.json"
+            f.write_text(json.dumps(tanda))
+            with mock.patch("sys.stderr"), mock.patch("builtins.print"):
+                self.assertEqual(T.main(["--extraer", str(f)], self.root), 1)
+            self.assertEqual(T.cargar_mapa(self.root, "extraccion"), {})  # no se guarda nada
+        self.assertEqual(T.ids_repetidos({"a": e, "b": {**e, "ids": ["a"]}}), ["a"])
+        self.assertEqual(T.ids_repetidos({"a": {**e, "ids": ["b"]}, "c": {**e, "ids": ["b"]}}), ["b"])
+        self.assertEqual(T.ids_repetidos({"a": {**e, "ids": ["b"]}}), [])
+
+    def test_verificar_fallo(self):
+        T.guardar(self.root / "data/titulares/extraccion/2026-12-10.json", {"a": {"cifras": [cifra()]}})
+        with mock.patch("titulares.call_tool", side_effect=RuntimeError("caído")), mock.patch("sys.stderr"):
+            self.assertEqual(T.main(["--verificar"], self.root), 1)
+        self.assertEqual(T.cargar_mapa(self.root, "verificados"), {})
+
+
+class Pagina(unittest.TestCase):
+    def test_recuento_y_escapado(self):
+        cands = [cand("a", "Sube <b>5 %", medio="A<"), cand("b", "Baja 3 %", medio="A<"), cand("c", "Otro 2 %", medio="B", orient=None), cand("d", "Pend 1 %")]
+        extr = {"a": {"cifras": [cifra()]}, "b": {"cifras": [cifra()]}, "c": {"cifras": [cifra()]}}
+        verif = {"a": {"cifras": [resumen("coincide"), resumen("no_coincide")]}, "b": {"cifras": [resumen("no_comprobable")]}, "c": {"cifras": [resumen("coincide")]}}
+        rec = T.recuento_por_medio(cands, verif)
+        self.assertEqual((rec["A<"]["titulares"], rec["A<"]["coincide"], rec["A<"]["no_coincide"], rec["A<"]["no_comprobable"]), (2, 1, 1, 1))
+        self.assertEqual(rec["B"]["titulares"], 1)
+        html = T.render(cands, extr, verif)
+        self.assertIn("A&lt;", html)
+        self.assertNotIn("<b>5", html)
+        self.assertIn("Candidatos sin extraer: 1", html)
+        self.assertIn("pueden estar mal interpretadas", html)
+        self.assertIn('<a href="../">Inicio</a>', html)
+        self.assertNotIn('href="/', html)
+        self.assertIn("CC BY 4.0", html)
+
+    def test_solo_enlaza_http(self):
+        cands = [cand("a", "Bueno 5 %", url="https://ok/x"), cand("b", "Malo 5 %", url="javascript:alert(1)")]
+        verif = {i: {"cifras": [resumen("coincide")]} for i in "ab"}
+        html = T.render(cands, {}, verif)
+        self.assertIn('<a href="https://ok/x">Bueno 5 %</a>', html)
+        self.assertNotIn("javascript", html)
+        self.assertIn("<td>Malo 5 %</td>", html)
+
+    def test_cita_del_cis_la_da_la_tool(self):
+        self.assertNotIn("3511", T.render([], {}, {}))
+        self.assertIn("estudio X &lt;1&gt;", T.render([], {}, {}, "estudio X <1>"))
+
+    def test_vacia(self):
+        self.assertIn("Todavía no hay titulares verificados", T.render([], {}, {}))
+
+
+def resumen(v):
+    return {"cita": "c", "veredicto": v, "veredicto_texto": v, "explicacion": "e", "dato": "d", "enlace": None}
+
+
+if __name__ == "__main__":
+    unittest.main()

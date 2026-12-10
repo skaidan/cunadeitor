@@ -98,17 +98,30 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 - `seguimiento_del_gobierno`: los pasos hasta tener Gobierno (constitución de las Cortes, investidura, toma de posesión).
 - **Promesas electorales**: los compromisos con cifra de los programas del 29-N, cada uno ligado a un indicador o a una ley. Se siguen con las mismas herramientas que las declaraciones.
 
+**Hecho (10-12-2026):**
+- Bloque «Legislatura XVI (desde el 29-N)» en `site/legislatura/index.html` (`legislatura.py`): días desde las elecciones, estado del Gobierno (`seguimiento_del_gobierno`; `gobierno` se pide cada día pero solo se muestra con presidente nombrado), reparto de escaños (`congreso_de_los_diputados`), normas desde el 29-11-2026 (`buscar_leyes`) y votaciones del Pleno (`buscar_votaciones`; hoy «aún no tiene votaciones»).
+- `promesas.py` → `site/promesas/`; formato en `promesas/README.md`. Indicadores: se siguen solos (línea base frente al último dato; estados `cumplida`/`en_camino`/`sin_avance`/`en_contra`/`sin_datos`/`vencida`). Leyes: evidencia de `buscar_leyes` en `data/AAAA-MM-DD/promesas.json`, veredicto a mano. Otras: veredicto a mano. El directorio `promesas/` está vacío a propósito (no hay promesas reales registradas aún).
+- Fuera: las normas del bloque XVI no distinguen por tipo los reales decretos-ley (se listan todas las normas); no hay promesas cargadas.
+
 ### Fase 3: Verificación a escala
 
 - **Titulares con cifras**: cada día, `titulares_de_prensa` → seleccionar los que llevan cifras → `comprobar_cifras`. Con eso, un recuento por medio (y su orientación según el CIS, de `medios_de_comunicacion`).
+
+  **Hecho (10-12-2026):** `titulares.py` → `site/titulares/`. Sin API de LLM: el script recoge (por temas economía, política, sociedad y actualidad), filtra con una función pura los titulares con cifras (no solo año, fecha u hora) y no repite ids ya vistos (`data/titulares/candidatos/`). La extracción de cifras la hace una sesión o tarea programada de Claude (pasos en CLAUDE.md, «Verificar titulares»): `--pendientes` lista, `--extraer` guarda en `data/titulares/extraccion/` sin pisar, `--verificar` llama a `comprobar_cifras` (≤ 20 cifras por llamada, `fecha_del_texto` = día de la recogida) y fija el resultado por id en `data/titulares/verificados/`. La página lleva el recuento por medio con su orientación, la lista verificada, los pendientes y el aviso de que extrae una IA. Fuera: el workflow solo recoge; la extracción y la verificación no corren solas.
 - **Declaraciones**: la extracción en la sesión (CLAUDE.md) más un modo por lotes para debates y entrevistas largas.
 - **Contraste de variaciones por territorio**: lo que falta en el contraste orientativo (ver la sección 7).
 
 ### Fase 4: Memoria propia (lo que solo podemos dar nosotros)
 
 - **Revisiones de los datos**: comparando las copias diarias de `data/` se detecta cuándo un organismo revisa una cifra ya publicada, y se lleva la cuenta de cuánto y en qué dirección.
-- **Previsiones frente a lo que pasó**: guardar `previsiones_economicas` (FMI, Comisión Europea, OCDE, Banco de España) cada vez que cambian. Cuando salga el dato real, se ve quién acertó más.
+- **Previsiones frente a lo que pasó**: guardar `previsiones_economicas` (FMI, Comisión Europea, OCDE, Banco de España) cada vez que cambian. Cuando salga el dato real, se ve cuánto se desvió cada uno.
 - **Encuestas frente al 29-N**: `encuestas_electorales` frente a `resultados_elecciones` para ver cuánto se equivocó cada encuestadora, en voto y en escaños.
+
+**Hecho (10-12-2026):** `memoria.py` → `site/memoria/` (`revisiones.html`, `previsiones.html`, `encuestas.html`).
+- Revisiones: copia diaria frente a la anterior (todos los indicadores) y, para los 28 principales, serie de la edición base (`data/memoria/series-base.json`, fijada) frente a la actual. Las ediciones archivadas vienen redondeadas, así que un cambio de hasta medio paso de su última cifra no cuenta como revisión.
+- Previsiones: una llamada de `previsiones_economicas` por año (2024-2027, sin `variable`: da las cinco); `data/AAAA-MM-DD/previsiones.json` solo si cambia.
+- Encuestas: `ver: acierto` de los ciclos 2026 y 2023, fijado en `data/memoria/encuestas-acierto-<ciclo>.json`. El de 2026 se comparó con el escrutinio provisional (aviso del MCP) y no se vuelve a pedir: si cambia el escrutinio definitivo, borrar ese fichero.
+- Fuera: previsiones por organismo con desvío medio histórico; revisiones de los indicadores no principales frente a su edición base.
 
 ### Fase 5: Territorio y difusión
 

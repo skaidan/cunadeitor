@@ -182,6 +182,52 @@ class T(unittest.TestCase):
         self.assertEqual(L.render_historico_csv(h).splitlines()[0], "fecha_vista,id,periodo,valor,revisado")
 
 
+class Xvi(unittest.TestCase):
+    HOY = {"seguimiento": {"situacion": "En <funciones>", "pasos": [{"paso": "A", "fecha": None, "estado": "hecho"}]},
+           "gobierno": {"situacion": "s", "investido": False, "presidente": {"nombre": "P", "partido": "X"},
+                        "ministros": [{"nombre": "M", "cargo": "C", "partido": None}]},
+           "escanos": {"estado": "provisional", "nota": "n", "mayoria_absoluta": 176, "escanos": 350,
+                       "fuente": {"nombre": "F", "url": "https://x"},
+                       "reparto": [{"partido": "PP", "escanos": 132, "voto_pct": 32.5, "cambio_de_escanos": -5}]},
+           "normas": {"encontradas": 0, "normas": []}, "votaciones_xvi": {"encontradas": 0, "votaciones": []}}
+
+    def test_bloque_xvi(self):
+        html = L.render_xvi(self.HOY, "2026-12-10")
+        self.assertIn("Legislatura XVI (desde el 29-N)", html)
+        self.assertIn("transcurridos desde las elecciones del 2026-11-29: 11", html)
+        self.assertIn("En &lt;funciones&gt;", html)
+        self.assertIn("PP</td><td>132", html)
+        self.assertIn("aún no tiene votaciones", html)
+        self.assertNotIn("Gobierno nuevo", html)  # sin presidente nombrado
+
+    def test_gobierno_nuevo_y_votaciones(self):
+        hoy = {**self.HOY, "gobierno": {**self.HOY["gobierno"], "investido": True},
+               "votaciones_xvi": {"encontradas": 1, "votaciones": [{"fecha": "2027-01-05", "asunto": "RDL <1>", "resultado": "aprobada", "votos": {}}]}}
+        html = L.render_xvi(hoy, "2026-12-10")
+        self.assertIn("Gobierno nuevo", html)
+        self.assertIn("RDL &lt;1&gt;", html)
+        self.assertNotIn("aún no tiene votaciones", html)
+
+    def test_campos_none_no_revientan(self):
+        hoy = {"gobierno": {"situacion": None, "investido": True, "presidente": {"nombre": "A", "partido": None},
+                            "ministros": [{"nombre": "M", "cargo": None, "partido": None}]},
+               "escanos": {"estado": None, "nota": None, "mayoria_absoluta": 176, "escanos": 350, "fuente": None,
+                           "reparto": [{"partido": None, "escanos": 1}]}}
+        html = L.render_xvi(hoy, "2026-12-10")
+        self.assertIn("Presidente: A.", html)
+        self.assertNotIn("()", html)
+
+    def test_listas_recortadas(self):
+        normas = [{"titulo": f"N{i}", "fecha": "2026-12-01", "enlace": "e"} for i in range(30)]
+        hoy = {"normas": {"encontradas": 35, "normas": normas}}
+        self.assertIn("Se muestran 20 de 35", L.render_xvi(hoy, "2026-12-10"))
+        hoy = {"normas": {"encontradas": 3, "normas": normas[:3]}}
+        self.assertNotIn("Se muestran", L.render_xvi(hoy, "2026-12-10"))
+
+    def test_sin_datos_del_dia(self):
+        self.assertIn("transcurridos", L.render_xvi({}, "2026-12-10"))
+
+
 class Salida(unittest.TestCase):
     def test_codigo_salida(self):
         self.assertEqual(L.codigo_salida({"linea_base": {"a": "x"}, "territorios_hoy": {"b": "y"}, "actual": {}}), 0)

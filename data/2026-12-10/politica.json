@@ -120,5 +120,219 @@
     "en_primer_lugar_pct": 3.3
    }
   ]
+ },
+ "escanos": {
+  "legislatura": "XVI",
+  "estado": "provisional",
+  "nota": "Resultado provisional de las elecciones generales del 29 de noviembre de 2026 (escrutinio del 99,99 %). Este corte de la noche electoral excluye el voto exterior y los cambios del escrutinio general. Las Cortes aún no se han constituido y no hay Gobierno investido.",
+  "escanos": 350,
+  "mayoria_absoluta": 176,
+  "participacion": "79,52 % de los residentes en España (escrutinio provisional de Interior, sin el voto exterior)",
+  "fuente": {
+   "nombre": "Ministerio del Interior (escrutinio provisional), recogido por datosclaros.es",
+   "url": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
+  },
+  "reparto": [
+   {
+    "partido": "PP",
+    "escanos": 132,
+    "voto_pct": 32.53,
+    "cambio_de_escanos": -5
+   },
+   {
+    "partido": "PSOE",
+    "escanos": 116,
+    "voto_pct": 28.87,
+    "cambio_de_escanos": -5
+   },
+   {
+    "partido": "Vox",
+    "escanos": 52,
+    "voto_pct": 16.1,
+    "cambio_de_escanos": 19
+   },
+   {
+    "partido": "ERC",
+    "escanos": 11,
+    "voto_pct": 3,
+    "cambio_de_escanos": 4
+   },
+   {
+    "partido": "Frente Amplio",
+    "escanos": 10,
+    "voto_pct": 5.07,
+    "cambio_de_escanos": null
+   },
+   {
+    "partido": "EH Bildu",
+    "escanos": 7,
+    "voto_pct": 1.81,
+    "cambio_de_escanos": 1
+   },
+   {
+    "partido": "Junts",
+    "escanos": 5,
+    "voto_pct": 1.51,
+    "cambio_de_escanos": -2
+   },
+   {
+    "partido": "Adelante Andalucía",
+    "escanos": 4,
+    "voto_pct": 1.91,
+    "cambio_de_escanos": 4
+   },
+   {
+    "partido": "Compromís-EUPV-Podem",
+    "escanos": 3,
+    "voto_pct": 1.39,
+    "cambio_de_escanos": null
+   },
+   {
+    "partido": "BNG",
+    "escanos": 3,
+    "voto_pct": 1.01,
+    "cambio_de_escanos": 2
+   },
+   {
+    "partido": "EAJ-PNV",
+    "escanos": 3,
+    "voto_pct": 0.9,
+    "cambio_de_escanos": -2
+   },
+   {
+    "partido": "CCa",
+    "escanos": 2,
+    "voto_pct": 0.45,
+    "cambio_de_escanos": 1
+   },
+   {
+    "partido": "UPN-PP",
+    "escanos": 2,
+    "voto_pct": 0.41,
+    "cambio_de_escanos": 1
+   }
+  ]
+ },
+ "gobierno": {
+  "situacion": "Gobierno en funciones desde el 30 de noviembre de 2026. Elecciones generales del 29 de noviembre de 2026 (artículo 101 de la Constitución). Sigue en funciones hasta que tome posesión el nuevo Gobierno.",
+  "investido": false,
+  "presidente": {
+   "nombre": "Pedro Sánchez Pérez-Castejón",
+   "cargo": "Presidente del Gobierno",
+   "partido": "PSOE",
+   "en_el_cargo_desde": "2018-06-02",
+   "biografia_oficial": "https://www.lamoncloa.gob.es/presidente/biografia/Paginas/index.aspx"
+  },
+  "ministros": [
+   {
+    "nombre": "Carlos Cuerpo Caballero",
+    "cargo": "Vicepresidente primero y ministro de Economía, Comercio y Empresa",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Yolanda Díaz Pérez",
+    "cargo": "Vicepresidenta segunda y ministra de Trabajo y Economía Social",
+    "partido": "Sumar"
+   },
+   {
+    "nombre": "Sara Aagesen Muñoz",
+    "cargo": "Vicepresidenta tercera y ministra para la Transición Ecológica y el Reto Demográfico",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "José Manuel Albares Bueno",
+    "cargo": "Ministro de Asuntos Exteriores, Unión Europea y Cooperación",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Félix Bolaños García",
+    "cargo": "Ministro de la Presidencia, Justicia y Relaciones con las Cortes",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Margarita Robles Fernández",
+    "cargo": "Ministra de Defensa",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Arcadi España García",
+    "cargo": "Ministro de Hacienda",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Fernando Grande-Marlaska Gómez",
+    "cargo": "Ministro del Interior",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Milagros Tolón Jaime",
+    "cargo": "Ministra de Educación, Formación Profesional y Deportes",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Jordi Hereu Boher",
+    "cargo": "Ministro de Industria y Turismo",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Luis Planas Puchades",
+    "cargo": "Ministro de Agricultura, Pesca y Alimentación",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Ángel Víctor Torres Pérez",
+    "cargo": "Ministro de Política Territorial y Memoria Democrática",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Isabel Rodríguez García",
+    "cargo": "Ministra de Vivienda y Agenda Urbana",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Ernest Urtasun Domènech",
+    "cargo": "Ministro de Cultura",
+    "partido": "Comuns"
+   },
+   {
+    "nombre": "Mónica García Gómez",
+    "cargo": "Ministra de Sanidad",
+    "partido": "MM"
+   },
+   {
+    "nombre": "Pablo Bustinduy Amador",
+    "cargo": "Ministro de Derechos Sociales, Consumo y Agenda 2030",
+    "partido": "Sumar"
+   },
+   {
+    "nombre": "Diana Morant Ripoll",
+    "cargo": "Ministra de Ciencia, Innovación y Universidades",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Ana Redondo García",
+    "cargo": "Ministra de Igualdad",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Elma Saiz Delgado",
+    "cargo": "Ministra de Inclusión, Seguridad Social y Migraciones y portavoz del Gobierno",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Óscar López Águeda",
+    "cargo": "Ministro para la Transformación Digital y de la Función Pública",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Sira Rego",
+    "cargo": "Ministra de Juventud e Infancia",
+    "partido": "IU"
+   }
+  ]
+ },
+ "votaciones_xvi": {
+  "encontradas": 0,
+  "votaciones": []
  }
 }

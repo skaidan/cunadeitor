@@ -73,7 +73,7 @@ def render(day, data, p=""):
 <style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left}}</style>
 </head><body>
-<nav><a href="{p or './'}">Inicio</a> · <a href="{p}legislatura/">Legislatura</a> · <a href="{p}verificaciones/">Verificaciones</a> · <a href="{p}informes/">Informes anteriores</a></nav>
+<nav><a href="{p or './'}">Inicio</a> · <a href="{p}legislatura/">Legislatura</a> · <a href="{p}verificaciones/">Verificaciones</a> · <a href="{p}promesas/">Promesas</a> · <a href="{p}memoria/">Memoria</a> · <a href="{p}titulares/">Titulares</a> · <a href="{p}informes/">Informes anteriores</a></nav>
 <h1>¿Cómo va España? · {day}</h1>
 <h2>Cifras principales</h2>
 <table><tr><th>Indicador</th><th>Último dato</th><th>En un año</th><th>Fuente</th></tr>{rows}</table>

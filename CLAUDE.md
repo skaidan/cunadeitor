@@ -2,9 +2,11 @@
 
 Informes y verificación de declaraciones con el MCP de https://comovaespana.es/mcp (CC BY 4.0). Python sin dependencias. Estado y decisiones: [PLAN.md](PLAN.md).
 
-- Tests: `python3 -m unittest test_cunadeitor test_verificar test_legislatura`.
+- Tests: `python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares`.
 - Despliegue: GitHub Actions + Pages ([.github/workflows/diario.yml](.github/workflows/diario.yml)); la web está en https://skaidan.github.io/cunadeitor/, así que los enlaces internos deben ser relativos. Actions hace commit de `data/` cada día: haz `git pull --rebase` antes de trabajar.
 - Llamar al MCP desde Python: `from cunadeitor import call_tool, read_resource; call_tool("tool", {...})`.
+- Promesas: `python3 promesas.py` (genera `site/promesas/`). Memoria: `python3 memoria.py` (revisiones, previsiones y encuestas; genera `site/memoria/`).
+- Titulares: `python3 titulares.py` (recogida diaria; `--pendientes`, `--extraer`, `--verificar`; genera `site/titulares/`).
 - Informe de la legislatura: `python3 legislatura.py` (incremental e idempotente; genera `site/legislatura/`; la primera vez tarda varios minutos). Fija datos en `data/legislatura/` y guarda cada día `data/AAAA-MM-DD/`.
 
 ## Cómo se trabaja en este repo
@@ -29,6 +31,47 @@ Informes y verificación de declaraciones con el MCP de https://comovaespana.es/
 6. Las opiniones y predicciones ("esto va a hundir la economía") no se comprueban: déjalas fuera.
 
 `resultados/` no se regenera: es el cotejo con los datos de esa fecha. Si una declaración sale mal, corrige el JSON, borra solo su resultado y vuelve a ejecutar el script.
+
+## Cuando te pasen un programa o una promesa
+
+1. **Crea `promesas/AAAA-partido-tema.json`** con el formato de [promesas/README.md](promesas/README.md): `partido`, `fuente` (URL del programa o del discurso), `cita` literal y `fecha`. Si falta el partido o la fuente, pregúntalos. No inventes promesas ni pongas ejemplos en `promesas/`.
+2. **Con cifra → `tipo: "indicador"`**: `indicador` es el id del catálogo (búscalo con `buscar_indicadores`) y `objetivo` lleva `valor`, `sentido` (`sube`/`baja`/`alcanzar`) y `fecha_limite` si la hay.
+3. **Una ley → `tipo: "ley"`** con una `consulta` para `buscar_leyes` que encuentre la norma. El `veredicto` lo escribes tú después de leer la evidencia que queda en `data/AAAA-MM-DD/promesas.json`.
+4. **Lo demás → `tipo: "otra"`**, con `veredicto` y `explicacion` a mano o sin ellos (sale «pendiente de revisar»).
+5. Ejecuta `python3 promesas.py` para regenerar `site/promesas/`.
+
+## Verificar titulares (sesión o tarea programada)
+
+La recogida diaria (`titulares.py` en el workflow) deja candidatos con cifras en `data/titulares/candidatos/`. La extracción de cifras la haces tú; el script hace el resto. Sigue estos pasos tal cual:
+
+1. Si `git status --porcelain` no está vacío, `git stash -u` y sigue (avísalo en el informe final). Después `git pull --rebase`; si falla, para sin tocar nada e informa.
+2. `python3 titulares.py --pendientes`. Lista como máximo 60 **grupos** (una noticia por grupo): primero un titular representativo (`id | medio | titular`) y debajo, con `+`, los demás titulares de la misma noticia. Si dice «Sin pendientes.», **no hagas nada más**.
+3. Escribe el JSON de la tanda en `/tmp/tanda-titulares.json` (no en el repo; bórralo al final) y ejecútalo con `python3 titulares.py --extraer /tmp/tanda-titulares.json`. Un id no puede repetirse en la tanda (ni como clave y dentro de `ids`, ni en dos `ids`): el script rechaza la tanda entera. Reparte cada entrada en `data/titulares/extraccion/AAAA-MM-DD.json` sin pisar ids ya extraídos. Formato: un mapa `id -> entrada`.
+
+   Entrada con cifras (un nivel y una variación):
+
+   ```json
+   "a1b2c3d4e5f6": {"cifras": [
+     {"cita": "la tasa de paro baja al 10,2 %", "dato": "tasa de paro", "valor": 10.2, "unidad": "%", "tipo": "nivel", "matiz": "exacta"},
+     {"cita": "los precios suben un 3 % en un año", "dato": "IPC", "valor": 3, "unidad": "%", "tipo": "variacion", "sentido": "sube", "desde": "hace un año", "matiz": "aproximada"}
+   ]}
+   ```
+
+   Entrada sin nada comprobable: `"f6e5d4c3b2a1": {"cifras": [], "motivo": "resultado deportivo"}`.
+
+   Reglas de la entrada:
+   - Cada cifra: `cita` (literal del titular) y `dato` (indicador) en texto; `tipo` es `nivel`, `variacion` u `otra`; `valor` numérico (solo con `otra` puede faltar); `unidad` en texto; `matiz` opcional (`exacta`, `mas_de`, `menos_de`, `aproximada`). Si aplican, `sentido` (`sube`/`baja`), `desde` («hace un año», «2019»), `lugar` y `tipo_lugar` (`municipio`, `comunidad`…). Máximo 5 cifras por titular.
+   - Si dudas de cuál es el indicador, búscalo con `buscar_indicadores` y usa su nombre en `dato`; si no hay ninguno, la cifra no es comprobable.
+   - Comprobable: una cifra sobre España (o una comunidad, provincia o municipio) que corresponda a un indicador oficial: paro, inflación, PIB, deuda, precios, población, pensiones, salarios…
+   - No comprobable (`cifras: []` y un `motivo` corto): resultados deportivos, cifras de una empresa o de un suceso (detenidos, víctimas, aforos), encuestas, previsiones, opiniones, comarcas.
+   - Copia la cifra tal como se dice; no la corrijas ni la completes.
+   - Los titulares de un grupo suelen decir lo mismo: añade `"ids": ["id2", "id3"]` a la entrada para aplicar la misma extracción a esos titulares. **Si los titulares de un grupo dicen cifras distintas, extráelos por separado.**
+   - Si `--extraer` sale con 1, lee el error de stderr, corrige **solo las entradas rechazadas** (las válidas ya están guardadas) y vuelve a ejecutarlo con un JSON que contenga solo esas.
+4. `python3 titulares.py --verificar`. Pide `comprobar_cifras` solo para lo que no está verificado y regenera `site/titulares/`. Si sale con 1, anota los fallos de stderr: los ids fallidos se reintentan en la siguiente ejecución, pero **lo ya verificado se sube igualmente**.
+5. Ejecuta los tests: `python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares`. Si fallan, **no hagas commit ni push**: informa y termina.
+6. Commit solo si `git status --porcelain data/titulares` muestra cambios. Primero la identidad: `git config user.name skaidan` y `git config user.email 12232701+skaidan@users.noreply.github.com` (ya es la identidad pública de los commits del repo); después `git add data/titulares` (explícito) y `git commit -m "Titulares AAAA-MM-DD"`, sin mencionar a Claude ni poner `Co-Authored-By`.
+7. `git push` a main. Si falla, `git pull --rebase` y otro push, **como máximo 2 reintentos**. Si hay conflicto: `git rebase --abort`, termina sin push e informa del problema (los datos quedan para la siguiente ejecución).
+8. Informa de cuántos grupos extraíste, cuántas cifras se verificaron y de los fallos, si los hubo.
 
 ## graphify
 

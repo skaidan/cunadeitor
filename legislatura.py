@@ -243,13 +243,32 @@ def cis_base():
     return cis(estudio=max(antes, key=lambda b: b["fecha"])["estudio"])
 
 
+def escanos():
+    r = call_tool("congreso_de_los_diputados", {})
+    return {**{k: r.get(k) for k in ("legislatura", "estado", "nota", "escanos", "mayoria_absoluta", "participacion", "fuente")},
+            "reparto": [{k: p.get(k) for k in ("partido", "escanos", "voto_pct", "cambio_de_escanos")} for p in r["reparto"]]}
+
+
+def gobierno():
+    """Se pide cada día, pero solo se muestra cuando hay presidente nombrado (Gobierno nuevo investido)."""
+    r = call_tool("gobierno", {})
+    return {"situacion": r["situacion"], "investido": bool(r["legislatura"].get("presidente_nombrado")), "presidente": r["presidente"],
+            "ministros": [{k: m.get(k) for k in ("nombre", "cargo", "partido")} for m in r["vicepresidentes_y_ministros"]]}
+
+
+def votaciones_xvi():
+    r = call_tool("buscar_votaciones", {"desde": BASE_DIA, "limite": 50})
+    return {"encontradas": r["encontradas"], "votaciones": [{k: v.get(k) for k in ("fecha", "asunto", "resultado", "votos")} for v in r["votaciones"]]}
+
+
 POLITICA_XV = {
     "leyes": lambda: {t: n_leyes(t) for t in ("ley", "ley-organica", "real-decreto-ley")},
     "iniciativas_aprobadas": iniciativas_aprobadas,
     "votaciones_decretos_ley": lambda: {r: votaciones_decretos(r) for r in ("aprobada", "rechazada")},
     "presupuestos": lambda: [presupuesto(a) for a in range(2023, 2027)],
 }
-POLITICA_HOY = {"seguimiento": seguimiento, "normas": normas_desde_29n, "cis_actual": cis}
+POLITICA_HOY = {"seguimiento": seguimiento, "escanos": escanos, "gobierno": gobierno, "normas": normas_desde_29n,
+                "votaciones_xvi": votaciones_xvi, "cis_actual": cis}
 
 
 def cambio(b, a):
@@ -384,15 +403,6 @@ def render_politica(xv, hoy, cis_b):
                 f"rechazadas {v['rechazada']}.</li>")
     for p in xv.get("presupuestos", []):
         out += f"<li>Presupuestos {p['ano']}: {escape(p['situacion'])} ({escape(p['total_texto'])})</li>"
-    out += f"</ul><h3>Desde el 29-N ({BASE_DIA})</h3><ul>"
-    if "seguimiento" in hoy:
-        s = hoy["seguimiento"]
-        pasos = "".join(f"<li>{escape(p['paso'])}{(' (' + escape(p['fecha']) + ')') if p['fecha'] else ''}: {escape(p['estado'])}</li>" for p in s["pasos"])
-        out += f"<li>Seguimiento del Gobierno: {escape(s['situacion'])}<ol>{pasos}</ol></li>"
-    if "normas" in hoy:
-        n = hoy["normas"]
-        lista = "".join(f'<li>{escape(x["fecha"] or "")} · <a href="{escape(x["enlace"] or "")}">{escape(x["titulo"])}</a></li>' for x in n["normas"][:20])
-        out += f"<li>Normas publicadas desde el 29-11-2026: {n['encontradas']}<ul>{lista}</ul></li>"
     out += "</ul>"
     if cis_b and "cis_actual" in hoy:
         base = {p["problema"]: p["lo_citan_pct"] for p in cis_b["problemas"]}
@@ -401,6 +411,51 @@ def render_politica(xv, hoy, cis_b):
         out += (f"<h3>Principales problemas según el CIS (% que los cita)</h3><p>Base: {escape(cis_b['barometro']['titulo'])}; "
                 f"actual: {escape(hoy['cis_actual']['barometro']['titulo'])}.</p>"
                 f"<table><tr><th>Problema</th><th>Base</th><th>Actual</th></tr>{filas_}</table>")
+    return out
+
+
+MAX_LISTA = 20
+
+
+def recorte(devueltas, total):
+    """' Se muestran 20 de N.' si la lista se corta (por MAX_LISTA o porque el MCP devolvió menos)."""
+    n = min(devueltas, MAX_LISTA)
+    return f". Se muestran {n} de {total}" if total > n else ""
+
+
+def render_xvi(hoy, dia):
+    dias = (datetime.date.fromisoformat(dia) - datetime.date.fromisoformat(BASE_DIA)).days
+    out = f"<h2>Legislatura XVI (desde el 29-N)</h2><p>Días transcurridos desde las elecciones del {BASE_DIA}: {dias}.</p>"
+    if "seguimiento" in hoy:
+        s = hoy["seguimiento"]
+        pasos = "".join(f"<li>{escape(p['paso'])}{(' (' + escape(p['fecha']) + ')') if p['fecha'] else ''}: {escape(p['estado'])}</li>" for p in s["pasos"])
+        out += f"<h3>Estado del Gobierno</h3><p>{escape(s['situacion'])}</p><ol>{pasos}</ol>"
+    g = hoy.get("gobierno")
+    if g and g["investido"]:
+        p = g["presidente"] or {}
+        partido = lambda x: f" ({escape(x['partido'])})" if x.get("partido") else ""
+        mins = "".join(f"<li>{escape(m.get('nombre') or '')}: {escape(m.get('cargo') or '')}{partido(m)}</li>" for m in g["ministros"])
+        out += (f"<h3>Gobierno nuevo</h3><p>Presidente: {escape(p.get('nombre') or '')}{partido(p)}. "
+                f"{escape(g.get('situacion') or '')}</p><ul>{mins}</ul>")
+    if "escanos" in hoy:
+        e = hoy["escanos"]
+        filas_ = "".join(f"<tr><td>{escape(p.get('partido') or '')}</td><td>{p.get('escanos', '')}</td><td>{escape(str(p.get('voto_pct') or ''))}</td>"
+                         f"<td>{escape(str(p['cambio_de_escanos'])) if p.get('cambio_de_escanos') is not None else ''}</td></tr>" for p in e["reparto"])
+        f = e.get("fuente") or {}
+        fuente = f"<a href=\"{escape(f.get('url') or '')}\">{escape(f.get('nombre') or '')}</a>" if f.get("url") else escape(f.get("nombre") or "")
+        out += (f"<h3>Reparto de escaños{(' (' + escape(e['estado']) + ')') if e.get('estado') else ''}</h3><p>{escape(e.get('nota') or '')} "
+                f"Mayoría absoluta: {e.get('mayoria_absoluta')} de {e.get('escanos')}. Fuente: {fuente}.</p>"
+                f"<table><tr><th>Partido</th><th>Escaños</th><th>% de voto</th><th>Cambio de escaños</th></tr>{filas_}</table>")
+    if "normas" in hoy:
+        n = hoy["normas"]
+        lista = "".join(f'<li>{escape(x["fecha"] or "")} · <a href="{escape(x["enlace"] or "")}">{escape(x["titulo"] or "")}</a></li>' for x in n["normas"][:MAX_LISTA])
+        out += (f"<h3>Normas y reales decretos-ley publicados desde el 29-11-2026</h3><p>Encontradas: {n['encontradas']}"
+                f"{recorte(len(n['normas']), n['encontradas'])}</p><ul>{lista}</ul>")
+    if "votaciones_xvi" in hoy:
+        v = hoy["votaciones_xvi"]
+        lista = "".join(f"<li>{escape(x['fecha'] or '')} · {escape(x['asunto'] or '')}: {escape(x['resultado'] or '')}</li>" for x in v["votaciones"][:MAX_LISTA])
+        out += ("<h3>Votaciones del Pleno</h3>" + (f"<p>Encontradas: {v['encontradas']}{recorte(len(v['votaciones']), v['encontradas'])}</p><ul>{lista}</ul>"
+                if v["encontradas"] else "<p>La legislatura XVI aún no tiene votaciones.</p>"))
     return out
 
 
@@ -510,7 +565,7 @@ def main(root=pathlib.Path(".")):
     aviso, consulta = primero.get("aviso_de_contexto", ""), primero.get("consulta", "")
     out = root / "site" / "legislatura"
     out.mkdir(parents=True, exist_ok=True)
-    (out / "index.html").write_text(render_index(fs, principales, base, aviso, consulta, render_politica(pol_xv, pol_hoy, cis_b),
+    (out / "index.html").write_text(render_index(fs, principales, base, aviso, consulta, render_xvi(pol_hoy, day) + render_politica(pol_xv, pol_hoy, cis_b),
                                                  terr_base, terr_hoy, render_novedades(novedades(anterior, actual) if anterior else None, fs, day), f_base))
     guardar(leg / "sin-linea-base.json", f_base)  # no es un fichero fijado: se reescribe cada vez
     areas = {}
