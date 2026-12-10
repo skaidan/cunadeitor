@@ -135,8 +135,46 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 - Balance territorial ampliado: además de los 28 principales, entran los indicadores que `consultar_territorio` lista para una comunidad y una provincia (`ids_territoriales`), y `territorios/diferencias.html` compara la dispersión entre territorios (coeficiente de variación, o desviación típica si hay valores no positivos) en la base y ahora, sin valorarla.
 - Gráficas pequeñas (`sparkline`: España, media UE y línea base) en cada indicador; `site/legislatura/europa.html` (España frente a la media UE en la base y ahora, tendencia y puesto entre los 27; `ue-base.json` fijado y `ue.json` diario).
 - `desgloses.py` → `site/legislatura/desgloses.html`: 7 desgloses por sexo y edad de Eurostat (`consultar_eurostat`; `desgloses-base.json` fijado con el primer dato recogido, `desgloses.json` diario). Sin valorar; la brecha salarial solo trae España (Eurostat no da la media UE). Se quitó `grafica` (la sustituye `sparkline`).
-- `municipios.py` → `site/legislatura/municipios/`: 155 municipios (>= 50.000 habitantes y las 52 capitales; lista fijada en `municipios.json`), ficha por código INE (`consultar_territorio` con `detalle: todo` da valor y periodo numéricos), base fijada `municipios-base.json` (primer dato recogido: el MCP no archiva municipios) y copia diaria compacta (~430 KB). CSV por territorio, por municipio y combinados (`datos.csv`) con la nota CC BY 4.0.
-- Fuera: avisos por redes sociales (descartados salvo que se decida publicar fuera). Los titulares verificados se agrupan por la fecha del titular (los ficheros de `verificados/` no guardan cuándo se verificó). El primer día con `contexto_historico` en las copias, todos los récords vigentes salen como nuevos. Los indicadores sin datos provinciales (la mayoría de los 28) no aparecen en las páginas de provincia.
+- `municipios.py` → `site/legislatura/municipios/`: 155 municipios (>= 50.000 habitantes y las 52 capitales; lista fijada en `municipios.json`), ficha por código INE (`consultar_territorio` con `detalle: todo` da valor y periodo numéricos), base fijada `municipios-base.json` (primer dato recogido: el MCP no archiva municipios) y copia diaria compacta (~484 KB; `en_espana` se abrevia solo si cumple el patrón entero, como lista, sin ambigüedad). CSV por territorio, por municipio y combinados (`datos.csv`) con la nota CC BY 4.0.
+- Los titulares verificados se agrupan en el feed por `verificado_el` (los anteriores al cambio, por la fecha del titular). El día en que las copias empiezan a traer `contexto_historico` no se emiten récords, para no dar todos los vigentes como nuevos.
+- Fuera: avisos por redes sociales (descartados salvo que se decida publicar fuera). Los indicadores territoriales se toman de la ficha de Madrid: los que solo tenga otro territorio no entran.
+
+### Fase 6: Mejoras y extensiones (propuesta del 10-12-2026, por prioridad)
+
+**6.1 Que nada engañe (primero).**
+- **Estacionalidad.** Los indicadores mensuales con estacionalidad (paro registrado, afiliación, turismo…) comparan hoy el último dato con el del 29-N, y el cambio puede ser solo de calendario. Valorarlos por su variación interanual (ahora frente a hace un año, comparada con la misma en la base) o marcar «estacional». Afecta a `valorar`, a la portada y a los territorios.
+- **Revisiones mezcladas.** Marcar cuándo el cambio frente a la base viene sobre todo de una revisión del pasado y no de un dato nuevo (enlazar con `memoria.py`).
+- **Estado de los datos.** Página `site/estado.html` con los fallos no críticos de cada bloque (territorios, UE, desgloses, municipios, titulares) y cuándo se actualizó cada uno por última vez, sin tener que mirar el log de Actions.
+- **Despliegue.** Un reintento en `deploy-pages` para el error transitorio «No artifacts named github-pages» (visto el 10-12-2026).
+
+**6.2 Seguimiento del Gobierno y del Parlamento (MCP, sin usar aún).**
+- **BOE diario** (`en_directo`, `boe_de_hoy`): leyes, decretos-ley y nombramientos de la XVI, con lista acumulada y entrada en el feed.
+- **Votaciones por grupo** (`buscar_votaciones`): balance de cada grupo en la XVI (con el Gobierno, votaciones ajustadas, derrotas).
+- **Presupuestos** (`presupuestos_del_estado`): aprobados o prorrogados, y gasto por políticas en la base y ahora.
+- **Contratos y subvenciones** (`contratos_y_subvenciones`): totales por mes y las mayores adjudicaciones.
+- **Informes de organismos** (`informes_de_organismos`): Banco de España, BCE y OCDE en el calendario y el feed.
+
+**6.3 Más contexto para cada cifra.**
+- **Presidentes** (`comparar_presidentes`): cómo se movió cada indicador principal con Aznar, Zapatero, Rajoy y Sánchez, sin valorar a nadie.
+- **Calendario** (`proximas_publicaciones`, que ya se guarda): qué se publica esta semana y qué páginas cambiarán.
+- **Resumen semanal**: cada lunes, página y entrada del feed con lo que cambió (datos nuevos, récords, revisiones, titulares verificados, BOE).
+
+**6.4 Verificación.**
+- **Titulares**: reconocer cifras escritas con palabras («un millón», «la mitad») y quitar los «puntos» deportivos del filtro. Publicar qué parte sale no comprobable y por qué, para ajustar el filtro.
+- **Promesas**: `promesas/` sigue vacía. Cargar los programas cuando se tengan las fuentes (URL de cada programa); no se inventa ninguna.
+- **Declaraciones**: proponer en `declaraciones/` las declaraciones relacionadas con cifras ya verificadas en titulares.
+
+**6.5 Uso.**
+- **Buscador** en la web: índice JSON estático y JS mínimo, sin dependencias (indicadores, territorios, municipios).
+- **Comparar dos territorios** en una página, a partir de los CSV.
+- **Feed por territorio** (comunidad, provincia o municipio).
+- **Móvil y accesibilidad**: tablas con desplazamiento, contraste y texto alternativo en todas las gráficas.
+
+**6.6 Mantenimiento.**
+- **Crecimiento de `data/`**: ~1,4 MB/día sin comprimir. Opciones: copias completas solo de los últimos 90 días y diferencias después, o mover el histórico a un release mensual. Decidir antes de que pese.
+- **Actions en Node 20**: subir las versiones de checkout y pages antes de que GitHub las retire.
+
+**Orden recomendado:** estacionalidad → estado de los datos y reintento del despliegue → BOE diario y resumen semanal → buscador y feed por territorio → crecimiento de `data/`. El resto, después.
 
 ### Calidad (transversal)
 
