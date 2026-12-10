@@ -243,9 +243,93 @@ class Salida(unittest.TestCase):
             self.assertIsNone(L.fijar(pathlib.Path(t) / "x.json", falla, fallos))
         self.assertEqual(list(fallos), ["x.json"])
 
+class Territorios(unittest.TestCase):
+    def resp(self, **kw):
+        return {"orden": "de mayor a menor", "territorios_con_dato": 2, "clasificacion": [
+            {"puesto": 1, "nombre": "Madrid", "valor": 9.0, "texto": "9,0 %"},
+            {"puesto": 2, "nombre": "Valencia/València", "valor": 8.0, "texto": "8,0 %"},
+            {"referencia": True, "nombre": "España", "valor": 10.0, "texto": "10,0 %"}], **kw}
+
+    def test_balance_territorial(self):
+        with mock.patch("legislatura.call_tool", return_value=self.resp()) as m:
+            r = L.balance_territorial("x", "provincias", "2026-Q2")
+        self.assertEqual(m.call_count, 1)  # una llamada por nivel, sin reintentar periodos
+        self.assertEqual(r["espana"], "10,0 %")
+        self.assertEqual(r["de"], 2)
+        self.assertEqual(r["territorios"]["Madrid"], {"puesto": 1, "valor": 9.0, "texto": "9,0 %"})
+        self.assertNotIn("España", r["territorios"])
+
+    def test_balance_sin_datos_es_none_y_otros_errores_suben(self):
+        with mock.patch("legislatura.call_tool", side_effect=RuntimeError("«X» no tiene datos por provincias.")):
+            self.assertIsNone(L.balance_territorial("x", "provincias", "2026-Q2"))
+        with mock.patch("legislatura.call_tool", side_effect=RuntimeError("caído")):
+            with self.assertRaises(RuntimeError):
+                L.balance_territorial("x", "provincias", "2026-Q2")
+        with mock.patch("legislatura.call_tool", return_value={**self.resp(), "clasificacion": []}):
+            self.assertIsNone(L.balance_territorial("x", "provincias", "2026-Q2"))
+
+    def test_paginas_con_prefijo_unico(self):
+        self.assertEqual(L.pagina_territorio("comunidades", "Madrid"), "ccaa-madrid.html")
+        self.assertEqual(L.pagina_territorio("provincias", "Madrid"), "prov-madrid.html")
+        self.assertEqual(L.pagina_territorio("provincias", "Valencia/València"), "prov-valencia-valencia.html")
+        self.assertEqual(L.pagina_territorio("provincias", "Santa Cruz de Tenerife"), "prov-santa-cruz-de-tenerife.html")
+
+    def montar(self):
+        base = {"x": {"id": "x", "nombre": "Paro <alto>", "seccion": "Empleo", "unidad": "%", "mejor_si": "baja", "decimales": 1,
+                      "periodo": "2026-Q2", "valor": 10.0, "texto": "10 %"}}
+        t = lambda per, v, p: {"comunidades": {"periodo": per, "orden": "de mayor a menor", "de": 2, "espana": "10,0 %",
+                                               "territorios": {"Madrid": {"puesto": p, "valor": v, "texto": f"{v} %"}}},
+                               "provincias": {"periodo": per, "orden": "de mayor a menor", "de": 52, "espana": None,
+                                              "territorios": {"Madrid": {"puesto": p + 4, "valor": v, "texto": f"{v} %"},
+                                                              "Álava": {"puesto": 50, "valor": 1.0, "texto": "1 %"}}}}
+        fs = [{"c": {"id": "x", "nombre": "Paro <alto>", "enlace": "https://comovaespana.es/indicador/x/"}}]
+        return base, fs, {"x": t("2026-Q2", 9.0, 5)}, {"x": t("2026-Q3", 8.0, 3)}
+
+    def test_balance_territorio_valora_con_valorar(self):
+        base, _, tb, th = self.montar()
+        f = L.balance_territorio("provincias", "Madrid", ["x"], base, tb, th)
+        self.assertEqual([x["val"] for x in f], ["mejor"])  # 9 → 8 con mejor_si baja
+        self.assertEqual(f[0]["cambio"], "-1,0 %")
+
+    def test_genera_paginas(self):
+        base, fs, tb, th = self.montar()
+        del th["x"]["provincias"]["territorios"]["Álava"]
+        with tempfile.TemporaryDirectory() as d:
+            out = pathlib.Path(d)
+            self.assertEqual(L.generar_territorios(out, ["x"], base, fs, tb, th, "Aviso <MCP>"), 3)
+            carpeta = out / "territorios"
+            self.assertEqual(sorted(p.name for p in carpeta.iterdir()),
+                             ["ccaa-madrid.html", "index.html", "prov-alava.html", "prov-madrid.html"])
+            html = (carpeta / "prov-madrid.html").read_text()
+            self.assertIn("Paro &lt;alto&gt;", html)
+            self.assertIn("9.º de 52 → 7.º de 52", html)
+            self.assertIn("de mayor a menor", html)
+            self.assertIn("Aviso &lt;MCP&gt;", html)
+            self.assertIn("29-N", html)
+            self.assertIn('href="../../"', html)  # «Inicio» desde una carpeta más abajo
+            self.assertNotIn('href="/', html)
+            self.assertIn("sin datos", (carpeta / "prov-alava.html").read_text())  # sin dato ahora
+            idx = (carpeta / "index.html").read_text()
+            self.assertIn('href="prov-madrid.html"', idx)
+            self.assertIn('href="ccaa-madrid.html"', idx)
+            self.assertLess(idx.index("prov-alava.html"), idx.index("prov-madrid.html"))  # orden alfabético
+
+    def test_indice_enlaza_territorios_y_contexto_historico(self):
+        with mock.patch("legislatura.call_tool", return_value={
+                "ultimo_dato": {"periodo": "2026", "valor": 1, "texto": "1"}, "serie": {"puntos": []},
+                "contexto_historico": {"texto": "Récord"}}):
+            self.assertEqual(L.dato_actual("x")["contexto_historico"], {"texto": "Récord"})
+        with mock.patch("legislatura.call_tool", return_value={
+                "ultimo_dato": {"periodo": "2026", "valor": 1, "texto": "1"}, "serie": {"puntos": []},
+                "contexto_historico": None}):
+            self.assertNotIn("contexto_historico", L.dato_actual("x"))
+        self.assertIn('href="territorios/"', L.render_index([], None, {"x": {"edicion": "2026-11-29"}}, "", "", "", {}, {}))
+
+
 class Enlaces(unittest.TestCase):
     def test_sin_enlaces_absolutos(self):
         self.assertNotIn('href="/', L.PAGE)
+        self.assertNotIn('href="/', L.TERR_PAGE)
 
 
 if __name__ == "__main__":

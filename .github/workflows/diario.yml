@@ -30,7 +30,7 @@ jobs:
 
       - name: Tests
         id: tests
-        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares
+        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed
 
       - name: cunadeitor.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
@@ -55,6 +55,10 @@ jobs:
       - name: titulares.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 titulares.py
+
+      - name: feed.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 feed.py
 
       - name: Commit de data/, resultados/ y promesas/
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}

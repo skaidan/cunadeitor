@@ -1,0 +1,3117 @@
+{
+ "tasa-paro": {
+  "comunidades": {
+   "periodo": "2026-Q3",
+   "orden": "de mayor a menor",
+   "de": 19,
+   "espana": "10,18 %",
+   "territorios": {
+    "Melilla": {
+     "puesto": 1,
+     "valor": 18.87,
+     "texto": "18,87 %"
+    },
+    "Ceuta": {
+     "puesto": 2,
+     "valor": 18.5,
+     "texto": "18,50 %"
+    },
+    "Andalucía": {
+     "puesto": 3,
+     "valor": 14.91,
+     "texto": "14,91 %"
+    },
+    "Extremadura": {
+     "puesto": 4,
+     "valor": 13.01,
+     "texto": "13,01 %"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 5,
+     "valor": 11.82,
+     "texto": "11,82 %"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 6,
+     "valor": 11.36,
+     "texto": "11,36 %"
+    },
+    "Canarias": {
+     "puesto": 7,
+     "valor": 10.92,
+     "texto": "10,92 %"
+    },
+    "Murcia": {
+     "puesto": 8,
+     "valor": 10.8,
+     "texto": "10,80 %"
+    },
+    "Asturias": {
+     "puesto": 9,
+     "valor": 10.04,
+     "texto": "10,04 %"
+    },
+    "Aragón": {
+     "puesto": 10,
+     "valor": 9.23,
+     "texto": "9,23 %"
+    },
+    "Galicia": {
+     "puesto": 11,
+     "valor": 9.17,
+     "texto": "9,17 %"
+    },
+    "Navarra": {
+     "puesto": 12,
+     "valor": 9.16,
+     "texto": "9,16 %"
+    },
+    "La Rioja": {
+     "puesto": 13,
+     "valor": 8.63,
+     "texto": "8,63 %"
+    },
+    "Cataluña": {
+     "puesto": 14,
+     "valor": 8.3,
+     "texto": "8,30 %"
+    },
+    "Madrid": {
+     "puesto": 15,
+     "valor": 8.18,
+     "texto": "8,18 %"
+    },
+    "Castilla y León": {
+     "puesto": 16,
+     "valor": 7.75,
+     "texto": "7,75 %"
+    },
+    "Cantabria": {
+     "puesto": 17,
+     "valor": 7.56,
+     "texto": "7,56 %"
+    },
+    "País Vasco": {
+     "puesto": 18,
+     "valor": 7.17,
+     "texto": "7,17 %"
+    },
+    "Baleares": {
+     "puesto": 19,
+     "valor": 4.63,
+     "texto": "4,63 %"
+    }
+   }
+  },
+  "provincias": {
+   "periodo": "2026-Q3",
+   "orden": "de mayor a menor",
+   "de": 52,
+   "espana": "10,18 %",
+   "territorios": {
+    "Melilla": {
+     "puesto": 1,
+     "valor": 18.87,
+     "texto": "18,87 %"
+    },
+    "Ceuta": {
+     "puesto": 2,
+     "valor": 18.5,
+     "texto": "18,50 %"
+    },
+    "Granada": {
+     "puesto": 3,
+     "valor": 16.14,
+     "texto": "16,14 %"
+    },
+    "Almería": {
+     "puesto": 4,
+     "valor": 16.1,
+     "texto": "16,10 %"
+    },
+    "Cádiz": {
+     "puesto": 5,
+     "valor": 15.37,
+     "texto": "15,37 %"
+    },
+    "Jaén": {
+     "puesto": 6,
+     "valor": 15.19,
+     "texto": "15,19 %"
+    },
+    "Sevilla": {
+     "puesto": 7,
+     "valor": 14.95,
+     "texto": "14,95 %"
+    },
+    "Huelva": {
+     "puesto": 8,
+     "valor": 14.84,
+     "texto": "14,84 %"
+    },
+    "Córdoba": {
+     "puesto": 9,
+     "valor": 14.42,
+     "texto": "14,42 %"
+    },
+    "Toledo": {
+     "puesto": 10,
+     "valor": 14.2,
+     "texto": "14,20 %"
+    },
+    "Ciudad Real": {
+     "puesto": 11,
+     "valor": 13.75,
+     "texto": "13,75 %"
+    },
+    "Málaga": {
+     "puesto": 12,
+     "valor": 13.62,
+     "texto": "13,62 %"
+    },
+    "Cáceres": {
+     "puesto": 13,
+     "valor": 13.32,
+     "texto": "13,32 %"
+    },
+    "Badajoz": {
+     "puesto": 14,
+     "valor": 12.84,
+     "texto": "12,84 %"
+    },
+    "Castellón": {
+     "puesto": 15,
+     "valor": 12.25,
+     "texto": "12,25 %"
+    },
+    "Valencia": {
+     "puesto": 16,
+     "valor": 11.79,
+     "texto": "11,79 %"
+    },
+    "Alicante": {
+     "puesto": 17,
+     "valor": 11.73,
+     "texto": "11,73 %"
+    },
+    "Las Palmas": {
+     "puesto": 18,
+     "valor": 11.71,
+     "texto": "11,71 %"
+    },
+    "Cuenca": {
+     "puesto": 19,
+     "valor": 11.2,
+     "texto": "11,20 %"
+    },
+    "Pontevedra": {
+     "puesto": 20,
+     "valor": 10.93,
+     "texto": "10,93 %"
+    },
+    "Murcia": {
+     "puesto": 21,
+     "valor": 10.8,
+     "texto": "10,80 %"
+    },
+    "Tarragona": {
+     "puesto": 22,
+     "valor": 10.69,
+     "texto": "10,69 %"
+    },
+    "Zamora": {
+     "puesto": 23,
+     "valor": 10.6,
+     "texto": "10,60 %"
+    },
+    "Zaragoza": {
+     "puesto": 24,
+     "valor": 10.36,
+     "texto": "10,36 %"
+    },
+    "Santa Cruz de Tenerife": {
+     "puesto": 25,
+     "valor": 10.06,
+     "texto": "10,06 %"
+    },
+    "Asturias": {
+     "puesto": 26,
+     "valor": 10.04,
+     "texto": "10,04 %"
+    },
+    "Ourense": {
+     "puesto": 27,
+     "valor": 9.59,
+     "texto": "9,59 %"
+    },
+    "León": {
+     "puesto": 28,
+     "valor": 9.27,
+     "texto": "9,27 %"
+    },
+    "Ávila": {
+     "puesto": 29,
+     "valor": 9.25,
+     "texto": "9,25 %"
+    },
+    "Navarra": {
+     "puesto": 30,
+     "valor": 9.16,
+     "texto": "9,16 %"
+    },
+    "Salamanca": {
+     "puesto": 31,
+     "valor": 9.04,
+     "texto": "9,04 %"
+    },
+    "Bizkaia": {
+     "puesto": 32,
+     "valor": 8.73,
+     "texto": "8,73 %"
+    },
+    "La Rioja": {
+     "puesto": 33,
+     "valor": 8.63,
+     "texto": "8,63 %"
+    },
+    "Segovia": {
+     "puesto": 34,
+     "valor": 8.28,
+     "texto": "8,28 %"
+    },
+    "Madrid": {
+     "puesto": 35,
+     "valor": 8.18,
+     "texto": "8,18 %"
+    },
+    "Barcelona": {
+     "puesto": 36,
+     "valor": 8.17,
+     "texto": "8,17 %"
+    },
+    "A Coruña": {
+     "puesto": 37,
+     "valor": 7.94,
+     "texto": "7,94 %"
+    },
+    "Lugo": {
+     "puesto": 38,
+     "valor": 7.73,
+     "texto": "7,73 %"
+    },
+    "Girona": {
+     "puesto": 39,
+     "valor": 7.68,
+     "texto": "7,68 %"
+    },
+    "Cantabria": {
+     "puesto": 40,
+     "valor": 7.56,
+     "texto": "7,56 %"
+    },
+    "Albacete": {
+     "puesto": 41,
+     "valor": 7.32,
+     "texto": "7,32 %"
+    },
+    "Palencia": {
+     "puesto": 42,
+     "valor": 6.98,
+     "texto": "6,98 %"
+    },
+    "Lleida": {
+     "puesto": 43,
+     "valor": 6.49,
+     "texto": "6,49 %"
+    },
+    "Valladolid": {
+     "puesto": 44,
+     "valor": 6.48,
+     "texto": "6,48 %"
+    },
+    "Huesca": {
+     "puesto": 45,
+     "valor": 6.29,
+     "texto": "6,29 %"
+    },
+    "Guadalajara": {
+     "puesto": 46,
+     "valor": 6.06,
+     "texto": "6,06 %"
+    },
+    "Álava": {
+     "puesto": 47,
+     "valor": 5.84,
+     "texto": "5,84 %"
+    },
+    "Teruel": {
+     "puesto": 48,
+     "valor": 5.56,
+     "texto": "5,56 %"
+    },
+    "Soria": {
+     "puesto": 49,
+     "valor": 5.54,
+     "texto": "5,54 %"
+    },
+    "Burgos": {
+     "puesto": 50,
+     "valor": 5.49,
+     "texto": "5,49 %"
+    },
+    "Gipuzkoa": {
+     "puesto": 51,
+     "valor": 5.16,
+     "texto": "5,16 %"
+    },
+    "Baleares": {
+     "puesto": 52,
+     "valor": 4.63,
+     "texto": "4,63 %"
+    }
+   }
+  }
+ },
+ "pib-variacion-anual": {
+  "comunidades": {
+   "periodo": "2026-Q3",
+   "orden": "de mayor a menor",
+   "de": 17,
+   "espana": "2,7 %",
+   "territorios": {
+    "Baleares": {
+     "puesto": 1,
+     "valor": 3.39,
+     "texto": "3,4 %"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 2,
+     "valor": 2.88,
+     "texto": "2,9 %"
+    },
+    "Madrid": {
+     "puesto": 2,
+     "valor": 2.88,
+     "texto": "2,9 %"
+    },
+    "Canarias": {
+     "puesto": 4,
+     "valor": 2.85,
+     "texto": "2,9 %"
+    },
+    "Andalucía": {
+     "puesto": 5,
+     "valor": 2.81,
+     "texto": "2,8 %"
+    },
+    "Cataluña": {
+     "puesto": 6,
+     "valor": 2.64,
+     "texto": "2,6 %"
+    },
+    "Murcia": {
+     "puesto": 7,
+     "valor": 2.59,
+     "texto": "2,6 %"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 8,
+     "valor": 2.5,
+     "texto": "2,5 %"
+    },
+    "Castilla y León": {
+     "puesto": 9,
+     "valor": 2.44,
+     "texto": "2,4 %"
+    },
+    "Cantabria": {
+     "puesto": 10,
+     "valor": 2.43,
+     "texto": "2,4 %"
+    },
+    "Aragón": {
+     "puesto": 11,
+     "valor": 2.38,
+     "texto": "2,4 %"
+    },
+    "Galicia": {
+     "puesto": 12,
+     "valor": 2.3,
+     "texto": "2,3 %"
+    },
+    "Navarra": {
+     "puesto": 13,
+     "valor": 2.22,
+     "texto": "2,2 %"
+    },
+    "La Rioja": {
+     "puesto": 13,
+     "valor": 2.22,
+     "texto": "2,2 %"
+    },
+    "País Vasco": {
+     "puesto": 15,
+     "valor": 2.19,
+     "texto": "2,2 %"
+    },
+    "Asturias": {
+     "puesto": 16,
+     "valor": 2.14,
+     "texto": "2,1 %"
+    },
+    "Extremadura": {
+     "puesto": 17,
+     "valor": 2.11,
+     "texto": "2,1 %"
+    }
+   }
+  },
+  "provincias": null
+ },
+ "ipc-general": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "deuda-pib": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "deficit-pib": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "euribor-12m": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "prima-riesgo": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "afiliados-ss-ultimo-dia": {
+  "comunidades": {
+   "periodo": "2026-11",
+   "orden": "de mayor a menor",
+   "de": 19,
+   "espana": null,
+   "territorios": {
+    "Madrid": {
+     "puesto": 1,
+     "valor": 4022471,
+     "texto": "4.022.471 personas"
+    },
+    "Cataluña": {
+     "puesto": 2,
+     "valor": 4021853,
+     "texto": "4.021.853 personas"
+    },
+    "Andalucía": {
+     "puesto": 3,
+     "valor": 3660024,
+     "texto": "3.660.024 personas"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 4,
+     "valor": 2364606,
+     "texto": "2.364.606 personas"
+    },
+    "Galicia": {
+     "puesto": 5,
+     "valor": 1121504,
+     "texto": "1.121.504 personas"
+    },
+    "País Vasco": {
+     "puesto": 6,
+     "valor": 1057568,
+     "texto": "1.057.568 personas"
+    },
+    "Castilla y León": {
+     "puesto": 7,
+     "valor": 1012270,
+     "texto": "1.012.270 personas"
+    },
+    "Canarias": {
+     "puesto": 8,
+     "valor": 994276,
+     "texto": "994.276 personas"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 9,
+     "valor": 838345,
+     "texto": "838.345 personas"
+    },
+    "Murcia": {
+     "puesto": 10,
+     "valor": 709490,
+     "texto": "709.490 personas"
+    },
+    "Aragón": {
+     "puesto": 11,
+     "valor": 653579,
+     "texto": "653.579 personas"
+    },
+    "Baleares": {
+     "puesto": 12,
+     "valor": 531719,
+     "texto": "531.719 personas"
+    },
+    "Extremadura": {
+     "puesto": 13,
+     "valor": 424958,
+     "texto": "424.958 personas"
+    },
+    "Asturias": {
+     "puesto": 14,
+     "valor": 404334,
+     "texto": "404.334 personas"
+    },
+    "Navarra": {
+     "puesto": 15,
+     "valor": 327204,
+     "texto": "327.204 personas"
+    },
+    "Cantabria": {
+     "puesto": 16,
+     "valor": 240568,
+     "texto": "240.568 personas"
+    },
+    "La Rioja": {
+     "puesto": 17,
+     "valor": 145468,
+     "texto": "145.468 personas"
+    },
+    "Ceuta": {
+     "puesto": 18,
+     "valor": 26957,
+     "texto": "26.957 personas"
+    },
+    "Melilla": {
+     "puesto": 19,
+     "valor": 26605,
+     "texto": "26.605 personas"
+    }
+   }
+  },
+  "provincias": {
+   "periodo": "2026-11",
+   "orden": "de mayor a menor",
+   "de": 52,
+   "espana": null,
+   "territorios": {
+    "Madrid": {
+     "puesto": 1,
+     "valor": 4022471,
+     "texto": "4.022.471 personas"
+    },
+    "Barcelona": {
+     "puesto": 2,
+     "valor": 3060123,
+     "texto": "3.060.123 personas"
+    },
+    "Valencia": {
+     "puesto": 3,
+     "valor": 1275496,
+     "texto": "1.275.496 personas"
+    },
+    "Sevilla": {
+     "puesto": 4,
+     "valor": 874741,
+     "texto": "874.741 personas"
+    },
+    "Alicante": {
+     "puesto": 5,
+     "valor": 812089,
+     "texto": "812.089 personas"
+    },
+    "Málaga": {
+     "puesto": 6,
+     "valor": 770917,
+     "texto": "770.917 personas"
+    },
+    "Murcia": {
+     "puesto": 7,
+     "valor": 709490,
+     "texto": "709.490 personas"
+    },
+    "Bizkaia": {
+     "puesto": 8,
+     "valor": 533244,
+     "texto": "533.244 personas"
+    },
+    "Baleares": {
+     "puesto": 9,
+     "valor": 531719,
+     "texto": "531.719 personas"
+    },
+    "Las Palmas": {
+     "puesto": 10,
+     "valor": 520670,
+     "texto": "520.670 personas"
+    },
+    "A Coruña": {
+     "puesto": 11,
+     "valor": 490402,
+     "texto": "490.402 personas"
+    },
+    "Zaragoza": {
+     "puesto": 12,
+     "valor": 483480,
+     "texto": "483.480 personas"
+    },
+    "Santa Cruz de Tenerife": {
+     "puesto": 13,
+     "valor": 473606,
+     "texto": "473.606 personas"
+    },
+    "Cádiz": {
+     "puesto": 14,
+     "valor": 435836,
+     "texto": "435.836 personas"
+    },
+    "Asturias": {
+     "puesto": 15,
+     "valor": 404334,
+     "texto": "404.334 personas"
+    },
+    "Pontevedra": {
+     "puesto": 16,
+     "valor": 390845,
+     "texto": "390.845 personas"
+    },
+    "Granada": {
+     "puesto": 17,
+     "valor": 386112,
+     "texto": "386.112 personas"
+    },
+    "Girona": {
+     "puesto": 18,
+     "valor": 378894,
+     "texto": "378.894 personas"
+    },
+    "Almería": {
+     "puesto": 19,
+     "valor": 363660,
+     "texto": "363.660 personas"
+    },
+    "Tarragona": {
+     "puesto": 20,
+     "valor": 363630,
+     "texto": "363.630 personas"
+    },
+    "Gipuzkoa": {
+     "puesto": 21,
+     "valor": 348101,
+     "texto": "348.101 personas"
+    },
+    "Córdoba": {
+     "puesto": 22,
+     "valor": 330070,
+     "texto": "330.070 personas"
+    },
+    "Navarra": {
+     "puesto": 23,
+     "valor": 327204,
+     "texto": "327.204 personas"
+    },
+    "Toledo": {
+     "puesto": 24,
+     "valor": 290396,
+     "texto": "290.396 personas"
+    },
+    "Castellón": {
+     "puesto": 25,
+     "valor": 277021,
+     "texto": "277.021 personas"
+    },
+    "Badajoz": {
+     "puesto": 26,
+     "valor": 271175,
+     "texto": "271.175 personas"
+    },
+    "Jaén": {
+     "puesto": 27,
+     "valor": 270094,
+     "texto": "270.094 personas"
+    },
+    "Cantabria": {
+     "puesto": 28,
+     "valor": 240568,
+     "texto": "240.568 personas"
+    },
+    "Valladolid": {
+     "puesto": 29,
+     "valor": 239128,
+     "texto": "239.128 personas"
+    },
+    "Huelva": {
+     "puesto": 30,
+     "valor": 228594,
+     "texto": "228.594 personas"
+    },
+    "Lleida": {
+     "puesto": 31,
+     "valor": 219206,
+     "texto": "219.206 personas"
+    },
+    "Ciudad Real": {
+     "puesto": 32,
+     "valor": 188221,
+     "texto": "188.221 personas"
+    },
+    "Álava": {
+     "puesto": 33,
+     "valor": 176223,
+     "texto": "176.223 personas"
+    },
+    "León": {
+     "puesto": 34,
+     "valor": 173078,
+     "texto": "173.078 personas"
+    },
+    "Burgos": {
+     "puesto": 35,
+     "valor": 162849,
+     "texto": "162.849 personas"
+    },
+    "Albacete": {
+     "puesto": 36,
+     "valor": 160725,
+     "texto": "160.725 personas"
+    },
+    "Cáceres": {
+     "puesto": 37,
+     "valor": 153783,
+     "texto": "153.783 personas"
+    },
+    "La Rioja": {
+     "puesto": 38,
+     "valor": 145468,
+     "texto": "145.468 personas"
+    },
+    "Salamanca": {
+     "puesto": 39,
+     "valor": 134754,
+     "texto": "134.754 personas"
+    },
+    "Lugo": {
+     "puesto": 40,
+     "valor": 129378,
+     "texto": "129.378 personas"
+    },
+    "Guadalajara": {
+     "puesto": 41,
+     "valor": 112870,
+     "texto": "112.870 personas"
+    },
+    "Ourense": {
+     "puesto": 42,
+     "valor": 110879,
+     "texto": "110.879 personas"
+    },
+    "Huesca": {
+     "puesto": 43,
+     "valor": 109970,
+     "texto": "109.970 personas"
+    },
+    "Cuenca": {
+     "puesto": 44,
+     "valor": 86133,
+     "texto": "86.133 personas"
+    },
+    "Segovia": {
+     "puesto": 45,
+     "valor": 70554,
+     "texto": "70.554 personas"
+    },
+    "Palencia": {
+     "puesto": 46,
+     "valor": 67560,
+     "texto": "67.560 personas"
+    },
+    "Zamora": {
+     "puesto": 47,
+     "valor": 62729,
+     "texto": "62.729 personas"
+    },
+    "Teruel": {
+     "puesto": 48,
+     "valor": 60129,
+     "texto": "60.129 personas"
+    },
+    "Ávila": {
+     "puesto": 49,
+     "valor": 58821,
+     "texto": "58.821 personas"
+    },
+    "Soria": {
+     "puesto": 50,
+     "valor": 42797,
+     "texto": "42.797 personas"
+    },
+    "Ceuta": {
+     "puesto": 51,
+     "valor": 26957,
+     "texto": "26.957 personas"
+    },
+    "Melilla": {
+     "puesto": 52,
+     "valor": 26605,
+     "texto": "26.605 personas"
+    }
+   }
+  }
+ },
+ "salario-medio": {
+  "comunidades": {
+   "periodo": "2024",
+   "orden": "de mayor a menor",
+   "de": 17,
+   "espana": "29.540,26 €",
+   "territorios": {
+    "País Vasco": {
+     "puesto": 1,
+     "valor": 35170.28,
+     "texto": "35.170,28 €"
+    },
+    "Madrid": {
+     "puesto": 2,
+     "valor": 34410.01,
+     "texto": "34.410,01 €"
+    },
+    "Navarra": {
+     "puesto": 3,
+     "valor": 32605.28,
+     "texto": "32.605,28 €"
+    },
+    "Cataluña": {
+     "puesto": 4,
+     "valor": 31730.05,
+     "texto": "31.730,05 €"
+    },
+    "Baleares": {
+     "puesto": 5,
+     "valor": 29075.06,
+     "texto": "29.075,06 €"
+    },
+    "Asturias": {
+     "puesto": 6,
+     "valor": 28562.31,
+     "texto": "28.562,31 €"
+    },
+    "Aragón": {
+     "puesto": 7,
+     "valor": 28061.94,
+     "texto": "28.061,94 €"
+    },
+    "La Rioja": {
+     "puesto": 8,
+     "valor": 27855.4,
+     "texto": "27.855,40 €"
+    },
+    "Cantabria": {
+     "puesto": 9,
+     "valor": 27097.17,
+     "texto": "27.097,17 €"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 10,
+     "valor": 26816.98,
+     "texto": "26.816,98 €"
+    },
+    "Galicia": {
+     "puesto": 11,
+     "valor": 26547.27,
+     "texto": "26.547,27 €"
+    },
+    "Murcia": {
+     "puesto": 12,
+     "valor": 26349.36,
+     "texto": "26.349,36 €"
+    },
+    "Castilla y León": {
+     "puesto": 13,
+     "valor": 26177.28,
+     "texto": "26.177,28 €"
+    },
+    "Andalucía": {
+     "puesto": 14,
+     "valor": 26089.7,
+     "texto": "26.089,70 €"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 15,
+     "valor": 26062.05,
+     "texto": "26.062,05 €"
+    },
+    "Canarias": {
+     "puesto": 16,
+     "valor": 25120.38,
+     "texto": "25.120,38 €"
+    },
+    "Extremadura": {
+     "puesto": 17,
+     "valor": 24979.44,
+     "texto": "24.979,44 €"
+    }
+   }
+  },
+  "provincias": null
+ },
+ "salario-minimo": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "abandono-escolar": {
+  "comunidades": {
+   "periodo": "2025",
+   "orden": "de mayor a menor",
+   "de": 19,
+   "espana": "12,8 %",
+   "territorios": {
+    "Murcia": {
+     "puesto": 1,
+     "valor": 20.58,
+     "texto": "20,6 %"
+    },
+    "Canarias": {
+     "puesto": 2,
+     "valor": 15.92,
+     "texto": "15,9 %"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 3,
+     "valor": 15.72,
+     "texto": "15,7 %"
+    },
+    "La Rioja": {
+     "puesto": 4,
+     "valor": 15.53,
+     "texto": "15,5 %"
+    },
+    "Baleares": {
+     "puesto": 5,
+     "valor": 15.22,
+     "texto": "15,2 %"
+    },
+    "Extremadura": {
+     "puesto": 6,
+     "valor": 15.03,
+     "texto": "15,0 %"
+    },
+    "Andalucía": {
+     "puesto": 7,
+     "valor": 14.49,
+     "texto": "14,5 %"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 8,
+     "valor": 14.39,
+     "texto": "14,4 %"
+    },
+    "Melilla": {
+     "puesto": 9,
+     "valor": 14.16,
+     "texto": "14,2 %"
+    },
+    "Cataluña": {
+     "puesto": 10,
+     "valor": 13.47,
+     "texto": "13,5 %"
+    },
+    "Aragón": {
+     "puesto": 11,
+     "valor": 12.25,
+     "texto": "12,3 %"
+    },
+    "Ceuta": {
+     "puesto": 12,
+     "valor": 11.65,
+     "texto": "11,7 %"
+    },
+    "Asturias": {
+     "puesto": 13,
+     "valor": 10.63,
+     "texto": "10,6 %"
+    },
+    "Galicia": {
+     "puesto": 14,
+     "valor": 10.42,
+     "texto": "10,4 %"
+    },
+    "Castilla y León": {
+     "puesto": 15,
+     "valor": 10.23,
+     "texto": "10,2 %"
+    },
+    "Madrid": {
+     "puesto": 16,
+     "valor": 9.57,
+     "texto": "9,6 %"
+    },
+    "Cantabria": {
+     "puesto": 17,
+     "valor": 8.86,
+     "texto": "8,9 %"
+    },
+    "Navarra": {
+     "puesto": 18,
+     "valor": 7.83,
+     "texto": "7,8 %"
+    },
+    "País Vasco": {
+     "puesto": 19,
+     "valor": 3.63,
+     "texto": "3,6 %"
+    }
+   }
+  },
+  "provincias": null
+ },
+ "riesgo-pobreza": {
+  "comunidades": {
+   "periodo": "2025",
+   "orden": "de mayor a menor",
+   "de": 19,
+   "espana": "25,7 %",
+   "territorios": {
+    "Melilla": {
+     "puesto": 1,
+     "valor": 43.7,
+     "texto": "43,7 %"
+    },
+    "Ceuta": {
+     "puesto": 2,
+     "valor": 40.8,
+     "texto": "40,8 %"
+    },
+    "Andalucía": {
+     "puesto": 3,
+     "valor": 34.7,
+     "texto": "34,7 %"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 4,
+     "valor": 34,
+     "texto": "34,0 %"
+    },
+    "Murcia": {
+     "puesto": 5,
+     "valor": 32.5,
+     "texto": "32,5 %"
+    },
+    "Canarias": {
+     "puesto": 6,
+     "valor": 31.2,
+     "texto": "31,2 %"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 7,
+     "valor": 30.7,
+     "texto": "30,7 %"
+    },
+    "Extremadura": {
+     "puesto": 8,
+     "valor": 30.4,
+     "texto": "30,4 %"
+    },
+    "Castilla y León": {
+     "puesto": 9,
+     "valor": 24.1,
+     "texto": "24,1 %"
+    },
+    "La Rioja": {
+     "puesto": 10,
+     "valor": 22.8,
+     "texto": "22,8 %"
+    },
+    "Asturias": {
+     "puesto": 11,
+     "valor": 22.4,
+     "texto": "22,4 %"
+    },
+    "Galicia": {
+     "puesto": 12,
+     "valor": 22.1,
+     "texto": "22,1 %"
+    },
+    "Cataluña": {
+     "puesto": 13,
+     "valor": 21.3,
+     "texto": "21,3 %"
+    },
+    "Madrid": {
+     "puesto": 14,
+     "valor": 19.4,
+     "texto": "19,4 %"
+    },
+    "Cantabria": {
+     "puesto": 15,
+     "valor": 19.2,
+     "texto": "19,2 %"
+    },
+    "Aragón": {
+     "puesto": 16,
+     "valor": 19.1,
+     "texto": "19,1 %"
+    },
+    "Navarra": {
+     "puesto": 17,
+     "valor": 16.5,
+     "texto": "16,5 %"
+    },
+    "Baleares": {
+     "puesto": 18,
+     "valor": 15.2,
+     "texto": "15,2 %"
+    },
+    "País Vasco": {
+     "puesto": 19,
+     "valor": 14.7,
+     "texto": "14,7 %"
+    }
+   }
+  },
+  "provincias": null
+ },
+ "gini": {
+  "comunidades": {
+   "periodo": "2025",
+   "orden": "de mayor a menor",
+   "de": 19,
+   "espana": "30,8 puntos",
+   "territorios": {
+    "Melilla": {
+     "puesto": 1,
+     "valor": 42.3,
+     "texto": "42,3 puntos"
+    },
+    "Ceuta": {
+     "puesto": 2,
+     "valor": 37.1,
+     "texto": "37,1 puntos"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 3,
+     "valor": 31.8,
+     "texto": "31,8 puntos"
+    },
+    "Andalucía": {
+     "puesto": 4,
+     "valor": 31.2,
+     "texto": "31,2 puntos"
+    },
+    "Canarias": {
+     "puesto": 5,
+     "valor": 30.7,
+     "texto": "30,7 puntos"
+    },
+    "Madrid": {
+     "puesto": 6,
+     "valor": 30.6,
+     "texto": "30,6 puntos"
+    },
+    "Castilla y León": {
+     "puesto": 7,
+     "valor": 29.8,
+     "texto": "29,8 puntos"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 8,
+     "valor": 29.6,
+     "texto": "29,6 puntos"
+    },
+    "Murcia": {
+     "puesto": 8,
+     "valor": 29.6,
+     "texto": "29,6 puntos"
+    },
+    "Navarra": {
+     "puesto": 10,
+     "valor": 29.2,
+     "texto": "29,2 puntos"
+    },
+    "Cataluña": {
+     "puesto": 11,
+     "valor": 29.1,
+     "texto": "29,1 puntos"
+    },
+    "Asturias": {
+     "puesto": 12,
+     "valor": 28.8,
+     "texto": "28,8 puntos"
+    },
+    "Galicia": {
+     "puesto": 13,
+     "valor": 28.4,
+     "texto": "28,4 puntos"
+    },
+    "País Vasco": {
+     "puesto": 13,
+     "valor": 28.4,
+     "texto": "28,4 puntos"
+    },
+    "La Rioja": {
+     "puesto": 13,
+     "valor": 28.4,
+     "texto": "28,4 puntos"
+    },
+    "Extremadura": {
+     "puesto": 16,
+     "valor": 28.3,
+     "texto": "28,3 puntos"
+    },
+    "Baleares": {
+     "puesto": 17,
+     "valor": 27.7,
+     "texto": "27,7 puntos"
+    },
+    "Cantabria": {
+     "puesto": 18,
+     "valor": 27.5,
+     "texto": "27,5 puntos"
+    },
+    "Aragón": {
+     "puesto": 19,
+     "valor": 27.1,
+     "texto": "27,1 puntos"
+    }
+   }
+  },
+  "provincias": null
+ },
+ "pobreza-infantil": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "alquiler-indice": {
+  "comunidades": {
+   "periodo": "2024",
+   "orden": "de mayor a menor",
+   "de": 17,
+   "espana": "122,920",
+   "territorios": {
+    "Comunidad Valenciana": {
+     "puesto": 1,
+     "valor": 129.196,
+     "texto": "129,196"
+    },
+    "Baleares": {
+     "puesto": 2,
+     "valor": 128.808,
+     "texto": "128,808"
+    },
+    "Canarias": {
+     "puesto": 3,
+     "valor": 124.014,
+     "texto": "124,014"
+    },
+    "Cataluña": {
+     "puesto": 4,
+     "valor": 123.561,
+     "texto": "123,561"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 5,
+     "valor": 123.071,
+     "texto": "123,071"
+    },
+    "Andalucía": {
+     "puesto": 6,
+     "valor": 123.029,
+     "texto": "123,029"
+    },
+    "Madrid": {
+     "puesto": 7,
+     "valor": 122.246,
+     "texto": "122,246"
+    },
+    "Murcia": {
+     "puesto": 8,
+     "valor": 121.613,
+     "texto": "121,613"
+    },
+    "Aragón": {
+     "puesto": 9,
+     "valor": 119.907,
+     "texto": "119,907"
+    },
+    "La Rioja": {
+     "puesto": 10,
+     "valor": 119.62,
+     "texto": "119,620"
+    },
+    "Cantabria": {
+     "puesto": 11,
+     "valor": 118.981,
+     "texto": "118,981"
+    },
+    "Galicia": {
+     "puesto": 12,
+     "valor": 118.206,
+     "texto": "118,206"
+    },
+    "Extremadura": {
+     "puesto": 13,
+     "valor": 117.849,
+     "texto": "117,849"
+    },
+    "Castilla y León": {
+     "puesto": 14,
+     "valor": 116.655,
+     "texto": "116,655"
+    },
+    "Asturias": {
+     "puesto": 15,
+     "valor": 114.919,
+     "texto": "114,919"
+    },
+    "Ceuta": {
+     "puesto": 16,
+     "valor": 110.191,
+     "texto": "110,191"
+    },
+    "Melilla": {
+     "puesto": 17,
+     "valor": 108.771,
+     "texto": "108,771"
+    }
+   }
+  },
+  "provincias": {
+   "periodo": "2024",
+   "orden": "de mayor a menor",
+   "de": 48,
+   "espana": "122,920",
+   "territorios": {
+    "Valencia": {
+     "puesto": 1,
+     "valor": 132.773,
+     "texto": "132,773"
+    },
+    "Málaga": {
+     "puesto": 2,
+     "valor": 130.319,
+     "texto": "130,319"
+    },
+    "Baleares": {
+     "puesto": 3,
+     "valor": 128.808,
+     "texto": "128,808"
+    },
+    "Toledo": {
+     "puesto": 4,
+     "valor": 126.637,
+     "texto": "126,637"
+    },
+    "Santa Cruz de Tenerife": {
+     "puesto": 5,
+     "valor": 126.553,
+     "texto": "126,553"
+    },
+    "Guadalajara": {
+     "puesto": 6,
+     "valor": 125.41,
+     "texto": "125,410"
+    },
+    "Alicante": {
+     "puesto": 7,
+     "valor": 124.481,
+     "texto": "124,481"
+    },
+    "Barcelona": {
+     "puesto": 8,
+     "valor": 124.109,
+     "texto": "124,109"
+    },
+    "Castellón": {
+     "puesto": 9,
+     "valor": 123.948,
+     "texto": "123,948"
+    },
+    "Granada": {
+     "puesto": 10,
+     "valor": 123.392,
+     "texto": "123,392"
+    },
+    "Cuenca": {
+     "puesto": 11,
+     "valor": 122.787,
+     "texto": "122,787"
+    },
+    "Ávila": {
+     "puesto": 12,
+     "valor": 122.619,
+     "texto": "122,619"
+    },
+    "Madrid": {
+     "puesto": 13,
+     "valor": 122.246,
+     "texto": "122,246"
+    },
+    "Las Palmas": {
+     "puesto": 14,
+     "valor": 121.881,
+     "texto": "121,881"
+    },
+    "Murcia": {
+     "puesto": 15,
+     "valor": 121.613,
+     "texto": "121,613"
+    },
+    "Almería": {
+     "puesto": 16,
+     "valor": 121.611,
+     "texto": "121,611"
+    },
+    "Sevilla": {
+     "puesto": 17,
+     "valor": 121.504,
+     "texto": "121,504"
+    },
+    "Girona": {
+     "puesto": 18,
+     "valor": 121.175,
+     "texto": "121,175"
+    },
+    "Tarragona": {
+     "puesto": 19,
+     "valor": 120.777,
+     "texto": "120,777"
+    },
+    "Huesca": {
+     "puesto": 20,
+     "valor": 120.598,
+     "texto": "120,598"
+    },
+    "Zaragoza": {
+     "puesto": 21,
+     "valor": 119.826,
+     "texto": "119,826"
+    },
+    "La Rioja": {
+     "puesto": 22,
+     "valor": 119.62,
+     "texto": "119,620"
+    },
+    "Lleida": {
+     "puesto": 23,
+     "valor": 119.441,
+     "texto": "119,441"
+    },
+    "Teruel": {
+     "puesto": 24,
+     "valor": 119.273,
+     "texto": "119,273"
+    },
+    "Soria": {
+     "puesto": 25,
+     "valor": 119.236,
+     "texto": "119,236"
+    },
+    "Cantabria": {
+     "puesto": 26,
+     "valor": 118.981,
+     "texto": "118,981"
+    },
+    "Pontevedra": {
+     "puesto": 27,
+     "valor": 118.756,
+     "texto": "118,756"
+    },
+    "A Coruña": {
+     "puesto": 28,
+     "valor": 118.719,
+     "texto": "118,719"
+    },
+    "Huelva": {
+     "puesto": 29,
+     "valor": 118.614,
+     "texto": "118,614"
+    },
+    "Albacete": {
+     "puesto": 30,
+     "valor": 118.601,
+     "texto": "118,601"
+    },
+    "Valladolid": {
+     "puesto": 31,
+     "valor": 118.177,
+     "texto": "118,177"
+    },
+    "Segovia": {
+     "puesto": 32,
+     "valor": 118.038,
+     "texto": "118,038"
+    },
+    "Badajoz": {
+     "puesto": 33,
+     "valor": 118.024,
+     "texto": "118,024"
+    },
+    "Cádiz": {
+     "puesto": 34,
+     "valor": 117.852,
+     "texto": "117,852"
+    },
+    "Cáceres": {
+     "puesto": 35,
+     "valor": 117.601,
+     "texto": "117,601"
+    },
+    "Ciudad Real": {
+     "puesto": 36,
+     "valor": 116.919,
+     "texto": "116,919"
+    },
+    "Burgos": {
+     "puesto": 37,
+     "valor": 116.764,
+     "texto": "116,764"
+    },
+    "Lugo": {
+     "puesto": 38,
+     "valor": 116.6,
+     "texto": "116,600"
+    },
+    "Salamanca": {
+     "puesto": 39,
+     "valor": 116.243,
+     "texto": "116,243"
+    },
+    "Jaén": {
+     "puesto": 40,
+     "valor": 114.98,
+     "texto": "114,980"
+    },
+    "Asturias": {
+     "puesto": 41,
+     "valor": 114.919,
+     "texto": "114,919"
+    },
+    "Ourense": {
+     "puesto": 42,
+     "valor": 114.526,
+     "texto": "114,526"
+    },
+    "Córdoba": {
+     "puesto": 43,
+     "valor": 114.38,
+     "texto": "114,380"
+    },
+    "Palencia": {
+     "puesto": 44,
+     "valor": 114.323,
+     "texto": "114,323"
+    },
+    "León": {
+     "puesto": 45,
+     "valor": 113.361,
+     "texto": "113,361"
+    },
+    "Zamora": {
+     "puesto": 46,
+     "valor": 112.947,
+     "texto": "112,947"
+    },
+    "Ceuta": {
+     "puesto": 47,
+     "valor": 110.191,
+     "texto": "110,191"
+    },
+    "Melilla": {
+     "puesto": 48,
+     "valor": 108.771,
+     "texto": "108,771"
+    }
+   }
+  }
+ },
+ "precio-vivienda-m2": {
+  "comunidades": {
+   "periodo": "2026-Q2",
+   "orden": "de mayor a menor",
+   "de": 19,
+   "espana": "2.355,0 €/m²",
+   "territorios": {
+    "Madrid": {
+     "puesto": 1,
+     "valor": 4089.6,
+     "texto": "4.089,6 €/m²"
+    },
+    "Baleares": {
+     "puesto": 2,
+     "valor": 3980.8,
+     "texto": "3.980,8 €/m²"
+    },
+    "País Vasco": {
+     "puesto": 3,
+     "valor": 3102.3,
+     "texto": "3.102,3 €/m²"
+    },
+    "Cataluña": {
+     "puesto": 4,
+     "valor": 2752.9,
+     "texto": "2.752,9 €/m²"
+    },
+    "Canarias": {
+     "puesto": 5,
+     "valor": 2279.4,
+     "texto": "2.279,4 €/m²"
+    },
+    "Ceuta": {
+     "puesto": 6,
+     "valor": 2214.9,
+     "texto": "2.214,9 €/m²"
+    },
+    "Melilla": {
+     "puesto": 7,
+     "valor": 2164.5,
+     "texto": "2.164,5 €/m²"
+    },
+    "Cantabria": {
+     "puesto": 8,
+     "valor": 2122,
+     "texto": "2.122,0 €/m²"
+    },
+    "Andalucía": {
+     "puesto": 9,
+     "valor": 1981.6,
+     "texto": "1.981,6 €/m²"
+    },
+    "Navarra": {
+     "puesto": 10,
+     "valor": 1936.4,
+     "texto": "1.936,4 €/m²"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 11,
+     "valor": 1935,
+     "texto": "1.935,0 €/m²"
+    },
+    "Asturias": {
+     "puesto": 12,
+     "valor": 1798.5,
+     "texto": "1.798,5 €/m²"
+    },
+    "Aragón": {
+     "puesto": 13,
+     "valor": 1762.8,
+     "texto": "1.762,8 €/m²"
+    },
+    "Galicia": {
+     "puesto": 14,
+     "valor": 1656.8,
+     "texto": "1.656,8 €/m²"
+    },
+    "La Rioja": {
+     "puesto": 15,
+     "valor": 1476.8,
+     "texto": "1.476,8 €/m²"
+    },
+    "Murcia": {
+     "puesto": 16,
+     "valor": 1350.1,
+     "texto": "1.350,1 €/m²"
+    },
+    "Castilla y León": {
+     "puesto": 17,
+     "valor": 1349.6,
+     "texto": "1.349,6 €/m²"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 18,
+     "valor": 1215.4,
+     "texto": "1.215,4 €/m²"
+    },
+    "Extremadura": {
+     "puesto": 19,
+     "valor": 996.6,
+     "texto": "996,6 €/m²"
+    }
+   }
+  },
+  "provincias": {
+   "periodo": "2026-Q2",
+   "orden": "de mayor a menor",
+   "de": 52,
+   "espana": "2.355,0 €/m²",
+   "territorios": {
+    "Madrid": {
+     "puesto": 1,
+     "valor": 4089.6,
+     "texto": "4.089,6 €/m²"
+    },
+    "Baleares": {
+     "puesto": 2,
+     "valor": 3980.8,
+     "texto": "3.980,8 €/m²"
+    },
+    "Gipuzkoa": {
+     "puesto": 3,
+     "valor": 3514.6,
+     "texto": "3.514,6 €/m²"
+    },
+    "Barcelona": {
+     "puesto": 4,
+     "valor": 3204.2,
+     "texto": "3.204,2 €/m²"
+    },
+    "Málaga": {
+     "puesto": 5,
+     "valor": 3083.5,
+     "texto": "3.083,5 €/m²"
+    },
+    "Bizkaia": {
+     "puesto": 6,
+     "valor": 3024.7,
+     "texto": "3.024,7 €/m²"
+    },
+    "Álava": {
+     "puesto": 7,
+     "valor": 2531.3,
+     "texto": "2.531,3 €/m²"
+    },
+    "Santa Cruz de Tenerife": {
+     "puesto": 8,
+     "valor": 2296.6,
+     "texto": "2.296,6 €/m²"
+    },
+    "Las Palmas": {
+     "puesto": 9,
+     "valor": 2263,
+     "texto": "2.263,0 €/m²"
+    },
+    "Ceuta": {
+     "puesto": 10,
+     "valor": 2214.9,
+     "texto": "2.214,9 €/m²"
+    },
+    "Melilla": {
+     "puesto": 11,
+     "valor": 2164.5,
+     "texto": "2.164,5 €/m²"
+    },
+    "Girona": {
+     "puesto": 12,
+     "valor": 2162.8,
+     "texto": "2.162,8 €/m²"
+    },
+    "Cantabria": {
+     "puesto": 13,
+     "valor": 2122,
+     "texto": "2.122,0 €/m²"
+    },
+    "Cádiz": {
+     "puesto": 14,
+     "valor": 2043,
+     "texto": "2.043,0 €/m²"
+    },
+    "Alicante": {
+     "puesto": 15,
+     "valor": 2020.7,
+     "texto": "2.020,7 €/m²"
+    },
+    "Valencia": {
+     "puesto": 16,
+     "valor": 1980.1,
+     "texto": "1.980,1 €/m²"
+    },
+    "Zaragoza": {
+     "puesto": 17,
+     "valor": 1944.3,
+     "texto": "1.944,3 €/m²"
+    },
+    "Navarra": {
+     "puesto": 18,
+     "valor": 1936.4,
+     "texto": "1.936,4 €/m²"
+    },
+    "Sevilla": {
+     "puesto": 19,
+     "valor": 1889.8,
+     "texto": "1.889,8 €/m²"
+    },
+    "Pontevedra": {
+     "puesto": 20,
+     "valor": 1825.8,
+     "texto": "1.825,8 €/m²"
+    },
+    "Tarragona": {
+     "puesto": 21,
+     "valor": 1817.9,
+     "texto": "1.817,9 €/m²"
+    },
+    "Asturias": {
+     "puesto": 22,
+     "valor": 1798.5,
+     "texto": "1.798,5 €/m²"
+    },
+    "Guadalajara": {
+     "puesto": 23,
+     "valor": 1755.3,
+     "texto": "1.755,3 €/m²"
+    },
+    "A Coruña": {
+     "puesto": 24,
+     "valor": 1749.5,
+     "texto": "1.749,5 €/m²"
+    },
+    "Granada": {
+     "puesto": 25,
+     "valor": 1673.3,
+     "texto": "1.673,3 €/m²"
+    },
+    "Valladolid": {
+     "puesto": 26,
+     "valor": 1658.4,
+     "texto": "1.658,4 €/m²"
+    },
+    "Huelva": {
+     "puesto": 27,
+     "valor": 1567.2,
+     "texto": "1.567,2 €/m²"
+    },
+    "Segovia": {
+     "puesto": 28,
+     "valor": 1530.1,
+     "texto": "1.530,1 €/m²"
+    },
+    "Salamanca": {
+     "puesto": 29,
+     "valor": 1503.5,
+     "texto": "1.503,5 €/m²"
+    },
+    "Burgos": {
+     "puesto": 30,
+     "valor": 1500.1,
+     "texto": "1.500,1 €/m²"
+    },
+    "Huesca": {
+     "puesto": 31,
+     "valor": 1492.9,
+     "texto": "1.492,9 €/m²"
+    },
+    "Almería": {
+     "puesto": 32,
+     "valor": 1492.6,
+     "texto": "1.492,6 €/m²"
+    },
+    "La Rioja": {
+     "puesto": 33,
+     "valor": 1476.8,
+     "texto": "1.476,8 €/m²"
+    },
+    "Castellón": {
+     "puesto": 34,
+     "valor": 1464.5,
+     "texto": "1.464,5 €/m²"
+    },
+    "Murcia": {
+     "puesto": 35,
+     "valor": 1350.1,
+     "texto": "1.350,1 €/m²"
+    },
+    "Córdoba": {
+     "puesto": 36,
+     "valor": 1307.1,
+     "texto": "1.307,1 €/m²"
+    },
+    "Lleida": {
+     "puesto": 37,
+     "valor": 1276.5,
+     "texto": "1.276,5 €/m²"
+    },
+    "Toledo": {
+     "puesto": 38,
+     "valor": 1261.3,
+     "texto": "1.261,3 €/m²"
+    },
+    "Albacete": {
+     "puesto": 39,
+     "valor": 1236.2,
+     "texto": "1.236,2 €/m²"
+    },
+    "Soria": {
+     "puesto": 40,
+     "valor": 1192.6,
+     "texto": "1.192,6 €/m²"
+    },
+    "Lugo": {
+     "puesto": 41,
+     "valor": 1173.4,
+     "texto": "1.173,4 €/m²"
+    },
+    "Ávila": {
+     "puesto": 42,
+     "valor": 1167,
+     "texto": "1.167,0 €/m²"
+    },
+    "Palencia": {
+     "puesto": 43,
+     "valor": 1127.6,
+     "texto": "1.127,6 €/m²"
+    },
+    "León": {
+     "puesto": 44,
+     "valor": 1086.7,
+     "texto": "1.086,7 €/m²"
+    },
+    "Ourense": {
+     "puesto": 45,
+     "valor": 1070.3,
+     "texto": "1.070,3 €/m²"
+    },
+    "Teruel": {
+     "puesto": 46,
+     "valor": 1052.3,
+     "texto": "1.052,3 €/m²"
+    },
+    "Badajoz": {
+     "puesto": 47,
+     "valor": 1029,
+     "texto": "1.029,0 €/m²"
+    },
+    "Zamora": {
+     "puesto": 48,
+     "valor": 1005.7,
+     "texto": "1.005,7 €/m²"
+    },
+    "Cáceres": {
+     "puesto": 49,
+     "valor": 950.5,
+     "texto": "950,5 €/m²"
+    },
+    "Cuenca": {
+     "puesto": 50,
+     "valor": 950.3,
+     "texto": "950,3 €/m²"
+    },
+    "Jaén": {
+     "puesto": 51,
+     "valor": 912.7,
+     "texto": "912,7 €/m²"
+    },
+    "Ciudad Real": {
+     "puesto": 52,
+     "valor": 854.2,
+     "texto": "854,2 €/m²"
+    }
+   }
+  }
+ },
+ "emisiones-gei": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "edad-emancipacion": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "temporalidad": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "presion-fiscal": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "pib-per-capita-ue100": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "deuda-publica-euros": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "electricidad-renovables": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "justicia-asuntos-pendientes": {
+  "comunidades": {
+   "periodo": "2025",
+   "orden": "de mayor a menor",
+   "de": 17,
+   "espana": "4.673.596 asuntos",
+   "territorios": {
+    "Andalucía": {
+     "puesto": 1,
+     "valor": 870003,
+     "texto": "870.003 asuntos"
+    },
+    "Madrid": {
+     "puesto": 2,
+     "valor": 825114,
+     "texto": "825.114 asuntos"
+    },
+    "Cataluña": {
+     "puesto": 3,
+     "valor": 760155,
+     "texto": "760.155 asuntos"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 4,
+     "valor": 480974,
+     "texto": "480.974 asuntos"
+    },
+    "Canarias": {
+     "puesto": 5,
+     "valor": 266068,
+     "texto": "266.068 asuntos"
+    },
+    "Murcia": {
+     "puesto": 6,
+     "valor": 221790,
+     "texto": "221.790 asuntos"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 7,
+     "valor": 220858,
+     "texto": "220.858 asuntos"
+    },
+    "Galicia": {
+     "puesto": 8,
+     "valor": 210166,
+     "texto": "210.166 asuntos"
+    },
+    "Castilla y León": {
+     "puesto": 9,
+     "valor": 170240,
+     "texto": "170.240 asuntos"
+    },
+    "País Vasco": {
+     "puesto": 10,
+     "valor": 158625,
+     "texto": "158.625 asuntos"
+    },
+    "Baleares": {
+     "puesto": 11,
+     "valor": 120884,
+     "texto": "120.884 asuntos"
+    },
+    "Aragón": {
+     "puesto": 12,
+     "valor": 72469,
+     "texto": "72.469 asuntos"
+    },
+    "Extremadura": {
+     "puesto": 13,
+     "valor": 67586,
+     "texto": "67.586 asuntos"
+    },
+    "Asturias": {
+     "puesto": 14,
+     "valor": 63004,
+     "texto": "63.004 asuntos"
+    },
+    "Cantabria": {
+     "puesto": 15,
+     "valor": 38280,
+     "texto": "38.280 asuntos"
+    },
+    "Navarra": {
+     "puesto": 16,
+     "valor": 33249,
+     "texto": "33.249 asuntos"
+    },
+    "La Rioja": {
+     "puesto": 17,
+     "valor": 21250,
+     "texto": "21.250 asuntos"
+    }
+   }
+  },
+  "provincias": {
+   "periodo": "2025",
+   "orden": "de mayor a menor",
+   "de": 50,
+   "espana": "4.673.596 asuntos",
+   "territorios": {
+    "Madrid": {
+     "puesto": 1,
+     "valor": 797093,
+     "texto": "797.093 asuntos"
+    },
+    "Barcelona": {
+     "puesto": 2,
+     "valor": 533766,
+     "texto": "533.766 asuntos"
+    },
+    "Valencia": {
+     "puesto": 3,
+     "valor": 226869,
+     "texto": "226.869 asuntos"
+    },
+    "Murcia": {
+     "puesto": 4,
+     "valor": 215919,
+     "texto": "215.919 asuntos"
+    },
+    "Sevilla": {
+     "puesto": 5,
+     "valor": 206062,
+     "texto": "206.062 asuntos"
+    },
+    "Málaga": {
+     "puesto": 6,
+     "valor": 192143,
+     "texto": "192.143 asuntos"
+    },
+    "Alicante": {
+     "puesto": 7,
+     "valor": 178235,
+     "texto": "178.235 asuntos"
+    },
+    "Cádiz": {
+     "puesto": 8,
+     "valor": 126182,
+     "texto": "126.182 asuntos"
+    },
+    "Las Palmas": {
+     "puesto": 9,
+     "valor": 125840,
+     "texto": "125.840 asuntos"
+    },
+    "Santa Cruz de Tenerife": {
+     "puesto": 10,
+     "valor": 122693,
+     "texto": "122.693 asuntos"
+    },
+    "Baleares": {
+     "puesto": 11,
+     "valor": 116565,
+     "texto": "116.565 asuntos"
+    },
+    "A Coruña": {
+     "puesto": 12,
+     "valor": 92270,
+     "texto": "92.270 asuntos"
+    },
+    "Tarragona": {
+     "puesto": 13,
+     "valor": 88415,
+     "texto": "88.415 asuntos"
+    },
+    "Toledo": {
+     "puesto": 14,
+     "valor": 88200,
+     "texto": "88.200 asuntos"
+    },
+    "Bizkaia": {
+     "puesto": 15,
+     "valor": 85113,
+     "texto": "85.113 asuntos"
+    },
+    "Almería": {
+     "puesto": 16,
+     "valor": 77479,
+     "texto": "77.479 asuntos"
+    },
+    "Girona": {
+     "puesto": 17,
+     "valor": 73444,
+     "texto": "73.444 asuntos"
+    },
+    "Granada": {
+     "puesto": 18,
+     "valor": 71589,
+     "texto": "71.589 asuntos"
+    },
+    "Pontevedra": {
+     "puesto": 19,
+     "valor": 66200,
+     "texto": "66.200 asuntos"
+    },
+    "Córdoba": {
+     "puesto": 20,
+     "valor": 65990,
+     "texto": "65.990 asuntos"
+    },
+    "Castellón": {
+     "puesto": 21,
+     "valor": 63130,
+     "texto": "63.130 asuntos"
+    },
+    "Asturias": {
+     "puesto": 22,
+     "valor": 60753,
+     "texto": "60.753 asuntos"
+    },
+    "Huelva": {
+     "puesto": 23,
+     "valor": 57415,
+     "texto": "57.415 asuntos"
+    },
+    "Zaragoza": {
+     "puesto": 24,
+     "valor": 51809,
+     "texto": "51.809 asuntos"
+    },
+    "Gipuzkoa": {
+     "puesto": 25,
+     "valor": 48655,
+     "texto": "48.655 asuntos"
+    },
+    "Badajoz": {
+     "puesto": 26,
+     "valor": 46040,
+     "texto": "46.040 asuntos"
+    },
+    "Lleida": {
+     "puesto": 27,
+     "valor": 40571,
+     "texto": "40.571 asuntos"
+    },
+    "Ciudad Real": {
+     "puesto": 28,
+     "valor": 40480,
+     "texto": "40.480 asuntos"
+    },
+    "Cantabria": {
+     "puesto": 29,
+     "valor": 37326,
+     "texto": "37.326 asuntos"
+    },
+    "Albacete": {
+     "puesto": 30,
+     "valor": 35663,
+     "texto": "35.663 asuntos"
+    },
+    "Jaén": {
+     "puesto": 31,
+     "valor": 35502,
+     "texto": "35.502 asuntos"
+    },
+    "Valladolid": {
+     "puesto": 32,
+     "valor": 34675,
+     "texto": "34.675 asuntos"
+    },
+    "Navarra": {
+     "puesto": 33,
+     "valor": 32583,
+     "texto": "32.583 asuntos"
+    },
+    "León": {
+     "puesto": 34,
+     "valor": 32182,
+     "texto": "32.182 asuntos"
+    },
+    "Burgos": {
+     "puesto": 35,
+     "valor": 31085,
+     "texto": "31.085 asuntos"
+    },
+    "Guadalajara": {
+     "puesto": 36,
+     "valor": 27775,
+     "texto": "27.775 asuntos"
+    },
+    "Lugo": {
+     "puesto": 37,
+     "valor": 26475,
+     "texto": "26.475 asuntos"
+    },
+    "Álava": {
+     "puesto": 38,
+     "valor": 21732,
+     "texto": "21.732 asuntos"
+    },
+    "La Rioja": {
+     "puesto": 39,
+     "valor": 20507,
+     "texto": "20.507 asuntos"
+    },
+    "Cuenca": {
+     "puesto": 40,
+     "valor": 20472,
+     "texto": "20.472 asuntos"
+    },
+    "Cáceres": {
+     "puesto": 41,
+     "valor": 19455,
+     "texto": "19.455 asuntos"
+    },
+    "Ourense": {
+     "puesto": 42,
+     "valor": 16972,
+     "texto": "16.972 asuntos"
+    },
+    "Salamanca": {
+     "puesto": 43,
+     "valor": 14838,
+     "texto": "14.838 asuntos"
+    },
+    "Huesca": {
+     "puesto": 44,
+     "valor": 12755,
+     "texto": "12.755 asuntos"
+    },
+    "Palencia": {
+     "puesto": 45,
+     "valor": 11793,
+     "texto": "11.793 asuntos"
+    },
+    "Ávila": {
+     "puesto": 46,
+     "valor": 11625,
+     "texto": "11.625 asuntos"
+    },
+    "Segovia": {
+     "puesto": 47,
+     "valor": 10447,
+     "texto": "10.447 asuntos"
+    },
+    "Zamora": {
+     "puesto": 48,
+     "valor": 9919,
+     "texto": "9.919 asuntos"
+    },
+    "Soria": {
+     "puesto": 49,
+     "valor": 5146,
+     "texto": "5.146 asuntos"
+    },
+    "Teruel": {
+     "puesto": 50,
+     "valor": 3679,
+     "texto": "3.679 asuntos"
+    }
+   }
+  }
+ },
+ "criminalidad-tasa": {
+  "comunidades": {
+   "periodo": "2026-Q2",
+   "orden": "de mayor a menor",
+   "de": 19,
+   "espana": "49,9 infracciones por 1.000 habitantes",
+   "territorios": {
+    "Baleares": {
+     "puesto": 1,
+     "valor": 69.5,
+     "texto": "69,5 infracciones por 1.000 habitantes"
+    },
+    "Cataluña": {
+     "puesto": 2,
+     "valor": 58.2,
+     "texto": "58,2 infracciones por 1.000 habitantes"
+    },
+    "Madrid": {
+     "puesto": 3,
+     "valor": 55.6,
+     "texto": "55,6 infracciones por 1.000 habitantes"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 4,
+     "valor": 53.6,
+     "texto": "53,6 infracciones por 1.000 habitantes"
+    },
+    "Navarra": {
+     "puesto": 5,
+     "valor": 52.3,
+     "texto": "52,3 infracciones por 1.000 habitantes"
+    },
+    "Melilla": {
+     "puesto": 6,
+     "valor": 49.9,
+     "texto": "49,9 infracciones por 1.000 habitantes"
+    },
+    "País Vasco": {
+     "puesto": 7,
+     "valor": 48.9,
+     "texto": "48,9 infracciones por 1.000 habitantes"
+    },
+    "Canarias": {
+     "puesto": 8,
+     "valor": 48.5,
+     "texto": "48,5 infracciones por 1.000 habitantes"
+    },
+    "Murcia": {
+     "puesto": 9,
+     "valor": 47.6,
+     "texto": "47,6 infracciones por 1.000 habitantes"
+    },
+    "Andalucía": {
+     "puesto": 10,
+     "valor": 47.4,
+     "texto": "47,4 infracciones por 1.000 habitantes"
+    },
+    "Cantabria": {
+     "puesto": 11,
+     "valor": 43.9,
+     "texto": "43,9 infracciones por 1.000 habitantes"
+    },
+    "Ceuta": {
+     "puesto": 12,
+     "valor": 42.3,
+     "texto": "42,3 infracciones por 1.000 habitantes"
+    },
+    "Aragón": {
+     "puesto": 13,
+     "valor": 42.2,
+     "texto": "42,2 infracciones por 1.000 habitantes"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 14,
+     "valor": 41.8,
+     "texto": "41,8 infracciones por 1.000 habitantes"
+    },
+    "Castilla y León": {
+     "puesto": 15,
+     "valor": 41.2,
+     "texto": "41,2 infracciones por 1.000 habitantes"
+    },
+    "La Rioja": {
+     "puesto": 16,
+     "valor": 36.7,
+     "texto": "36,7 infracciones por 1.000 habitantes"
+    },
+    "Asturias": {
+     "puesto": 17,
+     "valor": 36.5,
+     "texto": "36,5 infracciones por 1.000 habitantes"
+    },
+    "Galicia": {
+     "puesto": 18,
+     "valor": 35.2,
+     "texto": "35,2 infracciones por 1.000 habitantes"
+    },
+    "Extremadura": {
+     "puesto": 19,
+     "valor": 35,
+     "texto": "35,0 infracciones por 1.000 habitantes"
+    }
+   }
+  },
+  "provincias": {
+   "periodo": "2026-Q2",
+   "orden": "de mayor a menor",
+   "de": 52,
+   "espana": "49,9 infracciones por 1.000 habitantes",
+   "territorios": {
+    "Baleares": {
+     "puesto": 1,
+     "valor": 69.5,
+     "texto": "69,5 infracciones por 1.000 habitantes"
+    },
+    "Barcelona": {
+     "puesto": 2,
+     "valor": 60.3,
+     "texto": "60,3 infracciones por 1.000 habitantes"
+    },
+    "Girona": {
+     "puesto": 3,
+     "valor": 57.8,
+     "texto": "57,8 infracciones por 1.000 habitantes"
+    },
+    "Málaga": {
+     "puesto": 4,
+     "valor": 56.9,
+     "texto": "56,9 infracciones por 1.000 habitantes"
+    },
+    "Madrid": {
+     "puesto": 5,
+     "valor": 55.6,
+     "texto": "55,6 infracciones por 1.000 habitantes"
+    },
+    "Valencia": {
+     "puesto": 6,
+     "valor": 55.1,
+     "texto": "55,1 infracciones por 1.000 habitantes"
+    },
+    "Alicante": {
+     "puesto": 7,
+     "valor": 54,
+     "texto": "54,0 infracciones por 1.000 habitantes"
+    },
+    "Álava": {
+     "puesto": 8,
+     "valor": 52.7,
+     "texto": "52,7 infracciones por 1.000 habitantes"
+    },
+    "Navarra": {
+     "puesto": 9,
+     "valor": 52.3,
+     "texto": "52,3 infracciones por 1.000 habitantes"
+    },
+    "Tarragona": {
+     "puesto": 10,
+     "valor": 50.3,
+     "texto": "50,3 infracciones por 1.000 habitantes"
+    },
+    "Sevilla": {
+     "puesto": 11,
+     "valor": 49.9,
+     "texto": "49,9 infracciones por 1.000 habitantes"
+    },
+    "Melilla": {
+     "puesto": 11,
+     "valor": 49.9,
+     "texto": "49,9 infracciones por 1.000 habitantes"
+    },
+    "Bizkaia": {
+     "puesto": 13,
+     "valor": 49.3,
+     "texto": "49,3 infracciones por 1.000 habitantes"
+    },
+    "Las Palmas": {
+     "puesto": 14,
+     "valor": 49.1,
+     "texto": "49,1 infracciones por 1.000 habitantes"
+    },
+    "Toledo": {
+     "puesto": 15,
+     "valor": 48.4,
+     "texto": "48,4 infracciones por 1.000 habitantes"
+    },
+    "Santa Cruz de Tenerife": {
+     "puesto": 16,
+     "valor": 47.8,
+     "texto": "47,8 infracciones por 1.000 habitantes"
+    },
+    "Murcia": {
+     "puesto": 17,
+     "valor": 47.6,
+     "texto": "47,6 infracciones por 1.000 habitantes"
+    },
+    "Lleida": {
+     "puesto": 18,
+     "valor": 47.5,
+     "texto": "47,5 infracciones por 1.000 habitantes"
+    },
+    "Gipuzkoa": {
+     "puesto": 19,
+     "valor": 46.3,
+     "texto": "46,3 infracciones por 1.000 habitantes"
+    },
+    "Castellón": {
+     "puesto": 20,
+     "valor": 45.7,
+     "texto": "45,7 infracciones por 1.000 habitantes"
+    },
+    "Segovia": {
+     "puesto": 21,
+     "valor": 45.5,
+     "texto": "45,5 infracciones por 1.000 habitantes"
+    },
+    "Almería": {
+     "puesto": 22,
+     "valor": 45.2,
+     "texto": "45,2 infracciones por 1.000 habitantes"
+    },
+    "Córdoba": {
+     "puesto": 23,
+     "valor": 44.4,
+     "texto": "44,4 infracciones por 1.000 habitantes"
+    },
+    "Cádiz": {
+     "puesto": 24,
+     "valor": 44,
+     "texto": "44,0 infracciones por 1.000 habitantes"
+    },
+    "Cantabria": {
+     "puesto": 25,
+     "valor": 43.9,
+     "texto": "43,9 infracciones por 1.000 habitantes"
+    },
+    "Burgos": {
+     "puesto": 26,
+     "valor": 43.7,
+     "texto": "43,7 infracciones por 1.000 habitantes"
+    },
+    "Ávila": {
+     "puesto": 27,
+     "valor": 43.6,
+     "texto": "43,6 infracciones por 1.000 habitantes"
+    },
+    "Zaragoza": {
+     "puesto": 27,
+     "valor": 43.6,
+     "texto": "43,6 infracciones por 1.000 habitantes"
+    },
+    "Granada": {
+     "puesto": 29,
+     "valor": 43.5,
+     "texto": "43,5 infracciones por 1.000 habitantes"
+    },
+    "Albacete": {
+     "puesto": 30,
+     "valor": 43.4,
+     "texto": "43,4 infracciones por 1.000 habitantes"
+    },
+    "Huelva": {
+     "puesto": 31,
+     "valor": 42.7,
+     "texto": "42,7 infracciones por 1.000 habitantes"
+    },
+    "Ceuta": {
+     "puesto": 32,
+     "valor": 42.3,
+     "texto": "42,3 infracciones por 1.000 habitantes"
+    },
+    "Guadalajara": {
+     "puesto": 33,
+     "valor": 41.9,
+     "texto": "41,9 infracciones por 1.000 habitantes"
+    },
+    "Huesca": {
+     "puesto": 34,
+     "valor": 41.7,
+     "texto": "41,7 infracciones por 1.000 habitantes"
+    },
+    "Valladolid": {
+     "puesto": 35,
+     "valor": 41.6,
+     "texto": "41,6 infracciones por 1.000 habitantes"
+    },
+    "León": {
+     "puesto": 36,
+     "valor": 40.3,
+     "texto": "40,3 infracciones por 1.000 habitantes"
+    },
+    "Soria": {
+     "puesto": 37,
+     "valor": 39.9,
+     "texto": "39,9 infracciones por 1.000 habitantes"
+    },
+    "Salamanca": {
+     "puesto": 38,
+     "valor": 39,
+     "texto": "39,0 infracciones por 1.000 habitantes"
+    },
+    "Palencia": {
+     "puesto": 39,
+     "valor": 38.6,
+     "texto": "38,6 infracciones por 1.000 habitantes"
+    },
+    "A Coruña": {
+     "puesto": 40,
+     "valor": 38,
+     "texto": "38,0 infracciones por 1.000 habitantes"
+    },
+    "Zamora": {
+     "puesto": 41,
+     "valor": 37.7,
+     "texto": "37,7 infracciones por 1.000 habitantes"
+    },
+    "Badajoz": {
+     "puesto": 42,
+     "valor": 37.3,
+     "texto": "37,3 infracciones por 1.000 habitantes"
+    },
+    "La Rioja": {
+     "puesto": 43,
+     "valor": 36.7,
+     "texto": "36,7 infracciones por 1.000 habitantes"
+    },
+    "Asturias": {
+     "puesto": 44,
+     "valor": 36.5,
+     "texto": "36,5 infracciones por 1.000 habitantes"
+    },
+    "Cuenca": {
+     "puesto": 45,
+     "valor": 35.1,
+     "texto": "35,1 infracciones por 1.000 habitantes"
+    },
+    "Pontevedra": {
+     "puesto": 46,
+     "valor": 35,
+     "texto": "35,0 infracciones por 1.000 habitantes"
+    },
+    "Jaén": {
+     "puesto": 47,
+     "valor": 34.9,
+     "texto": "34,9 infracciones por 1.000 habitantes"
+    },
+    "Ciudad Real": {
+     "puesto": 48,
+     "valor": 33.2,
+     "texto": "33,2 infracciones por 1.000 habitantes"
+    },
+    "Teruel": {
+     "puesto": 49,
+     "valor": 32.6,
+     "texto": "32,6 infracciones por 1.000 habitantes"
+    },
+    "Ourense": {
+     "puesto": 50,
+     "valor": 31.2,
+     "texto": "31,2 infracciones por 1.000 habitantes"
+    },
+    "Cáceres": {
+     "puesto": 51,
+     "valor": 31.1,
+     "texto": "31,1 infracciones por 1.000 habitantes"
+    },
+    "Lugo": {
+     "puesto": 52,
+     "valor": 29.2,
+     "texto": "29,2 infracciones por 1.000 habitantes"
+    }
+   }
+  }
+ },
+ "productividad-hora": {
+  "comunidades": null,
+  "provincias": null
+ },
+ "desahucios": {
+  "comunidades": {
+   "periodo": "2026-Q2",
+   "orden": "de mayor a menor",
+   "de": 17,
+   "espana": "4.474 lanzamientos",
+   "territorios": {
+    "Cataluña": {
+     "puesto": 1,
+     "valor": 983,
+     "texto": "983 lanzamientos"
+    },
+    "Madrid": {
+     "puesto": 2,
+     "valor": 778,
+     "texto": "778 lanzamientos"
+    },
+    "Andalucía": {
+     "puesto": 3,
+     "valor": 737,
+     "texto": "737 lanzamientos"
+    },
+    "Comunidad Valenciana": {
+     "puesto": 4,
+     "valor": 629,
+     "texto": "629 lanzamientos"
+    },
+    "País Vasco": {
+     "puesto": 5,
+     "valor": 219,
+     "texto": "219 lanzamientos"
+    },
+    "Murcia": {
+     "puesto": 6,
+     "valor": 178,
+     "texto": "178 lanzamientos"
+    },
+    "Canarias": {
+     "puesto": 7,
+     "valor": 167,
+     "texto": "167 lanzamientos"
+    },
+    "Galicia": {
+     "puesto": 8,
+     "valor": 145,
+     "texto": "145 lanzamientos"
+    },
+    "Castilla y León": {
+     "puesto": 9,
+     "valor": 144,
+     "texto": "144 lanzamientos"
+    },
+    "Baleares": {
+     "puesto": 10,
+     "valor": 119,
+     "texto": "119 lanzamientos"
+    },
+    "Asturias": {
+     "puesto": 11,
+     "valor": 103,
+     "texto": "103 lanzamientos"
+    },
+    "Castilla-La Mancha": {
+     "puesto": 12,
+     "valor": 93,
+     "texto": "93 lanzamientos"
+    },
+    "Aragón": {
+     "puesto": 13,
+     "valor": 61,
+     "texto": "61 lanzamientos"
+    },
+    "Cantabria": {
+     "puesto": 14,
+     "valor": 42,
+     "texto": "42 lanzamientos"
+    },
+    "Extremadura": {
+     "puesto": 15,
+     "valor": 39,
+     "texto": "39 lanzamientos"
+    },
+    "Navarra": {
+     "puesto": 16,
+     "valor": 24,
+     "texto": "24 lanzamientos"
+    },
+    "La Rioja": {
+     "puesto": 17,
+     "valor": 13,
+     "texto": "13 lanzamientos"
+    }
+   }
+  },
+  "provincias": {
+   "periodo": "2026-Q2",
+   "orden": "de mayor a menor",
+   "de": 50,
+   "espana": "4.474 lanzamientos",
+   "territorios": {
+    "Madrid": {
+     "puesto": 1,
+     "valor": 778,
+     "texto": "778 lanzamientos"
+    },
+    "Barcelona": {
+     "puesto": 2,
+     "valor": 608,
+     "texto": "608 lanzamientos"
+    },
+    "Valencia": {
+     "puesto": 3,
+     "valor": 412,
+     "texto": "412 lanzamientos"
+    },
+    "Girona": {
+     "puesto": 4,
+     "valor": 221,
+     "texto": "221 lanzamientos"
+    },
+    "Alicante": {
+     "puesto": 5,
+     "valor": 198,
+     "texto": "198 lanzamientos"
+    },
+    "Murcia": {
+     "puesto": 6,
+     "valor": 178,
+     "texto": "178 lanzamientos"
+    },
+    "Cádiz": {
+     "puesto": 7,
+     "valor": 173,
+     "texto": "173 lanzamientos"
+    },
+    "Sevilla": {
+     "puesto": 8,
+     "valor": 150,
+     "texto": "150 lanzamientos"
+    },
+    "Bizkaia": {
+     "puesto": 9,
+     "valor": 127,
+     "texto": "127 lanzamientos"
+    },
+    "Granada": {
+     "puesto": 10,
+     "valor": 123,
+     "texto": "123 lanzamientos"
+    },
+    "Baleares": {
+     "puesto": 11,
+     "valor": 119,
+     "texto": "119 lanzamientos"
+    },
+    "Tarragona": {
+     "puesto": 12,
+     "valor": 104,
+     "texto": "104 lanzamientos"
+    },
+    "Asturias": {
+     "puesto": 13,
+     "valor": 103,
+     "texto": "103 lanzamientos"
+    },
+    "Santa Cruz de Tenerife": {
+     "puesto": 13,
+     "valor": 103,
+     "texto": "103 lanzamientos"
+    },
+    "Málaga": {
+     "puesto": 15,
+     "valor": 102,
+     "texto": "102 lanzamientos"
+    },
+    "Almería": {
+     "puesto": 16,
+     "valor": 76,
+     "texto": "76 lanzamientos"
+    },
+    "Álava": {
+     "puesto": 17,
+     "valor": 66,
+     "texto": "66 lanzamientos"
+    },
+    "Las Palmas": {
+     "puesto": 18,
+     "valor": 64,
+     "texto": "64 lanzamientos"
+    },
+    "Zamora": {
+     "puesto": 19,
+     "valor": 59,
+     "texto": "59 lanzamientos"
+    },
+    "A Coruña": {
+     "puesto": 20,
+     "valor": 54,
+     "texto": "54 lanzamientos"
+    },
+    "Lleida": {
+     "puesto": 21,
+     "valor": 50,
+     "texto": "50 lanzamientos"
+    },
+    "Jaén": {
+     "puesto": 22,
+     "valor": 48,
+     "texto": "48 lanzamientos"
+    },
+    "Lugo": {
+     "puesto": 23,
+     "valor": 46,
+     "texto": "46 lanzamientos"
+    },
+    "Cantabria": {
+     "puesto": 24,
+     "valor": 42,
+     "texto": "42 lanzamientos"
+    },
+    "Pontevedra": {
+     "puesto": 25,
+     "valor": 38,
+     "texto": "38 lanzamientos"
+    },
+    "Córdoba": {
+     "puesto": 26,
+     "valor": 34,
+     "texto": "34 lanzamientos"
+    },
+    "Badajoz": {
+     "puesto": 27,
+     "valor": 33,
+     "texto": "33 lanzamientos"
+    },
+    "Huesca": {
+     "puesto": 28,
+     "valor": 32,
+     "texto": "32 lanzamientos"
+    },
+    "Huelva": {
+     "puesto": 29,
+     "valor": 31,
+     "texto": "31 lanzamientos"
+    },
+    "Gipuzkoa": {
+     "puesto": 30,
+     "valor": 26,
+     "texto": "26 lanzamientos"
+    },
+    "Ciudad Real": {
+     "puesto": 31,
+     "valor": 25,
+     "texto": "25 lanzamientos"
+    },
+    "Navarra": {
+     "puesto": 32,
+     "valor": 24,
+     "texto": "24 lanzamientos"
+    },
+    "Albacete": {
+     "puesto": 33,
+     "valor": 23,
+     "texto": "23 lanzamientos"
+    },
+    "Zaragoza": {
+     "puesto": 33,
+     "valor": 23,
+     "texto": "23 lanzamientos"
+    },
+    "Guadalajara": {
+     "puesto": 35,
+     "valor": 21,
+     "texto": "21 lanzamientos"
+    },
+    "Toledo": {
+     "puesto": 35,
+     "valor": 21,
+     "texto": "21 lanzamientos"
+    },
+    "Valladolid": {
+     "puesto": 37,
+     "valor": 20,
+     "texto": "20 lanzamientos"
+    },
+    "Castellón": {
+     "puesto": 38,
+     "valor": 19,
+     "texto": "19 lanzamientos"
+    },
+    "Burgos": {
+     "puesto": 39,
+     "valor": 15,
+     "texto": "15 lanzamientos"
+    },
+    "Salamanca": {
+     "puesto": 39,
+     "valor": 15,
+     "texto": "15 lanzamientos"
+    },
+    "La Rioja": {
+     "puesto": 41,
+     "valor": 13,
+     "texto": "13 lanzamientos"
+    },
+    "León": {
+     "puesto": 42,
+     "valor": 12,
+     "texto": "12 lanzamientos"
+    },
+    "Ávila": {
+     "puesto": 43,
+     "valor": 11,
+     "texto": "11 lanzamientos"
+    },
+    "Ourense": {
+     "puesto": 44,
+     "valor": 7,
+     "texto": "7 lanzamientos"
+    },
+    "Cáceres": {
+     "puesto": 45,
+     "valor": 6,
+     "texto": "6 lanzamientos"
+    },
+    "Teruel": {
+     "puesto": 45,
+     "valor": 6,
+     "texto": "6 lanzamientos"
+    },
+    "Palencia": {
+     "puesto": 47,
+     "valor": 5,
+     "texto": "5 lanzamientos"
+    },
+    "Soria": {
+     "puesto": 48,
+     "valor": 4,
+     "texto": "4 lanzamientos"
+    },
+    "Cuenca": {
+     "puesto": 49,
+     "valor": 3,
+     "texto": "3 lanzamientos"
+    },
+    "Segovia": {
+     "puesto": 49,
+     "valor": 3,
+     "texto": "3 lanzamientos"
+    }
+   }
+  }
+ },
+ "medicos": {
+  "comunidades": null,
+  "provincias": null
+ }
+}

@@ -70,6 +70,7 @@ def render(day, data, p=""):
     return f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cuñadeitor · {day}</title>
+<link rel="alternate" type="application/atom+xml" title="Cuñadeitor" href="{p}feed.xml">
 <style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left}}</style>
 </head><body>
@@ -79,7 +80,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;
 <table><tr><th>Indicador</th><th>Último dato</th><th>En un año</th><th>Fuente</th></tr>{rows}</table>
 <h2>Publicado en los últimos días</h2><ul>{publicado}</ul>
 <h2>Próximas publicaciones</h2><ul>{agenda}</ul>
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0).</p></footer>
+<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="{p}feed.xml">Suscríbete (RSS/Atom)</a></p></footer>
 </body></html>
 """
 

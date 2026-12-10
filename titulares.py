@@ -228,7 +228,7 @@ def verificar(root):
                 for (i, _), x in zip(lote, r["cifras"]):
                     hechas[i].append(resumen_cifra(x))
                 for i in {i for i, _ in lote if len(hechas[i]) == total[i]}:
-                    ver[i] = {"cifras": hechas[i]}
+                    ver[i] = {"cifras": hechas[i], "verificado_el": datetime.date.today().isoformat()}
                 guardar(ver_path, ver)
             except Exception as e:  # los ids incompletos se reintentan en la siguiente ejecución
                 fallos += 1

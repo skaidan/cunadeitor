@@ -89,7 +89,7 @@ Implementación: `legislatura.py` → `site/legislatura/`. Cron diario después 
   - Se pone delante el aviso de contexto del MCP: los datos dicen qué pasó, no por qué ni quién gobernó mejor.
   - Lo que el MCP deja "sin valorar" (o con `mejor_si` neutral) se muestra y se cuenta aparte, nunca como mejor ni peor.
   - Siempre se cita la fuente (CC BY 4.0).
-- **Salida:** `site/legislatura/` (`index.html` con aviso, recuento y principales; una página por sección del catálogo; `datos.csv` e `historico.csv`). Datos fijados en `data/legislatura/` (línea base, contexto XV, política XV, territorios base) y copia diaria en `data/AAAA-MM-DD/`: no se vuelven a pedir.
+- **Salida:** `site/legislatura/` (`index.html` con aviso, recuento y principales; una página por sección del catálogo; `datos.csv` e `historico.csv`). Datos fijados en `data/legislatura/` (línea base, contexto XV, política XV, territorios base, balance territorial base) y copia diaria en `data/AAAA-MM-DD/`: no se vuelven a pedir.
 
 ### Fase 2: Contador de la legislatura XVI (desde el 29-11-2026)
 
@@ -125,8 +125,14 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 
 ### Fase 5: Territorio y difusión
 
-- **Un balance de la legislatura por comunidad y por provincia** (`informe_de_lugar` y `consultar_territorio`). Solo comunidades y provincias: no copiar los 8.100 municipios.
-- **Avisos**: fuente RSS o Atom con los récords (`contexto_historico`) y los datos del día. Un bot de redes sociales, solo si se decide publicar fuera.
+- **Un balance de la legislatura por comunidad y por provincia.** Solo comunidades y provincias: no copiar los 8.100 municipios.
+- **Avisos**: fuente Atom con los récords (`contexto_historico`) y los datos del día. Un bot de redes sociales, solo si se decide publicar fuera.
+
+**Hecho (10-12-2026):**
+- `legislatura.py` → `site/legislatura/territorios/` (índice con dos tablas alfabéticas y el recuento de valoraciones por territorio, más una página por territorio: 19 comunidades `ccaa-<slug>.html` y 52 provincias `prov-<slug>.html`). Cada fila: valor en la base y ahora, cambio, valoración con `valorar()`, puesto («5.º de 52 → 3.º de 52», con el orden) y dato de España. Una llamada de `comparar_territorios` por indicador principal y nivel, en el periodo exacto (sin reintentos; sin datos, se omite). Se fija en `data/legislatura/territorios-balance-base.json` y se guarda cada día en `data/AAAA-MM-DD/territorios-balance.json`. Es un fichero aparte de `territorios-base.json` porque este no guarda puestos ni textos y no se reescribe. Los fallos no ponen el job en rojo.
+- `dato_actual` guarda `contexto_historico` en `data/AAAA-MM-DD/indicadores.json` cuando no es nulo (la copia de hoy es anterior al cambio y no lo lleva).
+- `feed.py` → `site/feed.xml` (Atom 1.0, sin red, últimos 30 días): novedades por día, récords nuevos, titulares verificados por día y revisiones por día. Enlazado desde la portada (`<link rel="alternate">` y «Suscríbete (RSS/Atom)»). Último paso del workflow. Tests en `test_feed.py`.
+- Fuera: avisos por redes sociales (descartados salvo que se decida publicar fuera). Los titulares verificados se agrupan por la fecha del titular (los ficheros de `verificados/` no guardan cuándo se verificó). El primer día con `contexto_historico` en las copias, todos los récords vigentes salen como nuevos. Los indicadores sin datos provinciales (la mayoría de los 28) no aparecen en las páginas de provincia.
 
 ### Calidad (transversal)
 

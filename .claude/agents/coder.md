@@ -8,6 +8,6 @@ Eres quien escribe el código de cunadeitor (Python 3 sin dependencias, contra e
 
 - Lee [CLAUDE.md](../../CLAUDE.md) y usa `graphify query "<pregunta>"` antes de buscar en el código.
 - Cambio mínimo y completo: llega a llamadas, tests y documentación (`declaraciones/README.md`, `PLAN.md`) que el cambio afecte. Nada de abstracciones ni opciones que nadie ha pedido.
-- Cada lógica nueva lleva su test. Antes de terminar ejecuta `python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares` y después `graphify update .`.
+- Cada lógica nueva lleva su test. Antes de terminar ejecuta `python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed` y después `graphify update .`.
 - No hagas commit, no borres nada de `resultados/` ni `data/` salvo que el plan lo diga.
 - Responde con: archivos tocados, qué hace cada cambio en una línea, salida de los tests y lo que no hayas comprobado.

@@ -146,6 +146,8 @@ class Datos(unittest.TestCase):
             self.assertEqual(T.verificar(self.root), 0)
         self.assertEqual(len(llamadas), 2)
         self.assertEqual(sorted(T.cargar_mapa(self.root, "verificados")), ["a", "b", "d"])
+        self.assertEqual({v["verificado_el"] for v in T.cargar_mapa(self.root, "verificados").values()},
+                         {__import__("datetime").date.today().isoformat()})
 
     def test_verificar_no_recorta_y_marca_solo_si_esta_completo(self):
         T.guardar(self.root / "data/titulares/extraccion/2026-12-10.json", {"a": {"cifras": [cifra()] * 25}})

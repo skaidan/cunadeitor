@@ -28,6 +28,9 @@ RE_EMPIEZA = re.compile(r"empieza el (\d{4}-\d{2}-\d{2})")
 SIN_DATOS = re.compile(r"Sin observaciones|no tiene datos")
 RE_ERROR = re.compile(r'"error":"(.*?)"')
 NIVELES = ("paises_ue", "comunidades")
+NIVELES_BALANCE = ("comunidades", "provincias")  # las páginas de site/legislatura/territorios/
+PREFIJO = {"comunidades": "ccaa-", "provincias": "prov-"}  # Madrid, Navarra, Ceuta… son comunidad y provincia a la vez
+NOMBRE_NIVEL = {"comunidades": "las comunidades autónomas", "provincias": "las provincias"}
 CATEGORIAS = [("mejor", "mejor"), ("peor", "peor"), ("sin_cambio", "sin cambio"),
               ("sin_dato_nuevo", "sin dato nuevo"), ("sin_valorar", "sin valorar"), ("sin_datos", "sin datos")]
 HIST_COLS = ["fecha_vista", "id", "periodo", "valor", "revisado"]
@@ -141,7 +144,10 @@ def base_indicador(c):
 def dato_actual(id_):
     r = call_tool("consultar_indicador", {"indicador": id_, "desde": "2023", "max_puntos": 60})
     u = r["ultimo_dato"]
-    return {"periodo": u["periodo"], "valor": u["valor"], "texto": u["texto"], "serie": r["serie"]["puntos"]}
+    out = {"periodo": u["periodo"], "valor": u["valor"], "texto": u["texto"], "serie": r["serie"]["puntos"]}
+    if r.get("contexto_historico"):  # récords y mínimos; solo si los hay
+        out["contexto_historico"] = r["contexto_historico"]
+    return out
 
 
 def contexto_xv(leg):
@@ -193,6 +199,26 @@ def territorio(id_, nivel, periodo):
 
 def territorios(id_, periodo):
     return {n: territorio(id_, n, periodo) for n in NIVELES}
+
+
+def balance_territorial(id_, nivel, periodo):
+    """Todos los territorios de un nivel en una llamada, en el periodo exacto (sin reintentar periodos anteriores):
+    {periodo, orden, de, espana, territorios: {nombre: {puesto, valor, texto}}}. None si el nivel no tiene datos."""
+    try:
+        r = call_tool("comparar_territorios", {"indicador": id_, "nivel": nivel, "periodo": periodo})
+    except RuntimeError as e:
+        if SIN_DATOS.search(str(e)):
+            return None
+        raise
+    terr = {x["nombre"]: {k: x[k] for k in ("puesto", "valor", "texto")} for x in r["clasificacion"]
+            if not x.get("referencia") and x.get("valor") is not None}
+    es = next((x for x in r["clasificacion"] if x.get("referencia")), None)
+    return {"periodo": periodo, "orden": r["orden"], "de": r["territorios_con_dato"],
+            "espana": es["texto"] if es else None, "territorios": terr} if terr else None
+
+
+def balance_territorios(id_, periodo):
+    return {n: balance_territorial(id_, n, periodo) for n in NIVELES_BALANCE}
 
 
 def n_leyes(tipo):
@@ -511,6 +537,96 @@ def render_area(area, fs, aviso, consulta):
     return PAGE.format(title=escape(f"{area} · Legislatura"), body=body)
 
 
+TERR_PAGE = (PAGE.replace('href="../"', 'href="../../"').replace('href="index.html"', 'href="../index.html"')
+             .replace('href="datos.csv"', 'href="../datos.csv"'))  # una carpeta más abajo que el resto de la legislatura
+NOTA_BASE = (f"La línea base es la edición archivada más cercana al {BASE_DIA} (29-N) de cada indicador. "
+             "Solo se muestran los indicadores principales con datos para este nivel territorial; los puestos siguen el orden indicado "
+             "y no dicen qué es mejor: la valoración sale solo de lo que la web considera mejor para cada indicador.")
+
+
+def pagina_territorio(nivel, nombre):
+    return f"{PREFIJO[nivel]}{slug(nombre)}.html"
+
+
+def balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy):
+    """Una fila por indicador principal en el que el territorio tiene dato en la base o ahora."""
+    out = []
+    for i in ids:
+        tb, th = ((t.get(i) or {}).get(nivel) for t in (terr_base, terr_hoy))
+        b, a = (t["territorios"].get(nombre) if t else None for t in (tb, th))
+        if not b and not a:
+            continue
+        vb = {**base[i], "periodo": tb["periodo"], "valor": b["valor"]} if b else None
+        va = {"periodo": th["periodo"], "valor": a["valor"]} if a else None
+        out.append({"id": i, "tb": tb, "th": th, "b": b, "a": a,
+                    "val": valorar(vb, va, base[i]["mejor_si"], base[i]["decimales"]) if b and a else "sin_datos",
+                    "cambio": cambio(vb, va) if b and a else ""})
+    return out
+
+
+def nombres_territorios(nivel, terr_base, terr_hoy):
+    return sorted({n for t in (terr_base, terr_hoy) for d in t.values() for n in ((d or {}).get(nivel) or {}).get("territorios", {})},
+                  key=lambda n: (slug(n), n))
+
+
+def puesto(p, t):
+    return f"{p['puesto']}.º de {t['de']}" if p else "sin dato"
+
+
+def render_fila_territorio(nivel, f, por_id):
+    c = por_id[f["id"]]["c"]
+    b, a, tb, th = f["b"], f["a"], f["tb"], f["th"]
+    ahora = f"{escape(a['texto'])} ({escape(th['periodo'])})" if a else "sin dato en este periodo"
+    antes = f"{escape(b['texto'])} ({escape(tb['periodo'])})" if b else "sin dato en la línea base"
+    orden = (th or tb)["orden"]
+    es = " → ".join(escape(t["espana"]) if t and t.get("espana") else "sin dato" for t in (tb, th))
+    return (f'<article id="{escape(f["id"])}"><h3><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></h3>'
+            f"<p>Línea base: {antes} → ahora: {ahora}. {('Cambio: ' + escape(f['cambio']) + '. ') if f['cambio'] else ''}"
+            f"Valoración del indicador: <strong class=\"{f['val']}\">{escape(f['val'].replace('_', ' '))}</strong></p>"
+            f"<p>Puesto entre {NOMBRE_NIVEL[nivel]} ({escape(orden)}): {escape(puesto(b, tb))} → {escape(puesto(a, th))}.</p>"
+            f"<p>España (referencia, no cuenta en el puesto): {es}.</p></article>")
+
+
+def render_territorio(nivel, nombre, filas_, por_id, aviso):
+    body = (f"<h1>{escape(nombre)} ({'comunidad autónoma' if nivel == 'comunidades' else 'provincia'})</h1>"
+            f"<p><a href=\"index.html\">Todos los territorios</a></p><p class=\"aviso\">{escape(aviso)}</p>"
+            f"<p>{escape(NOTA_BASE)}</p><p>{texto_recuento(f['val'] for f in filas_)}</p>"
+            + "".join(render_fila_territorio(nivel, f, por_id) for f in filas_))
+    return TERR_PAGE.format(title=escape(f"{nombre} · Legislatura"), body=body)
+
+
+def render_territorios_index(tablas, aviso):
+    """tablas: {nivel: [(nombre, [filas])]} ya en orden alfabético."""
+    secciones = ""
+    for nivel, lista in tablas.items():
+        filas_ = "".join(f"<tr><td><a href=\"{pagina_territorio(nivel, n)}\">{escape(n)}</a></td><td>{texto_recuento(f['val'] for f in fs)}</td></tr>"
+                         for n, fs in lista)
+        secciones += (f"<h2>{'Comunidades autónomas' if nivel == 'comunidades' else 'Provincias'} ({len(lista)})</h2>"
+                      + (f"<table><tr><th>Territorio</th><th>Recuento de indicadores principales</th></tr>{filas_}</table>" if filas_
+                         else "<p>Todavía no hay datos de este nivel.</p>"))
+    body = (f"<h1>Balance de la legislatura por territorio</h1><p><a href=\"../index.html\">Informe de la legislatura</a></p>"
+            f"<p class=\"aviso\">{escape(aviso)}</p><p>{escape(NOTA_BASE)}</p>{secciones}")
+    return TERR_PAGE.format(title="Por territorio · Legislatura", body=body)
+
+
+def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso):
+    """Escribe out/territorios/index.html y una página por comunidad y provincia. Devuelve cuántas páginas."""
+    carpeta = out / "territorios"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    por_id = {f["c"]["id"]: f for f in fs}
+    ids = [i for i in ids if i in por_id and i in base]
+    tablas, n = {}, 0
+    for nivel in NIVELES_BALANCE:
+        tablas[nivel] = []
+        for nombre in nombres_territorios(nivel, terr_base, terr_hoy):
+            filas_ = balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy)
+            (carpeta / pagina_territorio(nivel, nombre)).write_text(render_territorio(nivel, nombre, filas_, por_id, aviso))
+            tablas[nivel].append((nombre, filas_))
+            n += 1
+    (carpeta / "index.html").write_text(render_territorios_index(tablas, aviso))
+    return n
+
+
 def render_index(fs, principales, base, aviso, consulta, politica, terr_base, terr_hoy, novedades_html="", sin_base=None):
     areas = {}
     for f in fs:
@@ -524,6 +640,7 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
                    for i in ids if i in por_id)
     body = (f"<h1>Informe de la legislatura: último dato frente a la línea base del 29-11-2026</h1>"
             f"<p class=\"aviso\">{escape(aviso)}</p>{novedades_html}"
+            f"<p><a href=\"territorios/\">Por territorio</a>: el balance de cada comunidad autónoma y de cada provincia.</p>"
             f"<h2>Qué es la línea base</h2><p>El valor de cada indicador tal como estaba publicado el {BASE_DIA} (día de las elecciones). "
             f"Cada indicador usa la edición archivada más cercana al 29-N (la primera disponible, hasta el {BASE_LIMITE}); "
             f"las ediciones van del {min(b['edicion'] for b in base.values())} al {max(b['edicion'] for b in base.values())}. "
@@ -551,6 +668,8 @@ def main(root=pathlib.Path(".")):
     ids_p = [i["indicador"] for i in (principales or {}).get("indicadores", []) if i["indicador"] in base and i["indicador"] in actual]
     terr_base, f_tb = completar(leg / "territorios-base.json", ids_p, lambda i: territorios(i, base[i]["periodo"]))
     terr_hoy, f_th = completar(hoy / "territorios.json", ids_p, lambda i: territorios(i, actual[i]["periodo"]))
+    bal_base, f_bb = completar(leg / "territorios-balance-base.json", ids_p, lambda i: balance_territorios(i, base[i]["periodo"]))
+    bal_hoy, f_bh = completar(hoy / "territorios-balance.json", ids_p, lambda i: balance_territorios(i, actual[i]["periodo"]))
     pol_xv, f_px = completar(leg / "xv-politica.json", POLITICA_XV, lambda k: POLITICA_XV[k]())
     pol_hoy, f_ph = completar(hoy / "politica.json", POLITICA_HOY, lambda k: POLITICA_HOY[k]())
     cis_b = fijar(leg / "cis-base.json", cis_base, f_ctx)
@@ -573,17 +692,18 @@ def main(root=pathlib.Path(".")):
         areas.setdefault(f["c"]["seccion"], []).append(f)
     for area, v in areas.items():
         (out / f"{slug(area)}.html").write_text(render_area(area, v, aviso, consulta))
+    n_terr = generar_territorios(out, ids_p, base, fs, bal_base, bal_hoy, aviso)
     (out / "datos.csv").write_text(render_csv(fs))
     (out / "historico.csv").write_text(render_historico_csv(hist))
     fallos = {"linea_base": f_base, "actual": f_act, "territorios_base": f_tb, "territorios_hoy": f_th,
-              "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
-    print(f"ok {day}: {len(base)} con línea base, {len(actual)} con dato actual, {len(fs)} indicadores, {out}")
+              "balance_base": f_bb, "balance_hoy": f_bh, "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
+    print(f"ok {day}: {len(base)} con línea base, {len(actual)} con dato actual, {len(fs)} indicadores, {n_terr} páginas de territorio, {out}")
     print("recuento:", texto_recuento(f["val"] for f in fs))
     print("fallos:", {k: len(v) for k, v in fallos.items() if v} or "ninguno", f"({datetime.datetime.now() - t0})")
     return fallos
 
 
-CRITICOS = ("actual", "politica_xv", "politica_hoy", "contexto")  # linea_base y territorios fallan de forma esperada
+CRITICOS = ("actual", "politica_xv", "politica_hoy", "contexto")  # linea_base, territorios y balance (comunidades y provincias) fallan de forma esperada
 
 
 def codigo_salida(fallos):
