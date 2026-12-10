@@ -14,6 +14,7 @@ import os
 import pathlib
 import sys
 import re
+import statistics
 import unicodedata
 from collections import Counter
 from html import escape
@@ -201,6 +202,29 @@ def territorios(id_, periodo):
     return {n: territorio(id_, n, periodo) for n in NIVELES}
 
 
+def ids_territoriales(catalogo_ids, fallos=None):
+    """Indicadores del catálogo que `consultar_territorio` lista para una comunidad y una provincia (unión ordenada)."""
+    def recoger(x, out):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k in ("indicador", "id") and isinstance(v, str) and v in catalogo_ids:
+                    out.add(v)
+                recoger(v, out)
+        elif isinstance(x, list):
+            for v in x:
+                recoger(v, out)
+    out = set()
+    try:
+        for tipo in ("comunidad", "provincia"):
+            recoger(call_tool("consultar_territorio", {"lugar": "Madrid", "tipo": tipo}), out)
+    except Exception as e:
+        if fallos is not None:
+            fallos["ids_territoriales"] = motivo(e)
+        print("fallo ids_territoriales", motivo(e))
+        return []
+    return sorted(out)
+
+
 def balance_territorial(id_, nivel, periodo):
     """Todos los territorios de un nivel en una llamada, en el periodo exacto (sin reintentar periodos anteriores):
     {periodo, orden, de, espana, territorios: {nombre: {puesto, valor, texto}}}. None si el nivel no tiene datos."""
@@ -359,7 +383,7 @@ def grafica(serie, periodo_base, titulo):
             f'<circle cx="{xs[-1][0]}" cy="{xs[-1][1]}" r="2.5" fill="#036"/></svg>')
 
 
-def dispersion(t):
+def rango_comunidades(t):
     v = list((t or {}).get("valores", {}).values())
     return max(v) - min(v) if v else None
 
@@ -371,7 +395,7 @@ def bloque_territorios(tb, th, mejor_si):
         txt = " → ".join(f"{t['puesto']} de {t['de']} (UE: {escape(t['periodo'])}, {escape(t['orden'])})" if t else "sin dato" for t in ue)
         out += f"<li>Puesto de España entre los países de la UE: {txt}</li>"
     cc = [(t or {}) for t in (tb["comunidades"], th["comunidades"])] if tb and th else []
-    d0, d1 = (dispersion(t) for t in cc) if cc and all(cc) else (None, None)
+    d0, d1 = (rango_comunidades(t) for t in cc) if cc and all(cc) else (None, None)
     if d0 is not None and d1 is not None:
         out += f"<li>Dispersión entre comunidades (máximo menos mínimo): {d0:.2f} → {d1:.2f}</li>".replace(".", ",")
         comunes = set(cc[0]["valores"]) & set(cc[1]["valores"])
@@ -540,7 +564,7 @@ def render_area(area, fs, aviso, consulta):
 TERR_PAGE = (PAGE.replace('href="../"', 'href="../../"').replace('href="index.html"', 'href="../index.html"')
              .replace('href="datos.csv"', 'href="../datos.csv"'))  # una carpeta más abajo que el resto de la legislatura
 NOTA_BASE = (f"La línea base es la edición archivada más cercana al {BASE_DIA} (29-N) de cada indicador. "
-             "Solo se muestran los indicadores principales con datos para este nivel territorial; los puestos siguen el orden indicado "
+             "Solo se muestran los indicadores con datos para este nivel territorial; los puestos siguen el orden indicado "
              "y no dicen qué es mejor: la valoración sale solo de lo que la web considera mejor para cada indicador.")
 
 
@@ -602,9 +626,9 @@ def render_territorios_index(tablas, aviso):
         filas_ = "".join(f"<tr><td><a href=\"{pagina_territorio(nivel, n)}\">{escape(n)}</a></td><td>{texto_recuento(f['val'] for f in fs)}</td></tr>"
                          for n, fs in lista)
         secciones += (f"<h2>{'Comunidades autónomas' if nivel == 'comunidades' else 'Provincias'} ({len(lista)})</h2>"
-                      + (f"<table><tr><th>Territorio</th><th>Recuento de indicadores principales</th></tr>{filas_}</table>" if filas_
+                      + (f"<table><tr><th>Territorio</th><th>Recuento de indicadores</th></tr>{filas_}</table>" if filas_
                          else "<p>Todavía no hay datos de este nivel.</p>"))
-    body = (f"<h1>Balance de la legislatura por territorio</h1><p><a href=\"../index.html\">Informe de la legislatura</a></p>"
+    body = (f"<h1>Balance de la legislatura por territorio</h1><p><a href=\"../index.html\">Informe de la legislatura</a> · <a href=\"diferencias.html\">Diferencias entre territorios</a></p>"
             f"<p class=\"aviso\">{escape(aviso)}</p><p>{escape(NOTA_BASE)}</p>{secciones}")
     return TERR_PAGE.format(title="Por territorio · Legislatura", body=body)
 
@@ -624,7 +648,68 @@ def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso):
             tablas[nivel].append((nombre, filas_))
             n += 1
     (carpeta / "index.html").write_text(render_territorios_index(tablas, aviso))
+    (carpeta / "diferencias.html").write_text(render_diferencias(ids, por_id, terr_base, terr_hoy, aviso))
     return n
+
+
+def dispersion(t):
+    """Cuánto se separan los territorios de una entrada de balance; None con menos de 2."""
+    v = {n: x for n, x in ((t or {}).get("territorios") or {}).items() if x.get("valor") is not None}
+    if len(v) < 2:
+        return None
+    vals = [x["valor"] for x in v.values()]
+    alto, bajo = max(v, key=lambda n: v[n]["valor"]), min(v, key=lambda n: v[n]["valor"])
+    desv, media = statistics.pstdev(vals), statistics.fmean(vals)
+    return {"periodo": t["periodo"], "n": len(vals), "max": (alto, v[alto]["valor"], v[alto]["texto"]),
+            "min": (bajo, v[bajo]["valor"], v[bajo]["texto"]), "rango": max(vals) - min(vals), "desv": desv,
+            "cv": desv / media if min(vals) > 0 and media != 0 else None}
+
+
+def cambio_dispersion(db, dh, tolerancia=0.01):
+    if not db or not dh:
+        return "sin datos"
+    k = "cv" if db["cv"] is not None and dh["cv"] is not None else "desv"
+    antes, ahora = db[k], dh[k]
+    if abs(ahora - antes) <= tolerancia * abs(antes):
+        return "igual"
+    return "más dispersión" if ahora > antes else "menos dispersión"
+
+
+UNIDADES_TOTALES = {"personas", "lanzamientos", "asuntos", "oficinas", "reclamaciones", "pensiones", "hogares", "cabezas", "concursos",
+                    "sociedades", "pernoctaciones", "toneladas", "hectáreas", "miles de pasajeros", "miles de viajeros",
+                    "millones €", "miles de millones €"}
+NOTA_DISPERSION = ("La dispersión mide cuánto se separan los territorios entre sí (coeficiente de variación si todos los valores "
+                   "son positivos; si no, desviación típica). No dice si eso es mejor o peor. "
+                   "En los totales absolutos (personas, euros, asuntos…) no se calcula: miden el tamaño de cada territorio.")
+
+
+TOTAL = "no aplica: es un total y depende del tamaño de cada territorio"
+
+
+def render_diferencias(ids, por_id, bal_base, bal_hoy, aviso):
+    def celda(d):
+        if not d:
+            return "sin dato"
+        (a, _, ta), (b, _, tb) = d["max"], d["min"]
+        return f"máx {escape(a)} {escape(ta)} · mín {escape(b)} {escape(tb)} ({escape(d['periodo'])})"
+    secciones = ""
+    for nivel in NIVELES_BALANCE:
+        filas_ = ""
+        for i in ids:
+            if i not in por_id:
+                continue
+            db, dh = (dispersion((t.get(i) or {}).get(nivel)) for t in (bal_base, bal_hoy))
+            if not db and not dh:
+                continue
+            c = por_id[i]["c"]
+            filas_ += (f'<tr><td><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></td><td>{celda(db)}</td><td>{celda(dh)}</td>'
+                       f"<td>{escape(cambio_dispersion(db, dh)) if c.get("unidad") not in UNIDADES_TOTALES else TOTAL}</td></tr>")
+        secciones += (f"<h2>Entre {NOMBRE_NIVEL[nivel]}</h2>"
+                      + (f"<table><tr><th>Indicador</th><th>Línea base</th><th>Ahora</th><th>Dispersión</th></tr>{filas_}</table>"
+                         if filas_ else "<p>Todavía no hay datos de este nivel.</p>"))
+    body = (f"<h1>Diferencias entre territorios</h1><p><a href=\"index.html\">Todos los territorios</a></p>"
+            f"<p class=\"aviso\">{escape(aviso)}</p><p>{escape(NOTA_BASE)}</p><p>{escape(NOTA_DISPERSION)}</p>{secciones}")
+    return TERR_PAGE.format(title="Diferencias entre territorios · Legislatura", body=body)
 
 
 def render_index(fs, principales, base, aviso, consulta, politica, terr_base, terr_hoy, novedades_html="", sin_base=None):
@@ -640,7 +725,8 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
                    for i in ids if i in por_id)
     body = (f"<h1>Informe de la legislatura: último dato frente a la línea base del 29-11-2026</h1>"
             f"<p class=\"aviso\">{escape(aviso)}</p>{novedades_html}"
-            f"<p><a href=\"territorios/\">Por territorio</a>: el balance de cada comunidad autónoma y de cada provincia.</p>"
+            f"<p><a href=\"territorios/\">Por territorio</a>: el balance de cada comunidad autónoma y de cada provincia. "
+            f"<a href=\"territorios/diferencias.html\">Diferencias entre territorios</a>: cuánto se separan entre sí.</p>"
             f"<h2>Qué es la línea base</h2><p>El valor de cada indicador tal como estaba publicado el {BASE_DIA} (día de las elecciones). "
             f"Cada indicador usa la edición archivada más cercana al 29-N (la primera disponible, hasta el {BASE_LIMITE}); "
             f"las ediciones van del {min(b['edicion'] for b in base.values())} al {max(b['edicion'] for b in base.values())}. "
@@ -668,8 +754,12 @@ def main(root=pathlib.Path(".")):
     ids_p = [i["indicador"] for i in (principales or {}).get("indicadores", []) if i["indicador"] in base and i["indicador"] in actual]
     terr_base, f_tb = completar(leg / "territorios-base.json", ids_p, lambda i: territorios(i, base[i]["periodo"]))
     terr_hoy, f_th = completar(hoy / "territorios.json", ids_p, lambda i: territorios(i, actual[i]["periodo"]))
-    bal_base, f_bb = completar(leg / "territorios-balance-base.json", ids_p, lambda i: balance_territorios(i, base[i]["periodo"]))
-    bal_hoy, f_bh = completar(hoy / "territorios-balance.json", ids_p, lambda i: balance_territorios(i, actual[i]["periodo"]))
+    f_it = {}
+    extra = sorted((i for i in ids_territoriales(set(por_cat), f_it) if i not in ids_p and i in base and i in actual),
+                   key=lambda i: (por_cat[i]["seccion"], por_cat[i]["nombre"]))
+    ids_t = ids_p + extra  # primero los principales, en su orden
+    bal_base, f_bb = completar(leg / "territorios-balance-base.json", ids_t, lambda i: balance_territorios(i, base[i]["periodo"]))
+    bal_hoy, f_bh = completar(hoy / "territorios-balance.json", ids_t, lambda i: balance_territorios(i, actual[i]["periodo"]))
     pol_xv, f_px = completar(leg / "xv-politica.json", POLITICA_XV, lambda k: POLITICA_XV[k]())
     pol_hoy, f_ph = completar(hoy / "politica.json", POLITICA_HOY, lambda k: POLITICA_HOY[k]())
     cis_b = fijar(leg / "cis-base.json", cis_base, f_ctx)
@@ -692,11 +782,11 @@ def main(root=pathlib.Path(".")):
         areas.setdefault(f["c"]["seccion"], []).append(f)
     for area, v in areas.items():
         (out / f"{slug(area)}.html").write_text(render_area(area, v, aviso, consulta))
-    n_terr = generar_territorios(out, ids_p, base, fs, bal_base, bal_hoy, aviso)
+    n_terr = generar_territorios(out, ids_t, base, fs, bal_base, bal_hoy, aviso)
     (out / "datos.csv").write_text(render_csv(fs))
     (out / "historico.csv").write_text(render_historico_csv(hist))
     fallos = {"linea_base": f_base, "actual": f_act, "territorios_base": f_tb, "territorios_hoy": f_th,
-              "balance_base": f_bb, "balance_hoy": f_bh, "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
+              "ids_territoriales": f_it, "balance_base": f_bb, "balance_hoy": f_bh, "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
     print(f"ok {day}: {len(base)} con línea base, {len(actual)} con dato actual, {len(fs)} indicadores, {n_terr} páginas de territorio, {out}")
     print("recuento:", texto_recuento(f["val"] for f in fs))
     print("fallos:", {k: len(v) for k, v in fallos.items() if v} or "ninguno", f"({datetime.datetime.now() - t0})")

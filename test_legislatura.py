@@ -299,7 +299,7 @@ class Territorios(unittest.TestCase):
             self.assertEqual(L.generar_territorios(out, ["x"], base, fs, tb, th, "Aviso <MCP>"), 3)
             carpeta = out / "territorios"
             self.assertEqual(sorted(p.name for p in carpeta.iterdir()),
-                             ["ccaa-madrid.html", "index.html", "prov-alava.html", "prov-madrid.html"])
+                             ["ccaa-madrid.html", "diferencias.html", "index.html", "prov-alava.html", "prov-madrid.html"])
             html = (carpeta / "prov-madrid.html").read_text()
             self.assertIn("Paro &lt;alto&gt;", html)
             self.assertIn("9.º de 52 → 7.º de 52", html)
@@ -313,6 +313,73 @@ class Territorios(unittest.TestCase):
             self.assertIn('href="prov-madrid.html"', idx)
             self.assertIn('href="ccaa-madrid.html"', idx)
             self.assertLess(idx.index("prov-alava.html"), idx.index("prov-madrid.html"))  # orden alfabético
+
+    def test_ids_territoriales(self):
+        r = {"datos": [{"indicador": "a"}, {"id": "b", "mas": {"indicador": "fuera"}}], "mas_datos": [{"indicador": "a"}]}
+        r2 = {"datos": [{"indicador": "c"}]}
+        with mock.patch("legislatura.call_tool", side_effect=[r, r2]) as m:
+            self.assertEqual(L.ids_territoriales({"a", "b", "c", "d"}), ["a", "b", "c"])
+        self.assertEqual([c.args[1]["tipo"] for c in m.call_args_list], ["comunidad", "provincia"])
+        fallos = {}
+        with mock.patch("legislatura.call_tool", side_effect=RuntimeError("caído")), mock.patch("builtins.print"):
+            self.assertEqual(L.ids_territoriales({"a"}, fallos), [])
+        self.assertEqual(fallos, {"ids_territoriales": "caído"})
+
+    def test_dispersion(self):
+        t = {"periodo": "2026-Q2", "territorios": {"A": {"valor": 1.0, "texto": "1"}, "B": {"valor": 3.0, "texto": "3"}}}
+        d = L.dispersion(t)
+        self.assertEqual((d["n"], d["rango"], d["desv"], d["cv"]), (2, 2.0, 1.0, 0.5))
+        self.assertEqual((d["max"][0], d["min"][0]), ("B", "A"))
+        neg = {"periodo": "p", "territorios": {"A": {"valor": -1.0, "texto": "-1"}, "B": {"valor": 3.0, "texto": "3"}}}
+        self.assertIsNone(L.dispersion(neg)["cv"])
+        self.assertIsNone(L.dispersion({"periodo": "p", "territorios": {"A": {"valor": 1.0, "texto": "1"}}}))
+        self.assertIsNone(L.dispersion(None))
+
+    def test_cambio_dispersion(self):
+        d = lambda cv, desv=1.0: {"cv": cv, "desv": desv}
+        self.assertEqual(L.cambio_dispersion(d(0.5), d(0.6)), "más dispersión")
+        self.assertEqual(L.cambio_dispersion(d(0.5), d(0.4)), "menos dispersión")
+        self.assertEqual(L.cambio_dispersion(d(0.5), d(0.504)), "igual")  # dentro del 1 %
+        self.assertEqual(L.cambio_dispersion(d(None, 1.0), d(0.5, 1.2)), "más dispersión")  # sin cv en uno: compara desv
+        self.assertEqual(L.cambio_dispersion(None, d(0.5)), "sin datos")
+
+    def test_rango_comunidades(self):
+        t = {"valores": {"A": 3.0, "B": -1.0, "C": 2.0}}
+        self.assertEqual(L.rango_comunidades(t), 4.0)
+        self.assertIsNone(L.rango_comunidades({"valores": {}}))
+        self.assertIsNone(L.rango_comunidades(None))
+
+    def test_diferencias_total_no_aplica(self):
+        base, fs, tb, th = self.montar()
+        fs[0]["c"]["unidad"] = "personas"
+        html = L.render_diferencias(["x"], {"x": fs[0]}, tb, th, "a")
+        self.assertIn("máx Madrid", html)
+        self.assertIn("no aplica: es un total", html)
+        self.assertNotIn("más dispersión", html)
+        fs[0]["c"]["unidad"] = "%"
+        self.assertNotIn("no aplica: es un total y", L.render_diferencias(["x"], {"x": fs[0]}, tb, th, "a").split("</p>", 4)[-1])
+
+    def test_render_diferencias(self):
+        base, fs, tb, th = self.montar()
+        html = L.render_diferencias(["x"], {"x": fs[0]}, tb, th, "Aviso <MCP>")
+        self.assertIn("Paro &lt;alto&gt;", html)
+        self.assertIn("Aviso &lt;MCP&gt;", html)
+        self.assertIn("No dice si eso es mejor o peor", html)
+        self.assertIn("máx Madrid", html)
+        self.assertNotIn('href="/', html)
+
+    def test_pagina_con_indicador_no_principal(self):
+        base, fs, tb, th = self.montar()
+        base["y"] = {**base["x"], "id": "y"}
+        fs.append({"c": {"id": "y", "nombre": "Otro", "enlace": "https://comovaespana.es/indicador/y/"}})
+        tb["y"], th["y"] = tb["x"], th["x"]
+        with tempfile.TemporaryDirectory() as d:
+            out = pathlib.Path(d)
+            L.generar_territorios(out, ["x", "y"], base, fs, tb, th, "a")
+            html = (out / "territorios" / "ccaa-madrid.html").read_text()
+            self.assertLess(html.index("Paro &lt;alto&gt;"), html.index("Otro"))
+            self.assertTrue((out / "territorios" / "diferencias.html").exists())
+            self.assertIn('href="diferencias.html"', (out / "territorios" / "index.html").read_text())
 
     def test_indice_enlaza_territorios_y_contexto_historico(self):
         with mock.patch("legislatura.call_tool", return_value={
