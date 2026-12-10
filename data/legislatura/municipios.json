@@ -1,0 +1,1087 @@
+[
+ {
+  "nombre": "Alcalá de Guadaíra",
+  "provincia": "Sevilla",
+  "comunidad": "Andalucía",
+  "codigo_ine": "41004",
+  "poblacion": 78237
+ },
+ {
+  "nombre": "Algeciras",
+  "provincia": "Cádiz",
+  "comunidad": "Andalucía",
+  "codigo_ine": "11004",
+  "poblacion": 128241
+ },
+ {
+  "nombre": "Almería",
+  "provincia": "Almería",
+  "comunidad": "Andalucía",
+  "codigo_ine": "04013",
+  "poblacion": 207540
+ },
+ {
+  "nombre": "Benalmádena",
+  "provincia": "Málaga",
+  "comunidad": "Andalucía",
+  "codigo_ine": "29025",
+  "poblacion": 78590
+ },
+ {
+  "nombre": "Chiclana de la Frontera",
+  "provincia": "Cádiz",
+  "comunidad": "Andalucía",
+  "codigo_ine": "11015",
+  "poblacion": 92494
+ },
+ {
+  "nombre": "Cádiz",
+  "provincia": "Cádiz",
+  "comunidad": "Andalucía",
+  "codigo_ine": "11012",
+  "poblacion": 109398
+ },
+ {
+  "nombre": "Córdoba",
+  "provincia": "Córdoba",
+  "comunidad": "Andalucía",
+  "codigo_ine": "14021",
+  "poblacion": 323770
+ },
+ {
+  "nombre": "Dos Hermanas",
+  "provincia": "Sevilla",
+  "comunidad": "Andalucía",
+  "codigo_ine": "41038",
+  "poblacion": 145169
+ },
+ {
+  "nombre": "El Ejido",
+  "provincia": "Almería",
+  "comunidad": "Andalucía",
+  "codigo_ine": "04902",
+  "poblacion": 93234
+ },
+ {
+  "nombre": "El Puerto de Santa María",
+  "provincia": "Cádiz",
+  "comunidad": "Andalucía",
+  "codigo_ine": "11027",
+  "poblacion": 90021
+ },
+ {
+  "nombre": "Estepona",
+  "provincia": "Málaga",
+  "comunidad": "Andalucía",
+  "codigo_ine": "29051",
+  "poblacion": 80206
+ },
+ {
+  "nombre": "Fuengirola",
+  "provincia": "Málaga",
+  "comunidad": "Andalucía",
+  "codigo_ine": "29054",
+  "poblacion": 86227
+ },
+ {
+  "nombre": "Granada",
+  "provincia": "Granada",
+  "comunidad": "Andalucía",
+  "codigo_ine": "18087",
+  "poblacion": 239237
+ },
+ {
+  "nombre": "Huelva",
+  "provincia": "Huelva",
+  "comunidad": "Andalucía",
+  "codigo_ine": "21041",
+  "poblacion": 144562
+ },
+ {
+  "nombre": "Jaén",
+  "provincia": "Jaén",
+  "comunidad": "Andalucía",
+  "codigo_ine": "23050",
+  "poblacion": 112581
+ },
+ {
+  "nombre": "Jerez de la Frontera",
+  "provincia": "Cádiz",
+  "comunidad": "Andalucía",
+  "codigo_ine": "11020",
+  "poblacion": 214622
+ },
+ {
+  "nombre": "La Línea de la Concepción",
+  "provincia": "Cádiz",
+  "comunidad": "Andalucía",
+  "codigo_ine": "11022",
+  "poblacion": 64977
+ },
+ {
+  "nombre": "Linares",
+  "provincia": "Jaén",
+  "comunidad": "Andalucía",
+  "codigo_ine": "23055",
+  "poblacion": 56447
+ },
+ {
+  "nombre": "Marbella",
+  "provincia": "Málaga",
+  "comunidad": "Andalucía",
+  "codigo_ine": "29069",
+  "poblacion": 161718
+ },
+ {
+  "nombre": "Mijas",
+  "provincia": "Málaga",
+  "comunidad": "Andalucía",
+  "codigo_ine": "29070",
+  "poblacion": 97404
+ },
+ {
+  "nombre": "Motril",
+  "provincia": "Granada",
+  "comunidad": "Andalucía",
+  "codigo_ine": "18140",
+  "poblacion": 60416
+ },
+ {
+  "nombre": "Málaga",
+  "provincia": "Málaga",
+  "comunidad": "Andalucía",
+  "codigo_ine": "29067",
+  "poblacion": 603715
+ },
+ {
+  "nombre": "Rincón de la Victoria",
+  "provincia": "Málaga",
+  "comunidad": "Andalucía",
+  "codigo_ine": "29082",
+  "poblacion": 52410
+ },
+ {
+  "nombre": "Roquetas de Mar",
+  "provincia": "Almería",
+  "comunidad": "Andalucía",
+  "codigo_ine": "04079",
+  "poblacion": 113793
+ },
+ {
+  "nombre": "San Fernando",
+  "provincia": "Cádiz",
+  "comunidad": "Andalucía",
+  "codigo_ine": "11031",
+  "poblacion": 92989
+ },
+ {
+  "nombre": "Sanlúcar de Barrameda",
+  "provincia": "Cádiz",
+  "comunidad": "Andalucía",
+  "codigo_ine": "11032",
+  "poblacion": 69999
+ },
+ {
+  "nombre": "Sevilla",
+  "provincia": "Sevilla",
+  "comunidad": "Andalucía",
+  "codigo_ine": "41091",
+  "poblacion": 700722
+ },
+ {
+  "nombre": "Torremolinos",
+  "provincia": "Málaga",
+  "comunidad": "Andalucía",
+  "codigo_ine": "29901",
+  "poblacion": 72000
+ },
+ {
+  "nombre": "Utrera",
+  "provincia": "Sevilla",
+  "comunidad": "Andalucía",
+  "codigo_ine": "41095",
+  "poblacion": 53078
+ },
+ {
+  "nombre": "Vélez-Málaga",
+  "provincia": "Málaga",
+  "comunidad": "Andalucía",
+  "codigo_ine": "29094",
+  "poblacion": 88541
+ },
+ {
+  "nombre": "Huesca",
+  "provincia": "Huesca",
+  "comunidad": "Aragón",
+  "codigo_ine": "22125",
+  "poblacion": 55960
+ },
+ {
+  "nombre": "Teruel",
+  "provincia": "Teruel",
+  "comunidad": "Aragón",
+  "codigo_ine": "44216",
+  "poblacion": 37075
+ },
+ {
+  "nombre": "Zaragoza",
+  "provincia": "Zaragoza",
+  "comunidad": "Aragón",
+  "codigo_ine": "50297",
+  "poblacion": 702435
+ },
+ {
+  "nombre": "Avilés",
+  "provincia": "Asturias",
+  "comunidad": "Asturias",
+  "codigo_ine": "33004",
+  "poblacion": 76111
+ },
+ {
+  "nombre": "Gijón",
+  "provincia": "Asturias",
+  "comunidad": "Asturias",
+  "codigo_ine": "33024",
+  "poblacion": 272039
+ },
+ {
+  "nombre": "Oviedo",
+  "provincia": "Asturias",
+  "comunidad": "Asturias",
+  "codigo_ine": "33044",
+  "poblacion": 225774
+ },
+ {
+  "nombre": "Siero",
+  "provincia": "Asturias",
+  "comunidad": "Asturias",
+  "codigo_ine": "33066",
+  "poblacion": 53700
+ },
+ {
+  "nombre": "Calvià",
+  "provincia": "Baleares",
+  "comunidad": "Baleares",
+  "codigo_ine": "07011",
+  "poblacion": 54378
+ },
+ {
+  "nombre": "Eivissa",
+  "provincia": "Baleares",
+  "comunidad": "Baleares",
+  "codigo_ine": "07026",
+  "poblacion": 55205
+ },
+ {
+  "nombre": "Palma",
+  "provincia": "Baleares",
+  "comunidad": "Baleares",
+  "codigo_ine": "07040",
+  "poblacion": 437705
+ },
+ {
+  "nombre": "Arona",
+  "provincia": "Santa Cruz de Tenerife",
+  "comunidad": "Canarias",
+  "codigo_ine": "38006",
+  "poblacion": 89534
+ },
+ {
+  "nombre": "Arrecife",
+  "provincia": "Las Palmas",
+  "comunidad": "Canarias",
+  "codigo_ine": "35004",
+  "poblacion": 71537
+ },
+ {
+  "nombre": "Granadilla de Abona",
+  "provincia": "Santa Cruz de Tenerife",
+  "comunidad": "Canarias",
+  "codigo_ine": "38017",
+  "poblacion": 60286
+ },
+ {
+  "nombre": "Las Palmas de Gran Canaria",
+  "provincia": "Las Palmas",
+  "comunidad": "Canarias",
+  "codigo_ine": "35016",
+  "poblacion": 384340
+ },
+ {
+  "nombre": "San Bartolomé de Tirajana",
+  "provincia": "Las Palmas",
+  "comunidad": "Canarias",
+  "codigo_ine": "35019",
+  "poblacion": 54520
+ },
+ {
+  "nombre": "San Cristóbal de La Laguna",
+  "provincia": "Santa Cruz de Tenerife",
+  "comunidad": "Canarias",
+  "codigo_ine": "38023",
+  "poblacion": 162146
+ },
+ {
+  "nombre": "Santa Cruz de Tenerife",
+  "provincia": "Santa Cruz de Tenerife",
+  "comunidad": "Canarias",
+  "codigo_ine": "38038",
+  "poblacion": 212301
+ },
+ {
+  "nombre": "Santa Lucía de Tirajana",
+  "provincia": "Las Palmas",
+  "comunidad": "Canarias",
+  "codigo_ine": "35022",
+  "poblacion": 79777
+ },
+ {
+  "nombre": "Telde",
+  "provincia": "Las Palmas",
+  "comunidad": "Canarias",
+  "codigo_ine": "35026",
+  "poblacion": 104900
+ },
+ {
+  "nombre": "Santander",
+  "provincia": "Cantabria",
+  "comunidad": "Cantabria",
+  "codigo_ine": "39075",
+  "poblacion": 176509
+ },
+ {
+  "nombre": "Torrelavega",
+  "provincia": "Cantabria",
+  "comunidad": "Cantabria",
+  "codigo_ine": "39087",
+  "poblacion": 51883
+ },
+ {
+  "nombre": "Burgos",
+  "provincia": "Burgos",
+  "comunidad": "Castilla y León",
+  "codigo_ine": "09059",
+  "poblacion": 178733
+ },
+ {
+  "nombre": "León",
+  "provincia": "León",
+  "comunidad": "Castilla y León",
+  "codigo_ine": "24089",
+  "poblacion": 124662
+ },
+ {
+  "nombre": "Palencia",
+  "provincia": "Palencia",
+  "comunidad": "Castilla y León",
+  "codigo_ine": "34120",
+  "poblacion": 78414
+ },
+ {
+  "nombre": "Ponferrada",
+  "provincia": "León",
+  "comunidad": "Castilla y León",
+  "codigo_ine": "24115",
+  "poblacion": 63527
+ },
+ {
+  "nombre": "Salamanca",
+  "provincia": "Salamanca",
+  "comunidad": "Castilla y León",
+  "codigo_ine": "37274",
+  "poblacion": 146984
+ },
+ {
+  "nombre": "Segovia",
+  "provincia": "Segovia",
+  "comunidad": "Castilla y León",
+  "codigo_ine": "40194",
+  "poblacion": 53240
+ },
+ {
+  "nombre": "Soria",
+  "provincia": "Soria",
+  "comunidad": "Castilla y León",
+  "codigo_ine": "42173",
+  "poblacion": 41317
+ },
+ {
+  "nombre": "Valladolid",
+  "provincia": "Valladolid",
+  "comunidad": "Castilla y León",
+  "codigo_ine": "47186",
+  "poblacion": 305388
+ },
+ {
+  "nombre": "Zamora",
+  "provincia": "Zamora",
+  "comunidad": "Castilla y León",
+  "codigo_ine": "49275",
+  "poblacion": 60256
+ },
+ {
+  "nombre": "Ávila",
+  "provincia": "Ávila",
+  "comunidad": "Castilla y León",
+  "codigo_ine": "05019",
+  "poblacion": 60233
+ },
+ {
+  "nombre": "Albacete",
+  "provincia": "Albacete",
+  "comunidad": "Castilla-La Mancha",
+  "codigo_ine": "02003",
+  "poblacion": 175191
+ },
+ {
+  "nombre": "Ciudad Real",
+  "provincia": "Ciudad Real",
+  "comunidad": "Castilla-La Mancha",
+  "codigo_ine": "13034",
+  "poblacion": 76777
+ },
+ {
+  "nombre": "Cuenca",
+  "provincia": "Cuenca",
+  "comunidad": "Castilla-La Mancha",
+  "codigo_ine": "16078",
+  "poblacion": 53781
+ },
+ {
+  "nombre": "Guadalajara",
+  "provincia": "Guadalajara",
+  "comunidad": "Castilla-La Mancha",
+  "codigo_ine": "19130",
+  "poblacion": 93723
+ },
+ {
+  "nombre": "Talavera de la Reina",
+  "provincia": "Toledo",
+  "comunidad": "Castilla-La Mancha",
+  "codigo_ine": "45165",
+  "poblacion": 84757
+ },
+ {
+  "nombre": "Toledo",
+  "provincia": "Toledo",
+  "comunidad": "Castilla-La Mancha",
+  "codigo_ine": "45168",
+  "poblacion": 87925
+ },
+ {
+  "nombre": "Badalona",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08015",
+  "poblacion": 233943
+ },
+ {
+  "nombre": "Barcelona",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08019",
+  "poblacion": 1729553
+ },
+ {
+  "nombre": "Castelldefels",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08056",
+  "poblacion": 70230
+ },
+ {
+  "nombre": "Cerdanyola del Vallès",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08266",
+  "poblacion": 58959
+ },
+ {
+  "nombre": "Cornellà de Llobregat",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08073",
+  "poblacion": 93625
+ },
+ {
+  "nombre": "El Prat de Llobregat",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08169",
+  "poblacion": 66860
+ },
+ {
+  "nombre": "Figueres",
+  "provincia": "Girona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "17066",
+  "poblacion": 50549
+ },
+ {
+  "nombre": "Girona",
+  "provincia": "Girona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "17079",
+  "poblacion": 109229
+ },
+ {
+  "nombre": "Granollers",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08096",
+  "poblacion": 66720
+ },
+ {
+  "nombre": "L'Hospitalet de Llobregat",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08101",
+  "poblacion": 298535
+ },
+ {
+  "nombre": "Lleida",
+  "provincia": "Lleida",
+  "comunidad": "Cataluña",
+  "codigo_ine": "25120",
+  "poblacion": 148485
+ },
+ {
+  "nombre": "Manresa",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08113",
+  "poblacion": 82022
+ },
+ {
+  "nombre": "Mataró",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08121",
+  "poblacion": 132768
+ },
+ {
+  "nombre": "Mollet del Vallès",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08124",
+  "poblacion": 53465
+ },
+ {
+  "nombre": "Reus",
+  "provincia": "Tarragona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "43123",
+  "poblacion": 113051
+ },
+ {
+  "nombre": "Rubí",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08184",
+  "poblacion": 83754
+ },
+ {
+  "nombre": "Sabadell",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08187",
+  "poblacion": 228476
+ },
+ {
+  "nombre": "Sant Boi de Llobregat",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08200",
+  "poblacion": 86380
+ },
+ {
+  "nombre": "Sant Cugat del Vallès",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08205",
+  "poblacion": 98727
+ },
+ {
+  "nombre": "Santa Coloma de Gramenet",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08245",
+  "poblacion": 123662
+ },
+ {
+  "nombre": "Tarragona",
+  "provincia": "Tarragona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "43148",
+  "poblacion": 145896
+ },
+ {
+  "nombre": "Terrassa",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08279",
+  "poblacion": 235996
+ },
+ {
+  "nombre": "Vic",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08298",
+  "poblacion": 51494
+ },
+ {
+  "nombre": "Viladecans",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08301",
+  "poblacion": 68880
+ },
+ {
+  "nombre": "Vilanova i la Geltrú",
+  "provincia": "Barcelona",
+  "comunidad": "Cataluña",
+  "codigo_ine": "08307",
+  "poblacion": 73292
+ },
+ {
+  "nombre": "Ceuta",
+  "provincia": "Ceuta",
+  "comunidad": "Ceuta",
+  "codigo_ine": "51001",
+  "poblacion": 84207
+ },
+ {
+  "nombre": "Alcoi/Alcoy",
+  "provincia": "Alicante",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "03009",
+  "poblacion": 62322
+ },
+ {
+  "nombre": "Alicante",
+  "provincia": "Alicante",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "03014",
+  "poblacion": 372249
+ },
+ {
+  "nombre": "Benidorm",
+  "provincia": "Alicante",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "03031",
+  "poblacion": 80369
+ },
+ {
+  "nombre": "Castellón de la Plana",
+  "provincia": "Castellón",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "12040",
+  "poblacion": 188045
+ },
+ {
+  "nombre": "Elda",
+  "provincia": "Alicante",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "03066",
+  "poblacion": 56905
+ },
+ {
+  "nombre": "Elx/Elche",
+  "provincia": "Alicante",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "03065",
+  "poblacion": 251822
+ },
+ {
+  "nombre": "Gandia",
+  "provincia": "Valencia",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "46131",
+  "poblacion": 84746
+ },
+ {
+  "nombre": "Orihuela",
+  "provincia": "Alicante",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "03099",
+  "poblacion": 86134
+ },
+ {
+  "nombre": "Paterna",
+  "provincia": "Valencia",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "46190",
+  "poblacion": 77165
+ },
+ {
+  "nombre": "Sagunt/Sagunto",
+  "provincia": "Valencia",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "46220",
+  "poblacion": 75152
+ },
+ {
+  "nombre": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+  "provincia": "Alicante",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "03122",
+  "poblacion": 61025
+ },
+ {
+  "nombre": "Torrent",
+  "provincia": "Valencia",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "46244",
+  "poblacion": 93212
+ },
+ {
+  "nombre": "Torrevieja",
+  "provincia": "Alicante",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "03133",
+  "poblacion": 103514
+ },
+ {
+  "nombre": "València",
+  "provincia": "Valencia",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "46250",
+  "poblacion": 850520
+ },
+ {
+  "nombre": "Vila-real",
+  "provincia": "Castellón",
+  "comunidad": "Comunidad Valenciana",
+  "codigo_ine": "12135",
+  "poblacion": 54215
+ },
+ {
+  "nombre": "Badajoz",
+  "provincia": "Badajoz",
+  "comunidad": "Extremadura",
+  "codigo_ine": "06015",
+  "poblacion": 151087
+ },
+ {
+  "nombre": "Cáceres",
+  "provincia": "Cáceres",
+  "comunidad": "Extremadura",
+  "codigo_ine": "10037",
+  "poblacion": 97695
+ },
+ {
+  "nombre": "Mérida",
+  "provincia": "Badajoz",
+  "comunidad": "Extremadura",
+  "codigo_ine": "06083",
+  "poblacion": 60713
+ },
+ {
+  "nombre": "A Coruña",
+  "provincia": "A Coruña",
+  "comunidad": "Galicia",
+  "codigo_ine": "15030",
+  "poblacion": 254031
+ },
+ {
+  "nombre": "Ferrol",
+  "provincia": "A Coruña",
+  "comunidad": "Galicia",
+  "codigo_ine": "15036",
+  "poblacion": 65380
+ },
+ {
+  "nombre": "Lugo",
+  "provincia": "Lugo",
+  "comunidad": "Galicia",
+  "codigo_ine": "27028",
+  "poblacion": 101382
+ },
+ {
+  "nombre": "Ourense",
+  "provincia": "Ourense",
+  "comunidad": "Galicia",
+  "codigo_ine": "32054",
+  "poblacion": 106719
+ },
+ {
+  "nombre": "Pontevedra",
+  "provincia": "Pontevedra",
+  "comunidad": "Galicia",
+  "codigo_ine": "36038",
+  "poblacion": 83932
+ },
+ {
+  "nombre": "Santiago de Compostela",
+  "provincia": "A Coruña",
+  "comunidad": "Galicia",
+  "codigo_ine": "15078",
+  "poblacion": 101694
+ },
+ {
+  "nombre": "Vigo",
+  "provincia": "Pontevedra",
+  "comunidad": "Galicia",
+  "codigo_ine": "36057",
+  "poblacion": 295729
+ },
+ {
+  "nombre": "Logroño",
+  "provincia": "La Rioja",
+  "comunidad": "La Rioja",
+  "codigo_ine": "26089",
+  "poblacion": 152550
+ },
+ {
+  "nombre": "Alcalá de Henares",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28005",
+  "poblacion": 206605
+ },
+ {
+  "nombre": "Alcobendas",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28006",
+  "poblacion": 124618
+ },
+ {
+  "nombre": "Alcorcón",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28007",
+  "poblacion": 177957
+ },
+ {
+  "nombre": "Aranjuez",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28013",
+  "poblacion": 63522
+ },
+ {
+  "nombre": "Arganda del Rey",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28014",
+  "poblacion": 61221
+ },
+ {
+  "nombre": "Boadilla del Monte",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28022",
+  "poblacion": 67615
+ },
+ {
+  "nombre": "Collado Villalba",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28047",
+  "poblacion": 68238
+ },
+ {
+  "nombre": "Colmenar Viejo",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28045",
+  "poblacion": 60744
+ },
+ {
+  "nombre": "Coslada",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28049",
+  "poblacion": 79954
+ },
+ {
+  "nombre": "Fuenlabrada",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28058",
+  "poblacion": 190477
+ },
+ {
+  "nombre": "Getafe",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28065",
+  "poblacion": 196337
+ },
+ {
+  "nombre": "Las Rozas de Madrid",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28127",
+  "poblacion": 99448
+ },
+ {
+  "nombre": "Leganés",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28074",
+  "poblacion": 197096
+ },
+ {
+  "nombre": "Madrid",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28079",
+  "poblacion": 3486621
+ },
+ {
+  "nombre": "Majadahonda",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28080",
+  "poblacion": 73472
+ },
+ {
+  "nombre": "Móstoles",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28092",
+  "poblacion": 215945
+ },
+ {
+  "nombre": "Parla",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28106",
+  "poblacion": 140054
+ },
+ {
+  "nombre": "Pinto",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28113",
+  "poblacion": 57140
+ },
+ {
+  "nombre": "Pozuelo de Alarcón",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28115",
+  "poblacion": 90639
+ },
+ {
+  "nombre": "Rivas-Vaciamadrid",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28123",
+  "poblacion": 104919
+ },
+ {
+  "nombre": "San Sebastián de los Reyes",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28134",
+  "poblacion": 100530
+ },
+ {
+  "nombre": "Torrejón de Ardoz",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28148",
+  "poblacion": 146359
+ },
+ {
+  "nombre": "Tres Cantos",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28903",
+  "poblacion": 56075
+ },
+ {
+  "nombre": "Valdemoro",
+  "provincia": "Madrid",
+  "comunidad": "Madrid",
+  "codigo_ine": "28161",
+  "poblacion": 88275
+ },
+ {
+  "nombre": "Melilla",
+  "provincia": "Melilla",
+  "comunidad": "Melilla",
+  "codigo_ine": "52001",
+  "poblacion": 86675
+ },
+ {
+  "nombre": "Cartagena",
+  "provincia": "Murcia",
+  "comunidad": "Murcia",
+  "codigo_ine": "30016",
+  "poblacion": 221398
+ },
+ {
+  "nombre": "Lorca",
+  "provincia": "Murcia",
+  "comunidad": "Murcia",
+  "codigo_ine": "30024",
+  "poblacion": 99754
+ },
+ {
+  "nombre": "Molina de Segura",
+  "provincia": "Murcia",
+  "comunidad": "Murcia",
+  "codigo_ine": "30027",
+  "poblacion": 80010
+ },
+ {
+  "nombre": "Murcia",
+  "provincia": "Murcia",
+  "comunidad": "Murcia",
+  "codigo_ine": "30030",
+  "poblacion": 486453
+ },
+ {
+  "nombre": "Pamplona/Iruña",
+  "provincia": "Navarra",
+  "comunidad": "Navarra",
+  "codigo_ine": "31201",
+  "poblacion": 211402
+ },
+ {
+  "nombre": "Barakaldo",
+  "provincia": "Bizkaia",
+  "comunidad": "País Vasco",
+  "codigo_ine": "48013",
+  "poblacion": 103340
+ },
+ {
+  "nombre": "Bilbao",
+  "provincia": "Bizkaia",
+  "comunidad": "País Vasco",
+  "codigo_ine": "48020",
+  "poblacion": 354095
+ },
+ {
+  "nombre": "Donostia/San Sebastián",
+  "provincia": "Gipuzkoa",
+  "comunidad": "País Vasco",
+  "codigo_ine": "20069",
+  "poblacion": 190134
+ },
+ {
+  "nombre": "Getxo",
+  "provincia": "Bizkaia",
+  "comunidad": "País Vasco",
+  "codigo_ine": "48044",
+  "poblacion": 75513
+ },
+ {
+  "nombre": "Irun",
+  "provincia": "Gipuzkoa",
+  "comunidad": "País Vasco",
+  "codigo_ine": "20045",
+  "poblacion": 64027
+ },
+ {
+  "nombre": "Vitoria-Gasteiz",
+  "provincia": "Álava",
+  "comunidad": "País Vasco",
+  "codigo_ine": "01059",
+  "poblacion": 262854
+ }
+]

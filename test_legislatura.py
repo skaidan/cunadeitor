@@ -8,6 +8,7 @@ from unittest import mock
 
 import desgloses as D
 import legislatura as L
+import municipios as M
 
 B = {"periodo": "2026-Q2", "valor": 10.0}
 
@@ -321,7 +322,7 @@ class Territorios(unittest.TestCase):
                                "provincias": {"periodo": per, "orden": "de mayor a menor", "de": 52, "espana": None,
                                               "territorios": {"Madrid": {"puesto": p + 4, "valor": v, "texto": f"{v} %"},
                                                               "Álava": {"puesto": 50, "valor": 1.0, "texto": "1 %"}}}}
-        fs = [{"c": {"id": "x", "nombre": "Paro <alto>", "enlace": "https://comovaespana.es/indicador/x/"}}]
+        fs = [{"c": {"id": "x", "nombre": "Paro <alto>", "seccion": "Empleo", "unidad": "%", "enlace": "https://comovaespana.es/indicador/x/"}}]
         return base, fs, {"x": t("2026-Q2", 9.0, 5)}, {"x": t("2026-Q3", 8.0, 3)}
 
     def test_balance_territorio_valora_con_valorar(self):
@@ -337,8 +338,11 @@ class Territorios(unittest.TestCase):
             out = pathlib.Path(d)
             self.assertEqual(L.generar_territorios(out, ["x"], base, fs, tb, th, "Aviso <MCP>"), 3)
             carpeta = out / "territorios"
-            self.assertEqual(sorted(p.name for p in carpeta.iterdir()),
+            self.assertEqual(sorted(p.name for p in carpeta.glob("*.html")),
                              ["ccaa-madrid.html", "diferencias.html", "index.html", "prov-alava.html", "prov-madrid.html"])
+            self.assertEqual(sorted(p.name for p in carpeta.glob("*.csv")), ["ccaa-madrid.csv", "datos.csv", "prov-alava.csv", "prov-madrid.csv"])
+            self.assertIn("Descargar CSV", (carpeta / "prov-madrid.html").read_text())
+            self.assertIn("nivel,territorio,id", (carpeta / "datos.csv").read_text())
             html = (carpeta / "prov-madrid.html").read_text()
             self.assertIn("Paro &lt;alto&gt;", html)
             self.assertIn("9.º de 52 → 7.º de 52", html)
@@ -410,7 +414,7 @@ class Territorios(unittest.TestCase):
     def test_pagina_con_indicador_no_principal(self):
         base, fs, tb, th = self.montar()
         base["y"] = {**base["x"], "id": "y"}
-        fs.append({"c": {"id": "y", "nombre": "Otro", "enlace": "https://comovaespana.es/indicador/y/"}})
+        fs.append({"c": {"id": "y", "nombre": "Otro", "seccion": "Empleo", "unidad": "%", "enlace": "https://comovaespana.es/indicador/y/"}})
         tb["y"], th["y"] = tb["x"], th["x"]
         with tempfile.TemporaryDirectory() as d:
             out = pathlib.Path(d)
@@ -463,6 +467,118 @@ class Desgloses(unittest.TestCase):
             self.assertIn(t, html)
         self.assertNotIn('href="/', html)
         self.assertIn("Todavía no hay datos", D.render_desgloses({}, {}, ""))
+
+
+class Municipios(unittest.TestCase):
+    def comparar(self, nombre, args):
+        filas = {"A": [{"nombre": "Grande", "provincia": "P", "codigo_ine": "00001", "valor": 60000},
+                       {"nombre": "Pequeña", "provincia": "P", "codigo_ine": "00002", "valor": 1000},
+                       {"nombre": "Capital", "provincia": "P", "codigo_ine": "01059", "valor": 30000}],
+                 "B": [{"nombre": "Grande", "codigo_ine": "00001", "valor": 60000}]}[args["dentro_de"]]  # repetida: sin duplicados
+        return {"clasificacion": filas}
+
+    def test_lista_umbral_capitales_y_duplicados(self):
+        fallos = {}
+        with mock.patch("municipios.call_tool", side_effect=self.comparar), mock.patch.dict(M.CAPITALES, {"01059": "Capital"}, clear=True):
+            lista = M.lista_municipios(["A", "B"], fallos)
+        self.assertEqual([m["codigo_ine"] for m in lista], ["01059", "00001"])  # sin la pequeña, con la capital, una sola vez
+        self.assertEqual(lista[0]["provincia"], "P")
+        self.assertEqual(fallos, {})
+        with mock.patch("municipios.call_tool", side_effect=self.comparar), mock.patch.dict(M.CAPITALES, {"99999": "Falta"}, clear=True):
+            M.lista_municipios(["A"], fallos)
+        self.assertIn("capital 99999", fallos)
+
+    def test_lista_avisa_si_llega_al_limite(self):
+        filas = [{"nombre": f"M{i}", "codigo_ine": f"{i:05d}", "valor": 60000} for i in range(60)]
+        fallos = {}
+        with mock.patch("municipios.call_tool", return_value={"clasificacion": filas}), mock.patch.dict(M.CAPITALES, {}, clear=True):
+            self.assertEqual(len(M.lista_municipios(["A"], fallos)), 60)
+        self.assertEqual(len(fallos), 1)
+
+    def test_ficha_y_codigo_distinto(self):
+        r = {"lugar": {"codigo_ine": "00001", "enlace": "https://c/m/"},
+             "datos": [{"indicador": "a", "nombre": "A", "texto": "5 (2026)", "periodo": "2026", "valor": 5, "en_espana": "Por encima del 9 % de los 8.132 municipios de España con dato"},
+                       {"indicador": "b", "nombre": "B", "texto": "sin cifra (marzo de 2026)"}]}
+        m = {"codigo_ine": "00001"}
+        with mock.patch("municipios.call_tool", return_value=r) as c:
+            f = M.ficha(m)
+        self.assertEqual(c.call_args.args[1]["lugar"], "00001")
+        self.assertEqual(f["datos"]["a"][:4], ["2026", 5, "5 (2026)", ["encima", 9, 8132, None]])
+        self.assertEqual(M.dato(f["datos"]["a"])["en_espana"], r["datos"][0]["en_espana"])
+        self.assertEqual(f["datos"]["b"][:2], ["marzo de 2026", None])  # periodo sacado del texto
+        self.assertEqual(M.sin_nombres(f)["datos"]["a"], f["datos"]["a"][:4])
+        with mock.patch("municipios.call_tool", return_value={**r, "lugar": {"codigo_ine": "00009", "enlace": "x"}}):
+            datos, fallos = L.completar(pathlib.Path(tempfile.mkdtemp()) / "m.json", ["00001"], M.fichas([m]))
+        self.assertEqual(datos, {})
+        self.assertIn("00001", fallos)
+
+    def test_en_espana_ida_y_vuelta(self):
+        frases = ["Por encima del 97 % de los 8.132 municipios de España con dato", "Por debajo del 80 % de los 155 municipios de España con dato",
+                  "Por encima del 5 % de los 8.132 municipios de España con dato, en parados por habitante"]
+        for f in frases:
+            self.assertIsInstance(M.abreviar(f), list)
+            self.assertEqual(M.expandir(M.abreviar(f)), f)
+        for f in ["-2 % sobre España", "+3 | 4", "a|b~c", None, "",
+                  "Por encima del 9 % de los 8.132 municipios de España con dato. Por debajo del 1 % de los 5 municipios de España con dato"]:
+            self.assertEqual(M.abreviar(f), f)  # no encaja entero: se guarda tal cual
+            self.assertEqual(M.expandir(M.abreviar(f)), f)
+        import json as _j
+        b = _j.load(open("data/legislatura/municipios-base.json")) if pathlib.Path("data/legislatura/municipios-base.json").exists() else {}
+        for ficha in b.get("44216", {}).get("datos", {}).values():  # frases reales de Teruel
+            self.assertEqual(M.dato(ficha)["en_espana"] is None or M.expandir(ficha[3]).startswith("Por "), True)
+
+    def filas(self, b, a, cat):
+        base = {"00001": {"datos": {"x": b}}}
+        return M.filas_municipio("00001", base, {"00001": {"datos": {"x": a}}} if a else {}, cat)
+
+    def test_valoracion(self):
+        cat = {"x": {"mejor_si": "baja", "decimales": 1, "nombre": "X"}}
+        self.assertEqual(self.filas(["2025", 5.0, "t", None], ["2026", 4.0, "t", None], cat)[0]["val"], "mejor")
+        self.assertEqual(self.filas(["2025", 5.0, "t", None], ["2026", 6.0, "t", None], cat)[0]["val"], "peor")
+        self.assertEqual(self.filas(["2025", 5.0, "t", None], ["2025", 4.0, "t", None], cat)[0]["val"], "sin_dato_nuevo")
+        self.assertEqual(self.filas(["2025", None, "t", None], ["2026", None, "t", None], cat)[0]["val"], "sin_valorar")  # sin valor numérico
+        self.assertEqual(self.filas(["2025", 5.0, "t", None], ["2026", 4.0, "t", None], {})[0]["val"], "sin_valorar")  # fuera del catálogo
+        self.assertEqual(self.filas(["2025", 5.0, "t", None], None, cat)[0]["val"], "sin_datos")
+
+    def test_slug_unico_por_codigo(self):
+        a, b = {"nombre": "Rivas", "codigo_ine": "28123"}, {"nombre": "Rivas", "codigo_ine": "28999"}
+        self.assertNotEqual(M.pagina(a), M.pagina(b))
+        self.assertEqual(M.pagina({"nombre": "Alcalá de Guadaíra", "codigo_ine": "41004"}), "muni-alcala-de-guadaira-41004.html")
+
+    def test_csv_con_comas_y_comillas(self):
+        f = [{"id": "a", "nombre": 'Nombre, con "comillas"', "b": {"periodo": "2025", "valor": 1.5, "texto": "1,5 %"},
+              "a": {"periodo": "2026", "valor": 2.0, "texto": "2,0 %", "en_espana": "frase"}, "val": "mejor"}]
+        filas = list(csv.reader(io.StringIO(M.render_csv(M.filas_csv(f)))))
+        self.assertEqual(filas[0], M.CSV_MUNI)
+        self.assertEqual(len(filas), 2)
+        self.assertEqual(filas[1][1], 'Nombre, con "comillas"')
+        self.assertEqual(filas[1][4], "1,5 %")
+        # CSV de territorio
+        por_id = {"x": {"c": {"id": "x", "nombre": 'N, "q"', "seccion": "S", "unidad": "%"}}}
+        tb = {"periodo": "p0", "puesto": 5, "de": 52, "orden": "de mayor a menor"}
+        fila = [{"id": "x", "b": {"puesto": 5, "valor": 1.0}, "a": {"puesto": 3, "valor": 2.0}, "tb": tb, "th": {**tb, "periodo": "p1"}, "val": "mejor"}]
+        r = list(csv.reader(io.StringIO(L.render_csv_filas(L.filas_csv_territorio(fila, por_id)))))
+        self.assertEqual(r[0], L.CSV_TERR)
+        self.assertEqual(r[1], ["x", 'N, "q"', "S", "%", "p0", "1.0", "p1", "2.0", "5", "3", "52", "de mayor a menor", "mejor"])
+
+    def test_render(self):
+        m = {"nombre": "Pueblo <b>", "provincia": "P&Q", "comunidad": "C", "codigo_ine": "00001", "poblacion": 123456}
+        base = {"00001": {"recogido_el": "2026-12-10", "enlace": "https://c/m/?a=1&b=2",
+                          "datos": {"x": ["2026", 1.0, "1 <i>", ["encima", 9, 8132, None], "Nombre <x>"]}}}
+        filas_ = M.filas_municipio("00001", base, base, {})
+        html = M.render_municipio(m, filas_, "https://c/m/?a=1&b=2", "2026-12-10", "Aviso <MCP>")
+        for t in ("Pueblo &lt;b&gt;", "Nombre &lt;x&gt;", "1 &lt;i&gt;", "Aviso &lt;MCP&gt;", "a=1&amp;b=2", "primer dato recogido el 2026-12-10",
+                  "Por encima del 9 % de los 8.132", "Descargar CSV"):
+            self.assertIn(t, html)
+        self.assertNotIn('href="/', html)
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(M.generar(pathlib.Path(d), [m], base, base, {}, "a"), 1)
+            idx = (pathlib.Path(d) / "municipios" / "index.html").read_text()
+            self.assertIn("123.456", idx)
+            self.assertIn('href="muni-pueblo-b-00001.html"', idx)
+            self.assertNotIn('href="/', idx)
+            self.assertTrue((pathlib.Path(d) / "municipios" / "datos.csv").exists())
+            self.assertTrue((pathlib.Path(d) / "municipios" / "muni-pueblo-b-00001.csv").exists())
 
 
 class Enlaces(unittest.TestCase):

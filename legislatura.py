@@ -21,6 +21,7 @@ from html import escape
 
 from cunadeitor import call_tool, read_resource
 from desgloses import POR_ID, recoger, render_desgloses
+import municipios as M
 
 BASE_DIA = "2026-11-29"
 BASE_LIMITE = "2026-12-06"  # una edición posterior a esta ya no es «la del 29-N»
@@ -76,10 +77,10 @@ def leer(path):
     return json.loads(path.read_text()) if path.exists() else {}
 
 
-def guardar(path, datos):
+def guardar(path, datos, compacto=False):
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_name(path.name + ".tmp")
-    tmp.write_text(json.dumps(datos, ensure_ascii=False, indent=1))
+    tmp.write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")) if compacto else json.dumps(datos, ensure_ascii=False, indent=1))
     os.replace(tmp, path)  # un corte no deja el fichero fijado a medias
 
 
@@ -88,7 +89,7 @@ def motivo(e):
     return m.group(1) if m else str(e)[:200]
 
 
-def completar(path, claves, fetch):
+def completar(path, claves, fetch, compacto=False):
     """Pide solo las claves que faltan en path (nunca sobrescribe) y devuelve (datos, fallos)."""
     datos, fallos, nuevos = leer(path), {}, 0
     try:
@@ -100,10 +101,10 @@ def completar(path, claves, fetch):
                 fallos[k] = motivo(e)
                 print("fallo", k, fallos[k])
             if nuevos and nuevos % 25 == 0:
-                guardar(path, datos)
+                guardar(path, datos, compacto)
     finally:
         if nuevos:
-            guardar(path, datos)
+            guardar(path, datos, compacto)
     return datos, fallos
 
 
@@ -616,10 +617,35 @@ def render_fila_territorio(nivel, f, por_id):
             f"<p>España (referencia, no cuenta en el puesto): {es}.</p></article>")
 
 
+CSV_TERR = ["id", "nombre", "seccion", "unidad", "periodo_base", "valor_base", "periodo_ahora", "valor_ahora",
+            "puesto_base", "puesto_ahora", "de", "orden", "valoracion"]
+CITA_CSV = "Datos con licencia CC BY 4.0: cita ¿Cómo va España? (comovaespana.es)."
+
+
+def filas_csv_territorio(filas_, por_id):
+    out = []
+    for f in filas_:
+        c, b, a, tb, th = por_id[f["id"]]["c"], f["b"], f["a"], f["tb"], f["th"]
+        t = th or tb
+        out.append([c["id"], c["nombre"], c["seccion"], c["unidad"], tb["periodo"] if b else None, b["valor"] if b else None,
+                    th["periodo"] if a else None, a["valor"] if a else None, b["puesto"] if b else None, a["puesto"] if a else None,
+                    t["de"], t["orden"], f["val"]])
+    return out
+
+
+def render_csv_filas(filas_, extra=()):
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow([*extra, *CSV_TERR] if extra else CSV_TERR)
+    w.writerows(filas_)
+    return buf.getvalue()
+
+
 def render_territorio(nivel, nombre, filas_, por_id, aviso):
     body = (f"<h1>{escape(nombre)} ({'comunidad autónoma' if nivel == 'comunidades' else 'provincia'})</h1>"
             f"<p><a href=\"index.html\">Todos los territorios</a></p><p class=\"aviso\">{escape(aviso)}</p>"
             f"<p>{escape(NOTA_BASE)}</p><p>{texto_recuento(f['val'] for f in filas_)}</p>"
+            f"<p><a href=\"{pagina_territorio(nivel, nombre)[:-5]}.csv\">Descargar CSV</a>. {escape(CITA_CSV)}</p>"
             + "".join(render_fila_territorio(nivel, f, por_id) for f in filas_))
     return TERR_PAGE.format(title=escape(f"{nombre} · Legislatura"), body=body)
 
@@ -634,7 +660,8 @@ def render_territorios_index(tablas, aviso):
                       + (f"<table><tr><th>Territorio</th><th>Recuento de indicadores</th></tr>{filas_}</table>" if filas_
                          else "<p>Todavía no hay datos de este nivel.</p>"))
     body = (f"<h1>Balance de la legislatura por territorio</h1><p><a href=\"../index.html\">Informe de la legislatura</a> · <a href=\"diferencias.html\">Diferencias entre territorios</a></p>"
-            f"<p class=\"aviso\">{escape(aviso)}</p><p>{escape(NOTA_BASE)}</p>{secciones}")
+            f"<p class=\"aviso\">{escape(aviso)}</p><p>{escape(NOTA_BASE)}</p>"
+            f"<p><a href=\"datos.csv\">Descargar CSV de todos los territorios</a>. {escape(CITA_CSV)}</p>{secciones}")
     return TERR_PAGE.format(title="Por territorio · Legislatura", body=body)
 
 
@@ -644,14 +671,18 @@ def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso):
     carpeta.mkdir(parents=True, exist_ok=True)
     por_id = {f["c"]["id"]: f for f in fs}
     ids = [i for i in ids if i in por_id and i in base]
-    tablas, n = {}, 0
+    tablas, n, todo = {}, 0, []
     for nivel in NIVELES_BALANCE:
         tablas[nivel] = []
         for nombre in nombres_territorios(nivel, terr_base, terr_hoy):
             filas_ = balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy)
             (carpeta / pagina_territorio(nivel, nombre)).write_text(render_territorio(nivel, nombre, filas_, por_id, aviso))
             tablas[nivel].append((nombre, filas_))
+            datos = filas_csv_territorio(filas_, por_id)
+            (carpeta / pagina_territorio(nivel, nombre).replace(".html", ".csv")).write_text(render_csv_filas(datos))
+            todo += [[nivel, nombre, *r] for r in datos]
             n += 1
+    (carpeta / "datos.csv").write_text(render_csv_filas(todo, ("nivel", "territorio")))
     (carpeta / "index.html").write_text(render_territorios_index(tablas, aviso))
     (carpeta / "diferencias.html").write_text(render_diferencias(ids, por_id, terr_base, terr_hoy, aviso))
     return n
@@ -784,7 +815,7 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
             f"<p class=\"aviso\">{escape(aviso)}</p>{novedades_html}"
             f"<p><a href=\"territorios/\">Por territorio</a>: el balance de cada comunidad autónoma y de cada provincia. "
             f"<a href=\"territorios/diferencias.html\">Diferencias entre territorios</a>: cuánto se separan entre sí. "
-            f"<a href=\"europa.html\">España frente a la UE</a> · <a href=\"desgloses.html\">Desgloses por sexo y edad</a>.</p>"
+            f"<a href=\"municipios/\">Municipios grandes y capitales</a> · <a href=\"europa.html\">España frente a la UE</a> · <a href=\"desgloses.html\">Desgloses por sexo y edad</a>.</p>"
             f"<h2>Qué es la línea base</h2><p>El valor de cada indicador tal como estaba publicado el {BASE_DIA} (día de las elecciones). "
             f"Cada indicador usa la edición archivada más cercana al 29-N (la primera disponible, hasta el {BASE_LIMITE}); "
             f"las ediciones van del {min(b['edicion'] for b in base.values())} al {max(b['edicion'] for b in base.values())}. "
@@ -823,6 +854,12 @@ def main(root=pathlib.Path(".")):
     ue_hoy, f_uh = completar(hoy / "ue.json", ids_ue, lambda i: territorio(i, "paises_ue", actual[i]["periodo"]))
     d_base, f_db = completar(leg / "desgloses-base.json", list(POR_ID), lambda k: recoger(POR_ID[k]))
     d_hoy, f_dh = completar(hoy / "desgloses.json", list(POR_ID), lambda k: recoger(POR_ID[k]))
+    f_ml = {}
+    muni = fijar(leg / "municipios.json", lambda: M.lista_municipios(nombres_territorios("comunidades", bal_base, bal_hoy), f_ml), f_ml) or []
+    fetch_m = M.fichas(muni)
+    codigos = [m["codigo_ine"] for m in muni]
+    muni_base, f_mb = completar(leg / "municipios-base.json", codigos, fetch_m, compacto=True)
+    muni_hoy, f_mh = completar(hoy / "municipios.json", codigos, lambda k: M.sin_nombres(fetch_m(k)), compacto=True)
     pol_xv, f_px = completar(leg / "xv-politica.json", POLITICA_XV, lambda k: POLITICA_XV[k]())
     pol_hoy, f_ph = completar(hoy / "politica.json", POLITICA_HOY, lambda k: POLITICA_HOY[k]())
     cis_b = fijar(leg / "cis-base.json", cis_base, f_ctx)
@@ -849,11 +886,12 @@ def main(root=pathlib.Path(".")):
     por_id = {f["c"]["id"]: f for f in fs}
     (out / "europa.html").write_text(render_europa(ids_ue, por_id, base, actual, ue_base, ue_hoy, aviso))
     (out / "desgloses.html").write_text(render_desgloses(d_base, d_hoy, aviso))
+    n_muni = M.generar(out, muni, muni_base, muni_hoy, base, aviso)
     (out / "datos.csv").write_text(render_csv(fs))
     (out / "historico.csv").write_text(render_historico_csv(hist))
     fallos = {"linea_base": f_base, "actual": f_act, "territorios_base": f_tb, "territorios_hoy": f_th,
-              "ids_territoriales": f_it, "ue_base": f_ub, "ue_hoy": f_uh, "desgloses_base": f_db, "desgloses_hoy": f_dh, "balance_base": f_bb, "balance_hoy": f_bh, "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
-    print(f"ok {day}: {len(base)} con línea base, {len(actual)} con dato actual, {len(fs)} indicadores, {n_terr} páginas de territorio, {out}")
+              "ids_territoriales": f_it, "ue_base": f_ub, "ue_hoy": f_uh, "desgloses_base": f_db, "desgloses_hoy": f_dh, "municipios_lista": f_ml, "municipios_base": f_mb, "municipios_hoy": f_mh, "balance_base": f_bb, "balance_hoy": f_bh, "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
+    print(f"ok {day}: {len(base)} con línea base, {len(actual)} con dato actual, {len(fs)} indicadores, {n_terr} páginas de territorio, {n_muni} de municipio, {out}")
     print("recuento:", texto_recuento(f["val"] for f in fs))
     print("fallos:", {k: len(v) for k, v in fallos.items() if v} or "ninguno", f"({datetime.datetime.now() - t0})")
     return fallos
