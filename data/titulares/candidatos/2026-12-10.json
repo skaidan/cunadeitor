@@ -361,5 +361,16 @@
   "noticia": "Ford plantea un nuevo ERTE que afectará a 4.200 personas de su planta de Almussafes",
   "tema": "Actualidad",
   "fecha": "2026-12-10"
+ },
+ {
+  "id": "db33b332bc9e",
+  "medio": "laSexta",
+  "orientacion": 3.77,
+  "titular": "Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028",
+  "url": "https://www.lasexta.com/noticias/internacional/nvidia-reduce-salario-jensen-huang-1-dolar-enero-2028_202612106b1a55f39b69b52b4e3d2c17.html",
+  "hora": "10 de diciembre a las 08:34",
+  "noticia": "Nvidia reduce el sueldo de Jensen Huang a un dólar al año hasta 2028",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
  }
 ]
