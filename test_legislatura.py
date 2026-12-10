@@ -6,6 +6,7 @@ import tempfile
 import unittest
 from unittest import mock
 
+import desgloses as D
 import legislatura as L
 
 B = {"periodo": "2026-Q2", "valor": 10.0}
@@ -52,13 +53,51 @@ class T(unittest.TestCase):
             self.assertEqual(json.loads(p.read_text()), {"a": {"valor": 1}, "b": {"valor": 2}})
             self.assertEqual(list(fallos), ["c"])
 
-    def test_grafica_serie_vacia_o_de_un_punto(self):
-        self.assertEqual(L.grafica([], "2026-Q3", "x"), "")
-        self.assertEqual(L.grafica([["2026-Q3", None]], "2026-Q3", "x"), "")
-        svg = L.grafica([["2026-Q3", 5]], "2026-Q3", "x")
-        self.assertIn("<title>", svg)
-        svg = L.grafica([["2026-Q1", 5], ["2026-Q2", 6], ["2026-Q3", 5]], "2026-Q2", "x")
-        self.assertIn("stroke-dasharray", svg)
+    def test_sparkline(self):
+        S = [["2026-Q1", 5], ["2026-Q2", 6], ["2026-Q3", 5]]
+        self.assertEqual(L.sparkline([], "2026-Q3", "x"), "")
+        self.assertEqual(L.sparkline(S[:2], "2026-Q2", "x"), "")
+        self.assertEqual(L.sparkline([["a", None], ["b", 1], ["c", 2]], None, "x"), "")  # los None no cuentan
+        svg = L.sparkline(S, "2026-Q2", "x")
+        self.assertIn('role="img"', svg)
+        self.assertIn("Evolución de x: 2026-Q1 5 → 2026-Q3 5", svg)
+        self.assertEqual(svg.count("<polyline"), 1)  # sin media UE
+        self.assertIn("<line", svg)  # línea base
+        self.assertNotIn("<line", L.sparkline(S, "2020", "x"))  # base anterior a toda la serie
+        self.assertIn("<line", L.sparkline(S, "2026-Q2-b", "x"))  # sin coincidencia exacta: el último punto <= base
+        self.assertIn("Evolución de x: 2026-Q1 5,00 → 2026-Q3 5,00", L.sparkline([["2026-Q1", 5], ["2026-Q2", 6], ["2026-Q3", 5]], None, "x", 2))
+        ue = L.sparkline([[p, v, v + 1] for p, v in S], None, "x")
+        self.assertEqual(ue.count("<polyline"), 2)
+        self.assertIn("stroke-dasharray", ue)
+        self.assertEqual(L.sparkline([["a", 1, None], ["b", 2, None], ["c", 3, None], ["d", None, 4]], None, "x").count("<polyline"), 1)
+        self.assertIn('aria-label="Evolución de &lt;b&gt; &quot;q&quot;', L.sparkline(S, None, '<b> "q"'))
+
+    def test_frente_ue(self):
+        b = {"periodo": "2026-Q1", "valor": 10.0, "decimales": 1}
+        f = lambda serie, base=b: L.frente_ue(base, serie)
+        r = f([["2026-Q1", 10.0, 8.0], ["2026-Q2", 9.0, 8.0]])
+        self.assertEqual((r["base"]["dif"], r["ahora"]["dif"], r["tendencia"]), (2.0, 1.0, "se acerca a la media UE"))
+        self.assertEqual(f([["2026-Q1", 10.0, 8.0], ["2026-Q2", 12.0, 8.0]])["tendencia"], "se aleja de la media UE")
+        self.assertEqual(f([["2026-Q1", 10.0, 8.0], ["2026-Q2", 10.04, 8.0]])["tendencia"], "igual")  # igual con los decimales mostrados
+        self.assertEqual(f([["2026-Q1", 10.0, 8.0], ["2026-Q2", 10.06, 8.0]])["tendencia"], "se aleja de la media UE")  # 2,0 → 2,1
+        self.assertEqual(L.frente_ue({**b, "valor": 68.4}, [["2026-Q1", 68.4, 0.0], ["2026-Q2", 68.37, 0.0]])["tendencia"], "igual")
+        self.assertEqual(f([["2026-Q1", 10.0, 8.0], ["2026-Q2", 6.0, 8.0]])["ahora"]["dif"], -2.0)  # signo: España menos UE
+        gasto = f([["2024", 7.0, 6.0], ["2026-Q2", 9.0]])  # el último punto de España no trae UE: no se busca uno anterior
+        self.assertEqual((gasto["ahora"]["periodo"], gasto["ahora"]["ue"], gasto["ahora"]["dif"], gasto["tendencia"]), ("2026-Q2", None, None, "sin datos"))
+        sin = f([["2026-Q2", 9.0, 8.0]])  # sin el punto de la línea base
+        self.assertIsNone(sin["base"]["ue"])
+        self.assertEqual(sin["tendencia"], "sin datos")
+        self.assertEqual(f([["2026-Q1", 10.0]])["tendencia"], "sin datos")
+
+    def test_render_europa(self):
+        base = {"x": {"periodo": "2026-Q1", "valor": 10.0, "decimales": 1}}
+        actual = {"x": {"serie": [["2026-Q1", 10.0, 8.0], ["2026-Q2", 9.0, 8.0], ["2026-Q3", 9.0, 8.5]]}}
+        por_id = {"x": {"c": {"id": "x", "nombre": "Paro <b>", "seccion": "Empleo <i>", "unidad": "%", "enlace": "https://c/x?a=1&b=2"}}}
+        ue = {"x": {"periodo": "2026-Q1", "puesto": 5, "de": 27, "orden": "de mayor a menor"}}
+        html = L.render_europa(["x"], por_id, base, actual, ue, {}, "Aviso <MCP>")
+        for t in ("Paro &lt;b&gt;", "Empleo &lt;i&gt;", "Aviso &lt;MCP&gt;", "5.º de 27 (de mayor a menor) → sin dato", "se acerca a la media UE", "<svg"):
+            self.assertIn(t, html)
+        self.assertNotIn('href="/', html)
 
     def ficha(self, nombre="Paro <b>"):
         c = {"id": "p", "nombre": nombre, "seccion": "Empleo", "unidad": "%", "enlace": "https://x/?a=1&b=2", "fuente": "INE <i>"}
@@ -391,6 +430,39 @@ class Territorios(unittest.TestCase):
                 "contexto_historico": None}):
             self.assertNotIn("contexto_historico", L.dato_actual("x"))
         self.assertIn('href="territorios/"', L.render_index([], None, {"x": {"edicion": "2026-11-29"}}, "", "", "", {}, {}))
+
+
+class Desgloses(unittest.TestCase):
+    def serie(self, geo, sex, age, datos):
+        return {"dimensiones": {"freq": "A", "sex": sex, "age": age, "geo": geo}, "datos": datos}
+
+    def resp(self):
+        d = lambda *v: [{"periodo": str(2020 + i), "valor": x} for i, x in enumerate(v)]
+        return {"ultimo_periodo": "2022", "fuente": {"organismo": "Eurostat", "conjunto": "une_rt_m", "titulo": "T", "enlace": "https://e/x?a=1&b=2"},
+                "series": [self.serie("EU27_2020 (EU)", "F (Females)", "Y_LT25 (Less)", d(1, 2, 3)),
+                           self.serie("ES (Spain)", "F (Females)", "Y_LT25 (Less)", d(4, None, 6)),
+                           self.serie("ES (Spain)", "M (Males)", "Y_LT25 (Less)", d(7, 8, 9))]}
+
+    def test_recoger(self):
+        with mock.patch("desgloses.call_tool", return_value=self.resp()) as m:
+            r = D.recoger(D.POR_ID["paro-sexo-edad"])
+        a = m.call_args.args[1]
+        self.assertEqual((a["paises"], a["ultimos"]), (["ES", "EU27_2020"], 24))
+        self.assertEqual([f["grupo"] for f in r["filas"]], ["Mujeres, menores de 25", "Hombres, menores de 25"])
+        self.assertEqual(r["filas"][0]["es"], [["2020", 4], ["2022", 6]])  # sin los None
+        self.assertEqual(r["filas"][0]["ue"], [["2020", 1], ["2021", 2], ["2022", 3]])
+        self.assertEqual((r["periodo_ultimo"], r["fuente"]["conjunto"]), ("2022", "une_rt_m"))
+        self.assertTrue(r["recogido_el"])
+
+    def test_render_desgloses(self):
+        with mock.patch("desgloses.call_tool", return_value=self.resp()):
+            b = {"paro-sexo-edad": D.recoger(D.POR_ID["paro-sexo-edad"])}
+        b["paro-sexo-edad"]["recogido_el"] = "2026-12-10 <x>"
+        html = D.render_desgloses(b, {}, "Aviso <MCP>")
+        for t in ("Mujeres, menores de 25", "Aviso &lt;MCP&gt;", "2026-12-10 &lt;x&gt;", "a=1&amp;b=2", "No se valora", "<svg"):
+            self.assertIn(t, html)
+        self.assertNotIn('href="/', html)
+        self.assertIn("Todavía no hay datos", D.render_desgloses({}, {}, ""))
 
 
 class Enlaces(unittest.TestCase):

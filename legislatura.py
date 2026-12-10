@@ -20,6 +20,7 @@ from collections import Counter
 from html import escape
 
 from cunadeitor import call_tool, read_resource
+from desgloses import POR_ID, recoger, render_desgloses
 
 BASE_DIA = "2026-11-29"
 BASE_LIMITE = "2026-12-06"  # una edición posterior a esta ya no es «la del 29-N»
@@ -364,23 +365,27 @@ def filas(catalogo, base, actual, xv, hist=None):
     return out
 
 
-def grafica(serie, periodo_base, titulo):
-    pts = [(str(p[0]), p[1]) for p in serie if len(p) > 1 and p[1] is not None]
-    if not pts:
+def sparkline(puntos, base_periodo=None, etiqueta="", decimales=None):
+    """SVG en línea de 160×36: España (continua), media UE si hay (discontinua) y línea base (vertical). "" con menos de 3 valores."""
+    num = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
+    pts = [p for p in puntos if len(p) > 1 and num(p[1])]
+    if len(pts) < 3:
         return ""
-    ancho, alto, m = 300, 80, 6
-    lo, hi = min(v for _, v in pts), max(v for _, v in pts)
-    xs = [(round(m + (ancho - 2 * m) * (i / (len(pts) - 1) if len(pts) > 1 else .5), 1),
-           round(alto - m - (alto - 2 * m) * ((v - lo) / (hi - lo) if hi > lo else .5), 1)) for i, (_, v) in enumerate(pts)]
-    i_base = max((i for i, (p, _) in enumerate(pts) if p <= periodo_base), default=None) if periodo_base else None
-    marca = f'<line x1="{xs[i_base][0]}" x2="{xs[i_base][0]}" y1="0" y2="{alto}" stroke="#a60" stroke-dasharray="3"/>' if i_base is not None else ""
-    desc = f"{titulo}: de {pts[0][1]} ({pts[0][0]}) a {pts[-1][1]} ({pts[-1][0]})"
-    if i_base is not None:
-        desc += f"; la marca señala la línea base ({pts[i_base][0]})"
-    linea = " ".join(f"{x},{y}" for x, y in xs)
-    return (f'<svg role="img" viewBox="0 0 {ancho} {alto}" width="{ancho}" height="{alto}"><title>{escape(desc)}</title>'
-            f'<polyline points="{linea}" fill="none" stroke="#036" stroke-width="1.5"/>{marca}'
-            f'<circle cx="{xs[-1][0]}" cy="{xs[-1][1]}" r="2.5" fill="#036"/></svg>')
+    ue = [(i, p[2]) for i, p in enumerate(pts) if len(p) > 2 and num(p[2])]
+    vals = [p[1] for p in pts] + [v for _, v in ue]
+    lo, hi, ancho, alto, m = min(vals), max(vals), 160, 36, 3
+    x = lambda i: round(m + (ancho - 2 * m) * i / (len(pts) - 1), 1)
+    y = lambda v: round(alto - m - (alto - 2 * m) * ((v - lo) / (hi - lo) if hi > lo else .5), 1)
+    linea = lambda xs, extra: f'<polyline points="{" ".join(f"{a},{b}" for a, b in xs)}" fill="none" {extra}/>'
+    out = linea([(x(i), y(p[1])) for i, p in enumerate(pts)], 'stroke="#036" stroke-width="1.5"')
+    if len(ue) > 1:
+        out += linea([(x(i), y(v)) for i, v in ue], 'stroke="#888" stroke-width="1.2" stroke-dasharray="3"')
+    ib = max((i for i, p in enumerate(pts) if str(p[0]) <= base_periodo), default=None) if base_periodo else None
+    if ib is not None:
+        out += f'<line x1="{x(ib)}" x2="{x(ib)}" y1="0" y2="{alto}" stroke="#a60" stroke-dasharray="2"/>'
+    fmt = lambda v: (f"{v:.{decimales}f}" if decimales is not None else str(v)).replace(".", ",")
+    desc = f"Evolución de {etiqueta}: {pts[0][0]} {fmt(pts[0][1])} → {pts[-1][0]} {fmt(pts[-1][1])}"
+    return f'<svg role="img" aria-label="{escape(desc, quote=True)}" viewBox="0 0 {ancho} {alto}" width="{ancho}" height="{alto}">{out}</svg>'
 
 
 def rango_comunidades(t):
@@ -420,7 +425,7 @@ def render_indicador(f, terr=None):
         cuerpo += (f"<p>Legislatura XV, hasta el día de la consulta ({escape(x['consulta'])}): {escape(x['al_empezar'] + ' → ' + x['al_acabar'] if 'al_empezar' in x else 'media ' + x.get('media_del_mandato', ''))}"
                    f" ({escape(x['valoracion'])}). {escape(x.get('frente_a_la_ue', ''))}</p>")
     if a:
-        cuerpo += grafica(a["serie"], b["periodo"] if b else None, c["nombre"])
+        cuerpo += sparkline(a["serie"], b["periodo"] if b else None, c["nombre"], b["decimales"] if b else None)
     if terr:
         cuerpo += terr
     if f["hist"]:
@@ -712,6 +717,58 @@ def render_diferencias(ids, por_id, bal_base, bal_hoy, aviso):
     return TERR_PAGE.format(title="Diferencias entre territorios · Legislatura", body=body)
 
 
+def frente_ue(base_i, serie):
+    """España frente a la media UE en la línea base y ahora: {base, ahora: {periodo, es, ue, dif}, tendencia}."""
+    def punto(periodo, es, ue):
+        return {"periodo": periodo, "es": es, "ue": ue, "dif": es - ue if es is not None and ue is not None else None}
+    pb = next((p for p in serie if str(p[0]) == base_i["periodo"]), None)
+    b = punto(base_i["periodo"], base_i["valor"], pb[2] if pb and len(pb) > 2 else None)
+    u = next((p for p in reversed(serie) if len(p) > 1 and p[1] is not None), None)  # último punto de España
+    a = punto(u[0], u[1], u[2] if len(u) > 2 else None) if u else punto(None, None, None)
+    if b["dif"] is None or a["dif"] is None:
+        tendencia = "sin datos"
+    else:
+        antes, ahora = (abs(round(x["dif"], base_i["decimales"])) for x in (b, a))  # con los decimales que se muestran
+        tendencia = "igual" if antes == ahora else ("se acerca a la media UE" if ahora < antes else "se aleja de la media UE")
+    return {"base": b, "ahora": a, "tendencia": tendencia}
+
+
+NOTA_EUROPA = ("Diferencia = España menos media UE, en la unidad del indicador. Acercarse o alejarse de la media no es en sí mejor ni peor. "
+               "La media UE de la línea base es la de la serie actual (puede estar revisada).")
+
+
+def render_europa(ids, por_id, base, actual, ue_base, ue_hoy, aviso):
+    def cel(p, dec, unidad):
+        if p["es"] is None:
+            return "sin dato"
+        n = lambda v: f"{v:.{dec}f}".replace(".", ",")
+        if p["ue"] is None:
+            return f"{escape(n(p['es']))} · sin dato UE ({escape(str(p['periodo']))})"
+        dif = f"{p['dif']:+.{dec}f}".replace(".", ",")
+        return f"{escape(n(p['es']))} · {escape(n(p['ue']))} · {escape(dif)} {escape(unidad)} ({escape(str(p['periodo']))})"
+
+    def puesto(t):
+        return f"{t['puesto']}.º de {t['de']} ({t['orden']})" if t else "sin dato"
+    areas = {}
+    for i in ids:
+        areas.setdefault(por_id[i]["c"]["seccion"], []).append(i)
+    secciones = ""
+    for area, lista in sorted(areas.items()):
+        filas_ = ""
+        for i in sorted(lista, key=lambda i: por_id[i]["c"]["nombre"]):
+            c, bi = por_id[i]["c"], base[i]
+            r = frente_ue(bi, actual[i]["serie"])
+            filas_ += (f'<tr><td><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></td><td>{cel(r["base"], bi["decimales"], c["unidad"])}</td>'
+                       f'<td>{cel(r["ahora"], bi["decimales"], c["unidad"])}</td><td>{escape(r["tendencia"])}</td>'
+                       f'<td>{escape(puesto(ue_base.get(i)))} → {escape(puesto(ue_hoy.get(i)))}</td>'
+                       f'<td>{sparkline(actual[i]["serie"], bi["periodo"], c["nombre"], bi["decimales"])}</td></tr>')
+        secciones += (f"<h2>{escape(area)}</h2><table><tr><th>Indicador</th><th>Línea base (España · UE · diferencia)</th>"
+                      f"<th>Ahora (España · UE · diferencia)</th><th>Tendencia</th><th>Puesto entre los 27</th><th>Evolución</th></tr>{filas_}</table>")
+    body = (f"<h1>España frente a la UE</h1><p class=\"aviso\">{escape(aviso)}</p><p>{escape(NOTA_EUROPA)} "
+            f"Gráficas: España (línea continua), media UE (discontinua) y línea base (vertical).</p>{secciones}")
+    return PAGE.format(title="España frente a la UE · Legislatura", body=body)
+
+
 def render_index(fs, principales, base, aviso, consulta, politica, terr_base, terr_hoy, novedades_html="", sin_base=None):
     areas = {}
     for f in fs:
@@ -726,7 +783,8 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
     body = (f"<h1>Informe de la legislatura: último dato frente a la línea base del 29-11-2026</h1>"
             f"<p class=\"aviso\">{escape(aviso)}</p>{novedades_html}"
             f"<p><a href=\"territorios/\">Por territorio</a>: el balance de cada comunidad autónoma y de cada provincia. "
-            f"<a href=\"territorios/diferencias.html\">Diferencias entre territorios</a>: cuánto se separan entre sí.</p>"
+            f"<a href=\"territorios/diferencias.html\">Diferencias entre territorios</a>: cuánto se separan entre sí. "
+            f"<a href=\"europa.html\">España frente a la UE</a> · <a href=\"desgloses.html\">Desgloses por sexo y edad</a>.</p>"
             f"<h2>Qué es la línea base</h2><p>El valor de cada indicador tal como estaba publicado el {BASE_DIA} (día de las elecciones). "
             f"Cada indicador usa la edición archivada más cercana al 29-N (la primera disponible, hasta el {BASE_LIMITE}); "
             f"las ediciones van del {min(b['edicion'] for b in base.values())} al {max(b['edicion'] for b in base.values())}. "
@@ -737,7 +795,7 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
             f"<h2>Recuento desde el 29-N</h2><p>Total: {texto_recuento(f['val'] for f in fs)}</p>"
             f"<table><tr><th>Área</th><th>Recuento</th></tr>{por_area}</table>"
             f"{render_sin_base(sin_base or {}, fs)}"
-            f"<h2>Indicadores principales</h2>{prin}{politica}")
+            f"<h2>Indicadores principales</h2><p>Gráficas: España (línea continua), media UE (discontinua) y línea base (vertical).</p>{prin}{politica}")
     return PAGE.format(title="Informe de la legislatura", body=body)
 
 
@@ -760,6 +818,11 @@ def main(root=pathlib.Path(".")):
     ids_t = ids_p + extra  # primero los principales, en su orden
     bal_base, f_bb = completar(leg / "territorios-balance-base.json", ids_t, lambda i: balance_territorios(i, base[i]["periodo"]))
     bal_hoy, f_bh = completar(hoy / "territorios-balance.json", ids_t, lambda i: balance_territorios(i, actual[i]["periodo"]))
+    ids_ue = [i for i in ids if i in base and i in actual and any(len(p) > 2 and p[2] is not None for p in actual[i]["serie"])]
+    ue_base, f_ub = completar(leg / "ue-base.json", ids_ue, lambda i: territorio(i, "paises_ue", base[i]["periodo"]))
+    ue_hoy, f_uh = completar(hoy / "ue.json", ids_ue, lambda i: territorio(i, "paises_ue", actual[i]["periodo"]))
+    d_base, f_db = completar(leg / "desgloses-base.json", list(POR_ID), lambda k: recoger(POR_ID[k]))
+    d_hoy, f_dh = completar(hoy / "desgloses.json", list(POR_ID), lambda k: recoger(POR_ID[k]))
     pol_xv, f_px = completar(leg / "xv-politica.json", POLITICA_XV, lambda k: POLITICA_XV[k]())
     pol_hoy, f_ph = completar(hoy / "politica.json", POLITICA_HOY, lambda k: POLITICA_HOY[k]())
     cis_b = fijar(leg / "cis-base.json", cis_base, f_ctx)
@@ -783,10 +846,13 @@ def main(root=pathlib.Path(".")):
     for area, v in areas.items():
         (out / f"{slug(area)}.html").write_text(render_area(area, v, aviso, consulta))
     n_terr = generar_territorios(out, ids_t, base, fs, bal_base, bal_hoy, aviso)
+    por_id = {f["c"]["id"]: f for f in fs}
+    (out / "europa.html").write_text(render_europa(ids_ue, por_id, base, actual, ue_base, ue_hoy, aviso))
+    (out / "desgloses.html").write_text(render_desgloses(d_base, d_hoy, aviso))
     (out / "datos.csv").write_text(render_csv(fs))
     (out / "historico.csv").write_text(render_historico_csv(hist))
     fallos = {"linea_base": f_base, "actual": f_act, "territorios_base": f_tb, "territorios_hoy": f_th,
-              "ids_territoriales": f_it, "balance_base": f_bb, "balance_hoy": f_bh, "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
+              "ids_territoriales": f_it, "ue_base": f_ub, "ue_hoy": f_uh, "desgloses_base": f_db, "desgloses_hoy": f_dh, "balance_base": f_bb, "balance_hoy": f_bh, "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
     print(f"ok {day}: {len(base)} con línea base, {len(actual)} con dato actual, {len(fs)} indicadores, {n_terr} páginas de territorio, {out}")
     print("recuento:", texto_recuento(f["val"] for f in fs))
     print("fallos:", {k: len(v) for k, v in fallos.items() if v} or "ninguno", f"({datetime.datetime.now() - t0})")

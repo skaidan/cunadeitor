@@ -1,0 +1,564 @@
+{
+ "tasa-paro": {
+  "periodo": "2026-Q2",
+  "puesto": 2,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pib-variacion-anual": {
+  "periodo": "2026-Q3",
+  "puesto": 10,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "ipc-general": {
+  "periodo": "2026-11",
+  "puesto": 8,
+  "de": 21,
+  "orden": "de mayor a menor"
+ },
+ "deuda-pib": {
+  "periodo": "2026-Q2",
+  "puesto": 5,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "deficit-pib": {
+  "periodo": "2025",
+  "puesto": 13,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "precio-vivienda": {
+  "periodo": "2026-Q2",
+  "puesto": 6,
+  "de": 26,
+  "orden": "de mayor a menor"
+ },
+ "tasa-paro-juvenil": {
+  "periodo": "2026-Q2",
+  "puesto": 4,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "tasa-empleo": {
+  "periodo": "2025",
+  "puesto": 24,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "paro-larga-duracion": {
+  "periodo": "2025",
+  "puesto": 2,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pib-per-capita": {
+  "periodo": "2025",
+  "puesto": 14,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "gasto-id-pib": {
+  "periodo": "2025",
+  "puesto": 14,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "gasto-publico-pib": {
+  "periodo": "2025",
+  "puesto": 17,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "ingresos-publicos-pib": {
+  "periodo": "2025",
+  "puesto": 16,
+  "de": 26,
+  "orden": "de mayor a menor"
+ },
+ "gasto-pensiones-proteccion-pib": null,
+ "gasto-defensa-pib": null,
+ "confianza-ue": {
+  "periodo": "2026-03",
+  "puesto": 21,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "confianza-gobierno": {
+  "periodo": "2026-03",
+  "puesto": 18,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "confianza-parlamento": {
+  "periodo": "2026-03",
+  "puesto": 19,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "imagen-ue-positiva": {
+  "periodo": "2026-03",
+  "puesto": 16,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "satisfaccion-democracia": {
+  "periodo": "2026-03",
+  "puesto": 14,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "rumbo-pais-correcto": {
+  "periodo": "2026-03",
+  "puesto": 16,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "inversion-publica-pib": {
+  "periodo": "2025",
+  "puesto": 25,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "inversion-transporte-pib": null,
+ "gasto-transporte-pib": null,
+ "gasto-sanidad-pib": null,
+ "gasto-educacion-pib": null,
+ "abandono-escolar": {
+  "periodo": "2025",
+  "puesto": 3,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "estudios-superiores-25-34": {
+  "periodo": "2025",
+  "puesto": 9,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "riesgo-pobreza": {
+  "periodo": "2025",
+  "puesto": 5,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "gini": {
+  "periodo": "2025",
+  "puesto": 9,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pobreza-infantil": {
+  "periodo": "2025",
+  "puesto": 1,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pobreza-mayores": {
+  "periodo": "2025",
+  "puesto": 15,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "renta-s80-s20": {
+  "periodo": "2025",
+  "puesto": 4,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "esperanza-vida": {
+  "periodo": "2024",
+  "puesto": 1,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "renovables": {
+  "periodo": "2025",
+  "puesto": 11,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "precio-luz-hogares": {
+  "periodo": "2026-S1",
+  "puesto": 12,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "precio-gas-hogares": {
+  "periodo": "2026-S1",
+  "puesto": 16,
+  "de": 23,
+  "orden": "de mayor a menor"
+ },
+ "dependencia-energetica": {
+  "periodo": "2024",
+  "puesto": 9,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "residuos-municipales-hab": {
+  "periodo": "2024",
+  "puesto": 22,
+  "de": 26,
+  "orden": "de mayor a menor"
+ },
+ "reciclaje-residuos-municipales": {
+  "periodo": "2024",
+  "puesto": 17,
+  "de": 26,
+  "orden": "de mayor a menor"
+ },
+ "edad-emancipacion": {
+  "periodo": "2025",
+  "puesto": 4,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "sobrecarga-vivienda": {
+  "periodo": "2025",
+  "puesto": 8,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "temporalidad": {
+  "periodo": "2025",
+  "puesto": 3,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "ninis": {
+  "periodo": "2025",
+  "puesto": 7,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "brecha-salarial": {
+  "periodo": "2024",
+  "puesto": 19,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "vacaciones-no-puede": {
+  "periodo": "2025",
+  "puesto": 8,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "gastos-imprevistos-no-puede": {
+  "periodo": "2025",
+  "puesto": 6,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "temperatura-vivienda-no-puede": {
+  "periodo": "2025",
+  "puesto": 4,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "comida-proteinas-no-puede": {
+  "periodo": "2025",
+  "puesto": 14,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "llegar-fin-de-mes": {
+  "periodo": "2025",
+  "puesto": 4,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "presion-fiscal": {
+  "periodo": "2025",
+  "puesto": 14,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pib-per-capita-ue100": {
+  "periodo": "2025",
+  "puesto": 14,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "muertes-trafico": {
+  "periodo": "2024",
+  "puesto": 18,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "natalidad": {
+  "periodo": "2025",
+  "puesto": 22,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "saldo-migratorio": {
+  "periodo": "2025",
+  "puesto": 2,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "solicitudes-asilo-100mil": null,
+ "asilo-reconocimiento-pct": null,
+ "gasolina-95": null,
+ "gasoleo-a": null,
+ "gasto-pensiones-pib": {
+  "periodo": "2024",
+  "puesto": 7,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "electricidad-renovables": {
+  "periodo": "2026-09",
+  "puesto": 16,
+  "de": 25,
+  "orden": "de mayor a menor"
+ },
+ "electricidad-eolica": {
+  "periodo": "2026-09",
+  "puesto": 15,
+  "de": 25,
+  "orden": "de mayor a menor"
+ },
+ "electricidad-solar": {
+  "periodo": "2026-09",
+  "puesto": 4,
+  "de": 25,
+  "orden": "de mayor a menor"
+ },
+ "electricidad-hidraulica": {
+  "periodo": "2026-09",
+  "puesto": 10,
+  "de": 25,
+  "orden": "de mayor a menor"
+ },
+ "electricidad-nuclear": {
+  "periodo": "2026-09",
+  "puesto": 8,
+  "de": 25,
+  "orden": "de mayor a menor"
+ },
+ "electricidad-gas": {
+  "periodo": "2026-09",
+  "puesto": 7,
+  "de": 25,
+  "orden": "de mayor a menor"
+ },
+ "electricidad-carbon": {
+  "periodo": "2026-09",
+  "puesto": 15,
+  "de": 24,
+  "orden": "de mayor a menor"
+ },
+ "electricidad-fosiles": {
+  "periodo": "2026-09",
+  "puesto": 11,
+  "de": 25,
+  "orden": "de mayor a menor"
+ },
+ "ahorro-hogares": {
+  "periodo": "2026-Q2",
+  "puesto": 13,
+  "de": 15,
+  "orden": "de mayor a menor"
+ },
+ "deuda-hogares": {
+  "periodo": "2025",
+  "puesto": 15,
+  "de": 26,
+  "orden": "de mayor a menor"
+ },
+ "margen-empresas": {
+  "periodo": "2026-Q2",
+  "puesto": 12,
+  "de": 17,
+  "orden": "de mayor a menor"
+ },
+ "inversion-empresas": {
+  "periodo": "2026-Q2",
+  "puesto": 9,
+  "de": 17,
+  "orden": "de mayor a menor"
+ },
+ "quiebras-empresas": {
+  "periodo": "2026-Q3",
+  "puesto": 9,
+  "de": 25,
+  "orden": "de mayor a menor"
+ },
+ "pib-consumo-hogares": {
+  "periodo": "2026-Q3",
+  "puesto": 9,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pib-consumo-publico": {
+  "periodo": "2026-Q3",
+  "puesto": 9,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pib-inversion": {
+  "periodo": "2026-Q3",
+  "puesto": 10,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pib-exportaciones": {
+  "periodo": "2026-Q3",
+  "puesto": 8,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pib-importaciones": {
+  "periodo": "2026-Q3",
+  "puesto": 11,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "consumo-hogares-pib": {
+  "periodo": "2025",
+  "puesto": 11,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "consumo-publico-pib": {
+  "periodo": "2025",
+  "puesto": 20,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "inversion-pib": {
+  "periodo": "2025",
+  "puesto": 17,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "exportaciones-pib": {
+  "periodo": "2025",
+  "puesto": 24,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "importaciones-pib": {
+  "periodo": "2025",
+  "puesto": 26,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "productividad-hora": {
+  "periodo": "2025",
+  "puesto": 12,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "productividad-hora-variacion": {
+  "periodo": "2025",
+  "puesto": 21,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "produccion-industrial": {
+  "periodo": "2026-10",
+  "puesto": 9,
+  "de": 11,
+  "orden": "de mayor a menor"
+ },
+ "precios-industriales": {
+  "periodo": "2026-10",
+  "puesto": 4,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "bono-10-anos": {
+  "periodo": "2026-10",
+  "puesto": 15,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "confianza-consumidor": {
+  "periodo": "2026-11",
+  "puesto": 2,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "sentimiento-economico": {
+  "periodo": "2026-11",
+  "puesto": 5,
+  "de": 26,
+  "orden": "de mayor a menor"
+ },
+ "poblacion-alquiler": {
+  "periodo": "2025",
+  "puesto": 15,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "poblacion-alquiler-mercado": {
+  "periodo": "2025",
+  "puesto": 11,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "alquiler-extranjeros": {
+  "periodo": "2025",
+  "puesto": 15,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "alquiler-nacionales": {
+  "periodo": "2025",
+  "puesto": 16,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "necesidades-medicas-no-atendidas": {
+  "periodo": "2025",
+  "puesto": 15,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "necesidades-medicas-lista-espera": {
+  "periodo": "2025",
+  "puesto": 11,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "camas-hospital": {
+  "periodo": "2024",
+  "puesto": 23,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pisa-matematicas": {
+  "periodo": "2025",
+  "puesto": 14,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pisa-lectura": {
+  "periodo": "2025",
+  "puesto": 14,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "pisa-ciencias": {
+  "periodo": "2025",
+  "puesto": 15,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "alumnos-por-profesor-primaria": {
+  "periodo": "2024",
+  "puesto": 17,
+  "de": 27,
+  "orden": "de mayor a menor"
+ },
+ "alumnos-por-profesor-eso": {
+  "periodo": "2024",
+  "puesto": 10,
+  "de": 25,
+  "orden": "de mayor a menor"
+ }
+}
