@@ -174,7 +174,49 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 - **Crecimiento de `data/`**: ~1,4 MB/día sin comprimir. Opciones: copias completas solo de los últimos 90 días y diferencias después, o mover el histórico a un release mensual. Decidir antes de que pese.
 - **Actions en Node 20**: subir las versiones de checkout y pages antes de que GitHub las retire.
 
-**Orden recomendado:** estacionalidad → estado de los datos y reintento del despliegue → BOE diario y resumen semanal → buscador y feed por territorio → crecimiento de `data/`. El resto, después.
+**6.7 Más fuentes del MCP (revisadas el 10-12-2026, sin usar aún).**
+- **Parámetros oficiales** (`parametros_oficiales`): salario mínimo, IPREM, IRAV, IRPH, pensiones, cotización, impuestos y energía. Copia diaria; cuando uno cambia (por BOE), entrada en el feed con la norma y su enlace. Página con el valor en la base y ahora.
+- **El bolsillo** (`calculadoras` y `calcular_tu_inflacion`): unos pocos perfiles fijos y declarados (por ejemplo, sueldo mediano, hogar con hijos o pensionista; inflación por tipo de hogar y comunidad). Se calculan en la base y ahora: «lo que ha subido la vida», «sueldo frente a precios», «años de sueldo para un piso» y cuota de hipoteca. Sin valorar; los perfiles se explican en la página.
+- **A fondo** (`datos_a_fondo`), con copia semanal y página cada uno:
+  - ejecución de la inversión del Estado (seguimiento del Gobierno);
+  - embalses;
+  - generación eléctrica;
+  - precios y consumo de alimentos;
+  - zonas tensionadas;
+  - viviendas sin residentes;
+  - pirámide de población;
+  - nacidos en el extranjero.
+- **Luz** (`en_directo`, `precio_luz_pvpc` y `precio_luz_mayorista`): precio diario desde la base, con gráfica.
+- **Gobierno** (`gobierno` y `seguimiento_del_gobierno`):
+  - Copia diaria del Gobierno; cuando cambia un ministro o una cartera, entrada en el feed.
+  - Días en funciones frente a otras legislaturas.
+  - El marcador de doce datos desde la toma de posesión, al lado del nuestro desde el 29-N.
+  - En cada página de comunidad, quién gobierna allí (`ver: comunidades`), como contexto.
+- **Elecciones por territorio** (`resultados_elecciones` con `lugar`): el resultado del 29-N y su cambio frente a 2023 en cada página de comunidad, provincia y municipio, como contexto, sin cruzarlo con los indicadores.
+- **CIS en el tiempo** (`barometro_cis`, `problemas_en_el_tiempo`): los principales problemas y la valoración de la economía en cada barómetro desde el 29-N, frente a la base fijada.
+- **Parlamento Europeo** (`parlamento_europeo`): qué votó cada partido español en las votaciones finales del Pleno, con un recuento por partido.
+- **Historias de ciudades** (`historias`): enlazar desde cada página de municipio las historias en las que sale (renta y edad, paro y renta…), con su aviso de que una correlación no explica la causa.
+- **Banco de España** (`consultar_bde`): más profundidad financiera (crédito nuevo, tipos de las hipotecas nuevas, morosidad), como los desgloses de Eurostat.
+- **Calidad del MCP** (`sobre_los_datos`): las erratas y las revisiones que publica la web, enlazadas a `memoria`. La hora de `control_de_calidad.recogida` va en la página de estado: si el MCP lleva días sin recoger, se avisa en vez de dar por nuevo lo que no lo es.
+- Descartados por ahora:
+  - `donde_vivir`, porque sus pesos son una opinión;
+  - `estudios_consumo` (OCU), porque no es oficial; solo entraría aparte y con aviso;
+  - `fuentes_lgtbi`, `problemas_de_suministro`, avisos y terremotos, porque quedan fuera del seguimiento.
+
+**6.8 Producto y confianza.**
+- **Metodología**: una página `metodologia.html` con:
+  - qué es la línea base de cada bloque (29-N archivado o primer dato recogido);
+  - cómo se valora y por qué hay indicadores neutrales;
+  - qué hace una IA (la extracción de titulares) y qué no;
+  - las fuentes y la licencia.
+- **Fe de erratas propia**: un registro de los errores de Cuñadeitor corregidos (fecha, qué estaba mal y desde cuándo), enlazado en el pie.
+- **Datos en JSON** además de CSV, por página, para quien quiera reutilizarlos.
+- **Tarjetas para compartir**: etiquetas Open Graph (título, descripción y la cifra principal) en cada página de indicador, territorio y municipio.
+- **Insertar en otra web**: una tarjeta mínima por indicador y territorio para usar en un iframe, como la que ofrece el MCP (`insertar_en_tu_web`).
+- **Vigilancia de la tarea de titulares**: la página de estado muestra la última extracción y la última verificación (por fechas de `data/titulares/`). Si pasa más de un día sin ninguna, se ve.
+- **Prueba de contrato semanal** con el MCP: un job que llama una vez a cada herramienta que usamos y comprueba las claves que leemos. Completa «Vigilar el MCP» (sección Calidad).
+
+**Orden recomendado:** estacionalidad → estado de los datos (con la recogida del MCP y la tarea de titulares) y reintento del despliegue → metodología → BOE diario, parámetros oficiales y cambios de Gobierno en el feed → resumen semanal → buscador y feed por territorio → el bolsillo y «a fondo» → crecimiento de `data/`. El resto, después.
 
 ### Calidad (transversal)
 
