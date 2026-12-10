@@ -258,8 +258,8 @@
   {
    "id": "prima-riesgo",
    "nombre": "Prima de riesgo",
-   "ultimo_dato": "65 puntos básicos (octubre de 2026)",
-   "en_un_anio": "Sube 12 puntos en un año",
+   "ultimo_dato": "60 puntos básicos (noviembre de 2026)",
+   "en_un_anio": "Sube 8 puntos en un año",
    "fuente": "Banco Central Europeo (rendimiento del bono a 10 años de España menos el de Alemania)",
    "enlace": "https://comovaespana.es/indicador/prima-riesgo/"
   },
@@ -435,14 +435,14 @@
   }
  ],
  "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
- "datos_actualizados": "2026-12-09T19:03:30.000Z",
+ "datos_actualizados": "2026-12-10T18:45:44.735Z",
  "enlace": "https://comovaespana.es",
  "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
  "lo_ultimo": {
   "titular": "La variación interanual del precio de la vivienda fue del 11,9 % en el tercer trimestre de 2026",
   "metodo": "plantillas",
   "version_editorial": 3,
-  "generado": "2026-12-10T11:06:54.156Z",
+  "generado": "2026-12-10T19:23:13.442Z",
   "puntos": [
    {
     "texto": "La variación interanual del precio de la vivienda fue del 11,9 % en el tercer trimestre de 2026. En el tercer trimestre de 2025, el dato era del 12,8 %. El índice del INE mide el precio de compra de vivienda nueva y usada; no mide el alquiler ni el precio de los anuncios.",
@@ -456,11 +456,11 @@
     "estado": null,
     "publicado_fuente": null,
     "observado_en_web": "2026-12-04",
-    "recogido": "2026-12-09T04:44:05.059Z",
+    "recogido": "2026-12-10T15:29:42.422Z",
     "valido_hasta": "2026-12-11T00:00:00.000Z"
    },
    {
-    "texto": "La subida salarial pactada en convenio fue del 3,06 % en 2026 (avance). El avance recoge los convenios registrados hasta el último mes disponible, antes de las revisiones por garantía salarial. No abarca todos los salarios.",
+    "texto": "La subida salarial pactada en convenio fue del 3,08 % en 2026 (avance). Se ha corregido el valor del mismo periodo: antes figuraba 3,06 %. El avance recoge los convenios registrados hasta el último mes disponible, antes de las revisiones por garantía salarial. No abarca todos los salarios.",
     "indicador": "convenios-subida-salarial",
     "periodo": "2026",
     "texto_periodo": "2026",
@@ -470,24 +470,39 @@
     },
     "estado": "avance",
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-05",
-    "recogido": "2026-12-04T18:35:40.000Z",
-    "valido_hasta": "2026-12-12T00:00:00.000Z"
+    "observado_en_web": "2026-12-10T18:54:34.576Z",
+    "recogido": "2026-12-10T15:05:37.000Z",
+    "valido_hasta": "2026-12-17T18:54:34.576Z"
    },
    {
-    "texto": "El precio mayorista de la electricidad fue de 210,12 €/MWh el 9 de diciembre de 2026. El 9 de diciembre de 2025, el dato era de 63,17 €/MWh. Es la media diaria del mercado diario peninsular, zona española de OMIE. No es el precio de la factura doméstica, que incluye otros componentes.",
-    "indicador": "precio-electricidad",
-    "periodo": "2026-12-09",
-    "texto_periodo": "9 de diciembre de 2026",
+    "texto": "Los embalses estaban al 57,1 % de su capacidad el 8 de diciembre de 2026. Es una medición semanal de las reservas de los embalses españoles.",
+    "indicador": "agua-embalsada",
+    "periodo": "2026-12-08",
+    "texto_periodo": "8 de diciembre de 2026",
     "fuente": {
-     "name": "OMIE, operador del mercado ibérico de electricidad",
-     "url": "https://www.omie.es/es/market-results/daily/daily-market/daily-hourly-price"
+     "name": "Ministerio para la Transición Ecológica, Boletín Hidrológico",
+     "url": "https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico.html"
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-09T05:09:39.000Z",
-    "recogido": "2026-12-09T04:44:05.059Z",
-    "valido_hasta": "2026-12-12T00:00:00.000Z"
+    "observado_en_web": "2026-12-10T16:36:03.000Z",
+    "recogido": "2026-12-10T15:29:42.422Z",
+    "valido_hasta": "2026-12-17T16:36:03.000Z"
+   },
+   {
+    "texto": "La gasolina 95 costaba de media 1,463 €/litro el 7 de diciembre de 2026. Es el precio de venta al público con impuestos observado el lunes, según el boletín semanal de la Comisión Europea.",
+    "indicador": "gasolina-95",
+    "periodo": "2026-12-07",
+    "texto_periodo": "7 de diciembre de 2026",
+    "fuente": {
+     "name": "Comisión Europea, Weekly Oil Bulletin",
+     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en"
+    },
+    "estado": null,
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-10T16:36:03.000Z",
+    "recogido": "2026-12-10T15:29:42.422Z",
+    "valido_hasta": "2026-12-17T16:36:03.000Z"
    },
    {
     "texto": "España tenía 19.953.529 hogares el 1 de octubre de 2026 (provisional). El 1 de octubre de 2025, el dato era de 19.709.515 hogares (provisional). Cuenta grupos de personas que viven en la misma vivienda familiar al inicio del trimestre.",
@@ -501,8 +516,23 @@
     "estado": "provisional",
     "publicado_fuente": null,
     "observado_en_web": "2026-12-05",
-    "recogido": "2026-12-09T04:44:05.059Z",
+    "recogido": "2026-12-10T15:29:42.422Z",
     "valido_hasta": "2026-12-12T00:00:00.000Z"
+   },
+   {
+    "texto": "El euríbor a 12 meses se situó en el 3,296 % el 9 de diciembre de 2026. El 9 de diciembre de 2025, el dato era del 2,268 %. Es una observación diaria, no la media mensual que se emplea como referencia en muchas hipotecas.",
+    "indicador": "euribor-12m-diario",
+    "periodo": "2026-12-09",
+    "texto_periodo": "9 de diciembre de 2026",
+    "fuente": {
+     "name": "Banco de España, tipos de interés (cuadro 1.7)",
+     "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/ti_1_7.csv"
+    },
+    "estado": null,
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-10T16:36:03.000Z",
+    "recogido": "2026-12-10T15:29:42.422Z",
+    "valido_hasta": "2026-12-15T00:00:00.000Z"
    }
   ],
   "nota": "Selección automática mediante reglas y plantillas; cada titular cuenta un hecho con su periodo y fuente. La recogida no acredita la fecha de publicación de la fuente."

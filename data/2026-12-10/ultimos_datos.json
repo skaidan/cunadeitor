@@ -1,5 +1,14 @@
 {
  "ultimos_dias": 7,
+ "informe_de_ultima_hora": {
+  "titulo": "La OCDE sitúa la presión fiscal media de sus países en el 34,2 % del PIB en 2025, la más alta registrada",
+  "organismo": "OCDE",
+  "publicado": "2026-12-10T10:51:39Z",
+  "entradilla": "La OCDE ha publicado sus Estadísticas tributarias 2026, que recogen cuánto recaudan en impuestos sus países miembros, entre ellos España. El informe da datos definitivos de 2024, datos provisionales de 2025 y un estudio sobre si los sistemas fiscales se parecen cada vez más.",
+  "enlace": "https://comovaespana.es/informes/2026-12-10-la-ocde-situa-la-presion-fiscal-media-de-sus-paises-en-el-34-2-del/",
+  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-10-la-ocde-situa-la-presion-fiscal-media-de-sus-paises-en-el-34-2-del\"` da el texto entero, sus gráficas y las series oficiales de contexto.",
+  "nota": "Resumen propio del informe de su organismo; sus conclusiones no son estadísticas oficiales de la web."
+ },
  "publicaciones": [
   {
    "fecha": "2026-12-04",
@@ -65,7 +74,7 @@
   }
  ],
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-09T19:03:30.000Z",
+ "datos_actualizados": "2026-12-10T18:45:44.735Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."

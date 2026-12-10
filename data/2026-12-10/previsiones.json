@@ -18,8 +18,8 @@
     "informe": "Previsiones económicas",
     "cuando_publica": "mayo y noviembre",
     "ultima_edicion": "Previsiones de otoño de 2026",
-    "ediciones_guardadas": 6,
-    "desde": "mayo de 2023",
+    "ediciones_guardadas": 7,
+    "desde": "noviembre de 2022",
     "web": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts_es"
    },
    {
@@ -50,27 +50,42 @@
     "variable": "Crecimiento del PIB",
     "unidad": "%",
     "que_se_compara": "Variación del PIB en volumen en el conjunto del año.",
-    "aun_sin_dato_real": "El dato de 2024 aún no se conoce: todas las cifras son previsiones.",
+    "dato_real": {
+     "valor": 3.67,
+     "texto": "Crecimiento del PIB en 2024: 3,7 % (dato de 2024, INE, Contabilidad Nacional Trimestral)",
+     "fuente": "INE, Contabilidad Nacional Trimestral",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=67824"
+    },
     "previsiones": [
      {
       "organismo": "Comisión Europea",
       "ediciones": [
        {
+        "edicion": "Previsiones de otoño de 2022",
+        "publicada": "noviembre de 2022",
+        "prevision": 2.04,
+        "desvio": -1.63,
+        "texto": "Comisión Europea: 2,0 % (otoño de 2022)"
+       },
+       {
         "edicion": "Previsiones de primavera de 2023",
         "publicada": "mayo de 2023",
         "prevision": 1.96,
+        "desvio": -1.71,
         "texto": "Comisión Europea: 2,0 % (primavera de 2023)"
        },
        {
         "edicion": "Previsiones de otoño de 2023",
         "publicada": "noviembre de 2023",
         "prevision": 1.66,
+        "desvio": -2.01,
         "texto": "Comisión Europea: 1,7 % (otoño de 2023)"
        },
        {
         "edicion": "Previsiones de primavera de 2024",
         "publicada": "mayo de 2024",
         "prevision": 2.14,
+        "desvio": -1.53,
         "texto": "Comisión Europea: 2,1 % (primavera de 2024)"
        }
       ]
@@ -82,18 +97,21 @@
         "edicion": "Economic Outlook 114, noviembre de 2023",
         "publicada": "noviembre de 2023",
         "prevision": 1.41,
+        "desvio": -2.26,
         "texto": "OCDE: 1,4 % (noviembre de 2023)"
        },
        {
         "edicion": "Economic Outlook 115, mayo de 2024",
         "publicada": "mayo de 2024",
         "prevision": 1.75,
+        "desvio": -1.92,
         "texto": "OCDE: 1,8 % (mayo de 2024)"
        },
        {
         "edicion": "Economic Outlook 116, diciembre de 2024",
         "publicada": "diciembre de 2024",
         "prevision": 3.04,
+        "desvio": -0.63,
         "texto": "OCDE: 3,0 % (diciembre de 2024)"
        }
       ]
@@ -105,36 +123,42 @@
         "edicion": "Proyecciones de junio de 2022",
         "publicada": "junio de 2022",
         "prevision": 2.6,
+        "desvio": -1.07,
         "texto": "Banco de España: 2,6 % (junio de 2022)"
        },
        {
         "edicion": "Proyecciones de diciembre de 2022",
         "publicada": "diciembre de 2022",
         "prevision": 2.7,
+        "desvio": -0.97,
         "texto": "Banco de España: 2,7 % (diciembre de 2022)"
        },
        {
         "edicion": "Proyecciones de junio de 2023",
         "publicada": "junio de 2023",
         "prevision": 2.2,
+        "desvio": -1.47,
         "texto": "Banco de España: 2,2 % (junio de 2023)"
        },
        {
         "edicion": "Proyecciones de diciembre de 2023",
         "publicada": "diciembre de 2023",
         "prevision": 1.6,
+        "desvio": -2.07,
         "texto": "Banco de España: 1,6 % (diciembre de 2023)"
        },
        {
         "edicion": "Proyecciones de junio de 2024",
         "publicada": "junio de 2024",
         "prevision": 2.3,
+        "desvio": -1.37,
         "texto": "Banco de España: 2,3 % (junio de 2024)"
        },
        {
         "edicion": "Proyecciones de diciembre de 2024",
         "publicada": "diciembre de 2024",
         "prevision": 3.1,
+        "desvio": -0.57,
         "texto": "Banco de España: 3,1 % (diciembre de 2024)"
        }
       ]
@@ -150,6 +174,12 @@
      {
       "organismo": "Comisión Europea",
       "ediciones": [
+       {
+        "edicion": "Previsiones de otoño de 2022",
+        "publicada": "noviembre de 2022",
+        "prevision": 2.35,
+        "texto": "Comisión Europea: 2,4 % (otoño de 2022)"
+       },
        {
         "edicion": "Previsiones de primavera de 2023",
         "publicada": "mayo de 2023",
@@ -250,6 +280,13 @@
      {
       "organismo": "Comisión Europea",
       "ediciones": [
+       {
+        "edicion": "Previsiones de otoño de 2022",
+        "publicada": "noviembre de 2022",
+        "prevision": 12.6,
+        "desvio": 1.26,
+        "texto": "Comisión Europea: 12,6 % (otoño de 2022)"
+       },
        {
         "edicion": "Previsiones de primavera de 2023",
         "publicada": "mayo de 2023",
@@ -363,6 +400,13 @@
       "organismo": "Comisión Europea",
       "ediciones": [
        {
+        "edicion": "Previsiones de otoño de 2022",
+        "publicada": "noviembre de 2022",
+        "prevision": -3.63,
+        "desvio": -0.43,
+        "texto": "Comisión Europea: -3,6 % del PIB (otoño de 2022)"
+       },
+       {
         "edicion": "Previsiones de primavera de 2023",
         "publicada": "mayo de 2023",
         "prevision": -3.32,
@@ -427,6 +471,13 @@
      {
       "organismo": "Comisión Europea",
       "ediciones": [
+       {
+        "edicion": "Previsiones de otoño de 2022",
+        "publicada": "noviembre de 2022",
+        "prevision": 112.06,
+        "desvio": 10.66,
+        "texto": "Comisión Europea: 112,1 % del PIB (otoño de 2022)"
+       },
        {
         "edicion": "Previsiones de primavera de 2023",
         "publicada": "mayo de 2023",
@@ -504,8 +555,8 @@
     "informe": "Previsiones económicas",
     "cuando_publica": "mayo y noviembre",
     "ultima_edicion": "Previsiones de otoño de 2026",
-    "ediciones_guardadas": 6,
-    "desde": "mayo de 2023",
+    "ediciones_guardadas": 7,
+    "desde": "noviembre de 2022",
     "web": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts_es"
    },
    {
@@ -536,7 +587,12 @@
     "variable": "Crecimiento del PIB",
     "unidad": "%",
     "que_se_compara": "Variación del PIB en volumen en el conjunto del año.",
-    "aun_sin_dato_real": "El dato de 2025 aún no se conoce: todas las cifras son previsiones.",
+    "dato_real": {
+     "valor": 2.59,
+     "texto": "Crecimiento del PIB en 2025: 2,6 % (dato de 2025, INE, Contabilidad Nacional Trimestral)",
+     "fuente": "INE, Contabilidad Nacional Trimestral",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=67824"
+    },
     "previsiones": [
      {
       "organismo": "FMI",
@@ -545,6 +601,7 @@
         "edicion": "Perspectivas de la economía mundial, octubre de 2025",
         "publicada": "octubre de 2025",
         "prevision": 2.91,
+        "desvio": 0.32,
         "texto": "FMI: 2,9 % (octubre de 2025)"
        }
       ]
@@ -556,18 +613,21 @@
         "edicion": "Previsiones de otoño de 2023",
         "publicada": "noviembre de 2023",
         "prevision": 2.05,
+        "desvio": -0.54,
         "texto": "Comisión Europea: 2,1 % (otoño de 2023)"
        },
        {
         "edicion": "Previsiones de primavera de 2024",
         "publicada": "mayo de 2024",
         "prevision": 1.95,
+        "desvio": -0.64,
         "texto": "Comisión Europea: 2,0 % (primavera de 2024)"
        },
        {
         "edicion": "Previsiones de otoño de 2025",
         "publicada": "noviembre de 2025",
         "prevision": 2.87,
+        "desvio": 0.28,
         "texto": "Comisión Europea: 2,9 % (otoño de 2025)"
        }
       ]
@@ -579,30 +639,35 @@
         "edicion": "Economic Outlook 114, noviembre de 2023",
         "publicada": "noviembre de 2023",
         "prevision": 1.99,
+        "desvio": -0.6,
         "texto": "OCDE: 2,0 % (noviembre de 2023)"
        },
        {
         "edicion": "Economic Outlook 115, mayo de 2024",
         "publicada": "mayo de 2024",
         "prevision": 2,
+        "desvio": -0.59,
         "texto": "OCDE: 2,0 % (mayo de 2024)"
        },
        {
         "edicion": "Economic Outlook 116, diciembre de 2024",
         "publicada": "diciembre de 2024",
         "prevision": 2.28,
+        "desvio": -0.31,
         "texto": "OCDE: 2,3 % (diciembre de 2024)"
        },
        {
         "edicion": "Economic Outlook 117, junio de 2025",
         "publicada": "junio de 2025",
         "prevision": 2.41,
+        "desvio": -0.18,
         "texto": "OCDE: 2,4 % (junio de 2025)"
        },
        {
         "edicion": "Economic Outlook 118, diciembre de 2025",
         "publicada": "diciembre de 2025",
         "prevision": 2.87,
+        "desvio": 0.28,
         "texto": "OCDE: 2,9 % (diciembre de 2025)"
        }
       ]
@@ -614,36 +679,42 @@
         "edicion": "Proyecciones de junio de 2023",
         "publicada": "junio de 2023",
         "prevision": 2.1,
+        "desvio": -0.49,
         "texto": "Banco de España: 2,1 % (junio de 2023)"
        },
        {
         "edicion": "Proyecciones de diciembre de 2023",
         "publicada": "diciembre de 2023",
         "prevision": 1.9,
+        "desvio": -0.69,
         "texto": "Banco de España: 1,9 % (diciembre de 2023)"
        },
        {
         "edicion": "Proyecciones de junio de 2024",
         "publicada": "junio de 2024",
         "prevision": 1.9,
+        "desvio": -0.69,
         "texto": "Banco de España: 1,9 % (junio de 2024)"
        },
        {
         "edicion": "Proyecciones de diciembre de 2024",
         "publicada": "diciembre de 2024",
         "prevision": 2.5,
+        "desvio": -0.09,
         "texto": "Banco de España: 2,5 % (diciembre de 2024)"
        },
        {
         "edicion": "Proyecciones de junio de 2025",
         "publicada": "junio de 2025",
         "prevision": 2.4,
+        "desvio": -0.19,
         "texto": "Banco de España: 2,4 % (junio de 2025)"
        },
        {
         "edicion": "Proyecciones de diciembre de 2025",
         "publicada": "diciembre de 2025",
         "prevision": 2.9,
+        "desvio": 0.31,
         "texto": "Banco de España: 2,9 % (diciembre de 2025)"
        }
       ]
@@ -1114,8 +1185,8 @@
     "informe": "Previsiones económicas",
     "cuando_publica": "mayo y noviembre",
     "ultima_edicion": "Previsiones de otoño de 2026",
-    "ediciones_guardadas": 6,
-    "desde": "mayo de 2023",
+    "ediciones_guardadas": 7,
+    "desde": "noviembre de 2022",
     "web": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts_es"
    },
    {
@@ -1718,8 +1789,8 @@
     "informe": "Previsiones económicas",
     "cuando_publica": "mayo y noviembre",
     "ultima_edicion": "Previsiones de otoño de 2026",
-    "ediciones_guardadas": 6,
-    "desde": "mayo de 2023",
+    "ediciones_guardadas": 7,
+    "desde": "noviembre de 2022",
     "web": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts_es"
    },
    {
