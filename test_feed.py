@@ -57,6 +57,15 @@ class Feed(unittest.TestCase):
         html = F.entradas(self.root, HOY)[1]["html"]
         self.assertIn("frente a la línea base: mejor", html)
 
+    def test_novedad_estacional_usa_el_ritmo_interanual(self):
+        base = {**BASE, "periodo": "2026-10", "unidad": "personas"}
+        escribir(self.root, "data/legislatura/linea-base.json", {"x": base})
+        escribir(self.root, "data/legislatura/estacionales.json", {"x": {"fuerza": 0.9, "estacional": True, "frecuencia": "mensual"}})
+        serie = [["2025-10", 100.0], ["2025-11", 100.0], ["2026-10", 99.0], ["2026-11", 90.0]]  # interanual -1 % → -10 %: baja más
+        escribir(self.root, "data/2026-12-10/indicadores.json", {"x": dato("2026-10", 99.0)})
+        escribir(self.root, "data/2026-12-11/indicadores.json", {"x": {**dato("2026-11", 90.0), "serie": serie}})
+        self.assertIn("frente a la línea base: mejor", F.entradas(self.root, HOY)[0]["html"])
+
     def test_record_ya_visto_no_se_repite(self):
         montar(self.root, {"2026-12-10": {"x": dato("2026-Q2", 10.0, contexto_historico=REC)},
                            "2026-12-11": {"x": dato("2026-Q2", 10.0, contexto_historico=REC)}})

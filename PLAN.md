@@ -143,9 +143,13 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 
 **6.1 Que nada engañe (primero).**
 - **Estacionalidad.** Los indicadores mensuales con estacionalidad (paro registrado, afiliación, turismo…) comparan hoy el último dato con el del 29-N, y el cambio puede ser solo de calendario. Valorarlos por su variación interanual (ahora frente a hace un año, comparada con la misma en la base) o marcar «estacional». Afecta a `valorar`, a la portada y a los territorios.
+  **Hecho (10-12-2026):** `fuerza_estacional` (media móvil centrada 2×12 o 2×4, parte estacional por mes o trimestre, fuerza = 1 - var(resto)/var(estacional+resto); estacional desde 0,6) fijada en `data/legislatura/estacionales.json` con la serie del primer día (127 de 286 mensuales y trimestrales). Un estacional con otro mes o trimestre que la base se valora por su ritmo interanual (`valoracion`, que usan la portada, `novedades` y `feed.py`); en territorios y municipios sale `sin_valorar` con marca.
+  Además: `interanual` en cada fila, en las páginas y en `datos.csv` (`interanual_base`, `interanual_ahora`, con la serie actual). Fuera: los 7 indicadores nuevos del catálogo y la copia de hoy no traen `variacion_anual` del MCP hasta la próxima copia; las series con saltos anuales (pensiones, salario mínimo) salen estacionales.
 - **Revisiones mezcladas.** Marcar cuándo el cambio frente a la base viene sobre todo de una revisión del pasado y no de un dato nuevo (enlazar con `memoria.py`).
 - **Estado de los datos.** Página `site/estado.html` con los fallos no críticos de cada bloque (territorios, UE, desgloses, municipios, titulares) y cuándo se actualizó cada uno por última vez, sin tener que mirar el log de Actions.
 - **Despliegue.** Un reintento en `deploy-pages` para el error transitorio «No artifacts named github-pages» (visto el 10-12-2026).
+
+- **Redondeo de `cambio`** (pendiente): 84,00 → 84,05 años se muestra como «84,0 → 84,1» y «Cambio: +0,0» (0,05 redondeado a la baja en coma flotante). Usar `Decimal` con ROUND_HALF_UP, igual que en los textos del MCP.
 
 **6.2 Seguimiento del Gobierno y del Parlamento (MCP, sin usar aún).**
 - **BOE diario** (`en_directo`, `boe_de_hoy`): leyes, decretos-ley y nombramientos de la XVI, con lista acumulada y entrada en el feed.

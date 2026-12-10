@@ -13,7 +13,7 @@ import pathlib
 from collections import Counter
 from html import escape
 
-from legislatura import cargar_copias, leer, novedades, slug, valorar
+from legislatura import cargar_copias, leer, novedades, slug, valoracion
 from memoria import revisiones
 from titulares import cargar_candidatos, ficheros
 
@@ -38,7 +38,7 @@ def lista(items, total):
     return f"<ul>{''.join(items[:MAX_LISTA])}</ul>{mas}"
 
 
-def entradas_novedades(copias, base):
+def entradas_novedades(copias, base, estac=frozenset()):
     out = []
     for (_, a), (fecha, b) in zip(copias, copias[1:]):
         nov = novedades(a, b)
@@ -46,7 +46,7 @@ def entradas_novedades(copias, base):
             continue
         items = []
         for i, antes, ahora in nov:
-            val = valorar(base[i], ahora, base[i]["mejor_si"], base[i]["decimales"]) if i in base else "sin_valorar"
+            val = valoracion(base[i], ahora, i in estac)[0] if i in base else "sin_valorar"
             nombre = base[i]["nombre"] if i in base else i
             items.append(f'<li><a href="{escape(url_indicador(i, base))}">{escape(nombre)}</a>: {escape(antes["texto"])} → '
                          f'{escape(ahora["texto"])} (frente a la línea base: {escape(val.replace("_", " "))})</li>')
@@ -114,7 +114,8 @@ def entradas(root, hoy):
     """Todas las entradas de los últimos DIAS días, las más recientes primero."""
     copias = cargar_copias(root)
     base = leer(root / "data" / "legislatura" / "linea-base.json")
-    todas = (entradas_novedades(copias, base) + entradas_records(copias, base)
+    est = leer(root / "data" / "legislatura" / "estacionales.json")
+    todas = (entradas_novedades(copias, base, frozenset(i for i, e in est.items() if e["estacional"])) + entradas_records(copias, base)
              + entradas_titulares(root) + entradas_revisiones(copias, base))
     desde = (hoy - datetime.timedelta(days=DIAS)).isoformat()
     return sorted((e for e in todas if desde <= e["fecha"] <= hoy.isoformat()), key=lambda e: (e["fecha"], e["id"]), reverse=True)

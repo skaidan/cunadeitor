@@ -125,7 +125,7 @@ class T(unittest.TestCase):
     def test_csv_cabecera(self):
         rows = list(csv.reader(io.StringIO(L.render_csv(self.ficha()))))
         self.assertEqual(rows[0], ["id", "nombre", "seccion", "unidad", "base_periodo", "base_valor", "edicion_base",
-                                   "actual_periodo", "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion"])
+                                   "actual_periodo", "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion", "interanual_base", "interanual_ahora"])  # columnas nuevas de interanual
         self.assertEqual(rows[1][9], "mejor")
 
     def test_historico(self):
@@ -579,6 +579,156 @@ class Municipios(unittest.TestCase):
             self.assertNotIn('href="/', idx)
             self.assertTrue((pathlib.Path(d) / "municipios" / "datos.csv").exists())
             self.assertTrue((pathlib.Path(d) / "municipios" / "muni-pueblo-b-00001.csv").exists())
+
+
+class Estacionalidad(unittest.TestCase):
+    def test_interanual_periodos(self):
+        m = [["2025-11", 100.0], ["2026-11", 110.0]]
+        r = L.interanual(m, "2026-11", "personas")
+        self.assertEqual((r["desde"], r["antes"], r["tipo"]), ("2025-11", 100.0, "%"))
+        self.assertAlmostEqual(r["valor"], 10.0)
+        r = L.interanual([["2025-Q3", 8.0], ["2026-Q3", 7.5]], "2026-Q3", "%")
+        self.assertEqual((r["tipo"], r["desde"]), ("puntos", "2025-Q3"))
+        self.assertAlmostEqual(r["valor"], -0.5)
+        self.assertEqual(L.interanual([["2025", 5], ["2026", 6]], "2026", "índice (2015 = 100)")["tipo"], "puntos")
+        self.assertEqual(L.interanual([["2025", 5], ["2026", 6]], "2026", "UE = 100")["tipo"], "puntos")
+        self.assertEqual(L.interanual([["2025-S1", 5], ["2026-S1", 6]], "2026-S1", "€")["desde"], "2025-S1")
+
+    def test_interanual_semanal_con_tolerancia(self):
+        serie = [["2025-12-01", 10.0], ["2025-12-04", 20.0], ["2026-12-03", 30.0]]
+        self.assertEqual(L.interanual(serie, "2026-12-03", "€")["desde"], "2025-12-04")  # 365 días antes es el 2025-12-03: el 04 es el más cercano
+        self.assertIsNone(L.interanual([["2025-11-20", 10.0], ["2026-12-03", 30.0]], "2026-12-03", "€"))  # a más de 3 días
+        self.assertEqual(L.interanual([["2025-12-06", 10.0], ["2026-12-03", 30.0]], "2026-12-03", "€")["desde"], "2025-12-06")  # justo 3 días
+
+    def test_interanual_sin_datos_o_base_cero(self):
+        self.assertIsNone(L.interanual([["2026-11", 1.0]], "2026-11", "€"))  # sin dato un año antes
+        self.assertIsNone(L.interanual([["2025-11", 0.0], ["2026-11", 1.0]], "2026-11", "€"))  # base 0: sin %
+        self.assertEqual(L.interanual([["2025-11", 0.0], ["2026-11", 1.0]], "2026-11", "%")["valor"], 1.0)  # puntos sí
+        self.assertIsNone(L.interanual([["2025-11", 1.0], ["2026-11", None]], "2026-11", "€"))
+        self.assertEqual(L.texto_interanual({"valor": -0.34, "tipo": "%", "etiqueta": "%"}, 3), "-0,3 %")
+        self.assertEqual(L.texto_interanual({"valor": 1.234, "tipo": "puntos", "etiqueta": "puntos"}, 2), "+1,23 puntos")
+        self.assertEqual(L.texto_interanual(None, 2), "sin dato")
+
+    @staticmethod
+    def mensual(f, n=48):
+        return [[f"{2023 + i // 12}-{i % 12 + 1:02d}", f(i)] for i in range(n)]
+
+    def test_fuerza_estacional(self):
+        import math
+        fuerte = self.mensual(lambda i: 100 + 0.5 * i + 10 * math.sin(2 * math.pi * i / 12))
+        self.assertGreaterEqual(L.fuerza_estacional(fuerte, "mensual"), 0.6)
+        ruido = self.mensual(lambda i: 100 + 0.5 * i + ((i * 7919) % 13 - 6) * 0.4)  # tendencia lineal con ruido determinista
+        self.assertLess(L.fuerza_estacional(ruido, "mensual"), 0.6)
+        self.assertIsNone(L.fuerza_estacional(fuerte[:30], "mensual"))  # menos de 3 años
+        self.assertIsNone(L.fuerza_estacional(fuerte[:12] + fuerte[14:], "mensual"))  # huecos
+        self.assertIsNone(L.fuerza_estacional(fuerte, "diaria"))
+        trim = [[f"{2023 + i // 4}-Q{i % 4 + 1}", 50 + (10, 0, 5, -3)[i % 4] + 0.2 * i] for i in range(16)]
+        self.assertGreaterEqual(L.fuerza_estacional(trim, "trimestral"), 0.6)
+        r = L.estacionalidad(fuerte, "2026-12")
+        self.assertEqual((r["estacional"], r["frecuencia"]), (True, "mensual"))
+        self.assertIsNone(L.estacionalidad(fuerte, "2026"))
+
+    B = {"periodo": "2026-10", "valor": 100.0, "mejor_si": "baja", "decimales": 1, "unidad": "personas", "nombre": "X"}
+
+    def serie(self, ahora, base_ia, ahora_ia):
+        """Serie con 2025-10 y 2025-11 elegidos para dar el interanual de la base y de ahora."""
+        return [["2025-10", 100.0 / (1 + base_ia / 100)], ["2025-11", ahora / (1 + ahora_ia / 100)], ["2026-10", 100.0], ["2026-11", ahora]]
+
+    def test_valoracion_estacional_por_ritmo(self):
+        a = lambda ahora, bi, ai: {"periodo": "2026-11", "valor": ahora, "serie": self.serie(ahora, bi, ai)}
+        # otro mes del año: con mejor_si baja, una caída interanual mayor ahora sale «mejor»
+        v, ritmo = L.valoracion(self.B, a(120.0, -1.0, -5.0), True)
+        self.assertEqual(v, "mejor")  # aunque el nivel (100 → 120) sería «peor» sin la estacionalidad
+        self.assertEqual(L.valoracion(self.B, a(120.0, -1.0, -5.0), False), ("peor", None))
+        self.assertEqual(L.valoracion(self.B, a(120.0, -5.0, -1.0), True)[0], "peor")
+        self.assertAlmostEqual(ritmo["ahora"]["valor"], -5.0)
+        # el mismo mes del año (12 meses después): se compara directamente
+        igual = {"periodo": "2027-10", "valor": 90.0, "serie": [["2026-10", 100.0], ["2027-10", 90.0]]}
+        self.assertEqual(L.valoracion(self.B, igual, True), ("mejor", None))
+        # el mismo periodo: sin dato nuevo
+        self.assertEqual(L.valoracion(self.B, {"periodo": "2026-10", "valor": 1.0, "serie": []}, True)[0], "sin_dato_nuevo")
+        # falta un interanual
+        sin = {"periodo": "2026-11", "valor": 120.0, "serie": [["2026-10", 100.0], ["2026-11", 120.0]]}
+        self.assertEqual(L.valoracion(self.B, sin, True)[0], "sin_valorar")
+
+    def test_tipo_interanual_por_unidad(self):
+        r = L.interanual([["2025", 80.1], ["2026", 80.2]], "2026", "años")
+        self.assertEqual((r["tipo"], r["etiqueta"]), ("unidad", "años"))
+        self.assertEqual(L.texto_interanual(r, 1), "+0,1 años")
+        self.assertEqual(L.texto_interanual(L.interanual([["2025", 10], ["2026", 12]], "2026", "días"), 0), "+2 días")
+        self.assertEqual(L.interanual([["2025", 1.0], ["2026", 1.3]], "2026", "asuntos por cada resuelto")["tipo"], "unidad")
+        self.assertEqual(L.interanual([["2025", 1.0], ["2026", 1.3]], "2026", "puntos básicos")["etiqueta"], "puntos básicos")
+        self.assertEqual(L.interanual([["2025", 1.0], ["2026", 1.3]], "2026", "%")["etiqueta"], "puntos")
+        r = L.interanual([["2025", 100.0], ["2026", 110.0]], "2026", "personas")
+        self.assertEqual((r["tipo"], round(r["valor"], 6)), ("%", 10.0))
+        for u in ("por 100.000 habitantes", "€", "personas en 12 meses", "miles de personas"):  # cantidades y tasas: relativo
+            self.assertEqual(L.tipo_interanual(u)[0], "%", u)
+
+    def mensual_por_anios(self, f, n=48):
+        return [[f"{2023 + i // 12}-{i % 12 + 1:02d}", f(i)] for i in range(n)]
+
+    def test_escalon_unico_no_es_estacional_y_salto_anual_si(self):
+        escalon = self.mensual_por_anios(lambda i: 100.0 if i < 30 else 110.0)  # sube de golpe una vez y se queda plano
+        self.assertLess(L.correlacion_anual(escalon, "mensual"), L.CORRELACION_MINIMA)
+        self.assertFalse(L.estacionalidad(escalon, "2026-12")["estacional"])
+        salto = self.mensual_por_anios(lambda i: 100.0 + 10 * (i // 12) + 0.001 * (i % 7))  # revalorización cada enero
+        r = L.estacionalidad(salto, "2026-12")
+        self.assertTrue(r["estacional"], r)
+        self.assertGreaterEqual(r["correlacion"], L.CORRELACION_MINIMA)
+
+    def test_ya_es_variacion_anual(self):
+        c = {"id": "x", "nombre": "IPC", "seccion": "S", "unidad": "%", "enlace": "https://c/x", "fuente": "f"}
+        b = {**self.B, "unidad": "%", "texto": "4", "edicion": "2026-11-30"}
+        a = {"periodo": "2026-11", "valor": 4.1, "texto": "4,1 %", "ya_variacion_anual": True,
+             "variacion_anual": {"texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."},
+             "serie": [["2025-10", 3.0], ["2025-11", 3.0], ["2026-10", 4.0], ["2026-11", 4.1]]}
+        fs = L.filas([c], {"x": b}, {"x": a}, {}, None, frozenset({"x"}))
+        self.assertIsNone(fs[0]["ia_ahora"])
+        self.assertIsNone(fs[0]["ritmo"])  # tampoco entra en la regla estacional
+        html = L.render_indicador(fs[0])
+        self.assertIn("Ya es una variación anual", html)
+        self.assertNotIn("Interanual ahora", html)
+        fila = list(csv.DictReader(io.StringIO(L.render_csv(fs))))[0]
+        self.assertEqual(fila["interanual_ahora"], "ya es una variación anual")
+        r = {"ultimo_dato": {"periodo": "p", "valor": 1, "texto": "1"}, "serie": {"puntos": []}, "variacion_anual": a["variacion_anual"]}
+        with mock.patch("legislatura.call_tool", return_value=r):
+            self.assertTrue(L.dato_actual("x")["ya_variacion_anual"])
+        with mock.patch("legislatura.call_tool", return_value={**r, "variacion_anual": {"texto": "Sube 1 % en un año", "comparado_con": "2025"}}):
+            self.assertNotIn("ya_variacion_anual", L.dato_actual("x"))
+
+    def test_filas_marca_y_csv(self):
+        c = {"id": "x", "nombre": "X", "seccion": "S", "unidad": "personas", "enlace": "https://c/x", "fuente": "f"}
+        a = {"periodo": "2026-11", "valor": 120.0, "texto": "120", "serie": self.serie(120.0, -1.0, -5.0)}
+        b = {**self.B, "texto": "100", "edicion": "2026-11-30"}
+        fs = L.filas([c], {"x": b}, {"x": a}, {}, None, frozenset({"x"}))
+        self.assertEqual(fs[0]["val"], "mejor")
+        html = L.render_indicador(fs[0])
+        self.assertIn("Serie estacional: se valora el ritmo interanual", html)
+        self.assertIn("Interanual ahora: -5,0 %", html)
+        self.assertIn("Interanual en la línea base: -1,0 %", html)
+        fila = list(csv.DictReader(io.StringIO(L.render_csv(fs))))[0]
+        self.assertEqual((fila["interanual_base"], fila["interanual_ahora"], fila["valoracion"]), ("-1,0 %", "-5,0 %", "mejor"))
+        self.assertNotIn("Serie estacional", L.render_indicador(L.filas([c], {"x": b}, {"x": a}, {})[0]))
+
+    def test_territorio_estacional_sin_valorar(self):
+        base = {"x": {"id": "x", "nombre": "X", "seccion": "S", "unidad": "%", "mejor_si": "baja", "decimales": 1, "periodo": "2026-10", "valor": 5.0}}
+        t = lambda per, v: {"comunidades": {"periodo": per, "orden": "o", "de": 2, "espana": None, "territorios": {"A": {"puesto": 1, "valor": v, "texto": str(v)}}}}
+        tb, th = {"x": t("2026-10", 5.0)}, {"x": t("2026-11", 4.0)}
+        f = L.balance_territorio("comunidades", "A", ["x"], base, tb, th, frozenset({"x"}))[0]
+        self.assertEqual(f["val"], "sin_valorar")
+        self.assertEqual(f["a"]["puesto"], 1)  # el puesto sigue
+        self.assertEqual(L.balance_territorio("comunidades", "A", ["x"], base, tb, th)[0]["val"], "mejor")  # no estacional: como siempre
+        mismo = {"x": t("2027-10", 4.0)}
+        self.assertEqual(L.balance_territorio("comunidades", "A", ["x"], base, tb, mismo, frozenset({"x"}))[0]["val"], "mejor")
+        por_id = {"x": {"c": {"id": "x", "nombre": "X", "enlace": "https://c/x"}}}
+        self.assertIn("Serie estacional", L.render_fila_territorio("comunidades", f, por_id))
+
+    def test_municipio_estacional_sin_valorar(self):
+        base = {"00001": {"datos": {"x": ["2026-10", 5.0, "t", None]}}}
+        hoy = {"00001": {"datos": {"x": ["2026-11", 4.0, "t", None]}}}
+        cat = {"x": {"mejor_si": "baja", "decimales": 1, "nombre": "X"}}
+        self.assertEqual(M.filas_municipio("00001", base, hoy, cat, frozenset({"x"}))[0]["val"], "sin_valorar")
+        self.assertEqual(M.filas_municipio("00001", base, hoy, cat)[0]["val"], "mejor")
 
 
 class Enlaces(unittest.TestCase):

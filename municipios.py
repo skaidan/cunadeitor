@@ -103,25 +103,27 @@ def sin_nombres(f):
     return {**f, "datos": {i: d[:4] for i, d in f["datos"].items()}}
 
 
-def filas_municipio(codigo, base_m, hoy_m, catalogo):
+def filas_municipio(codigo, base_m, hoy_m, catalogo, estac=frozenset()):
     """Una fila por indicador con dato en la base: {id, nombre, b, a, val, cambio}."""
-    from legislatura import valorar
+    from legislatura import subperiodo, valorar
     out = []
     hd = (hoy_m or {}).get(codigo, {}).get("datos", {})
     for i, b in ((i, dato(x)) for i, x in base_m.get(codigo, {}).get("datos", {}).items()):
         a = hd.get(i)
         a = dato(a) if a else None
-        cat = catalogo.get(i)
+        cat, ritmo = catalogo.get(i), False
         if not a:
             val, cambio = "sin_datos", ""
         elif a["periodo"] == b["periodo"]:
             val, cambio = "sin_dato_nuevo", ""
+        elif i in estac and subperiodo(a["periodo"]) != subperiodo(b["periodo"]):  # sin serie: no hay ritmo interanual
+            val, cambio, ritmo = "sin_valorar", "", True
         elif cat and b["valor"] is not None and a["valor"] is not None:
             val = valorar(b, a, cat["mejor_si"], cat["decimales"])
             cambio = f"{a['valor'] - b['valor']:+.{cat['decimales']}f}".replace(".", ",")
         else:
             val, cambio = "sin_valorar", ""
-        out.append({"id": i, "nombre": (cat or {}).get("nombre") or b.get("nombre") or i, "b": b, "a": a, "val": val, "cambio": cambio})
+        out.append({"id": i, "nombre": (cat or {}).get("nombre") or b.get("nombre") or i, "b": b, "a": a, "val": val, "cambio": cambio, "ritmo": ritmo})
     return out
 
 
@@ -152,6 +154,7 @@ def render_municipio(m, filas_, enlace, recogido, aviso):
         f"{escape(f['a']['texto']) + ' (' + escape(str(f['a']['periodo'])) + ')' if f['a'] else 'sin dato'}. "
         f"{('Cambio: ' + escape(f['cambio']) + '. ') if f['cambio'] else ''}"
         f"Valoración del indicador: <strong class=\"{f['val']}\">{escape(f['val'].replace('_', ' '))}</strong></p>"
+        f"{'<p class=\"aviso\">Serie estacional con otro mes o trimestre que la línea base: sin serie por municipio, no se valora.</p>' if f.get('ritmo') else ''}"
         f"{('<p>' + escape((f['a'] or f['b']).get('en_espana') or '') + '</p>') if (f['a'] or f['b']).get('en_espana') else ''}</article>"
         for f in filas_)
     body = (f"<h1>{escape(m['nombre'])} ({escape(m['provincia'])})</h1><p><a href=\"index.html\">Todos los municipios</a> · "
@@ -181,7 +184,7 @@ def render_indice(tablas, recogido, aviso):
     return TERR_PAGE.format(title="Municipios · Legislatura", body=body)
 
 
-def generar(out, lista, base_m, hoy_m, catalogo, aviso):
+def generar(out, lista, base_m, hoy_m, catalogo, aviso, estac=frozenset()):
     """Escribe out/municipios/: índice, una página y un CSV por municipio con base, y datos.csv. Devuelve cuántas páginas."""
     carpeta = out / "municipios"
     carpeta.mkdir(parents=True, exist_ok=True)
@@ -190,7 +193,7 @@ def generar(out, lista, base_m, hoy_m, catalogo, aviso):
     for m in lista:
         if m["codigo_ine"] not in base_m:
             continue
-        filas_ = filas_municipio(m["codigo_ine"], base_m, hoy_m, catalogo)
+        filas_ = filas_municipio(m["codigo_ine"], base_m, hoy_m, catalogo, estac)
         enlace = base_m[m["codigo_ine"]]["enlace"]
         (carpeta / pagina(m)).write_text(render_municipio(m, filas_, enlace, base_m[m["codigo_ine"]]["recogido_el"], aviso))
         (carpeta / pagina(m).replace(".html", ".csv")).write_text(render_csv(filas_csv(filas_)))

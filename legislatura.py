@@ -38,7 +38,7 @@ CATEGORIAS = [("mejor", "mejor"), ("peor", "peor"), ("sin_cambio", "sin cambio")
               ("sin_dato_nuevo", "sin dato nuevo"), ("sin_valorar", "sin valorar"), ("sin_datos", "sin datos")]
 HIST_COLS = ["fecha_vista", "id", "periodo", "valor", "revisado"]
 CSV_COLS = ["id", "nombre", "seccion", "unidad", "base_periodo", "base_valor", "edicion_base", "actual_periodo",
-            "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion"]
+            "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion", "interanual_base", "interanual_ahora"]
 
 PAGE = """<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -66,6 +66,158 @@ def valorar(base, actual, mejor_si, decimales):
         return "sin_valorar"
     sube = actual["valor"] > base["valor"]
     return "mejor" if sube == (mejor_si == "sube") else "peor"
+
+
+MARCA_ESTACIONAL_TERR = ("Serie estacional con otro mes o trimestre que la línea base: sin serie por territorio, no se valora; el puesto sí se muestra.")
+MARCA_ESTACIONAL = "Serie estacional: se valora el ritmo interanual, no el valor frente al 29-N"
+YA_VARIACION = "ya es una variación anual"
+CORRELACION_MINIMA = 0.5  # correlación media entre los perfiles anuales: el patrón tiene que repetirse
+UMBRAL_ESTACIONAL = 0.6  # fuerza estacional (0-1) desde la que una serie se considera estacional
+PERIODOS_ANIO = {"mensual": 12, "trimestral": 4}
+RE_FECHA = re.compile(r"\d{4}-\d\d-\d\d")
+
+
+def subperiodo(p):
+    """El mes o trimestre dentro del año: «2026-11» → «11», «2026-Q3» → «Q3», «octubre de 2026» → «octubre de»."""
+    p = str(p)
+    m = re.fullmatch(r"\d{4}-(.+)", p)
+    return m[1] if m else re.sub(r"\d{4}", "", p).strip()
+
+
+def un_ano_antes(serie, periodo):
+    """El punto de la serie un año antes de `periodo`: mismo mes, trimestre o año; en fechas, la más cercana a 365 días (±3)."""
+    p = str(periodo)
+    if RE_FECHA.fullmatch(p):
+        objetivo = datetime.date.fromisoformat(p) - datetime.timedelta(days=365)
+        cand = [(abs((datetime.date.fromisoformat(q[0]) - objetivo).days), q) for q in serie if RE_FECHA.fullmatch(str(q[0]))]
+        cand = [c for c in cand if c[0] <= 3 and c[1][1] is not None]
+        return min(cand, key=lambda c: c[0])[1] if cand else None
+    m = re.fullmatch(r"(\d{4})(.*)", p)
+    if not m:
+        return None
+    ant = f"{int(m[1]) - 1}{m[2]}"
+    return next((q for q in serie if str(q[0]) == ant and q[1] is not None), None)
+
+
+RE_RATIO = re.compile(r"por cada .*(resuelto|ingresado)")
+UNIDADES_DIFERENCIA = {"años", "meses", "días", "hijos", "veces"}
+
+
+def tipo_interanual(unidad):
+    """(tipo, etiqueta): «puntos» (diferencia en puntos) para %, índices y base 100; «unidad» (diferencia en la unidad del
+    indicador) para años, meses, días, hijos, veces, puntos y «por cada … resuelto»; «%» (cambio relativo) para cantidades."""
+    u = (unidad or "").lower()
+    if "%" in u or "= 100" in u or "índice" in u or u == "puntos":
+        return "puntos", "puntos"
+    if u in UNIDADES_DIFERENCIA or u.startswith("puntos") or RE_RATIO.search(u):
+        return "unidad", unidad
+    return "%", "%"
+
+
+def interanual(serie, periodo, unidad):
+    """Variación frente al mismo periodo un año antes: {periodo, desde, antes, ahora, valor, tipo, etiqueta}; None si falta algún dato.
+    Diferencia (en puntos o en la unidad) o cambio relativo según `tipo_interanual`; el relativo no existe con base 0."""
+    ahora = next((q[1] for q in serie if str(q[0]) == str(periodo) and q[1] is not None), None)
+    previo = un_ano_antes(serie, periodo)
+    if ahora is None or previo is None:
+        return None
+    tipo, etiqueta = tipo_interanual(unidad)
+    if tipo != "%":
+        valor = ahora - previo[1]
+    elif previo[1] == 0:
+        return None
+    else:
+        valor = (ahora - previo[1]) / abs(previo[1]) * 100
+    return {"periodo": str(periodo), "desde": str(previo[0]), "antes": previo[1], "ahora": ahora, "valor": valor, "tipo": tipo, "etiqueta": etiqueta}
+
+
+def decimales_interanual(tipo, decimales):
+    return 1 if tipo == "%" else (2 if decimales is None else decimales)
+
+
+def texto_interanual(i, decimales):
+    if not i:
+        return "sin dato"
+    d = decimales_interanual(i["tipo"], decimales)
+    return f"{i['valor']:+.{d}f} {i['etiqueta']}".replace(".", ",")
+
+
+def residuos(serie, frecuencia):
+    """(idx, resid, m): el resto de cada punto tras quitar la tendencia con la media móvil centrada 2×12 (2×4); None si la serie
+    no sirve (no es mensual ni trimestral, tiene huecos o menos de 3 años)."""
+    m = PERIODOS_ANIO.get(frecuencia)
+    if not m or any(len(p) < 2 or p[1] is None for p in serie):
+        return None
+    try:
+        idx = [int(str(p[0])[:4]) * m + int(re.sub(r"\D", "", str(p[0])[5:])) for p in serie]
+    except ValueError:
+        return None
+    if len(serie) < 3 * m or any(b - a != 1 for a, b in zip(idx, idx[1:])):
+        return None
+    x, h = [p[1] for p in serie], m // 2
+    return idx, {t: x[t] - (0.5 * x[t - h] + sum(x[t - h + 1:t + h]) + 0.5 * x[t + h]) / m for t in range(h, len(x) - h)}, m
+
+
+def fuerza_estacional(serie, frecuencia):
+    """Fuerza de la estacionalidad (0-1) de una serie mensual o trimestral con al menos 3 años seguidos; None si no se puede.
+    Método: se quita la tendencia con la media móvil centrada de 12 (o 4) puntos (2×12, 2×4), la parte estacional es la media
+    por mes (o trimestre) de lo que queda, centrada, y fuerza = max(0, 1 - var(resto) / var(estacional + resto))."""
+    r = residuos(serie, frecuencia)
+    if not r:
+        return None
+    idx, resid, m = r
+    medias = {k: statistics.fmean(v) for k in range(m) if (v := [x for t, x in resid.items() if idx[t] % m == k])}
+    centro = statistics.fmean(medias.values())
+    resto = [x - (medias[idx[t] % m] - centro) for t, x in resid.items()]
+    total = statistics.pvariance(list(resid.values()))
+    return max(0.0, 1 - statistics.pvariance(resto) / total) if total > 0 else None
+
+
+def correlacion_anual(serie, frecuencia):
+    """Correlación media entre los perfiles de años consecutivos (bloques de 12 o 4 puntos del resto sin tendencia, ordenados por
+    mes o trimestre). Un patrón que se repite da valores altos; un escalón de un solo año, bajos. None con menos de 2 bloques."""
+    r = residuos(serie, frecuencia)
+    if not r:
+        return None
+    idx, resid, m = r
+    ts = sorted(resid)
+    bloques = [sorted(ts[k:k + m], key=lambda t: idx[t] % m) for k in range(0, len(ts) - m + 1, m)]
+    perfiles = [[resid[t] for t in b] for b in bloques]
+    if len(perfiles) < 2:
+        return None
+    def corr(a, b):
+        try:
+            return statistics.correlation(a, b)
+        except statistics.StatisticsError:  # un perfil plano no se repite
+            return 0.0
+    cs = [corr(perfiles[i], perfiles[j]) for i in range(len(perfiles)) for j in range(i + 1, len(perfiles))]
+    return statistics.fmean(cs)
+
+
+def estacionalidad(serie, periodo):
+    """{fuerza, correlacion, estacional, frecuencia} de un indicador mensual o trimestral; None si el periodo no es ninguno de los dos.
+    Estacional: fuerza >= UMBRAL_ESTACIONAL y patrón que se repite (correlación entre años >= CORRELACION_MINIMA)."""
+    p = str(periodo)
+    frec = "trimestral" if re.fullmatch(r"\d{4}-Q\d", p) else "mensual" if re.fullmatch(r"\d{4}-\d\d", p) else None
+    if not frec:
+        return None
+    f, c = fuerza_estacional(serie, frec), correlacion_anual(serie, frec)
+    return {"fuerza": None if f is None else round(f, 3), "correlacion": None if c is None else round(c, 3),
+            "estacional": f is not None and c is not None and f >= UMBRAL_ESTACIONAL and c >= CORRELACION_MINIMA, "frecuencia": frec}
+
+
+def valoracion(b, a, estacional=False):
+    """(valoración, ritmo). Un indicador estacional con otro mes o trimestre del año que la línea base se valora por su ritmo
+    interanual (el de la base frente al de ahora, con la serie actual); si falta alguno, «sin_valorar». ritmo es None si no se usa."""
+    if not estacional or a.get("ya_variacion_anual") or b["periodo"] == a["periodo"] or subperiodo(b["periodo"]) == subperiodo(a["periodo"]):
+        return valorar(b, a, b["mejor_si"], b["decimales"]), None
+    unidad = b["unidad"] + (" índice" if "ndice" in b.get("nombre", "") else "")
+    ib, ia = interanual(a["serie"], b["periodo"], unidad), interanual(a["serie"], a["periodo"], unidad)
+    ritmo = {"base": ib, "ahora": ia}
+    if not ib or not ia:
+        return "sin_valorar", ritmo
+    d = decimales_interanual(ia["tipo"], b["decimales"])
+    return valorar({"periodo": b["periodo"], "valor": ib["valor"]}, {"periodo": a["periodo"], "valor": ia["valor"]}, b["mejor_si"], d), ritmo
 
 
 def slug(texto):
@@ -150,6 +302,10 @@ def dato_actual(id_):
     out = {"periodo": u["periodo"], "valor": u["valor"], "texto": u["texto"], "serie": r["serie"]["puntos"]}
     if r.get("contexto_historico"):  # récords y mínimos; solo si los hay
         out["contexto_historico"] = r["contexto_historico"]
+    if r.get("variacion_anual"):  # la del MCP (texto, comparado_con, sentido), para contrastarla con la calculada
+        out["variacion_anual"] = r["variacion_anual"]
+        if YA_VARIACION in (r["variacion_anual"].get("texto") or ""):  # el propio valor ya es una variación anual (IPC, PIB…)
+            out["ya_variacion_anual"] = True
     return out
 
 
@@ -356,13 +512,17 @@ def cargar_copias(root):
     return [(p.parent.name, leer(p)) for p in sorted((root / "data").glob("????-??-??/indicadores.json"))]
 
 
-def filas(catalogo, base, actual, xv, hist=None):
+def filas(catalogo, base, actual, xv, hist=None, estac=frozenset()):
     out = []
     for c in catalogo:
         b, a = base.get(c["id"]), actual.get(c["id"])
-        val = valorar(b, a, b["mejor_si"], b["decimales"]) if b and a else "sin_datos"
+        est = c["id"] in estac
+        val, ritmo = valoracion(b, a, est) if b and a else ("sin_datos", None)
+        unidad = c["unidad"] + (" índice" if "ndice" in c["nombre"] else "")
         out.append({"c": c, "b": b, "a": a, "xv": xv.get(c["id"]), "val": val, "cambio": cambio(b, a) if b and a else "",
-                    "hist": (hist or {}).get(c["id"], [])})
+                    "hist": (hist or {}).get(c["id"], []), "est": est, "ritmo": ritmo, "ya_va": bool(a and a.get("ya_variacion_anual")),
+                    "ia_ahora": interanual(a["serie"], a["periodo"], unidad) if a and not a.get("ya_variacion_anual") else None,
+                    "ia_base": interanual(a["serie"], b["periodo"], unidad) if a and b and not a.get("ya_variacion_anual") else None})
     return out
 
 
@@ -420,6 +580,18 @@ def render_indicador(f, terr=None):
         cuerpo += (f"<p>Línea base (edición {escape(b['edicion'])}): {escape(b['texto'])} → ahora: {escape(a['texto'])}. "
                    f"{('Cambio: ' + escape(f['cambio']) + '. ') if f['cambio'] else ''}"
                    f"Valoración del indicador: <strong class=\"{f['val']}\">{escape(f['val'].replace('_', ' '))}</strong></p>")
+        dec = b["decimales"]
+        if f["ya_va"]:
+            cuerpo += "<p>Ya es una variación anual.</p>"
+        else:
+            cuerpo += (f"<p>Interanual ahora: {escape(texto_interanual(f['ia_ahora'], dec))}. Interanual en la línea base: "
+                       f"{escape(texto_interanual(f['ia_base'], dec))} (con la serie actual, que puede haber sido revisada).")
+            va = a.get("variacion_anual")
+            if va:
+                cuerpo += f" Según el MCP: {escape(va.get('texto') or '')} (frente a {escape(va.get('comparado_con') or '')})."
+            cuerpo += "</p>"
+        if f["ritmo"]:
+            cuerpo += f"<p class=\"aviso\">{escape(MARCA_ESTACIONAL)}</p>"
     else:
         cuerpo += f"<p class=\"sin_datos\">Sin datos suficientes (línea base: {'sí' if b else 'no'}, dato actual: {'sí' if a else 'no'}).</p>"
     if x:
@@ -547,7 +719,9 @@ def render_csv(fs):
     for f in fs:
         c, b, a, x = f["c"], f["b"] or {}, f["a"] or {}, f["xv"] or {}
         w.writerow([c["id"], c["nombre"], c["seccion"], c["unidad"], b.get("periodo"), b.get("valor"), b.get("edicion"),
-                    a.get("periodo"), a.get("valor"), f["val"], x.get("al_empezar"), x.get("al_acabar"), x.get("valoracion")])
+                    a.get("periodo"), a.get("valor"), f["val"], x.get("al_empezar"), x.get("al_acabar"), x.get("valoracion"),
+                    "ya es una variación anual" if f["ya_va"] else (texto_interanual(f["ia_base"], b.get("decimales")) if f["ia_base"] else None),
+                    "ya es una variación anual" if f["ya_va"] else (texto_interanual(f["ia_ahora"], b.get("decimales", c.get("decimales"))) if f["ia_ahora"] else None)])
     return buf.getvalue()
 
 
@@ -578,7 +752,7 @@ def pagina_territorio(nivel, nombre):
     return f"{PREFIJO[nivel]}{slug(nombre)}.html"
 
 
-def balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy):
+def balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy, estac=frozenset()):
     """Una fila por indicador principal en el que el territorio tiene dato en la base o ahora."""
     out = []
     for i in ids:
@@ -588,8 +762,10 @@ def balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy):
             continue
         vb = {**base[i], "periodo": tb["periodo"], "valor": b["valor"]} if b else None
         va = {"periodo": th["periodo"], "valor": a["valor"]} if a else None
-        out.append({"id": i, "tb": tb, "th": th, "b": b, "a": a,
-                    "val": valorar(vb, va, base[i]["mejor_si"], base[i]["decimales"]) if b and a else "sin_datos",
+        # sin serie por territorio: un estacional en otro mes o trimestre del año que la base no se puede valorar
+        ritmo = bool(b and a and i in estac and tb["periodo"] != th["periodo"] and subperiodo(tb["periodo"]) != subperiodo(th["periodo"]))
+        out.append({"id": i, "tb": tb, "th": th, "b": b, "a": a, "ritmo": ritmo,
+                    "val": ("sin_valorar" if ritmo else valorar(vb, va, base[i]["mejor_si"], base[i]["decimales"])) if b and a else "sin_datos",
                     "cambio": cambio(vb, va) if b and a else ""})
     return out
 
@@ -613,6 +789,7 @@ def render_fila_territorio(nivel, f, por_id):
     return (f'<article id="{escape(f["id"])}"><h3><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></h3>'
             f"<p>Línea base: {antes} → ahora: {ahora}. {('Cambio: ' + escape(f['cambio']) + '. ') if f['cambio'] else ''}"
             f"Valoración del indicador: <strong class=\"{f['val']}\">{escape(f['val'].replace('_', ' '))}</strong></p>"
+            f"{('<p class=\"aviso\">' + escape(MARCA_ESTACIONAL_TERR) + '</p>') if f.get('ritmo') else ''}"
             f"<p>Puesto entre {NOMBRE_NIVEL[nivel]} ({escape(orden)}): {escape(puesto(b, tb))} → {escape(puesto(a, th))}.</p>"
             f"<p>España (referencia, no cuenta en el puesto): {es}.</p></article>")
 
@@ -665,7 +842,7 @@ def render_territorios_index(tablas, aviso):
     return TERR_PAGE.format(title="Por territorio · Legislatura", body=body)
 
 
-def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso):
+def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso, estac=frozenset()):
     """Escribe out/territorios/index.html y una página por comunidad y provincia. Devuelve cuántas páginas."""
     carpeta = out / "territorios"
     carpeta.mkdir(parents=True, exist_ok=True)
@@ -675,7 +852,7 @@ def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso):
     for nivel in NIVELES_BALANCE:
         tablas[nivel] = []
         for nombre in nombres_territorios(nivel, terr_base, terr_hoy):
-            filas_ = balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy)
+            filas_ = balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy, estac)
             (carpeta / pagina_territorio(nivel, nombre)).write_text(render_territorio(nivel, nombre, filas_, por_id, aviso))
             tablas[nivel].append((nombre, filas_))
             datos = filas_csv_territorio(filas_, por_id)
@@ -823,6 +1000,11 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
             f"según lo que la web considera mejor, y no se atribuyen a nadie.</p>"
             f"<p>Contexto de la legislatura XV: el balance va desde 2023-11-17 hasta el día de la consulta ({escape(consulta)}); "
             f"su «al acabar» es ese día.</p>"
+            f"<p>Series estacionales: un indicador mensual o trimestral con al menos 3 años de datos es estacional aquí si su fuerza estacional "
+            f"(parte de la variación que explica el patrón repetido de cada mes o trimestre, de 0 a 1) es de {UMBRAL_ESTACIONAL:.1f} o más; se calcula una vez, "
+            f"con la serie del primer día. Si un indicador estacional tiene dato de otro mes o trimestre del año que la línea base, se compara el ritmo "
+            f"interanual de la base con el de ahora: dice cómo ha cambiado el ritmo, no el nivel. «Interanual» es la variación frente al mismo periodo "
+            f"un año antes, calculada con la serie actual (que puede haber sido revisada).</p>"
             f"<h2>Recuento desde el 29-N</h2><p>Total: {texto_recuento(f['val'] for f in fs)}</p>"
             f"<table><tr><th>Área</th><th>Recuento</th></tr>{por_area}</table>"
             f"{render_sin_base(sin_base or {}, fs)}"
@@ -840,6 +1022,9 @@ def main(root=pathlib.Path(".")):
     base, f_base = completar(leg / "linea-base.json", ids, lambda i: base_indicador(por_cat[i]))
     principales, xv, f_ctx = contexto_xv(leg)
     actual, f_act = completar(hoy / "indicadores.json", ids, dato_actual)
+    est_datos, f_es = completar(leg / "estacionales.json", [i for i in ids if i in actual and not actual[i].get("ya_variacion_anual") and estacionalidad(actual[i]["serie"], actual[i]["periodo"])],
+                                lambda i: estacionalidad(actual[i]["serie"], actual[i]["periodo"]))  # fijado con la serie del primer día
+    estac = frozenset(i for i, e in est_datos.items() if e["estacional"])
     ids_p = [i["indicador"] for i in (principales or {}).get("indicadores", []) if i["indicador"] in base and i["indicador"] in actual]
     terr_base, f_tb = completar(leg / "territorios-base.json", ids_p, lambda i: territorios(i, base[i]["periodo"]))
     terr_hoy, f_th = completar(hoy / "territorios.json", ids_p, lambda i: territorios(i, actual[i]["periodo"]))
@@ -868,7 +1053,7 @@ def main(root=pathlib.Path(".")):
     ediciones = sorted({b["edicion"] for b in base.values()})
     hist = historico(sorted([(e, {i: b for i, b in base.items() if b["edicion"] == e}) for e in ediciones] + copias, key=lambda t: t[0]))
     anterior = copias[-2][1] if len(copias) > 1 else None  # la primera copia no tiene con qué compararse
-    fs = filas(catalogo, base, actual, xv, hist)
+    fs = filas(catalogo, base, actual, xv, hist, estac)
     xv_area = {a: leer(p) for a, p in ((p.stem, p) for p in (leg / "xv").glob("*.json"))}
     primero = next(iter(xv_area.values()), {})
     aviso, consulta = primero.get("aviso_de_contexto", ""), primero.get("consulta", "")
@@ -882,15 +1067,15 @@ def main(root=pathlib.Path(".")):
         areas.setdefault(f["c"]["seccion"], []).append(f)
     for area, v in areas.items():
         (out / f"{slug(area)}.html").write_text(render_area(area, v, aviso, consulta))
-    n_terr = generar_territorios(out, ids_t, base, fs, bal_base, bal_hoy, aviso)
+    n_terr = generar_territorios(out, ids_t, base, fs, bal_base, bal_hoy, aviso, estac)
     por_id = {f["c"]["id"]: f for f in fs}
     (out / "europa.html").write_text(render_europa(ids_ue, por_id, base, actual, ue_base, ue_hoy, aviso))
     (out / "desgloses.html").write_text(render_desgloses(d_base, d_hoy, aviso))
-    n_muni = M.generar(out, muni, muni_base, muni_hoy, base, aviso)
+    n_muni = M.generar(out, muni, muni_base, muni_hoy, base, aviso, estac)
     (out / "datos.csv").write_text(render_csv(fs))
     (out / "historico.csv").write_text(render_historico_csv(hist))
     fallos = {"linea_base": f_base, "actual": f_act, "territorios_base": f_tb, "territorios_hoy": f_th,
-              "ids_territoriales": f_it, "ue_base": f_ub, "ue_hoy": f_uh, "desgloses_base": f_db, "desgloses_hoy": f_dh, "municipios_lista": f_ml, "municipios_base": f_mb, "municipios_hoy": f_mh, "balance_base": f_bb, "balance_hoy": f_bh, "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
+              "estacionales": f_es, "ids_territoriales": f_it, "ue_base": f_ub, "ue_hoy": f_uh, "desgloses_base": f_db, "desgloses_hoy": f_dh, "municipios_lista": f_ml, "municipios_base": f_mb, "municipios_hoy": f_mh, "balance_base": f_bb, "balance_hoy": f_bh, "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
     print(f"ok {day}: {len(base)} con línea base, {len(actual)} con dato actual, {len(fs)} indicadores, {n_terr} páginas de territorio, {n_muni} de municipio, {out}")
     print("recuento:", texto_recuento(f["val"] for f in fs))
     print("fallos:", {k: len(v) for k, v in fallos.items() if v} or "ninguno", f"({datetime.datetime.now() - t0})")
