@@ -298,13 +298,33 @@ def pedir_medios():
     return {k: r[k] for k in ("estudio", "como_citar", "fuente")}
 
 
+def pedir_tema(tema, limite=25, por_noticia=30, minimo=10):
+    """titulares_de_prensa de un tema; si la respuesta es «demasiado extensa» se reintenta con la mitad del límite (hasta `minimo`)
+    y después con un solo titular por noticia. Devuelve (respuesta, límite usado); el error se propaga si ya no se puede reducir."""
+    while True:
+        try:
+            return call_tool("titulares_de_prensa", {"tema": tema, "limite": limite, "titulares_por_noticia": por_noticia}), limite
+        except Exception as e:
+            if "demasiado extensa" not in str(e):
+                raise
+            if limite > minimo:
+                limite = max(minimo, limite // 2)
+            elif por_noticia > 1:
+                por_noticia = 1
+            else:
+                raise
+
+
 def recoger(root, fecha):
     """Devuelve (nuevos candidatos, fallos)."""
     vistos = {c["id"] for c in cargar_candidatos(root)}
     todos, fallos = [], 0
     for tema in TEMAS:  # en serie
         try:
-            todos += aplanar(call_tool("titulares_de_prensa", {"tema": tema, "limite": 25, "titulares_por_noticia": 30}), fecha)
+            r, limite = pedir_tema(tema)
+            if limite != 25:
+                print(f"aviso {tema}: respuesta demasiado extensa, recogido con limite={limite}", file=sys.stderr)
+            todos += aplanar(r, fecha)
         except Exception as e:
             fallos += 1
             print("fallo", tema, motivo(e), file=sys.stderr)

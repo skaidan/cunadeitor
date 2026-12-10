@@ -383,5 +383,203 @@
   "noticia": "La candidata del PSOE a la presidencia de Baleares renuncia a 5 meses de las elecciones",
   "tema": "Política",
   "fecha": "2026-12-10"
+ },
+ {
+  "id": "1e1647b51637",
+  "medio": "Levante-EMV",
+  "orientacion": 4.86,
+  "titular": "Ford plantea un nuevo ERTE para toda la plantilla en Almussafes y rebaja al 80 % el sueldo garantizado",
+  "url": "https://www.levante-emv.com/economia/2026/12/09/ford-plantea-nuevo-erte-plantilla-137317698.html",
+  "hora": "9 de diciembre a las 15:37",
+  "noticia": "Ford plantea un nuevo ERTE que afectará a 4.200 personas de su planta de Almussafes",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "ac744c9dd8ab",
+  "medio": "Faro de Vigo",
+  "orientacion": 6.11,
+  "titular": "Ford plantea un nuevo ERTE para toda la plantilla en Almussafes y rebaja al 80% el sueldo garantizado",
+  "url": "https://www.farodevigo.es/economia/2026/12/09/ford-plantea-nuevo-erte-plantilla-137322669.html",
+  "hora": "9 de diciembre a las 16:50",
+  "noticia": "Ford plantea un nuevo ERTE que afectará a 4.200 personas de su planta de Almussafes",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "620f0d00f840",
+  "medio": "RTVE",
+  "orientacion": 4.44,
+  "titular": "Muere a los 69 años Frank Miller, autor de 'Sin City', '300' o 'Batman: El regreso del Caballero Oscuro'",
+  "url": "https://www.rtve.es/noticias/20261208/muere-frank-miller-refrente-comic/17348749.shtml",
+  "hora": "8 de diciembre a las 18:56",
+  "noticia": "Muere Frank Miller, titán del cómic moderno, creador de 'Batman: el Caballero Oscuro', 'Sin City' o '300'",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "2f63c4f74c44",
+  "medio": "Ara",
+  "orientacion": 4.51,
+  "titular": "Muere Frank Miller, el dibujante creador de ‘300’ y continuador de ‘Batman’",
+  "url": "https://es.ara.cat/cultura/leer/muere-frank-miller-dibujante-creador-300-continuador-batman_1_5936761.html",
+  "hora": "8 de diciembre a las 17:49",
+  "noticia": "Muere Frank Miller, titán del cómic moderno, creador de 'Batman: el Caballero Oscuro', 'Sin City' o '300'",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "b85b13bc8c8a",
+  "medio": "El Correo",
+  "orientacion": 5.53,
+  "titular": "Muere Frank Miller, titán del cómic moderno, creador de 'Batman: el Caballero Oscuro', 'Sin City' o '300'",
+  "url": "https://www.elcorreo.com/culturas/muere-frank-miller-genio-comic-creador-batman-20261208174551-nt.html",
+  "hora": "8 de diciembre a las 19:57",
+  "noticia": "Muere Frank Miller, titán del cómic moderno, creador de 'Batman: el Caballero Oscuro', 'Sin City' o '300'",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "a5743180fa70",
+  "medio": "El Diario Montañés",
+  "orientacion": 6.41,
+  "titular": "Muere Frank Miller, titán del cómic moderno, creador de la trilogía 'Batman: el Caballero Oscuro', 'Sin City' y '300'",
+  "url": "https://www.eldiariomontanes.es/culturas/muere-frank-miller-creador-comics-batman-caballero-20261208175413-ntrc.html",
+  "hora": "8 de diciembre a las 19:32",
+  "noticia": "Muere Frank Miller, titán del cómic moderno, creador de 'Batman: el Caballero Oscuro', 'Sin City' o '300'",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "6aeaaba236ad",
+  "medio": "La Razón",
+  "orientacion": 7.25,
+  "titular": "Muere Frank Miller, autor de cómics como \"300\" y \"Sin city\"",
+  "url": "https://www.larazon.es/cultura/literatura/muere-frank-miller-autor-comics-como-300-city_202612086b183ae71a01822aa0b937af.html",
+  "hora": "8 de diciembre a las 18:14",
+  "noticia": "Muere Frank Miller, titán del cómic moderno, creador de 'Batman: el Caballero Oscuro', 'Sin City' o '300'",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "db95e623e6c5",
+  "medio": "Deia",
+  "orientacion": null,
+  "titular": "Muere Frank Miller, leyenda del cómic y autor de 'Sin City', '300' o 'Batman: El regreso del caballero oscuro'",
+  "url": "https://www.deia.eus/cultura/2026/12/08/muere-frank-miller-leyenda-comic-11837191.html",
+  "hora": "8 de diciembre a las 19:15",
+  "noticia": "Muere Frank Miller, titán del cómic moderno, creador de 'Batman: el Caballero Oscuro', 'Sin City' o '300'",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "ee56548d067c",
+  "medio": "Las Provincias",
+  "orientacion": 6.63,
+  "titular": "Ford plantea que el nuevo ERTE se aplique a los 4.200 trabajadores de Almussafes",
+  "url": "https://www.lasprovincias.es/economia/ford-plantea-nuevo-erte-aplique-4200-trabajadores-20261209170953-nt.html",
+  "hora": "9 de diciembre a las 17:10",
+  "noticia": "Ford plantea un nuevo ERTE que afectará a 4.200 personas de su planta de Almussafes",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "5f6fbff04fb2",
+  "medio": "ABC",
+  "orientacion": 7.11,
+  "titular": "Ford planea otro ERTE para 4.200 trabajadores en Almussafes hasta que lleguen los nuevos modelos",
+  "url": "https://www.abc.es/espana/comunidad-valenciana/ford-planea-erte-4200-trabajadores-almussafes-espera-20261209165211-nt.html",
+  "hora": "9 de diciembre a las 18:16",
+  "noticia": "Ford plantea un nuevo ERTE que afectará a 4.200 personas de su planta de Almussafes",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "d1e3104e05a6",
+  "medio": "laSexta",
+  "orientacion": 3.77,
+  "titular": "Detienen a siete personas por su implicación en el secuestro de un hombre en la AP-7",
+  "url": "https://www.lasexta.com/noticias/sociedad/mossos-policia-nacional-despliegan-operativo-implicados-secuestro-ap7_202612096b190fde3ff32874f90f7703.html",
+  "hora": "9 de diciembre a las 09:22",
+  "noticia": "Los Mossos y la Policía Nacional despliegan un operativo contra los implicados en un secuestro en la AP-7",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "58fa007c1bc3",
+  "medio": "Ara",
+  "orientacion": 4.51,
+  "titular": "Al menos siete detenidos por secuestrar a un hombre en plena AP-7",
+  "url": "https://es.ara.cat/sociedad/sucesos/tres-detenidos-operativo-implicados-secuestro-hombre-ap-7_1_5937190.html",
+  "hora": "9 de diciembre a las 08:30",
+  "noticia": "Los Mossos y la Policía Nacional despliegan un operativo contra los implicados en un secuestro en la AP-7",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "7a8819bae76e",
+  "medio": "La Voz de Galicia",
+  "orientacion": 6.18,
+  "titular": "Los Mossos y la Policía Nacional despliegan un operativo contra los implicados en un secuestro en la AP-7",
+  "url": "https://www.lavozdegalicia.es/noticia/espana/2026/12/09/mossos-policia-nacional-despliegan-operativo-contra-implicados-secuestro-ap-7/00031796801268914406557.htm",
+  "hora": "9 de diciembre a las 08:30",
+  "noticia": "Los Mossos y la Policía Nacional despliegan un operativo contra los implicados en un secuestro en la AP-7",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "9c01f9975e32",
+  "medio": "Antena 3",
+  "orientacion": 6.42,
+  "titular": "Siete detenidos por secuestrar a un hombre en la AP-7 y hacerse pasar por policías",
+  "url": "https://www.antena3.com/noticias/sociedad/siete-detenidos-secuestrar-hombre-ap7-hacerse-pasar-policias_202612096b1984f61a01822aa0b9fafc.html",
+  "hora": "9 de diciembre a las 17:42",
+  "noticia": "Los Mossos y la Policía Nacional despliegan un operativo contra los implicados en un secuestro en la AP-7",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "9311ce4f11ff",
+  "medio": "ABC",
+  "orientacion": 7.11,
+  "titular": "Siete detenidos por el secuestro de la AP-7",
+  "url": "https://www.abc.es/espana/cataluna/siete-detenidos-secuestro-ap7-20261209112523-nt.html",
+  "hora": "9 de diciembre a las 12:01",
+  "noticia": "Los Mossos y la Policía Nacional despliegan un operativo contra los implicados en un secuestro en la AP-7",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "ad2da44fbbcb",
+  "medio": "La Razón",
+  "orientacion": 7.25,
+  "titular": "Los Mossos y la Policía Nacional despliegan un operativo contra los implicados en un secuestro en la AP-7: se desarrolla en Cataluña Central y el Baix Llobregat",
+  "url": "https://www.larazon.es/cataluna/mossos-policia-nacional-despliegan-operativo-implicados-secuestro-ap7-desarrolla-cataluna-central-baix-llobregat_202612096b1906a9cbdd9a279d9523f2.html",
+  "hora": "9 de diciembre a las 08:43",
+  "noticia": "Los Mossos y la Policía Nacional despliegan un operativo contra los implicados en un secuestro en la AP-7",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "161ef67a9f7b",
+  "medio": "Libertad Digital",
+  "orientacion": 7.26,
+  "titular": "Siete detenidos por secuestrar a un hombre en la AP-7 disfrazados de policías",
+  "url": "https://www.libertaddigital.com/cataluna/2026-12-09/siete-detenidos-por-secuestrar-a-un-hombre-en-la-ap-7-disfrazados-de-policias-7503361/",
+  "hora": "9 de diciembre a las 13:39",
+  "noticia": "Los Mossos y la Policía Nacional despliegan un operativo contra los implicados en un secuestro en la AP-7",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
+ },
+ {
+  "id": "aaf9e64c11a2",
+  "medio": "OKdiario",
+  "orientacion": 7.64,
+  "titular": "Detenidas tres personas por el secuestro de un hombre en la AP-7 en un operativo conjunto de los Mossos y Policía Nacional",
+  "url": "https://okdiario.com/sucesos/detenidas-tres-personas-secuestro-hombre-ap-7-operativo-conjunto-mossos-policia-nacional-21363346",
+  "hora": "9 de diciembre a las 10:56",
+  "noticia": "Los Mossos y la Policía Nacional despliegan un operativo contra los implicados en un secuestro en la AP-7",
+  "tema": "Actualidad",
+  "fecha": "2026-12-10"
  }
 ]

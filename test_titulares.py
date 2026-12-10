@@ -79,6 +79,35 @@ class Datos(unittest.TestCase):
         self.assertEqual(len(T.cargar_candidatos(self.root)), 1)
         self.assertEqual(pedidas[3][1], {"tema": "actualidad", "limite": 25, "titulares_por_noticia": 30})
 
+    def test_recoger_reintenta_si_la_respuesta_es_demasiado_extensa(self):
+        ok = {"noticias": [{"noticia": "N", "tema": "x", "titulares": [{"medio": "A", "titular": "Sube un 5 %", "url": "u1"}]}]}
+        err = RuntimeError('titulares_de_prensa: {"error":"La respuesta es demasiado extensa. Acota la consulta."}')
+        llamadas = []
+
+        def falso(nombre, args):
+            if nombre != "titulares_de_prensa":
+                return {"estudio": "e", "como_citar": "c", "fuente": "f"}
+            llamadas.append(dict(args))
+            if args["tema"] == "actualidad" and args["limite"] > 12:
+                raise err
+            return ok
+        with mock.patch("titulares.call_tool", side_effect=falso), mock.patch("builtins.print"), mock.patch("sys.stderr"):
+            nuevos, fallos = T.recoger(self.root, "2026-12-10")
+        self.assertEqual(fallos, 0)
+        act = [a for a in llamadas if a["tema"] == "actualidad"]
+        self.assertEqual([a["limite"] for a in act], [25, 12])
+        self.assertEqual({a["limite"] for a in llamadas if a["tema"] != "actualidad"}, {25})  # los demás temas, sin tocar
+        # siempre «demasiado extensa»: baja el límite al mínimo, luego un titular por noticia, y al final falla
+        with mock.patch("titulares.call_tool", side_effect=err) as m:
+            with self.assertRaises(RuntimeError):
+                T.pedir_tema("actualidad")
+        self.assertEqual([(c.args[1]["limite"], c.args[1]["titulares_por_noticia"]) for c in m.call_args_list], [(25, 30), (12, 30), (10, 30), (10, 1)])
+        # otros errores no se reintentan
+        with mock.patch("titulares.call_tool", side_effect=RuntimeError("caído")) as m:
+            with self.assertRaises(RuntimeError):
+                T.pedir_tema("actualidad")
+        self.assertEqual(m.call_count, 1)
+
     def test_recoger_fallo_da_codigo_1(self):
         with mock.patch("titulares.call_tool", side_effect=RuntimeError("caído")), mock.patch("builtins.print"), mock.patch("sys.stderr"):
             self.assertEqual(T.main([], self.root), 1)
