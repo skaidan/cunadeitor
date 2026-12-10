@@ -166,9 +166,10 @@ PAGE = """<!DOCTYPE html>
 <style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
 .coincide{{color:#060}}.no_coincide{{color:#a00}}.no_comprobable{{color:#666}}</style>
-</head><body>{body}
+</head><body><nav><a href="../">Inicio</a></nav>
+{body}
 <footer><p>Cotejo con <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Cada veredicto es sobre una cifra o un hecho,
-no sobre si la persona miente. <a href="/verificaciones/">Todas las verificaciones</a></p></footer></body></html>
+no sobre si la persona miente. <a href="index.html">Todas las verificaciones</a></p></footer></body></html>
 """
 
 

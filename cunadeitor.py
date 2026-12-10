@@ -2,7 +2,7 @@
 """Genera el informe diario y guarda una copia de los datos de comovaespana.es/mcp.
 
 Uso: python3 cunadeitor.py [directorio_salida]   (por defecto, el directorio actual)
-Crea data/AAAA-MM-DD/<tool>.json, site/informes/AAAA-MM-DD.html y site/index.html.
+Crea data/AAAA-MM-DD/<tool>.json, site/index.html, y regenera site/informes/ (un HTML por cada día guardado y su índice).
 """
 import datetime
 import json
@@ -23,9 +23,8 @@ def parse_sse(body):
     return json.loads(body)
 
 
-def call_tool(name, arguments=None):
-    payload = {"jsonrpc": "2.0", "id": 1, "method": "tools/call",
-               "params": {"name": name, "arguments": arguments or {}}}
+def rpc(method, params):
+    payload = {"jsonrpc": "2.0", "id": 1, "method": method, "params": params}
     req = urllib.request.Request(URL, json.dumps(payload).encode(), headers={
         "Content-Type": "application/json",
         "Accept": "application/json, text/event-stream",
@@ -33,17 +32,29 @@ def call_tool(name, arguments=None):
         "User-Agent": "cunadeitor/0.1",
     })
     with urllib.request.urlopen(req, timeout=60) as r:
-        msg = parse_sse(r.read().decode())
+        return parse_sse(r.read().decode())
+
+
+def call_tool(name, arguments=None):
+    msg = rpc("tools/call", {"name": name, "arguments": arguments or {}})
     if "error" in msg or msg["result"].get("isError"):
         raise RuntimeError(f"{name}: {msg}")
     return json.loads(msg["result"]["content"][0]["text"])
+
+
+def read_resource(uri):
+    msg = rpc("resources/read", {"uri": uri})
+    if "error" in msg:
+        raise RuntimeError(f"{uri}: {msg}")
+    return json.loads(msg["result"]["contents"][0]["text"])
 
 
 def link(text, url):
     return f'<a href="{escape(url)}">{escape(text)}</a>' if url else escape(text)
 
 
-def render(day, data):
+def render(day, data, p=""):
+    # p: prefijo para llegar a la raíz del sitio desde la página ("" en la portada, "../" en informes/)
     resumen, ultimos, proximas = (data[t] for t in SNAPSHOT_TOOLS)
     rows = "".join(
         f"<tr><td>{link(c['nombre'], c.get('enlace'))}</td><td>{escape(c['ultimo_dato'])}</td>"
@@ -62,15 +73,41 @@ def render(day, data):
 <style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left}}</style>
 </head><body>
+<nav><a href="{p or './'}">Inicio</a> · <a href="{p}legislatura/">Legislatura</a> · <a href="{p}verificaciones/">Verificaciones</a> · <a href="{p}informes/">Informes anteriores</a></nav>
 <h1>¿Cómo va España? · {day}</h1>
 <h2>Cifras principales</h2>
 <table><tr><th>Indicador</th><th>Último dato</th><th>En un año</th><th>Fuente</th></tr>{rows}</table>
 <h2>Publicado en los últimos días</h2><ul>{publicado}</ul>
 <h2>Próximas publicaciones</h2><ul>{agenda}</ul>
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0).
-<a href="/informes/">Informes anteriores</a></p></footer>
+<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0).</p></footer>
 </body></html>
 """
+
+
+def render_indice(days):
+    items = "".join(f'<li><a href="{d}.html">{d}</a></li>' for d in days)
+    return f"""<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cuñadeitor · Informes</title></head><body>
+<nav><a href="../">Inicio</a></nav>
+<h1>Informes anteriores</h1><ul>{items}</ul>
+</body></html>
+"""
+
+
+def generar_informes(out):
+    """Render sin red de site/informes/<día>.html para cada data/<día>/ completo, más su índice."""
+    informes = out / "site" / "informes"
+    informes.mkdir(parents=True, exist_ok=True)
+    days = []
+    for d in sorted((out / "data").glob("????-??-??"), reverse=True):
+        files = [d / f"{t}.json" for t in SNAPSHOT_TOOLS]
+        if all(f.exists() for f in files):
+            data = {t: json.loads(f.read_text()) for t, f in zip(SNAPSHOT_TOOLS, files)}
+            (informes / f"{d.name}.html").write_text(render(d.name, data, "../"))
+            days.append(d.name)
+    (informes / "index.html").write_text(render_indice(days))
+    return days
 
 
 def main(out):
@@ -80,12 +117,9 @@ def main(out):
     snap.mkdir(parents=True, exist_ok=True)
     for name, d in data.items():
         (snap / f"{name}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
-    html = render(day, data)
-    informes = out / "site" / "informes"
-    informes.mkdir(parents=True, exist_ok=True)
-    (informes / f"{day}.html").write_text(html)
-    (out / "site" / "index.html").write_text(html)
-    print(f"ok {day}: {snap}, {informes / (day + '.html')}")
+    days = generar_informes(out)
+    (out / "site" / "index.html").write_text(render(day, data))
+    print(f"ok {day}: {snap}, {len(days)} informes en {out / 'site' / 'informes'}")
 
 
 if __name__ == "__main__":

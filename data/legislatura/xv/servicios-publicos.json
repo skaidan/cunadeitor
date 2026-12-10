@@ -1,0 +1,2486 @@
+{
+ "consulta": "2026-12-10",
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "indicadores": [
+  {
+   "indicador": "gasto-sanidad-pib",
+   "nombre": "Gasto público en sanidad",
+   "area": "Servicios públicos",
+   "unidad": "% del PIB",
+   "al_empezar": "6,6 %",
+   "al_acabar": "6,4 %",
+   "cambio": "−0,2 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "media_ue": "7,2 % → 7,3 % (2023 → 2024)",
+   "frente_a_la_ue": "Se aleja. De 0,6 a 0,8 puntos por debajo. España: 6,6 → 6,5 %; UE: 7,2 → 7,3 % (2023 → 2024).",
+   "nota": "Desde 2002 la sanidad la gestionan las comunidades autónomas.",
+   "fuente": "Eurostat; para los años que adelanta la IGAE, gasto por funciones de la IGAE y PIB del INE"
+  },
+  {
+   "indicador": "gasto-educacion-pib",
+   "nombre": "Gasto público en educación",
+   "area": "Servicios públicos",
+   "unidad": "% del PIB",
+   "al_empezar": "4,2 %",
+   "al_acabar": "4,1 %",
+   "cambio": "−0,1 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "media_ue": "4,7 % → 4,7 % (2023 → 2024)",
+   "frente_a_la_ue": "Casi igual. De 0,5 a 0,6 puntos por debajo. España: 4,2 → 4,1 %; UE: 4,7 % (2023 → 2024).",
+   "nota": "La educación la gestionan las comunidades autónomas, con leyes básicas del Estado.",
+   "fuente": "Eurostat; para los años que adelanta la IGAE, gasto por funciones de la IGAE y PIB del INE"
+  },
+  {
+   "indicador": "abandono-escolar",
+   "nombre": "Abandono escolar temprano",
+   "area": "Servicios públicos",
+   "al_empezar": "13,7 %",
+   "al_acabar": "12,8 %",
+   "cambio": "−0,9 puntos",
+   "detalle": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes.",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "9,6 % → 9,1 % (2023 → 2025)",
+   "metodologia_eurostat": {
+    "espana": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    },
+    "espana_periodo_comun": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    }
+   },
+   "nota": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes. La educación la gestionan las comunidades autónomas, con leyes básicas del Estado.",
+   "fuente": "Eurostat; el último año, Ministerio de Educación (EPA del INE)"
+  },
+  {
+   "indicador": "estudios-superiores-25-34",
+   "nombre": "Jóvenes de 25 a 34 años con estudios superiores",
+   "area": "Servicios públicos",
+   "al_empezar": "52,0 %",
+   "al_acabar": "52,5 %",
+   "cambio": "+0,5 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "43,1 % → 44,8 % (2023 → 2025)",
+   "frente_a_la_ue": "Reduce la ventaja. De 8,9 a 7,7 puntos por encima. España: 52,0 → 52,5 %; UE: 43,1 → 44,8 % (2023 → 2025).",
+   "fuente": "Eurostat; el último año, Ministerio de Educación (EPA del INE)"
+  },
+  {
+   "indicador": "gasto-educacion-habitante",
+   "nombre": "Gasto público en educación por habitante",
+   "area": "Servicios públicos",
+   "unidad": "Euros por habitante",
+   "al_empezar": "1.252",
+   "al_acabar": "1.303",
+   "cambio": "+4,1 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Educación, Formación Profesional y Deportes (EDUCAbase)"
+  },
+  {
+   "indicador": "escolarizacion-0-2",
+   "nombre": "Niños de 0 a 2 años escolarizados",
+   "area": "Servicios públicos",
+   "al_empezar": "48,0 %",
+   "al_acabar": "50,2 %",
+   "cambio": "+2,2 puntos",
+   "como_se_compara": "2023-24 → 2025-26",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "La educación la gestionan las comunidades autónomas, con leyes básicas del Estado.",
+   "fuente": "Ministerio de Educación, Formación Profesional y Deportes (EDUCAbase)"
+  },
+  {
+   "indicador": "idoneidad-15",
+   "nombre": "Alumnos de 15 años en el curso que les toca",
+   "area": "Servicios públicos",
+   "al_empezar": "75,7 %",
+   "al_acabar": "76,3 %",
+   "cambio": "+0,6 puntos",
+   "como_se_compara": "2023-24 → 2024-25",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "La educación la gestionan las comunidades autónomas, con leyes básicas del Estado. El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Educación, Formación Profesional y Deportes (EDUCAbase)"
+  },
+  {
+   "indicador": "universitarios-matriculados",
+   "nombre": "Estudiantes universitarios",
+   "area": "Servicios públicos",
+   "unidad": "Estudiantes",
+   "al_empezar": "1,76 M",
+   "al_acabar": "1,89 M",
+   "cambio": "+7,6 %",
+   "como_se_compara": "2023-24 → 2025-26",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Ciencia, Innovación y Universidades, estadística de estudiantes universitarios (SIIU)"
+  },
+  {
+   "indicador": "universidad-precio-credito",
+   "nombre": "Precio del crédito universitario",
+   "area": "Servicios públicos",
+   "unidad": "€ por crédito",
+   "al_empezar": "15,48",
+   "al_acabar": "15,37",
+   "cambio": "−0,7 %",
+   "detalle": "−3,4 % descontando precios",
+   "como_se_compara": "2023-24 → 2024-25",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Ciencia, Innovación y Universidades, precios públicos universitarios (UNIVbase)"
+  },
+  {
+   "indicador": "egresados-afiliados",
+   "nombre": "Graduados universitarios afiliados a la Seguridad Social cuatro años después",
+   "area": "Servicios públicos",
+   "al_empezar": "77,9 %",
+   "al_acabar": "78,3 %",
+   "cambio": "+0,42 puntos",
+   "como_se_compara": "mar 2023 → mar 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-03",
+     "hasta": "2023-03",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024-03",
+     "hasta": "2024-03",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "Las fechas son las de observación de la afiliación en marzo, cuatro años después de graduarse, no las del curso de graduación. El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Ciencia, Innovación y Universidades, inserción laboral de los egresados universitarios (UNIVbase)"
+  },
+  {
+   "indicador": "becas-gasto",
+   "nombre": "Gasto público en becas y ayudas al estudio",
+   "area": "Servicios públicos",
+   "al_empezar": "3.271 M€",
+   "al_acabar": "3.305 M€",
+   "cambio": "+1,0 %",
+   "detalle": "−1,7 % descontando precios",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "La educación la gestionan las comunidades autónomas, con leyes básicas del Estado. El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Educación, Formación Profesional y Deportes (EDUCAbase), estadística del gasto público en educación"
+  },
+  {
+   "indicador": "alumnos-por-profesor",
+   "nombre": "Alumnos por profesor",
+   "area": "Servicios públicos",
+   "al_empezar": "10,6 alumnos",
+   "al_acabar": "10,2 alumnos",
+   "cambio": "−0,4 alumnos",
+   "como_se_compara": "2023-24 → 2025-26",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Educación, Formación Profesional y Deportes (EDUCAbase)"
+  },
+  {
+   "indicador": "alumnos-por-profesor-publica",
+   "nombre": "Alumnos por profesor en la enseñanza pública",
+   "area": "Servicios públicos",
+   "al_empezar": "9,8 alumnos",
+   "al_acabar": "9,3 alumnos",
+   "cambio": "−0,5 alumnos",
+   "como_se_compara": "2023-24 → 2025-26",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "La educación la gestionan las comunidades autónomas, con leyes básicas del Estado.",
+   "fuente": "Ministerio de Educación, Formación Profesional y Deportes (EDUCAbase)"
+  },
+  {
+   "indicador": "alumnos-por-profesor-privada",
+   "nombre": "Alumnos por profesor en la enseñanza privada",
+   "area": "Servicios públicos",
+   "al_empezar": "12,9 alumnos",
+   "al_acabar": "12,6 alumnos",
+   "cambio": "−0,3 alumnos",
+   "como_se_compara": "2023-24 → 2025-26",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "La educación la gestionan las comunidades autónomas, con leyes básicas del Estado.",
+   "fuente": "Ministerio de Educación, Formación Profesional y Deportes (EDUCAbase)"
+  },
+  {
+   "indicador": "homicidios",
+   "nombre": "Homicidios",
+   "area": "Servicios públicos",
+   "unidad": "Por 100.000 habitantes",
+   "al_empezar": "0,69",
+   "al_acabar": "0,72",
+   "cambio": "+4,3 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "muertes-trafico",
+   "nombre": "Muertes en carretera",
+   "area": "Servicios públicos",
+   "unidad": "Por 100.000 habitantes",
+   "al_empezar": "3,7",
+   "al_acabar": "3,6",
+   "cambio": "−2,7 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "4,5 → 4,4 (2023 → 2024)",
+   "frente_a_la_ue": "Reduce la ventaja. De 18 a 16 % por debajo. España: 3,7 → 3,7; UE: 4,5 → 4,4 (2023 → 2024).",
+   "fuente": "Eurostat; el último año, DGT (fallecidos a 30 días) y población del INE"
+  },
+  {
+   "indicador": "espera-quirurgica-dias",
+   "nombre": "Espera para operarse",
+   "area": "Servicios públicos",
+   "al_empezar": "116 días",
+   "al_acabar": "123 días",
+   "cambio": "+7,0 días",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-06",
+     "observaciones": 2
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-06",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Desde 2002 la sanidad la gestionan las comunidades autónomas.",
+   "fuente": "Ministerio de Sanidad, Sistema de Información sobre Listas de Espera del SNS"
+  },
+  {
+   "indicador": "espera-quirurgica-pacientes",
+   "nombre": "Pacientes en lista de espera quirúrgica",
+   "area": "Servicios públicos",
+   "al_empezar": "806.743",
+   "al_acabar": "875.500",
+   "cambio": "+8,5 %",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-06",
+     "observaciones": 2
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-06",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Desde 2002 la sanidad la gestionan las comunidades autónomas.",
+   "fuente": "Ministerio de Sanidad, Sistema de Información sobre Listas de Espera del SNS"
+  },
+  {
+   "indicador": "espera-consultas-dias",
+   "nombre": "Espera para el especialista",
+   "area": "Servicios públicos",
+   "al_empezar": "91 días",
+   "al_acabar": "100 días",
+   "cambio": "+8,5 días",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-06",
+     "observaciones": 2
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-06",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Desde 2002 la sanidad la gestionan las comunidades autónomas.",
+   "fuente": "Ministerio de Sanidad, Sistema de Información sobre Listas de Espera del SNS"
+  },
+  {
+   "indicador": "espera-consultas-tasa",
+   "nombre": "Pacientes esperando al especialista",
+   "area": "Servicios públicos",
+   "unidad": "Por 1.000 habitantes",
+   "al_empezar": "81,95",
+   "al_acabar": "86,35",
+   "cambio": "+5,4 %",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-06",
+     "observaciones": 2
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-06",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Desde 2002 la sanidad la gestionan las comunidades autónomas.",
+   "fuente": "Ministerio de Sanidad, Sistema de Información sobre Listas de Espera del SNS"
+  },
+  {
+   "indicador": "estudiantes-alcohol",
+   "nombre": "Estudiantes de 14 a 18 años que han bebido alcohol en el último mes",
+   "area": "Servicios públicos",
+   "al_empezar": "56,6 %",
+   "al_acabar": "51,8 %",
+   "cambio": "−4,8 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Sanidad (Plan Nacional sobre Drogas), encuesta ESTUDES"
+  },
+  {
+   "indicador": "estudiantes-borracheras",
+   "nombre": "Estudiantes de 14 a 18 años que se han emborrachado en el último mes",
+   "area": "Servicios públicos",
+   "al_empezar": "20,8 %",
+   "al_acabar": "17,2 %",
+   "cambio": "−3,6 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Sanidad (Plan Nacional sobre Drogas), encuesta ESTUDES"
+  },
+  {
+   "indicador": "estudiantes-tabaco",
+   "nombre": "Estudiantes de 14 a 18 años que han fumado tabaco en el último mes",
+   "area": "Servicios públicos",
+   "al_empezar": "21,0 %",
+   "al_acabar": "15,5 %",
+   "cambio": "−5,5 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Sanidad (Plan Nacional sobre Drogas), encuesta ESTUDES"
+  },
+  {
+   "indicador": "estudiantes-cannabis",
+   "nombre": "Estudiantes de 14 a 18 años que han consumido cannabis en el último mes",
+   "area": "Servicios públicos",
+   "al_empezar": "15,6 %",
+   "al_acabar": "11,6 %",
+   "cambio": "−4,0 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Sanidad (Plan Nacional sobre Drogas), encuesta ESTUDES"
+  },
+  {
+   "indicador": "cannabis-adultos",
+   "nombre": "Personas de 15 a 64 años que han consumido cannabis en el último año",
+   "area": "Servicios públicos",
+   "al_empezar": "10,6 %",
+   "al_acabar": "12,6 %",
+   "cambio": "+2,0 puntos",
+   "como_se_compara": "2022 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022",
+     "hasta": "2022",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Sanidad (Plan Nacional sobre Drogas), encuesta EDADES"
+  },
+  {
+   "indicador": "cocaina-adultos",
+   "nombre": "Personas de 15 a 64 años que han consumido cocaína en el último año",
+   "area": "Servicios públicos",
+   "al_empezar": "2,4 %",
+   "al_acabar": "2,5 %",
+   "cambio": "+0,1 puntos",
+   "como_se_compara": "2022 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022",
+     "hasta": "2022",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Sanidad (Plan Nacional sobre Drogas), encuesta EDADES"
+  },
+  {
+   "indicador": "hipnosedantes-adultos",
+   "nombre": "Personas de 15 a 64 años que han tomado tranquilizantes o somníferos en el último año",
+   "area": "Servicios públicos",
+   "al_empezar": "13,1 %",
+   "al_acabar": "12,0 %",
+   "cambio": "−1,1 puntos",
+   "como_se_compara": "2022 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022",
+     "hasta": "2022",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Sanidad (Plan Nacional sobre Drogas), encuesta EDADES"
+  },
+  {
+   "indicador": "ira-atencion-primaria",
+   "nombre": "Infecciones respiratorias en el médico de cabecera",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 hab.",
+   "al_empezar": "527,1",
+   "al_acabar": "395,2",
+   "cambio": "−25,0 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-11-20",
+     "hasta": "2023-11-12",
+     "observaciones": 52
+    },
+    "al_acabar": {
+     "desde": "2025-12-07",
+     "hasta": "2026-11-29",
+     "observaciones": 52
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Instituto de Salud Carlos III, Sistema de Vigilancia de Infección Respiratoria Aguda (SiVIRA)"
+  },
+  {
+   "indicador": "gripe-atencion-primaria",
+   "nombre": "Gripe en el médico de cabecera",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 hab.",
+   "al_empezar": "22,4",
+   "al_acabar": "26,6",
+   "cambio": "+18,6 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-11-20",
+     "hasta": "2023-11-12",
+     "observaciones": 52
+    },
+    "al_acabar": {
+     "desde": "2025-12-07",
+     "hasta": "2026-11-29",
+     "observaciones": 52
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Instituto de Salud Carlos III, Sistema de Vigilancia de Infección Respiratoria Aguda (SiVIRA)"
+  },
+  {
+   "indicador": "covid-atencion-primaria",
+   "nombre": "COVID-19 en el médico de cabecera",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 hab.",
+   "al_empezar": "42,7",
+   "al_acabar": "5,3",
+   "cambio": "−87,6 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-11-20",
+     "hasta": "2023-11-12",
+     "observaciones": 52
+    },
+    "al_acabar": {
+     "desde": "2025-12-07",
+     "hasta": "2026-11-29",
+     "observaciones": 52
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Instituto de Salud Carlos III, Sistema de Vigilancia de Infección Respiratoria Aguda (SiVIRA)"
+  },
+  {
+   "indicador": "irag-hospital",
+   "nombre": "Ingresos en el hospital por infección respiratoria grave",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 hab.",
+   "al_empezar": "13,0",
+   "al_acabar": "12,4",
+   "cambio": "−4,8 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-11-20",
+     "hasta": "2023-11-12",
+     "observaciones": 52
+    },
+    "al_acabar": {
+     "desde": "2025-12-07",
+     "hasta": "2026-11-29",
+     "observaciones": 52
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Instituto de Salud Carlos III, Sistema de Vigilancia de Infección Respiratoria Aguda (SiVIRA)"
+  },
+  {
+   "indicador": "vih-diagnosticos",
+   "nombre": "Nuevos diagnósticos de VIH",
+   "area": "Servicios públicos",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "7,06",
+   "al_acabar": "6,59",
+   "cambio": "−6,7 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Sanidad y Centro Nacional de Epidemiología (ISCIII), informes de vigilancia del VIH y de las infecciones de transmisión sexual"
+  },
+  {
+   "indicador": "its-gonorrea",
+   "nombre": "Casos de gonorrea",
+   "area": "Servicios públicos",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "72,37",
+   "al_acabar": "76,26",
+   "cambio": "+5,4 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Ministerio de Sanidad y Centro Nacional de Epidemiología (ISCIII), informes de vigilancia del VIH y de las infecciones de transmisión sexual"
+  },
+  {
+   "indicador": "its-sifilis",
+   "nombre": "Casos de sífilis",
+   "area": "Servicios públicos",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "23,07",
+   "al_acabar": "24,18",
+   "cambio": "+4,8 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Ministerio de Sanidad y Centro Nacional de Epidemiología (ISCIII), informes de vigilancia del VIH y de las infecciones de transmisión sexual"
+  },
+  {
+   "indicador": "victimas-mortales-violencia-genero",
+   "nombre": "Mujeres asesinadas por su pareja o expareja",
+   "area": "Servicios públicos",
+   "unidad": "Mujeres",
+   "al_empezar": "58",
+   "al_acabar": "48",
+   "cambio": "−17,2 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Igualdad, Delegación del Gobierno contra la Violencia de Género"
+  },
+  {
+   "indicador": "huerfanos-violencia-genero",
+   "nombre": "Menores huérfanos por violencia de género",
+   "area": "Servicios públicos",
+   "unidad": "Menores",
+   "al_empezar": "58",
+   "al_acabar": "41",
+   "cambio": "−29,3 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Igualdad, Delegación del Gobierno contra la Violencia de Género"
+  },
+  {
+   "indicador": "violencia-genero-denuncias",
+   "nombre": "Denuncias por violencia de género",
+   "area": "Servicios públicos",
+   "unidad": "Denuncias",
+   "al_empezar": "49.792",
+   "al_acabar": "53.091",
+   "cambio": "+6,6 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Consejo General del Poder Judicial, Observatorio contra la Violencia Doméstica y de Género"
+  },
+  {
+   "indicador": "violencia-genero-victimas",
+   "nombre": "Víctimas con denuncia por violencia de género",
+   "area": "Servicios públicos",
+   "unidad": "Mujeres",
+   "al_empezar": "48.636",
+   "al_acabar": "47.595",
+   "cambio": "−2,1 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Consejo General del Poder Judicial, Observatorio contra la Violencia Doméstica y de Género"
+  },
+  {
+   "indicador": "violencia-genero-ordenes-proteccion",
+   "nombre": "Órdenes de protección adoptadas",
+   "area": "Servicios públicos",
+   "unidad": "Órdenes",
+   "al_empezar": "7.295",
+   "al_acabar": "6.746",
+   "cambio": "−7,5 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Consejo General del Poder Judicial, Observatorio contra la Violencia Doméstica y de Género"
+  },
+  {
+   "indicador": "salud-percibida-buena",
+   "nombre": "Población con buena salud",
+   "area": "Servicios públicos",
+   "al_empezar": "70,2 %",
+   "al_acabar": "70,1 %",
+   "cambio": "−0,1 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "INE, Indicadores de Calidad de Vida (Encuesta de Condiciones de Vida)"
+  },
+  {
+   "indicador": "gasto-sanitario-ccaa-habitante",
+   "nombre": "Gasto sanitario público por habitante",
+   "area": "Servicios públicos",
+   "unidad": "Euros por habitante",
+   "al_empezar": "1.889",
+   "al_acabar": "1.958",
+   "cambio": "+3,7 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Sanidad, Estadística de Gasto Sanitario Público"
+  },
+  {
+   "indicador": "gasto-sanitario-ccaa-pib",
+   "nombre": "Gasto sanitario de las comunidades",
+   "area": "Servicios públicos",
+   "unidad": "% del PIB",
+   "al_empezar": "6,09 %",
+   "al_acabar": "5,99 %",
+   "cambio": "−0,10 puntos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "Ministerio de Sanidad, Estadística de Gasto Sanitario Público"
+  },
+  {
+   "indicador": "recetas-envases",
+   "nombre": "Envases de medicamentos con receta del SNS",
+   "area": "Servicios públicos",
+   "unidad": "Millones de envases",
+   "al_empezar": "93,3",
+   "al_acabar": "99,3",
+   "cambio": "+6,5 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Sanidad, Facturación de recetas médicas del SNS"
+  },
+  {
+   "indicador": "recetas-gasto",
+   "nombre": "Gasto en recetas del SNS",
+   "area": "Servicios públicos",
+   "unidad": "Millones de euros",
+   "al_empezar": "1.059",
+   "al_acabar": "1.179",
+   "cambio": "+11,3 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Sanidad, Facturación de recetas médicas del SNS"
+  },
+  {
+   "indicador": "recetas-gasto-envase",
+   "nombre": "Gasto medio por receta del SNS",
+   "area": "Servicios públicos",
+   "unidad": "Euros por envase",
+   "al_empezar": "11,36",
+   "al_acabar": "11,87",
+   "cambio": "+4,5 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Sanidad, Facturación de recetas médicas del SNS"
+  },
+  {
+   "indicador": "recetas-gasto-habitante",
+   "nombre": "Gasto en recetas del SNS por habitante",
+   "area": "Servicios públicos",
+   "unidad": "Euros al año",
+   "al_empezar": "260",
+   "al_acabar": "281",
+   "cambio": "+8,3 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Sanidad, Facturación de recetas médicas del SNS"
+  },
+  {
+   "indicador": "justicia-asuntos-pendientes",
+   "nombre": "Asuntos pendientes en los juzgados",
+   "area": "Servicios públicos",
+   "al_empezar": "3,98 M",
+   "al_acabar": "4,67 M",
+   "cambio": "+17,5 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "justicia-asuntos-ingresados",
+   "nombre": "Asuntos que entran en los juzgados",
+   "area": "Servicios públicos",
+   "al_empezar": "7,00 M",
+   "al_acabar": "7,55 M",
+   "cambio": "+7,9 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "justicia-asuntos-resueltos",
+   "nombre": "Asuntos resueltos por los juzgados",
+   "area": "Servicios públicos",
+   "al_empezar": "6,44 M",
+   "al_acabar": "7,44 M",
+   "cambio": "+15,5 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "justicia-pendientes-civil",
+   "nombre": "Asuntos pendientes: jurisdicción civil",
+   "area": "Servicios públicos",
+   "al_empezar": "2,27 M",
+   "al_acabar": "2,67 M",
+   "cambio": "+17,6 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "justicia-pendientes-penal",
+   "nombre": "Asuntos pendientes: jurisdicción penal",
+   "area": "Servicios públicos",
+   "al_empezar": "1,05 M",
+   "al_acabar": "1,26 M",
+   "cambio": "+19,6 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "justicia-pendientes-contencioso",
+   "nombre": "Asuntos pendientes: jurisdicción contencioso-administrativa",
+   "area": "Servicios públicos",
+   "al_empezar": "226.942",
+   "al_acabar": "219.492",
+   "cambio": "−3,3 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "justicia-pendientes-social",
+   "nombre": "Asuntos pendientes: jurisdicción social (laboral)",
+   "area": "Servicios públicos",
+   "al_empezar": "425.977",
+   "al_acabar": "525.652",
+   "cambio": "+23,4 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "justicia-pendencia",
+   "nombre": "Tasa de pendencia de la justicia",
+   "area": "Servicios públicos",
+   "unidad": "Pendientes por cada resuelto",
+   "al_empezar": "0,62",
+   "al_acabar": "0,63",
+   "cambio": "+1,8 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "justicia-congestion",
+   "nombre": "Tasa de congestión de la justicia",
+   "area": "Servicios públicos",
+   "unidad": "Asuntos por cada resuelto",
+   "al_empezar": "1,61",
+   "al_acabar": "1,62",
+   "cambio": "+0,6 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "justicia-resolucion",
+   "nombre": "Tasa de resolución de la justicia",
+   "area": "Servicios públicos",
+   "unidad": "Resueltos por cada ingresado",
+   "al_empezar": "0,92",
+   "al_acabar": "0,98",
+   "cambio": "+7,0 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "justicia-litigiosidad",
+   "nombre": "Litigiosidad",
+   "area": "Servicios públicos",
+   "unidad": "Asuntos por 1.000 habitantes",
+   "al_empezar": "145,6",
+   "al_acabar": "153,7",
+   "cambio": "+5,6 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "dependencia-con-derecho",
+   "nombre": "Personas dependientes con derecho a ayuda",
+   "area": "Servicios públicos",
+   "al_empezar": "1,54 M",
+   "al_acabar": "1,84 M",
+   "cambio": "+19,3 %",
+   "detalle": "297.556 más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 11
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual"
+  },
+  {
+   "indicador": "dependencia-con-prestacion",
+   "nombre": "Personas dependientes que reciben ayuda",
+   "area": "Servicios públicos",
+   "al_empezar": "1,36 M",
+   "al_acabar": "1,72 M",
+   "cambio": "+27,0 %",
+   "detalle": "366.598 más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 11
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual"
+  },
+  {
+   "indicador": "dependencia-lista-espera",
+   "nombre": "Lista de espera de la dependencia",
+   "area": "Servicios públicos",
+   "al_empezar": "182.442",
+   "al_acabar": "113.400",
+   "cambio": "−37,8 %",
+   "detalle": "69.042 menos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 11
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual"
+  },
+  {
+   "indicador": "dependencia-lista-espera-pct",
+   "nombre": "Dependientes con derecho que esperan la ayuda",
+   "area": "Servicios públicos",
+   "al_empezar": "11,9 %",
+   "al_acabar": "6,2 %",
+   "cambio": "−5,7 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 11
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual"
+  },
+  {
+   "indicador": "dependencia-dias-espera",
+   "nombre": "Días de espera de la dependencia",
+   "area": "Servicios públicos",
+   "al_empezar": "329 días",
+   "al_acabar": "319 días",
+   "cambio": "−10,1 días",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-11",
+     "observaciones": 10
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual"
+  },
+  {
+   "indicador": "dependencia-teleasistencia",
+   "nombre": "Teleasistencia de la dependencia",
+   "area": "Servicios públicos",
+   "unidad": "Prestaciones",
+   "al_empezar": "392.773",
+   "al_acabar": "663.983",
+   "cambio": "+69,1 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-11",
+     "observaciones": 10
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual"
+  },
+  {
+   "indicador": "dependencia-ayuda-domicilio",
+   "nombre": "Ayuda a domicilio de la dependencia",
+   "area": "Servicios públicos",
+   "unidad": "Prestaciones",
+   "al_empezar": "332.273",
+   "al_acabar": "406.867",
+   "cambio": "+22,4 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-11",
+     "observaciones": 10
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual"
+  },
+  {
+   "indicador": "dependencia-residencial",
+   "nombre": "Plazas de residencia de la dependencia",
+   "area": "Servicios públicos",
+   "unidad": "Prestaciones",
+   "al_empezar": "179.134",
+   "al_acabar": "188.373",
+   "cambio": "+5,2 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-11",
+     "observaciones": 10
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual"
+  },
+  {
+   "indicador": "dependencia-cuidados-familiares",
+   "nombre": "Ayudas por cuidado familiar de la dependencia",
+   "area": "Servicios públicos",
+   "unidad": "Prestaciones",
+   "al_empezar": "538.008",
+   "al_acabar": "769.921",
+   "cambio": "+43,1 %",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-11",
+     "observaciones": 10
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual"
+  },
+  {
+   "indicador": "justicia-duracion-civil",
+   "nombre": "Duración de los pleitos civiles",
+   "area": "Servicios públicos",
+   "unidad": "Meses",
+   "al_empezar": "8,28",
+   "al_acabar": "9,16",
+   "cambio": "+10,6 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, estimación de los tiempos medios de los asuntos terminados"
+  },
+  {
+   "indicador": "justicia-duracion-instruccion",
+   "nombre": "Duración de la instrucción penal",
+   "area": "Servicios públicos",
+   "unidad": "Meses",
+   "al_empezar": "3,17",
+   "al_acabar": "3,78",
+   "cambio": "+19,2 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, estimación de los tiempos medios de los asuntos terminados"
+  },
+  {
+   "indicador": "justicia-duracion-penal",
+   "nombre": "Duración de los juicios penales",
+   "area": "Servicios públicos",
+   "unidad": "Meses",
+   "al_empezar": "11,15",
+   "al_acabar": "11,33",
+   "cambio": "+1,6 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, estimación de los tiempos medios de los asuntos terminados"
+  },
+  {
+   "indicador": "justicia-duracion-contencioso",
+   "nombre": "Duración de los pleitos contra la Administración",
+   "area": "Servicios públicos",
+   "unidad": "Meses",
+   "al_empezar": "9,51",
+   "al_acabar": "10,06",
+   "cambio": "+5,8 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, estimación de los tiempos medios de los asuntos terminados"
+  },
+  {
+   "indicador": "justicia-duracion-social",
+   "nombre": "Duración de los pleitos laborales",
+   "area": "Servicios públicos",
+   "unidad": "Meses",
+   "al_empezar": "11,07",
+   "al_acabar": "12,17",
+   "cambio": "+9,9 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, estimación de los tiempos medios de los asuntos terminados"
+  },
+  {
+   "indicador": "justicia-duracion-despidos",
+   "nombre": "Duración de los juicios por despido",
+   "area": "Servicios públicos",
+   "unidad": "Meses",
+   "al_empezar": "7,21",
+   "al_acabar": "9,14",
+   "cambio": "+26,8 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, estimación de los tiempos medios de los asuntos terminados"
+  },
+  {
+   "indicador": "condenados-tasa",
+   "nombre": "Personas condenadas por cada 1.000 adultos",
+   "area": "Servicios públicos",
+   "unidad": "Por 1.000 hab. de 18 o más años",
+   "al_empezar": "6,96",
+   "al_acabar": "7,39",
+   "cambio": "+6,2 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Estadística de la Población Condenada Adulta"
+  },
+  {
+   "indicador": "corrupcion-acusados",
+   "nombre": "Acusados en procesos por corrupción",
+   "area": "Servicios públicos",
+   "unidad": "Personas en 12 meses",
+   "al_empezar": "291",
+   "al_acabar": "113",
+   "cambio": "−61,2 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "CGPJ, Repositorio de datos sobre procesos por corrupción"
+  },
+  {
+   "indicador": "corrupcion-sentencias",
+   "nombre": "Sentencias en procesos por corrupción",
+   "area": "Servicios públicos",
+   "unidad": "Sentencias en 12 meses",
+   "al_empezar": "62",
+   "al_acabar": "74",
+   "cambio": "+18,9 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "CGPJ, Repositorio de datos sobre procesos por corrupción"
+  },
+  {
+   "indicador": "corrupcion-condenas-pct",
+   "nombre": "Sentencias por corrupción que condenan",
+   "area": "Servicios públicos",
+   "unidad": "% de las sentencias",
+   "al_empezar": "65,8 %",
+   "al_acabar": "69,0 %",
+   "cambio": "+3,2 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "CGPJ, Repositorio de datos sobre procesos por corrupción"
+  },
+  {
+   "indicador": "criminalidad-tasa",
+   "nombre": "Tasa de criminalidad",
+   "area": "Servicios públicos",
+   "unidad": "Infracciones por 1.000 habitantes",
+   "al_empezar": "49,8",
+   "al_acabar": "50,0",
+   "cambio": "+0,4 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "Son los hechos conocidos por la policía: cambian con los delitos y también con cuánto se denuncia o se persigue.",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "criminalidad-infracciones",
+   "nombre": "Infracciones penales",
+   "area": "Servicios públicos",
+   "unidad": "Infracciones en 12 meses",
+   "al_empezar": "2,40 M",
+   "al_acabar": "2,48 M",
+   "cambio": "+3,0 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Son los hechos conocidos por la policía: cambian con los delitos y también con cuánto se denuncia o se persigue.",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "criminalidad-hurtos",
+   "nombre": "Hurtos",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 habitantes",
+   "al_empezar": "1.370",
+   "al_acabar": "1.273",
+   "cambio": "−7,1 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "criminalidad-robos-violencia",
+   "nombre": "Robos con violencia",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 habitantes",
+   "al_empezar": "133,4",
+   "al_acabar": "125,4",
+   "cambio": "−6,0 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "criminalidad-robos-domicilios",
+   "nombre": "Robos en viviendas",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 habitantes",
+   "al_empezar": "177,2",
+   "al_acabar": "149,4",
+   "cambio": "−15,7 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "criminalidad-vehiculos",
+   "nombre": "Robos de vehículos",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 habitantes",
+   "al_empezar": "66,6",
+   "al_acabar": "66,9",
+   "cambio": "+0,5 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "criminalidad-drogas",
+   "nombre": "Tráfico de drogas",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 habitantes",
+   "al_empezar": "41,9",
+   "al_acabar": "46,2",
+   "cambio": "+10,3 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Son los hechos conocidos por la policía: cambian con los delitos y también con cuánto se denuncia o se persigue.",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "criminalidad-sexual",
+   "nombre": "Delitos sexuales",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 habitantes",
+   "al_empezar": "39,1",
+   "al_acabar": "44,0",
+   "cambio": "+12,7 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Son los hechos conocidos por la policía: cambian con los delitos y también con cuánto se denuncia o se persigue.",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "criminalidad-violaciones",
+   "nombre": "Agresiones sexuales con penetración",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 habitantes",
+   "al_empezar": "9,5",
+   "al_acabar": "10,9",
+   "cambio": "+14,4 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "delitos-odio",
+   "nombre": "Delitos de odio",
+   "area": "Servicios públicos",
+   "unidad": "Hechos",
+   "al_empezar": "2.268",
+   "al_acabar": "2.417",
+   "cambio": "+6,6 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Ministerio del Interior, Portal Estadístico de Criminalidad: delitos de odio"
+  },
+  {
+   "indicador": "delitos-odio-tasa",
+   "nombre": "Delitos de odio por habitante",
+   "area": "Servicios públicos",
+   "unidad": "Por 100.000 habitantes",
+   "al_empezar": "4,7",
+   "al_acabar": "4,9",
+   "cambio": "+4,3 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Ministerio del Interior, Portal Estadístico de Criminalidad: delitos de odio; población del INE"
+  },
+  {
+   "indicador": "criminalidad-homicidios",
+   "nombre": "Homicidios y asesinatos",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 habitantes",
+   "al_empezar": "0,71",
+   "al_acabar": "0,75",
+   "cambio": "+6,4 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "criminalidad-ciber",
+   "nombre": "Ciberdelincuencia",
+   "area": "Servicios públicos",
+   "unidad": "Casos por 100.000 habitantes",
+   "al_empezar": "881,9",
+   "al_acabar": "990,5",
+   "cambio": "+12,3 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Son los hechos conocidos por la policía: cambian con los delitos y también con cuánto se denuncia o se persigue.",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "medicos",
+   "nombre": "Médicos en ejercicio",
+   "area": "Servicios públicos",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "438,86",
+   "al_acabar": "463,78",
+   "cambio": "+5,7 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Desde 2002 la sanidad la gestionan las comunidades autónomas. El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "enfermeras",
+   "nombre": "Enfermeras en ejercicio",
+   "area": "Servicios públicos",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "587,83",
+   "al_acabar": "573,31",
+   "cambio": "−2,5 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Desde 2002 la sanidad la gestionan las comunidades autónomas. El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "necesidades-medicas-no-atendidas",
+   "nombre": "Personas que no pudieron ir al médico",
+   "area": "Servicios públicos",
+   "al_empezar": "1,8 %",
+   "al_acabar": "1,6 %",
+   "cambio": "−0,2 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "2,4 % → 2,4 % (2023 → 2025)",
+   "frente_a_la_ue": "Amplía la ventaja. De 0,6 a 0,8 puntos por debajo. España: 1,8 → 1,6 %; UE: 2,4 % (2023 → 2025).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "necesidades-medicas-lista-espera",
+   "nombre": "Personas que no pudieron ir al médico por la lista de espera",
+   "area": "Servicios públicos",
+   "al_empezar": "1,6 %",
+   "al_acabar": "1,5 %",
+   "cambio": "−0,1 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "1,2 % → 1,2 % (2023 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 0,4 a 0,3 puntos por encima. España: 1,6 → 1,5 %; UE: 1,2 % (2023 → 2025).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "camas-hospital",
+   "nombre": "Camas de hospital",
+   "area": "Servicios públicos",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "288,90",
+   "al_acabar": "283,48",
+   "cambio": "−1,9 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "media_ue": "510,65 → 507,35 (2023 → 2024)",
+   "frente_a_la_ue": "Casi igual. De 43 a 44 % por debajo. España: 288,90 → 283,48; UE: 510,65 → 507,35 (2023 → 2024).",
+   "nota": "Desde 2002 la sanidad la gestionan las comunidades autónomas. El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "pisa-matematicas",
+   "nombre": "Bajo rendimiento en matemáticas (PISA)",
+   "area": "Servicios públicos",
+   "al_empezar": "27,3 %",
+   "al_acabar": "33,4 %",
+   "cambio": "+6,1 puntos",
+   "como_se_compara": "2022 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022",
+     "hasta": "2022",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "media_ue": "29,5 % → 33,9 % (2022 → 2025)",
+   "frente_a_la_ue": "Reduce la ventaja. De 2,2 a 0,5 puntos por debajo. España: 27,3 → 33,4 %; UE: 29,5 → 33,9 % (2022 → 2025).",
+   "nota": "La educación la gestionan las comunidades autónomas, con leyes básicas del Estado.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "pisa-lectura",
+   "nombre": "Bajo rendimiento en lectura (PISA)",
+   "area": "Servicios públicos",
+   "al_empezar": "24,4 %",
+   "al_acabar": "31,5 %",
+   "cambio": "+7,1 puntos",
+   "como_se_compara": "2022 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022",
+     "hasta": "2022",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "media_ue": "26,2 % → 31,3 % (2022 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 1,8 puntos por debajo a 0,2 por encima. España: 24,4 → 31,5 %; UE: 26,2 → 31,3 % (2022 → 2025).",
+   "nota": "La educación la gestionan las comunidades autónomas, con leyes básicas del Estado.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "pisa-ciencias",
+   "nombre": "Bajo rendimiento en ciencias (PISA)",
+   "area": "Servicios públicos",
+   "al_empezar": "21,3 %",
+   "al_acabar": "24,4 %",
+   "cambio": "Sin comparación",
+   "detalle": "Eurostat marca ruptura de serie en 2025 para España.",
+   "como_se_compara": "2022 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022",
+     "hasta": "2022",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "24,2 % → 25,9 % (2022 → 2025)",
+   "metodologia_eurostat": {
+    "espana": {
+     "rupturas": [
+      "2025"
+     ]
+    },
+    "espana_periodo_comun": {
+     "rupturas": [
+      "2025"
+     ]
+    },
+    "ue_periodo_comun": {
+     "rupturas": [
+      "2025"
+     ]
+    }
+   },
+   "nota": "Eurostat marca ruptura de serie en 2025 para España. Eurostat marca ruptura de serie en 2025 para la UE. La educación la gestionan las comunidades autónomas, con leyes básicas del Estado.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "alumnos-por-profesor-primaria",
+   "nombre": "Alumnos por profesor en primaria",
+   "area": "Servicios públicos",
+   "al_empezar": "12,3 alumnos",
+   "al_acabar": "11,9 alumnos",
+   "cambio": "−0,4 alumnos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "13,4 alumnos → 13,3 alumnos (2023 → 2024)",
+   "frente_a_la_ue": "Amplía la ventaja. De 1,1 a 1,4 puntos por debajo. España: 12,3 alumnos → 11,9 alumnos; UE: 13,4 alumnos → 13,3 alumnos (2023 → 2024).",
+   "nota": "La educación la gestionan las comunidades autónomas, con leyes básicas del Estado. El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "alumnos-por-profesor-eso",
+   "nombre": "Alumnos por profesor en la ESO",
+   "area": "Servicios públicos",
+   "al_empezar": "10,9 alumnos",
+   "al_acabar": "10,7 alumnos",
+   "cambio": "−0,2 alumnos",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "11,7 alumnos → 11,7 alumnos (2023 → 2024)",
+   "metodologia_eurostat": {
+    "ue_periodo_comun": {
+     "definicion_distinta": [
+      "2023",
+      "2024"
+     ]
+    }
+   },
+   "nota": "Eurostat marca definición distinta en 2023, 2024 para la UE. La comparación depende de que las definiciones sean equivalentes. La educación la gestionan las comunidades autónomas, con leyes básicas del Estado.",
+   "fuente": "Eurostat"
+  }
+ ]
+}

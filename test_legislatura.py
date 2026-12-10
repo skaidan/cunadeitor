@@ -1,0 +1,206 @@
+import csv
+import io
+import json
+import pathlib
+import tempfile
+import unittest
+from unittest import mock
+
+import legislatura as L
+
+B = {"periodo": "2026-Q2", "valor": 10.0}
+
+
+def a(periodo, valor):
+    return {"periodo": periodo, "valor": valor}
+
+
+class T(unittest.TestCase):
+    def test_valorar(self):
+        v = L.valorar
+        self.assertEqual(v(B, a("2026-Q2", 9), "baja", 2), "sin_dato_nuevo")
+        self.assertEqual(v(B, a("2026-Q3", 10.004), "baja", 2), "sin_cambio")
+        self.assertEqual(v(B, a("2026-Q3", 9), None, 2), "sin_valorar")
+        self.assertEqual(v(B, a("2026-Q3", 9), "baja", 2), "mejor")
+        self.assertEqual(v(B, a("2026-Q3", 11), "baja", 2), "peor")
+        self.assertEqual(v(B, a("2026-Q3", 11), "sube", 2), "mejor")
+        self.assertEqual(v(B, a("2026-Q3", 9), "sube", 2), "peor")
+
+    def test_valorar_neutral_y_decimales(self):
+        self.assertEqual(L.valorar(B, a("2026-Q3", 9), "ni una cosa ni otra (indicador neutral)", 2), "sin_valorar")
+        self.assertEqual(L.valorar(B, a("2026-Q3", 9), "", 2), "sin_valorar")
+
+    def test_base_reintenta_con_la_fecha_del_error(self):
+        err = RuntimeError('consultar_indicador: {"error":"El historial de «X» empieza el 2026-11-30: no"}')
+        with mock.patch("legislatura.call_tool", side_effect=[err, {"ok": 1}]) as m:
+            self.assertEqual(L.consultar_base("x"), ("2026-11-30", {"ok": 1}))
+        self.assertEqual(m.call_args.args[1]["publicado_el"], "2026-11-30")
+
+    def test_base_rechaza_fecha_fuera_de_margen(self):
+        err = RuntimeError("El historial de «X» empieza el 2026-12-20")
+        with mock.patch("legislatura.call_tool", side_effect=[err]) as m:
+            with self.assertRaises(RuntimeError):
+                L.consultar_base("x")
+        self.assertEqual(m.call_count, 1)
+
+    def test_no_sobrescribe_linea_base(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d) / "linea-base.json"
+            p.write_text(json.dumps({"a": {"valor": 1}}))
+            datos, fallos = L.completar(p, ["a", "b", "c"], lambda k: {"valor": 2} if k == "b" else 1 / 0)
+            self.assertEqual(datos["a"], {"valor": 1})
+            self.assertEqual(json.loads(p.read_text()), {"a": {"valor": 1}, "b": {"valor": 2}})
+            self.assertEqual(list(fallos), ["c"])
+
+    def test_grafica_serie_vacia_o_de_un_punto(self):
+        self.assertEqual(L.grafica([], "2026-Q3", "x"), "")
+        self.assertEqual(L.grafica([["2026-Q3", None]], "2026-Q3", "x"), "")
+        svg = L.grafica([["2026-Q3", 5]], "2026-Q3", "x")
+        self.assertIn("<title>", svg)
+        svg = L.grafica([["2026-Q1", 5], ["2026-Q2", 6], ["2026-Q3", 5]], "2026-Q2", "x")
+        self.assertIn("stroke-dasharray", svg)
+
+    def ficha(self, nombre="Paro <b>"):
+        c = {"id": "p", "nombre": nombre, "seccion": "Empleo", "unidad": "%", "enlace": "https://x/?a=1&b=2", "fuente": "INE <i>"}
+        b = {"periodo": "2026-Q2", "valor": 10.0, "texto": "10 %", "edicion": "2026-11-30", "mejor_si": "baja", "decimales": 2, "unidad": "%"}
+        ac = {"periodo": "2026-Q3", "valor": 9.0, "texto": "9 <script>", "serie": [["2026-Q2", 10.0], ["2026-Q3", 9.0]]}
+        return L.filas([c], {"p": b}, {"p": ac}, {}, {})
+
+    def test_render_escapa_html(self):
+        fs = self.ficha()
+        html = L.render_indicador(fs[0])
+        self.assertIn("Paro &lt;b&gt;", html)
+        self.assertIn("9 &lt;script&gt;", html)
+        self.assertIn("INE &lt;i&gt;", html)
+        self.assertNotIn("<script>", html)
+        self.assertIn("mejor", html)
+        self.assertIn("Paro &lt;b&gt;", L.render_area("Empleo", fs, "aviso <x>", "2026-12-10"))
+        self.assertNotIn("<x>", L.render_area("Empleo", fs, "aviso <x>", "2026-12-10"))
+
+    def test_render_xv_tasa_sin_al_empezar(self):
+        fs = self.ficha()
+        fs[0]["xv"] = {"consulta": "2026-12-10", "media_del_mandato": "3,0 % al año", "valoracion": "sin valorar"}
+        self.assertIn("media 3,0 % al año", L.render_indicador(fs[0]))
+
+    def test_csv_cabecera(self):
+        rows = list(csv.reader(io.StringIO(L.render_csv(self.ficha()))))
+        self.assertEqual(rows[0], ["id", "nombre", "seccion", "unidad", "base_periodo", "base_valor", "edicion_base",
+                                   "actual_periodo", "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion"])
+        self.assertEqual(rows[1][9], "mejor")
+
+    def test_historico(self):
+        snaps = [("2026-11-29", {"p": a("2026-Q2", 10.0)}),
+                 ("2026-12-01", {"p": a("2026-Q2", 10.0)}),  # sin cambios: sin fila
+                 ("2026-12-02", {"p": a("2026-Q3", 9.0)}),  # dato nuevo
+                 ("2026-12-03", {"p": a("2026-Q2", 10.5)})]  # revisión
+        h = L.historico(snaps)["p"]
+        self.assertEqual([(x["fecha"], x["periodo"], x["revisado"]) for x in h],
+                         [("2026-11-29", "2026-Q2", False), ("2026-12-02", "2026-Q3", False), ("2026-12-03", "2026-Q2", True)])
+
+    def test_historico_vuelve_a_un_periodo_anterior(self):
+        snaps = [("2026-11-29", {"p": a("2026-Q2", 10.0)}), ("2026-12-02", {"p": a("2026-Q3", 9.0)}),
+                 ("2026-12-03", {"p": a("2026-Q2", 10.0)})]
+        h = L.historico(snaps)["p"]
+        self.assertEqual([(x["periodo"], x["revisado"]) for x in h], [("2026-Q2", False), ("2026-Q3", False), ("2026-Q2", True)])
+
+    def test_territorios_neutral_no_calcula_mejora(self):
+        tb = {"paises_ue": None, "comunidades": {"periodo": "2026-Q2", "valores": {"A": 1.0, "B": 2.0}}}
+        th = {"paises_ue": None, "comunidades": {"periodo": "2026-Q3", "valores": {"A": 2.0, "B": 2.0}}}
+        self.assertIn("Mejora más", L.bloque_territorios(tb, th, "sube"))
+        self.assertNotIn("Mejora más", L.bloque_territorios(tb, th, "ni una cosa ni otra (indicador neutral)"))
+
+    def test_guardar_atomico(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d) / "x" / "f.json"
+            L.guardar(p, {"a": 1})
+            self.assertEqual(json.loads(p.read_text()), {"a": 1})
+            self.assertEqual([x.name for x in p.parent.iterdir()], ["f.json"])
+
+    def test_titulo_de_area_escapado(self):
+        self.assertIn("<title>A &lt;b&gt; ·", L.render_area("A <b>", self.ficha(), "", ""))
+
+    def test_decimales_null_usa_2(self):
+        r = {"ultimo_dato": {"periodo": "p", "valor": 1.0, "texto": "t"}, "indicador": {"decimales": None}}
+        c = {"id": "x", "nombre": "n", "seccion": "s", "unidad": "u"}
+        with mock.patch("legislatura.call_tool", return_value=r):
+            self.assertEqual(L.base_indicador(c)["decimales"], 2)
+        r["indicador"]["decimales"] = 0
+        with mock.patch("legislatura.call_tool", return_value=r):
+            self.assertEqual(L.base_indicador(c)["decimales"], 0)
+
+    def test_iniciativas_parciales(self):
+        xv = {"iniciativas_aprobadas": {"encontradas": 80, "devueltas": 50, "por_autor": {"Gobierno": 50}}}
+        self.assertIn("de las 50 primeras", L.render_politica(xv, {}, None))
+        r = {"encontradas": 2, "iniciativas": [{"autor": "G"}, {"autor": "G"}]}
+        with mock.patch("legislatura.call_tool", return_value=r):
+            self.assertEqual(L.iniciativas_aprobadas(), {"encontradas": 2, "devueltas": 2, "por_autor": {"G": 2}})
+
+    def test_ue_reintenta_periodos_anteriores(self):
+        sin = RuntimeError('{"error":"Sin observaciones para paises_ue en el periodo exacto 2026-Q3."}')
+        ok = {"clasificacion": [{"puesto": 2, "nombre": "España", "valor": 9, "es_espana": True}],
+              "territorios_con_dato": 27, "orden": "de mayor a menor"}
+        with mock.patch("legislatura.call_tool", side_effect=[sin, ok]) as m:
+            t = L.territorio("x", "paises_ue", "2026-Q3")
+        self.assertEqual((t["periodo"], t["puesto"], m.call_count), ("2026-Q2", 2, 2))
+        with mock.patch("legislatura.call_tool", side_effect=[sin] * 3) as m:
+            self.assertIsNone(L.territorio("x", "paises_ue", "2026-Q3"))
+        self.assertEqual(m.call_count, 3)
+        with mock.patch("legislatura.call_tool", side_effect=[sin]) as m:  # comunidades: sin reintento
+            self.assertIsNone(L.territorio("x", "comunidades", "2026-Q3"))
+        self.assertEqual((L.periodo_anterior("2026-01"), L.periodo_anterior("2026-Q1"), L.periodo_anterior("2025")),
+                         ("2025-12", "2025-Q4", "2024"))
+
+    def test_decretos_ley_sin_tramitacion(self):
+        r = {"encontradas": 3, "votaciones": [{"asunto": "Real Decreto-ley 1/2026"}, {"asunto": "Tramitación como Proyecto de Ley del Real Decreto-ley 1/2026"},
+                                              {"asunto": "Real Decreto-ley 2/2026"}]}
+        with mock.patch("legislatura.call_tool", return_value=r):
+            self.assertEqual(L.votaciones_decretos("aprobada"), 8)  # 2 por cada uno de los 4 tramos de fechas
+        r["encontradas"] = 60
+        with mock.patch("legislatura.call_tool", return_value=r):
+            with self.assertRaises(RuntimeError):
+                L.votaciones_decretos("aprobada")
+
+    def test_motivo_y_sin_base(self):
+        e = RuntimeError("consultar_indicador: {'text': '{\"error\":\"No hay historial de «X».\"}'}")
+        self.assertEqual(L.motivo(e), "No hay historial de «X».")
+        self.assertIn("No hay historial", L.render_sin_base({"p": "No hay historial <b>"}, self.ficha()))
+        self.assertNotIn("<b>", L.render_sin_base({"p": "No hay historial <b>"}, self.ficha()))
+
+    def test_novedades_con_dos_copias(self):
+        ayer = {"p": {**a("2026-Q2", 10.0), "texto": "10 %"}, "q": {**a("2026-Q2", 1.0), "texto": "1"}}
+        hoy = {"p": {**a("2026-Q3", 9.0), "texto": "9 %"}, "q": {**a("2026-Q2", 1.0), "texto": "1"}}
+        nov = L.novedades(ayer, hoy)
+        self.assertEqual([n[0] for n in nov], ["p"])
+        html = L.render_novedades(nov, self.ficha(), "2026-12-10")
+        self.assertIn("10 % → 9 %", html)
+        self.assertIn("mejor", html)
+        self.assertIn("Primera copia", L.render_novedades(None, self.ficha(), "2026-12-10"))
+        self.assertIn("Ningún", L.render_novedades([], self.ficha(), "2026-12-10"))
+
+    def test_historico_csv(self):
+        h = L.historico([("2026-11-29", {"p": a("2026-Q2", 10.0)})])
+        self.assertEqual(L.render_historico_csv(h).splitlines()[0], "fecha_vista,id,periodo,valor,revisado")
+
+
+class Salida(unittest.TestCase):
+    def test_codigo_salida(self):
+        self.assertEqual(L.codigo_salida({"linea_base": {"a": "x"}, "territorios_hoy": {"b": "y"}, "actual": {}}), 0)
+        for k in ("actual", "politica_xv", "politica_hoy", "contexto"):
+            with mock.patch("sys.stderr"):
+                self.assertEqual(L.codigo_salida({k: {"a": "x"}}), 1)
+
+    def test_fijar_anota_fallo(self):
+        def falla():
+            raise RuntimeError("caído")
+        fallos = {}
+        with tempfile.TemporaryDirectory() as t, mock.patch("builtins.print"):
+            self.assertIsNone(L.fijar(pathlib.Path(t) / "x.json", falla, fallos))
+        self.assertEqual(list(fallos), ["x.json"])
+
+class Enlaces(unittest.TestCase):
+    def test_sin_enlaces_absolutos(self):
+        self.assertNotIn('href="/', L.PAGE)
+
+
+if __name__ == "__main__":
+    unittest.main()

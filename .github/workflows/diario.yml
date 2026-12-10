@@ -1,0 +1,69 @@
+name: diario
+
+on:
+  schedule:
+    - cron: '0 9 * * *'  # 09:00 UTC = 10:00 en Madrid en invierno (11:00 en verano)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: diario
+  cancel-in-progress: false
+
+env:
+  TZ: Europe/Madrid  # la fecha de data/AAAA-MM-DD es la de Madrid
+
+jobs:
+  diario:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tests
+        id: tests
+        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura
+
+      - name: cunadeitor.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 cunadeitor.py
+
+      - name: legislatura.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 legislatura.py
+
+      - name: verificar.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 verificar.py
+
+      - name: Commit de data/ y resultados/
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data resultados
+          if ! git diff --cached --quiet; then
+            git commit -m "Datos $(date +%F)"
+            git push || { git pull --rebase && git push; }
+          fi
+
+      - uses: actions/configure-pages@v5
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        with:
+          path: site
+
+      - name: Publicar
+        id: deployment
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        uses: actions/deploy-pages@v4

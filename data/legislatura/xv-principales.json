@@ -1,0 +1,947 @@
+{
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "presidente": {
+  "nombre": "Pedro Sánchez",
+  "partido": "Partido Socialista Obrero Español",
+  "mandato": "2 de junio de 2018 – hoy",
+  "anos_en_el_cargo": "8,5",
+  "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania"
+ },
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "recuento": {
+  "mejoran": 165,
+  "empeoran": 67,
+  "sin_cambio_apreciable": 42,
+  "sin_valorar": 220,
+  "total": 494
+ },
+ "como_leer_el_recuento": "Cada indicador se compara al empezar y al acabar. «Mejor» o «peor» según lo que la web considera mejor para ese indicador (que baje el paro, que suba el empleo); las tasas de variación y los indicadores neutrales no se valoran.",
+ "por_area": [
+  {
+   "area": "Empleo",
+   "mejoran": 29,
+   "empeoran": 3,
+   "sin_cambio_apreciable": 4,
+   "sin_valorar": 17
+  },
+  {
+   "area": "Economía",
+   "mejoran": 4,
+   "empeoran": 1,
+   "sin_cambio_apreciable": 1,
+   "sin_valorar": 17
+  },
+  {
+   "area": "Empresas y hogares",
+   "mejoran": 19,
+   "empeoran": 5,
+   "sin_cambio_apreciable": 4,
+   "sin_valorar": 16
+  },
+  {
+   "area": "Precios",
+   "mejoran": 3,
+   "empeoran": 2,
+   "sin_cambio_apreciable": 0,
+   "sin_valorar": 33
+  },
+  {
+   "area": "Vivienda",
+   "mejoran": 7,
+   "empeoran": 7,
+   "sin_cambio_apreciable": 3,
+   "sin_valorar": 19
+  },
+  {
+   "area": "Cuentas públicas",
+   "mejoran": 12,
+   "empeoran": 5,
+   "sin_cambio_apreciable": 2,
+   "sin_valorar": 31
+  },
+  {
+   "area": "Infraestructuras",
+   "mejoran": 11,
+   "empeoran": 1,
+   "sin_cambio_apreciable": 9,
+   "sin_valorar": 16
+  },
+  {
+   "area": "Bolsa y mercados",
+   "mejoran": 7,
+   "empeoran": 1,
+   "sin_cambio_apreciable": 2,
+   "sin_valorar": 8
+  },
+  {
+   "area": "Demografía",
+   "mejoran": 5,
+   "empeoran": 4,
+   "sin_cambio_apreciable": 1,
+   "sin_valorar": 23
+  },
+  {
+   "area": "Desigualdad y bienestar",
+   "mejoran": 13,
+   "empeoran": 0,
+   "sin_cambio_apreciable": 2,
+   "sin_valorar": 0
+  },
+  {
+   "area": "Servicios públicos",
+   "mejoran": 35,
+   "empeoran": 36,
+   "sin_cambio_apreciable": 7,
+   "sin_valorar": 21
+  },
+  {
+   "area": "Energía y clima",
+   "mejoran": 15,
+   "empeoran": 2,
+   "sin_cambio_apreciable": 7,
+   "sin_valorar": 13
+  },
+  {
+   "area": "Europa y territorios",
+   "mejoran": 5,
+   "empeoran": 0,
+   "sin_cambio_apreciable": 0,
+   "sin_valorar": 6
+  }
+ ],
+ "se_muestran": "los indicadores principales (la misma selección para todos los presidentes)",
+ "indicadores": [
+  {
+   "indicador": "tasa-paro",
+   "nombre": "Tasa de paro",
+   "area": "Empleo",
+   "al_empezar": "12,2 %",
+   "al_acabar": "10,2 %",
+   "cambio": "−2,0 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "6,1 % → 6,0 % (Medias de doce meses hasta T4 2023 → T2 2026)",
+   "frente_a_la_ue": "Se acerca. De 6,1 a 4,2 puntos por encima. España: 12,2 → 10,3 %; UE: 6,1 → 6,0 % (Medias de doce meses hasta T4 2023 → T2 2026).",
+   "fuente": "INE, Encuesta de Población Activa"
+  },
+  {
+   "indicador": "pib-variacion-anual",
+   "nombre": "Crecimiento del PIB",
+   "area": "Economía",
+   "media_del_mandato": "3,0 % al año",
+   "recorrido": "Entre 2,4 % y 4,0 %",
+   "detalle": "Mínimo en T3 2025 y máximo en T2 2024",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2024-Q1",
+     "hasta": "2026-Q3",
+     "observaciones": 11
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "1,4 % al año (T1 2024 → T3 2026 · 11 periodos comunes)",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "INE, Contabilidad Nacional Trimestral; por comunidad, estimación de la AIReF (METCAP)"
+  },
+  {
+   "indicador": "ipc-general",
+   "nombre": "Inflación (IPC)",
+   "area": "Precios",
+   "media_del_mandato": "3,0 % al año",
+   "recorrido": "Entre 1,5 % y 4,9 %",
+   "detalle": "Mínimo en sep 2024 y máximo en sep 2026",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2023-12",
+     "hasta": "2026-11",
+     "observaciones": 36
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "2,7 % al año (dic 2023 → oct 2026 · 35 periodos comunes)",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "INE, Índice de Precios de Consumo"
+  },
+  {
+   "indicador": "deuda-pib",
+   "nombre": "Deuda pública",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "107,6 %",
+   "al_acabar": "101,6 %",
+   "cambio": "−6,0 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "81,3 % → 82,2 % (Medias de doce meses hasta T4 2023 → T2 2026)",
+   "frente_a_la_ue": "Se acerca. De 26,3 a 19,4 puntos por encima. España: 107,6 → 101,6 %; UE: 81,3 → 82,2 % (Medias de doce meses hasta T4 2023 → T2 2026).",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "deficit-pib",
+   "nombre": "Déficit público",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "−3,3 %",
+   "al_acabar": "−2,4 %",
+   "cambio": "+0,9 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "−3,4 % → −3,1 % (2023 → 2025)",
+   "frente_a_la_ue": "Amplía la ventaja. De 0,1 a 0,7 puntos por encima. España: −3,3 → −2,4 %; UE: −3,4 → −3,1 % (2023 → 2025).",
+   "fuente": "Eurostat (notificación del Protocolo de Déficit Excesivo); el último año, IGAE (contabilidad nacional trimestral de las administraciones públicas)"
+  },
+  {
+   "indicador": "euribor-12m",
+   "nombre": "Euríbor a 12 meses",
+   "area": "Bolsa y mercados",
+   "al_empezar": "3,81 %",
+   "al_acabar": "2,77 %",
+   "cambio": "−1,0 punto",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Depende de los tipos de interés del BCE, no del Gobierno.",
+   "fuente": "Banco Central Europeo"
+  },
+  {
+   "indicador": "prima-riesgo",
+   "nombre": "Prima de riesgo",
+   "area": "Bolsa y mercados",
+   "unidad": "Puntos básicos",
+   "al_empezar": "104",
+   "al_acabar": "48",
+   "cambio": "−56 puntos básicos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Es la distancia con el bono alemán: depende de España, pero también de Alemania y del BCE.",
+   "fuente": "Banco Central Europeo (rendimiento del bono a 10 años de España menos el de Alemania)"
+  },
+  {
+   "indicador": "afiliados-ss-ultimo-dia",
+   "nombre": "Afiliados a la Seguridad Social el último día del mes",
+   "area": "Empleo",
+   "al_empezar": "20,50 M",
+   "al_acabar": "22,12 M",
+   "cambio": "+7,9 %",
+   "detalle": "1,62 millones más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Ministerio de Inclusión, Seguridad Social y Migraciones (el último mes, de su banco de datos; la serie larga, vía Banco de España, Boletín Estadístico 24.19)"
+  },
+  {
+   "indicador": "salario-medio",
+   "nombre": "Salario medio anual",
+   "area": "Empleo",
+   "al_empezar": "28.050 €",
+   "al_acabar": "29.540 €",
+   "cambio": "+5,3 %",
+   "detalle": "+2,5 % descontando precios",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Encuesta Anual de Estructura Salarial"
+  },
+  {
+   "indicador": "salario-minimo",
+   "nombre": "Salario mínimo (SMI)",
+   "area": "Empleo",
+   "unidad": "Al mes",
+   "al_empezar": "1.080 €",
+   "al_acabar": "1.221 €",
+   "cambio": "+13,1 %",
+   "como_se_compara": "nov 2023 → dic 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-11",
+     "hasta": "2023-11",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-12",
+     "hasta": "2026-12",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Lo fija el Gobierno por decreto.",
+   "fuente": "Ministerio de Trabajo (vía Banco de España, Boletín Estadístico 24.25); los meses más recientes, cuantía vigente del real decreto del año (BOE)"
+  },
+  {
+   "indicador": "abandono-escolar",
+   "nombre": "Abandono escolar temprano",
+   "area": "Servicios públicos",
+   "al_empezar": "13,7 %",
+   "al_acabar": "12,8 %",
+   "cambio": "−0,9 puntos",
+   "detalle": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes.",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "9,6 % → 9,1 % (2023 → 2025)",
+   "metodologia_eurostat": {
+    "espana": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    },
+    "espana_periodo_comun": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    }
+   },
+   "nota": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes. La educación la gestionan las comunidades autónomas, con leyes básicas del Estado.",
+   "fuente": "Eurostat; el último año, Ministerio de Educación (EPA del INE)"
+  },
+  {
+   "indicador": "riesgo-pobreza",
+   "nombre": "Riesgo de pobreza o exclusión (AROPE)",
+   "area": "Desigualdad y bienestar",
+   "al_empezar": "26,5 %",
+   "al_acabar": "25,7 %",
+   "cambio": "−0,8 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "21,3 % → 20,9 % (2023 → 2025)",
+   "frente_a_la_ue": "Se acerca. De 5,2 a 4,8 puntos por encima. España: 26,5 → 25,7 %; UE: 21,3 → 20,9 % (2023 → 2025).",
+   "fuente": "Eurostat; el último año, INE"
+  },
+  {
+   "indicador": "gini",
+   "nombre": "Desigualdad de ingresos (Gini)",
+   "area": "Desigualdad y bienestar",
+   "unidad": "Puntos",
+   "al_empezar": "31,5",
+   "al_acabar": "30,8",
+   "cambio": "−0,7 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "29,6 → 29,2 (2023 → 2025)",
+   "frente_a_la_ue": "Se acerca. De 1,9 a 1,6 puntos por encima. España: 31,5 → 30,8; UE: 29,6 → 29,2 (2023 → 2025).",
+   "fuente": "Eurostat; el último año, INE"
+  },
+  {
+   "indicador": "pobreza-infantil",
+   "nombre": "Riesgo de pobreza o exclusión en menores de 18 años",
+   "area": "Desigualdad y bienestar",
+   "al_empezar": "34,5 %",
+   "al_acabar": "33,8 %",
+   "cambio": "−0,7 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "24,9 % → 24,3 % (2023 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 9,6 a 9,5 puntos por encima. España: 34,5 → 33,8 %; UE: 24,9 → 24,3 % (2023 → 2025).",
+   "nota": "Es ahora el valor más alto de los 27 países de la UE con dato.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "alquiler-indice",
+   "nombre": "Índice del alquiler",
+   "area": "Vivienda",
+   "unidad": "Índice (2015 = 100)",
+   "al_empezar": "118,727",
+   "al_acabar": "122,920",
+   "cambio": "+3,5 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Índice de Precios de Vivienda en Alquiler"
+  },
+  {
+   "indicador": "precio-vivienda-m2",
+   "nombre": "Precio de la vivienda por metro cuadrado",
+   "area": "Vivienda",
+   "al_empezar": "1.809 €/m²",
+   "al_acabar": "2.264 €/m²",
+   "cambio": "+25,1 %",
+   "detalle": "+16,9 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Que suba perjudica a quien quiere comprar y favorece a quien ya tiene casa: por eso no se valora.",
+   "fuente": "Ministerio de Vivienda y Agenda Urbana, valor tasado de la vivienda libre"
+  },
+  {
+   "indicador": "emisiones-gei",
+   "nombre": "Emisiones de gases de efecto invernadero",
+   "area": "Energía y clima",
+   "unidad": "Toneladas por habitante",
+   "al_empezar": "4,5",
+   "al_acabar": "4,5",
+   "cambio": "Sin cambio",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "Eurostat; el último año, avance del inventario del MITECO y población del INE"
+  },
+  {
+   "indicador": "edad-emancipacion",
+   "nombre": "Edad de emancipación",
+   "area": "Vivienda",
+   "al_empezar": "30,4 años",
+   "al_acabar": "30,2 años",
+   "cambio": "−0,2 años",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "26,4 años → 26,3 años (2023 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 4,0 a 3,9 puntos por encima. España: 30,4 → 30,2 años; UE: 26,4 → 26,3 años (2023 → 2025).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "temporalidad",
+   "nombre": "Empleo temporal",
+   "area": "Empleo",
+   "al_empezar": "17,3 %",
+   "al_acabar": "15,4 %",
+   "cambio": "−1,9 puntos",
+   "detalle": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes.",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "13,4 % → 12,6 % (2023 → 2025)",
+   "metodologia_eurostat": {
+    "espana": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    },
+    "espana_periodo_comun": {
+     "definicion_distinta": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    }
+   },
+   "nota": "Eurostat marca definición distinta en 2023, 2024, 2025 para España. La comparación depende de que las definiciones sean equivalentes. La reforma laboral de 2022 limitó los contratos temporales: parte del cambio viene de la propia norma.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "presion-fiscal",
+   "nombre": "Presión fiscal",
+   "area": "Cuentas públicas",
+   "unidad": "% del PIB",
+   "al_empezar": "37,1 %",
+   "al_acabar": "38,1 %",
+   "cambio": "+1,0 punto",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "39,9 % → 40,7 % (2023 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 2,8 a 2,6 puntos por debajo. España: 37,1 → 38,1 %; UE: 39,9 → 40,7 % (2023 → 2025).",
+   "nota": "Recaudar o gastar más no es mejor ni peor por sí mismo: depende de lo que cada cual prefiera.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "pib-per-capita-ue100",
+   "nombre": "PIB por habitante frente a la UE",
+   "area": "Europa y territorios",
+   "unidad": "UE = 100",
+   "al_empezar": "91",
+   "al_acabar": "92",
+   "cambio": "+1,0 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "100 → 100 (2023 → 2025)",
+   "frente_a_la_ue": "Se acerca. De 9,0 a 8,0 puntos por debajo. España: 91 → 92; UE: 100 (2023 → 2025).",
+   "nota": "La media de la UE vale siempre 100.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "deuda-publica-euros",
+   "nombre": "Deuda pública en euros",
+   "area": "Cuentas públicas",
+   "al_empezar": "1,57 billones €",
+   "al_acabar": "1,73 billones €",
+   "cambio": "+10,4 %",
+   "detalle": "+3,1 % descontando precios",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "peor",
+   "nota": "En euros casi siempre sube; lo habitual es medirla sobre el tamaño de la economía.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+  },
+  {
+   "indicador": "electricidad-renovables",
+   "nombre": "Electricidad renovables",
+   "area": "Energía y clima",
+   "unidad": "% de la generación",
+   "al_empezar": "50,0 %",
+   "al_acabar": "56,4 %",
+   "cambio": "+6,4 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "44,0 % → 48,6 % (Medias de doce meses hasta nov 2023 → ago 2026)",
+   "frente_a_la_ue": "Amplía la ventaja. De 6,0 a 8,0 puntos por encima. España: 50,0 → 56,6 %; UE: 44,0 → 48,6 % (Medias de doce meses hasta nov 2023 → ago 2026).",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "justicia-asuntos-pendientes",
+   "nombre": "Asuntos pendientes en los juzgados",
+   "area": "Servicios públicos",
+   "al_empezar": "3,98 M",
+   "al_acabar": "4,67 M",
+   "cambio": "+17,5 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "La justicia depende del Estado, del Consejo General del Poder Judicial y de las comunidades.",
+   "fuente": "Consejo General del Poder Judicial, Estadística Judicial"
+  },
+  {
+   "indicador": "criminalidad-tasa",
+   "nombre": "Tasa de criminalidad",
+   "area": "Servicios públicos",
+   "unidad": "Infracciones por 1.000 habitantes",
+   "al_empezar": "49,8",
+   "al_acabar": "50,0",
+   "cambio": "+0,4 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "nota": "Son los hechos conocidos por la policía: cambian con los delitos y también con cuánto se denuncia o se persigue.",
+   "fuente": "Ministerio del Interior, Balances trimestrales de criminalidad"
+  },
+  {
+   "indicador": "productividad-hora",
+   "nombre": "Productividad por hora trabajada",
+   "area": "Economía",
+   "unidad": "UE = 100",
+   "al_empezar": "96,2",
+   "al_acabar": "95,3",
+   "cambio": "−0,9 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "media_ue": "100,0 → 100,0 (2023 → 2025)",
+   "frente_a_la_ue": "Se aleja. De 3,8 a 4,7 puntos por debajo. España: 96,2 → 95,3; UE: 100,0 (2023 → 2025).",
+   "nota": "La media de la UE vale siempre 100.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "desahucios",
+   "nombre": "Desahucios practicados",
+   "area": "Vivienda",
+   "al_empezar": "6.665",
+   "al_acabar": "4.683",
+   "cambio": "−29,7 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q3",
+     "hasta": "2026-Q2",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Desde 2020 hay medidas que suspenden los desahucios de hogares vulnerables.",
+   "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales"
+  },
+  {
+   "indicador": "medicos",
+   "nombre": "Médicos en ejercicio",
+   "area": "Servicios públicos",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "438,86",
+   "al_acabar": "463,78",
+   "cambio": "+5,7 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "Desde 2002 la sanidad la gestionan las comunidades autónomas. El último dato publicado es de 2024.",
+   "fuente": "Eurostat"
+  }
+ ],
+ "lo_que_preocupaba_segun_el_cis": {
+  "que_mide": "Porcentaje de personas que citan cada problema entre los tres principales de España (respuesta espontánea). Solo los que el CIS recoge con la misma categoría en los dos barómetros.",
+  "cobertura": "Los extremos son el primer y el último estudio del catálogo con la pregunta completa y todas las entrevistas dentro del periodo. El histórico tiene meses sin ficha.",
+  "primer_barometro": {
+   "estudio": "3431",
+   "fecha": "diciembre de 2023",
+   "titulo": "Barómetro de diciembre 2023",
+   "url": "https://www.cis.es/documents/d/cis/es3431marmt_a",
+   "entrevistas_desde": "2023-12-01",
+   "entrevistas_hasta": "2023-12-07"
+  },
+  "ultimo_barometro": {
+   "estudio": "3587",
+   "fecha": "noviembre de 2026",
+   "titulo": "Barómetro de noviembre 2026",
+   "url": "https://www.cis.es/documents/d/cis/es3587mar_a-pdf",
+   "entrevistas_desde": "2026-11-10",
+   "entrevistas_hasta": "2026-11-17"
+  },
+  "problemas": [
+   {
+    "problema": "La vivienda",
+    "al_empezar": "7,8 %",
+    "al_acabar": "59,5 %"
+   },
+   {
+    "problema": "Los problemas económicos",
+    "al_empezar": "31,2 %",
+    "al_acabar": "24,7 %"
+   },
+   {
+    "problema": "El paro",
+    "al_empezar": "28,1 %",
+    "al_acabar": "9,1 %"
+   },
+   {
+    "problema": "Los problemas políticos en general",
+    "al_empezar": "24,2 %",
+    "al_acabar": "13,2 %"
+   },
+   {
+    "problema": "La calidad del empleo",
+    "al_empezar": "11,4 %",
+    "al_acabar": "23,9 %"
+   },
+   {
+    "problema": "La inmigración",
+    "al_empezar": "8,6 %",
+    "al_acabar": "23,1 %"
+   }
+  ],
+  "nota_del_presidente": {
+   "quien": "Pedro Sánchez",
+   "valoraciones": 33,
+   "primera": "2023-12-07",
+   "ultima": "2026-10-30",
+   "ultima_nota": 4.65,
+   "minima": 3.86,
+   "maxima": 4.81,
+   "escala": "Nota media que le dan quienes lo conocen (de 0 a 10 hasta 2018 y de 1 a 10 después)."
+  },
+  "fuente": "Centro de Investigaciones Sociológicas (CIS), barómetros",
+  "como_seguir": "`barometro_cis` con `problema` da la evolución de un problema; con `ver: \"historico\"`, los barómetros de 1996 a 2019."
+ },
+ "otros_balances": [
+  {
+   "desde": "2018-06-02",
+   "que_es": "mandato entero"
+  },
+  {
+   "desde": "2020-01-08",
+   "que_es": "contado desde ese Gobierno",
+   "como_pedirlo": "desde_gobierno: 2020"
+  }
+ ],
+ "areas": [
+  "Empleo",
+  "Economía",
+  "Empresas y hogares",
+  "Precios",
+  "Vivienda",
+  "Cuentas públicas",
+  "Infraestructuras",
+  "Bolsa y mercados",
+  "Demografía",
+  "Desigualdad y bienestar",
+  "Servicios públicos",
+  "Energía y clima",
+  "Europa y territorios"
+ ],
+ "como_seguir": "Pasa `area` para ver todos los indicadores de un área, `valoracion` para quedarte con los que mejoran o empeoran, o `todos: true` para la lista entera.",
+ "reglas": "Mismas reglas para todos: un periodo es de quien gobierna en su punto medio; el punto de partida es el último dato del antecesor; se comparan medias de 12 meses; las tasas de variación se resumen con su media y no se valoran; los euros se dan también descontando precios; «sin cambio apreciable» si se mueve menos de la mitad de lo habitual en un año.",
+ "metodo": "https://comovaespana.es/metodologia/#balance",
+ "enlace": "https://comovaespana.es/balance/sanchez-desde-2023/",
+ "descargas": {
+  "csv": "https://comovaespana.es/balance/sanchez-desde-2023.csv"
+ },
+ "como_citar": "Balance de mandato de Pedro Sánchez (2023 – hoy), con datos oficiales y las mismas reglas para todos los presidentes, vía ¿Cómo va España? (https://comovaespana.es/balance/sanchez-desde-2023/)."
+}

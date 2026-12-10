@@ -1,0 +1,833 @@
+{
+ "consulta": "2026-12-10",
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "indicadores": [
+  {
+   "indicador": "poblacion",
+   "nombre": "Población residente",
+   "area": "Demografía",
+   "al_empezar": "48,27 M",
+   "al_acabar": "49,76 M",
+   "cambio": "+3,1 %",
+   "detalle": "1,49 millones más",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2026-Q1",
+     "hasta": "2026-Q4",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Estadística Continua de Población"
+  },
+  {
+   "indicador": "esperanza-vida",
+   "nombre": "Esperanza de vida al nacer",
+   "area": "Demografía",
+   "al_empezar": "83,8 años",
+   "al_acabar": "84,1 años",
+   "cambio": "+0,3 años",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "81,2 años → 81,5 años (2023 → 2024)",
+   "frente_a_la_ue": "Casi igual. De 2,6 a 2,5 puntos por encima. España: 83,8 → 84,0 años; UE: 81,2 → 81,5 años (2023 → 2024).",
+   "fuente": "Eurostat; el último año, INE"
+  },
+  {
+   "indicador": "fecundidad",
+   "nombre": "Hijos por mujer",
+   "area": "Demografía",
+   "al_empezar": "1,12 hijos",
+   "al_acabar": "1,11 hijos",
+   "cambio": "−0,01 hijos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat; el último año, INE"
+  },
+  {
+   "indicador": "natalidad",
+   "nombre": "Nacimientos por 1.000 habitantes",
+   "area": "Demografía",
+   "al_empezar": "6,6 ‰",
+   "al_acabar": "6,5 ‰",
+   "cambio": "−1,5 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "8,2 ‰ → 7,7 ‰ (2023 → 2025)",
+   "frente_a_la_ue": "Se acerca. De 20 a 16 % por debajo. España: 6,6 ‰ → 6,5 ‰; UE: 8,2 ‰ → 7,7 ‰ (2023 → 2025).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat; el último año, INE"
+  },
+  {
+   "indicador": "saldo-migratorio",
+   "nombre": "Saldo migratorio",
+   "area": "Demografía",
+   "unidad": "Por 1.000 habitantes",
+   "al_empezar": "13,4",
+   "al_acabar": "11,8",
+   "cambio": "−11,9 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "6,6 → 4,6 (2023 → 2025)",
+   "frente_a_la_ue": "Se aleja. De 103 a 157 % por encima. España: 13,4 → 11,8; UE: 6,6 → 4,6 (2023 → 2025).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "solicitudes-asilo",
+   "nombre": "Solicitudes de asilo",
+   "area": "Demografía",
+   "al_empezar": "13.189",
+   "al_acabar": "7.115",
+   "cambio": "−46,0 %",
+   "detalle": "6.073 menos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-11",
+     "hasta": "2026-10",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat, con datos del Ministerio del Interior"
+  },
+  {
+   "indicador": "solicitudes-asilo-100mil",
+   "nombre": "Solicitudes de asilo por habitante",
+   "area": "Demografía",
+   "unidad": "Por 100.000 habitantes",
+   "al_empezar": "334",
+   "al_acabar": "287",
+   "cambio": "−14,0 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "234 → 149 (2023 → 2025)",
+   "frente_a_la_ue": "Se aleja. De 42 a 93 % por encima. España: 334 → 287; UE: 234 → 149 (2023 → 2025).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat, con datos del Ministerio del Interior"
+  },
+  {
+   "indicador": "asilo-reconocimiento-pct",
+   "nombre": "Solicitudes de asilo aceptadas",
+   "area": "Demografía",
+   "unidad": "% de las resueltas",
+   "al_empezar": "56,8 %",
+   "al_acabar": "52,5 %",
+   "cambio": "−4,3 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2025-Q4",
+     "hasta": "2026-Q3",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "52,9 % → 42,4 % (Medias de doce meses hasta T4 2023 → T2 2026)",
+   "frente_a_la_ue": "Se aleja. De 3,9 a 17,7 puntos por encima. España: 56,8 → 60,1 %; UE: 52,9 → 42,4 % (Medias de doce meses hasta T4 2023 → T2 2026).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat, con datos del Ministerio del Interior"
+  },
+  {
+   "indicador": "migracion-exterior",
+   "nombre": "Llegadas del extranjero menos salidas",
+   "area": "Demografía",
+   "al_empezar": "642.296",
+   "al_acabar": "612.770",
+   "cambio": "−4,6 %",
+   "detalle": "29.526 menos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Estadística de Migraciones y Cambios de Residencia"
+  },
+  {
+   "indicador": "hogares",
+   "nombre": "Hogares",
+   "area": "Demografía",
+   "unidad": "Hogares",
+   "al_empezar": "19,18 M",
+   "al_acabar": "19,86 M",
+   "cambio": "+3,5 %",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2026-Q1",
+     "hasta": "2026-Q4",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Estadística Continua de Población"
+  },
+  {
+   "indicador": "tamano-hogar",
+   "nombre": "Personas por hogar",
+   "area": "Demografía",
+   "al_empezar": "3",
+   "al_acabar": "2",
+   "cambio": "−0,5 %",
+   "detalle": "0 menos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2026-Q1",
+     "hasta": "2026-Q4",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Estadística Continua de Población"
+  },
+  {
+   "indicador": "hogares-unipersonales-pct",
+   "nombre": "Hogares de una sola persona",
+   "area": "Demografía",
+   "unidad": "% de los hogares",
+   "al_empezar": "28,1 %",
+   "al_acabar": "28,6 %",
+   "cambio": "+0,5 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2026-Q1",
+     "hasta": "2026-Q4",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Estadística Continua de Población"
+  },
+  {
+   "indicador": "edad-media-maternidad",
+   "nombre": "Edad media de las madres al tener un hijo",
+   "area": "Demografía",
+   "al_empezar": "32,59 años",
+   "al_acabar": "32,72 años",
+   "cambio": "+0,13 años",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Indicadores Demográficos Básicos"
+  },
+  {
+   "indicador": "nupcialidad",
+   "nombre": "Bodas por 1.000 habitantes",
+   "area": "Demografía",
+   "al_empezar": "3,55 ‰",
+   "al_acabar": "3,63 ‰",
+   "cambio": "+2,3 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Indicadores Demográficos Básicos (Estadística de Matrimonios)"
+  },
+  {
+   "indicador": "edad-primer-matrimonio",
+   "nombre": "Edad media al casarse por primera vez",
+   "area": "Demografía",
+   "al_empezar": "35,89 años",
+   "al_acabar": "36,45 años",
+   "cambio": "+0,56 años",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Indicadores Demográficos Básicos (Estadística de Matrimonios)"
+  },
+  {
+   "indicador": "divorcios-tasa",
+   "nombre": "Divorcios por 1.000 habitantes",
+   "area": "Demografía",
+   "al_empezar": "1,59 ‰",
+   "al_acabar": "1,64 ‰",
+   "cambio": "+3,2 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Indicadores Demográficos Básicos (Estadística de Nulidades, Separaciones y Divorcios)"
+  },
+  {
+   "indicador": "espanoles-extranjero",
+   "nombre": "Españoles que viven en el extranjero",
+   "area": "Demografía",
+   "al_empezar": "2,79 M",
+   "al_acabar": "3,20 M",
+   "cambio": "+14,8 %",
+   "detalle": "411.685 más",
+   "como_se_compara": "1 ene 2023 → 1 ene 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Padrón de Españoles Residentes en el Extranjero"
+  },
+  {
+   "indicador": "poblacion-nacida-extranjero",
+   "nombre": "Población nacida en el extranjero",
+   "area": "Demografía",
+   "unidad": "% de la población",
+   "al_empezar": "17,5 %",
+   "al_acabar": "20,6 %",
+   "cambio": "+3,1 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2026-Q1",
+     "hasta": "2026-Q4",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Estadística Continua de Población"
+  },
+  {
+   "indicador": "nacidos-extranjero",
+   "nombre": "Personas nacidas en el extranjero",
+   "area": "Demografía",
+   "al_empezar": "8,44 M",
+   "al_acabar": "10,25 M",
+   "cambio": "+21,5 %",
+   "detalle": "1,81 millones más",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2026-Q1",
+     "hasta": "2026-Q4",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Estadística Continua de Población"
+  },
+  {
+   "indicador": "defunciones",
+   "nombre": "Defunciones",
+   "area": "Demografía",
+   "al_empezar": "36.397",
+   "al_acabar": "36.965",
+   "cambio": "+1,6 %",
+   "detalle": "568 más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "peor",
+   "nota": "Con una población más envejecida hay más fallecimientos aunque la esperanza de vida suba.",
+   "fuente": "INE, Estimación de defunciones"
+  },
+  {
+   "indicador": "poblacion-extranjera-pct",
+   "nombre": "Población con nacionalidad extranjera",
+   "area": "Demografía",
+   "unidad": "% de la población",
+   "al_empezar": "12,9 %",
+   "al_acabar": "14,9 %",
+   "cambio": "+2,0 puntos",
+   "como_se_compara": "Media de 4 trimestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q1",
+     "hasta": "2023-Q4",
+     "observaciones": 4
+    },
+    "al_acabar": {
+     "desde": "2026-Q1",
+     "hasta": "2026-Q4",
+     "observaciones": 4
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Estadística Continua de Población"
+  },
+  {
+   "indicador": "muertes-cancer",
+   "nombre": "Muertes por cáncer",
+   "area": "Demografía",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "238,9",
+   "al_acabar": "236,7",
+   "cambio": "−0,9 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Estadística de defunciones según la causa de muerte"
+  },
+  {
+   "indicador": "muertes-circulatorio",
+   "nombre": "Muertes por enfermedades del corazón y la circulación",
+   "area": "Demografía",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "239,8",
+   "al_acabar": "232,7",
+   "cambio": "−3,0 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Estadística de defunciones según la causa de muerte"
+  },
+  {
+   "indicador": "muertes-respiratorio",
+   "nombre": "Muertes por enfermedades respiratorias",
+   "area": "Demografía",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "97,3",
+   "al_acabar": "102,7",
+   "cambio": "+5,5 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Estadística de defunciones según la causa de muerte"
+  },
+  {
+   "indicador": "muertes-suicidio",
+   "nombre": "Muertes por suicidio",
+   "area": "Demografía",
+   "unidad": "Por 100.000 hab.",
+   "al_empezar": "8,5",
+   "al_acabar": "8,1",
+   "cambio": "−4,7 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Estadística de defunciones según la causa de muerte"
+  },
+  {
+   "indicador": "ive-tasa",
+   "nombre": "Interrupciones voluntarias del embarazo",
+   "area": "Demografía",
+   "unidad": "Por 1.000 mujeres de 15 a 44 años",
+   "al_empezar": "12,22",
+   "al_acabar": "12,48",
+   "cambio": "+2,1 %",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Ministerio de Sanidad, estadística de interrupciones voluntarias del embarazo"
+  },
+  {
+   "indicador": "exceso-mortalidad",
+   "nombre": "Exceso de mortalidad",
+   "area": "Demografía",
+   "unidad": "% sobre lo esperado",
+   "al_empezar": "−3,0 %",
+   "al_acabar": "2,3 %",
+   "cambio": "+5,3 puntos",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-12",
+     "hasta": "2026-11",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Instituto de Salud Carlos III, sistema MoMo de vigilancia de la mortalidad diaria"
+  },
+  {
+   "indicador": "muertes-calor",
+   "nombre": "Muertes atribuibles al calor",
+   "area": "Demografía",
+   "al_empezar": "3.255",
+   "al_acabar": "5.859",
+   "cambio": "+80,0 %",
+   "detalle": "2.604 más",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "fuente": "Instituto de Salud Carlos III, sistema MoMo de vigilancia de la mortalidad diaria"
+  },
+  {
+   "indicador": "muertes-frio",
+   "nombre": "Muertes atribuibles al frío",
+   "area": "Demografía",
+   "al_empezar": "4.525",
+   "al_acabar": "1.079",
+   "cambio": "−76,2 %",
+   "detalle": "3.446 menos",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Instituto de Salud Carlos III, sistema MoMo de vigilancia de la mortalidad diaria"
+  },
+  {
+   "indicador": "nacimientos",
+   "nombre": "Nacimientos",
+   "area": "Demografía",
+   "al_empezar": "26.760",
+   "al_acabar": "27.087",
+   "cambio": "+1,2 %",
+   "detalle": "327 más",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "fuente": "INE, Estimación mensual de nacimientos"
+  },
+  {
+   "indicador": "edad-media",
+   "nombre": "Edad media de la población",
+   "area": "Demografía",
+   "al_empezar": "44,2 años",
+   "al_acabar": "44,7 años",
+   "cambio": "+0,6 años",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Indicadores Demográficos Básicos y Censo de Población anual"
+  },
+  {
+   "indicador": "mayores-65-pct",
+   "nombre": "Población de 65 años o más",
+   "area": "Demografía",
+   "unidad": "% de la población",
+   "al_empezar": "20,2 %",
+   "al_acabar": "21,0 %",
+   "cambio": "+0,8 puntos",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Indicadores Demográficos Básicos y Censo de Población anual"
+  },
+  {
+   "indicador": "menores-16-pct",
+   "nombre": "Población menor de 16 años",
+   "area": "Demografía",
+   "unidad": "% de la población",
+   "al_empezar": "14,7 %",
+   "al_acabar": "13,6 %",
+   "cambio": "−1,1 puntos",
+   "como_se_compara": "2023 → 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026",
+     "hasta": "2026",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "INE, Censo de Población anual"
+  }
+ ]
+}

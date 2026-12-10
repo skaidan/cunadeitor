@@ -2,8 +2,10 @@
 
 Informes y verificación de declaraciones con el MCP de https://comovaespana.es/mcp (CC BY 4.0). Python sin dependencias. Estado y decisiones: [PLAN.md](PLAN.md).
 
-- Tests: `python3 -m unittest test_cunadeitor test_verificar` y `cd deploy && python3 -m unittest test_check_free`.
-- Llamar al MCP desde Python: `from cunadeitor import call_tool; call_tool("tool", {...})`.
+- Tests: `python3 -m unittest test_cunadeitor test_verificar test_legislatura`.
+- Despliegue: GitHub Actions + Pages ([.github/workflows/diario.yml](.github/workflows/diario.yml)); la web está en https://skaidan.github.io/cunadeitor/, así que los enlaces internos deben ser relativos. Actions hace commit de `data/` cada día: haz `git pull --rebase` antes de trabajar.
+- Llamar al MCP desde Python: `from cunadeitor import call_tool, read_resource; call_tool("tool", {...})`.
+- Informe de la legislatura: `python3 legislatura.py` (incremental e idempotente; genera `site/legislatura/`; la primera vez tarda varios minutos). Fija datos en `data/legislatura/` y guarda cada día `data/AAAA-MM-DD/`.
 
 ## Cómo se trabaja en este repo
 

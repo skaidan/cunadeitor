@@ -1,10 +1,11 @@
 {
   "0": "verificar.py",
-  "1": "contraste_actual",
   "2": "cunadeitor.py",
   "3": "Plan de Cuñadeitor",
-  "4": "check_free.py",
-  "5": "periodo_desde",
-  "6": "setup.sh",
-  "7": "README.md"
+  "4": "diario.yml",
+  "5": "T",
+  "6": "steps",
+  "7": "README.md",
+  "9": "legislatura.py",
+  "11": "csv"
 }

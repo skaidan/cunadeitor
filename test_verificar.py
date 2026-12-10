@@ -73,5 +73,9 @@ class T(unittest.TestCase):
         res = {"cifras": [{"cita": "c", "veredicto": "coincide", "veredicto_texto": "Coincide"}]}
         self.assertIn("&lt;x&gt;", render_decl(decl, res))
 
+class Enlaces(unittest.TestCase):
+    def test_sin_enlaces_absolutos(self):
+        self.assertNotIn('href="/', verificar.render_index([]))
+
 if __name__ == "__main__":
     unittest.main()

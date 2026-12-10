@@ -1,88 +1,105 @@
 # Graph Report - cunadeitor  (2026-12-10)
 
 ## Corpus Check
-- 13 files · ~3,995 words
+- 16 files · ~9,566 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
 ## Summary
-- 86 nodes · 150 edges · 8 communities (5 shown, 3 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.9)
+- 212 nodes · 380 edges · 9 communities (7 shown, 2 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `0000caf0`
+- Built from commit: `966dfda6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - verificar.py
-- contraste_actual
 - cunadeitor.py
 - Plan de Cuñadeitor
-- check_free.py
-- periodo_desde
-- setup.sh
+- diario.yml
+- T
+- steps
 - README.md
+- legislatura.py
+- csv
 
 ## God Nodes (most connected - your core abstractions)
-1. `contraste_actual()` - 12 edges
-2. `T` - 10 edges
-3. `call_tool()` - 9 edges
-4. `Plan de Cuñadeitor` - 8 edges
-5. `render_decl()` - 7 edges
-6. `parse_sse()` - 6 edges
-7. `periodo_desde()` - 6 edges
-8. `verificar()` - 6 edges
-9. `main()` - 6 edges
-10. `render()` - 5 edges
+1. `call_tool()` - 24 edges
+2. `main()` - 23 edges
+3. `T` - 23 edges
+4. `contraste_actual()` - 12 edges
+5. `T` - 10 edges
+6. `Plan de Cuñadeitor` - 9 edges
+7. `generar_informes()` - 8 edges
+8. `steps` - 7 edges
+9. `render()` - 7 edges
+10. `slug()` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `7. Verificación de declaraciones` --references--> `contraste_actual()`  [INFERRED]
   PLAN.md → verificar.py
-- `anadir_variacion_actual()` --calls--> `call_tool()`  [EXTRACTED]
-  verificar.py → cunadeitor.py
-- `verificar()` --calls--> `call_tool()`  [EXTRACTED]
-  verificar.py → cunadeitor.py
-- `verificar_ley()` --calls--> `call_tool()`  [EXTRACTED]
-  verificar.py → cunadeitor.py
-- `verificar_votacion()` --calls--> `call_tool()`  [EXTRACTED]
-  verificar.py → cunadeitor.py
+- `pedir()` --calls--> `call_tool()`  [EXTRACTED]
+  legislatura.py → cunadeitor.py
+- `iniciativas_aprobadas()` --calls--> `call_tool()`  [EXTRACTED]
+  legislatura.py → cunadeitor.py
+- `n_leyes()` --calls--> `call_tool()`  [EXTRACTED]
+  legislatura.py → cunadeitor.py
+- `normas_desde_29n()` --calls--> `call_tool()`  [EXTRACTED]
+  legislatura.py → cunadeitor.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (8 total, 3 thin omitted)
+## Communities (9 total, 2 thin omitted)
 
 ### Community 0 - "verificar.py"
-Cohesion: 0.20
-Nodes (12): call_tool(), anadir_variacion_actual(), fila_afirmacion(), main(), norm(), recuento(), render_index(), veredicto_afirmacion() (+4 more)
-
-### Community 1 - "contraste_actual"
-Cohesion: 0.18
-Nodes (7): T, contraste_actual(), cumple(), escala(), fila(), redondeo(), render_decl()
+Cohesion: 0.09
+Nodes (20): Enlaces, T, anadir_variacion_actual(), contraste_actual(), cumple(), escala(), fila(), fila_afirmacion() (+12 more)
 
 ### Community 2 - "cunadeitor.py"
 Cohesion: 0.17
-Nodes (5): link(), main(), parse_sse(), render(), T
+Nodes (9): generar_informes(), link(), main(), parse_sse(), read_resource(), render(), render_indice(), rpc() (+1 more)
 
 ### Community 3 - "Plan de Cuñadeitor"
-Cohesion: 0.14
-Nodes (11): Cuando te pegan una declaración para verificar, Cuñadeitor, Declaraciones, 1. Qué ofrece `https://comovaespana.es/mcp` (explorado el 10-12-2026), 2. Informes, 3. Mirror: recomendación, 4. Despliegue: Amplify o Oracle, 5. Vigilancia de que sigue saliendo gratis (+3 more)
+Cohesion: 0.08
+Nodes (20): Cuando te pegan una declaración para verificar, Cuñadeitor, Cómo se trabaja en este repo, graphify, Declaraciones, 1. Qué ofrece `https://comovaespana.es/mcp` (explorado el 10-12-2026), 2. Informes, 3. Mirror: recomendación (+12 more)
 
-### Community 4 - "check_free.py"
-Cohesion: 0.29
-Nodes (4): main(), oci(), problems(), T
+### Community 4 - "diario.yml"
+Cohesion: 0.12
+Nodes (16): concurrency, cancel-in-progress, group, env, TZ, name, on, push (+8 more)
+
+### Community 6 - "steps"
+Cohesion: 0.14
+Nodes (14): environment, runs-on, steps, name, url, jobs, diario, id (+6 more)
+
+### Community 9 - "legislatura.py"
+Cohesion: 0.08
+Nodes (40): call_tool(), base_indicador(), bloque_territorios(), cambio(), cargar_copias(), cis(), cis_base(), completar() (+32 more)
+
+### Community 11 - "csv"
+Cohesion: 0.20
+Nodes (4): render_csv(), render_historico_csv(), Enlaces, Salida
 
 ## Knowledge Gaps
-- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `contraste_actual()` connect `contraste_actual` to `verificar.py`, `Plan de Cuñadeitor`?**
-  _High betweenness centrality (0.342) - this node is a cross-community bridge._
+- **Why does `contraste_actual()` connect `verificar.py` to `Plan de Cuñadeitor`?**
+  _High betweenness centrality (0.418) - this node is a cross-community bridge._
+- **Are the 2 inferred relationships involving `main()` (e.g. with `cis_base()` and `dato_actual()`) actually correct?**
+  _`main()` has 2 INFERRED edges - model-reasoned connections that need verification._
+- **Should `verificar.py` be split into smaller, more focused modules?**
+  _Cohesion score 0.08943089430894309 - nodes in this community are weakly interconnected._
+- **Why does `7. Verificación de declaraciones` connect `Plan de Cuñadeitor` to `verificar.py`?**
+  _High betweenness centrality (0.382) - this node is a cross-community bridge._
 - **Should `Plan de Cuñadeitor` be split into smaller, more focused modules?**
-  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
-- **Why does `7. Verificación de declaraciones` connect `Plan de Cuñadeitor` to `contraste_actual`?**
-  _High betweenness centrality (0.248) - this node is a cross-community bridge._
+  _Cohesion score 0.08 - nodes in this community are weakly interconnected._
+- **Should `diario.yml` be split into smaller, more focused modules?**
+  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
+- **Should `T` be split into smaller, more focused modules?**
+  _Cohesion score 0.12318840579710146 - nodes in this community are weakly interconnected._

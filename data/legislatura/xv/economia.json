@@ -1,0 +1,557 @@
+{
+ "consulta": "2026-12-10",
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "indicadores": [
+  {
+   "indicador": "pib-variacion-anual",
+   "nombre": "Crecimiento del PIB",
+   "area": "Economía",
+   "media_del_mandato": "3,0 % al año",
+   "recorrido": "Entre 2,4 % y 4,0 %",
+   "detalle": "Mínimo en T3 2025 y máximo en T2 2024",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2024-Q1",
+     "hasta": "2026-Q3",
+     "observaciones": 11
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "1,4 % al año (T1 2024 → T3 2026 · 11 periodos comunes)",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "INE, Contabilidad Nacional Trimestral; por comunidad, estimación de la AIReF (METCAP)"
+  },
+  {
+   "indicador": "pib-per-capita",
+   "nombre": "PIB por habitante",
+   "area": "Economía",
+   "al_empezar": "30.950 €",
+   "al_acabar": "34.240 €",
+   "cambio": "+10,6 %",
+   "detalle": "+4,8 % descontando precios",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "38.470 € → 41.770 € (2023 → 2025)",
+   "frente_a_la_ue": "Se acerca. De 20 a 18 % por debajo. España: 30.950 → 34.240 €; UE: 38.470 → 41.770 € (2023 → 2025).",
+   "fuente": "Eurostat; el último año, INE"
+  },
+  {
+   "indicador": "gasto-id-pib",
+   "nombre": "Gasto en I+D",
+   "area": "Economía",
+   "unidad": "% del PIB",
+   "al_empezar": "1,50 %",
+   "al_acabar": "1,50 %",
+   "cambio": "Sin cambio",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin cambio apreciable",
+   "media_ue": "2,25 % → 2,23 % (2023 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 0,8 a 0,7 puntos por debajo. España: 1,50 → 1,50 %; UE: 2,25 → 2,23 % (2023 → 2025).",
+   "fuente": "Eurostat; el último año, INE (Estadística sobre Actividades de I+D)"
+  },
+  {
+   "indicador": "balanza-cuenta-corriente",
+   "nombre": "Saldo de la balanza por cuenta corriente (últimos 12 meses)",
+   "area": "Economía",
+   "al_empezar": "25,4 mil M€",
+   "al_acabar": "51,2 mil M€",
+   "cambio": "+101,4 %",
+   "detalle": "+85,7 % descontando precios",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Banco de España, balanza de pagos (Boletín Estadístico, cuadro 17.1)"
+  },
+  {
+   "indicador": "exportaciones-bienes",
+   "nombre": "Exportaciones de bienes",
+   "area": "Economía",
+   "al_empezar": "32.251 M€",
+   "al_acabar": "33.095 M€",
+   "cambio": "Sin comparación",
+   "detalle": "En la serie nacional de comercio declarado, la AEAT publica la metodología nueva desde enero de 2024. El cierre continuo incorpora revisiones, envíos de bajo valor y exportaciones declaradas en aduanas de otros Estados miembros. Los periodos anteriores corresponden a la metodología histórica.",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "En la serie nacional de comercio declarado, la AEAT publica la metodología nueva desde enero de 2024. El cierre continuo incorpora revisiones, envíos de bajo valor y exportaciones declaradas en aduanas de otros Estados miembros. Los periodos anteriores corresponden a la metodología histórica.",
+   "fuente": "Agencia Tributaria (Departamento de Aduanas), estadísticas de comercio exterior"
+  },
+  {
+   "indicador": "importaciones-bienes",
+   "nombre": "Importaciones de bienes",
+   "area": "Economía",
+   "al_empezar": "35.649 M€",
+   "al_acabar": "39.088 M€",
+   "cambio": "Sin comparación",
+   "detalle": "En la serie nacional de comercio declarado, la AEAT publica la metodología nueva desde enero de 2024. El cierre continuo incorpora revisiones, envíos de bajo valor y exportaciones declaradas en aduanas de otros Estados miembros. Los periodos anteriores corresponden a la metodología histórica.",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "En la serie nacional de comercio declarado, la AEAT publica la metodología nueva desde enero de 2024. El cierre continuo incorpora revisiones, envíos de bajo valor y exportaciones declaradas en aduanas de otros Estados miembros. Los periodos anteriores corresponden a la metodología histórica.",
+   "fuente": "Agencia Tributaria (Departamento de Aduanas), estadísticas de comercio exterior"
+  },
+  {
+   "indicador": "saldo-comercial-bienes",
+   "nombre": "Saldo comercial de bienes",
+   "area": "Economía",
+   "al_empezar": "−3.398 M€",
+   "al_acabar": "−5.993 M€",
+   "cambio": "Sin comparación",
+   "detalle": "En la serie nacional de comercio declarado, la AEAT publica la metodología nueva desde enero de 2024. El cierre continuo incorpora revisiones, envíos de bajo valor y exportaciones declaradas en aduanas de otros Estados miembros. Los periodos anteriores corresponden a la metodología histórica.",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "En la serie nacional de comercio declarado, la AEAT publica la metodología nueva desde enero de 2024. El cierre continuo incorpora revisiones, envíos de bajo valor y exportaciones declaradas en aduanas de otros Estados miembros. Los periodos anteriores corresponden a la metodología histórica.",
+   "fuente": "Agencia Tributaria (Departamento de Aduanas), estadísticas de comercio exterior"
+  },
+  {
+   "indicador": "cobertura-comercial",
+   "nombre": "Tasa de cobertura del comercio exterior",
+   "area": "Economía",
+   "al_empezar": "90,3 %",
+   "al_acabar": "84,6 %",
+   "cambio": "Sin comparación",
+   "detalle": "En la serie nacional de comercio declarado, la AEAT publica la metodología nueva desde enero de 2024. El cierre continuo incorpora revisiones, envíos de bajo valor y exportaciones declaradas en aduanas de otros Estados miembros. Los periodos anteriores corresponden a la metodología histórica.",
+   "como_se_compara": "Media de 12 meses",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2022-12",
+     "hasta": "2023-11",
+     "observaciones": 12
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-09",
+     "observaciones": 12
+    }
+   },
+   "valoracion": "sin valorar",
+   "nota": "En la serie nacional de comercio declarado, la AEAT publica la metodología nueva desde enero de 2024. El cierre continuo incorpora revisiones, envíos de bajo valor y exportaciones declaradas en aduanas de otros Estados miembros. Los periodos anteriores corresponden a la metodología histórica.",
+   "fuente": "Agencia Tributaria (Departamento de Aduanas), estadísticas de comercio exterior"
+  },
+  {
+   "indicador": "saldo-exterior",
+   "nombre": "Saldo con el exterior (cuenta corriente)",
+   "area": "Economía",
+   "unidad": "% del PIB",
+   "al_empezar": "2,7 %",
+   "al_acabar": "3,2 %",
+   "cambio": "+0,5 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "Eurostat; el último año, Banco de España (balanza de pagos) y PIB del INE"
+  },
+  {
+   "indicador": "pib-euros",
+   "nombre": "PIB en euros",
+   "area": "Economía",
+   "al_empezar": "1,50 billones €",
+   "al_acabar": "1,76 billones €",
+   "cambio": "+17,8 %",
+   "detalle": "+8,9 % descontando precios",
+   "como_se_compara": "T4 2023 → T3 2026",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-Q4",
+     "hasta": "2023-Q4",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2026-Q3",
+     "hasta": "2026-Q3",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "fuente": "INE, Contabilidad Nacional Trimestral"
+  },
+  {
+   "indicador": "pib-consumo-hogares",
+   "nombre": "Consumo de los hogares, variación anual",
+   "area": "Economía",
+   "media_del_mandato": "3,1 % al año",
+   "recorrido": "Entre 2,1 % y 3,8 %",
+   "detalle": "Mínimo en T1 2024 y máximo en T4 2024",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2024-Q1",
+     "hasta": "2026-Q3",
+     "observaciones": 11
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "1,6 % al año (T1 2024 → T3 2026 · 11 periodos comunes)",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "INE, Contabilidad Nacional Trimestral"
+  },
+  {
+   "indicador": "pib-consumo-publico",
+   "nombre": "Consumo público, variación anual",
+   "area": "Economía",
+   "media_del_mandato": "2,7 % al año",
+   "recorrido": "Entre 2,0 % y 4,3 %",
+   "detalle": "Mínimo en T3 2025 y máximo en T1 2024",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2024-Q1",
+     "hasta": "2026-Q3",
+     "observaciones": 11
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "2,1 % al año (T1 2024 → T3 2026 · 11 periodos comunes)",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "INE, Contabilidad Nacional Trimestral"
+  },
+  {
+   "indicador": "pib-inversion",
+   "nombre": "Inversión, variación anual",
+   "area": "Economía",
+   "media_del_mandato": "4,9 % al año",
+   "recorrido": "Entre 3,7 % y 7,4 %",
+   "detalle": "Mínimo en T3 2024 y máximo en T4 2024",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2024-Q1",
+     "hasta": "2026-Q3",
+     "observaciones": 11
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "0,9 % al año (T1 2024 → T3 2026 · 11 periodos comunes)",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "INE, Contabilidad Nacional Trimestral"
+  },
+  {
+   "indicador": "pib-exportaciones",
+   "nombre": "Exportaciones, variación anual",
+   "area": "Economía",
+   "media_del_mandato": "2,9 % al año",
+   "recorrido": "Entre 1,2 % y 4,9 %",
+   "detalle": "Mínimo en T1 2026 y máximo en T3 2024",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2024-Q1",
+     "hasta": "2026-Q3",
+     "observaciones": 11
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "2,1 % al año (T1 2024 → T3 2026 · 11 periodos comunes)",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "INE, Contabilidad Nacional Trimestral"
+  },
+  {
+   "indicador": "pib-importaciones",
+   "nombre": "Importaciones, variación anual",
+   "area": "Economía",
+   "media_del_mandato": "4,2 % al año",
+   "recorrido": "Entre 1,3 % y 6,4 %",
+   "detalle": "Mínimo en T1 2024 y máximo en T2 2025",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2024-Q1",
+     "hasta": "2026-Q3",
+     "observaciones": 11
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "2,6 % al año (T1 2024 → T3 2026 · 11 periodos comunes)",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "INE, Contabilidad Nacional Trimestral"
+  },
+  {
+   "indicador": "consumo-hogares-pib",
+   "nombre": "Consumo de los hogares",
+   "area": "Economía",
+   "unidad": "% del PIB",
+   "al_empezar": "55,5 %",
+   "al_acabar": "55,2 %",
+   "cambio": "−0,3 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "52,9 % → 52,7 % (2023 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 2,6 a 2,5 puntos por encima. España: 55,5 → 55,2 %; UE: 52,9 → 52,7 % (2023 → 2025).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat; el último año, INE (Contabilidad Nacional Trimestral, suma de los cuatro trimestres)"
+  },
+  {
+   "indicador": "consumo-publico-pib",
+   "nombre": "Consumo público",
+   "area": "Economía",
+   "unidad": "% del PIB",
+   "al_empezar": "19,6 %",
+   "al_acabar": "19,2 %",
+   "cambio": "−0,4 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "21,0 % → 21,5 % (2023 → 2025)",
+   "frente_a_la_ue": "Se aleja. De 1,4 a 2,3 puntos por debajo. España: 19,6 → 19,2 %; UE: 21,0 → 21,5 % (2023 → 2025).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat; el último año, INE (Contabilidad Nacional Trimestral, suma de los cuatro trimestres)"
+  },
+  {
+   "indicador": "inversion-pib",
+   "nombre": "Inversión",
+   "area": "Economía",
+   "unidad": "% del PIB",
+   "al_empezar": "20,4 %",
+   "al_acabar": "21,0 %",
+   "cambio": "+0,6 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "22,1 % → 21,5 % (2023 → 2025)",
+   "frente_a_la_ue": "Se acerca. De 1,7 a 0,5 puntos por debajo. España: 20,4 → 21,0 %; UE: 22,1 → 21,5 % (2023 → 2025).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat; el último año, INE (Contabilidad Nacional Trimestral, suma de los cuatro trimestres)"
+  },
+  {
+   "indicador": "exportaciones-pib",
+   "nombre": "Exportaciones",
+   "area": "Economía",
+   "unidad": "% del PIB",
+   "al_empezar": "37,8 %",
+   "al_acabar": "36,5 %",
+   "cambio": "−1,3 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "51,6 % → 49,6 % (2023 → 2025)",
+   "frente_a_la_ue": "Se acerca. De 13,8 a 13,1 puntos por debajo. España: 37,8 → 36,5 %; UE: 51,6 → 49,6 % (2023 → 2025).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat; el último año, INE (Contabilidad Nacional Trimestral, suma de los cuatro trimestres)"
+  },
+  {
+   "indicador": "importaciones-pib",
+   "nombre": "Importaciones",
+   "area": "Economía",
+   "unidad": "% del PIB",
+   "al_empezar": "34,0 %",
+   "al_acabar": "32,6 %",
+   "cambio": "−1,4 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "48,1 % → 46,1 % (2023 → 2025)",
+   "frente_a_la_ue": "Casi igual. De 14,1 a 13,5 puntos por debajo. España: 34,0 → 32,6 %; UE: 48,1 → 46,1 % (2023 → 2025).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Eurostat; el último año, INE (Contabilidad Nacional Trimestral, suma de los cuatro trimestres)"
+  },
+  {
+   "indicador": "productividad-hora",
+   "nombre": "Productividad por hora trabajada",
+   "area": "Economía",
+   "unidad": "UE = 100",
+   "al_empezar": "96,2",
+   "al_acabar": "95,3",
+   "cambio": "−0,9 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "peor",
+   "media_ue": "100,0 → 100,0 (2023 → 2025)",
+   "frente_a_la_ue": "Se aleja. De 3,8 a 4,7 puntos por debajo. España: 96,2 → 95,3; UE: 100,0 (2023 → 2025).",
+   "nota": "La media de la UE vale siempre 100.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "productividad-hora-variacion",
+   "nombre": "Productividad por hora, variación anual",
+   "area": "Economía",
+   "media_del_mandato": "0,8 % al año",
+   "recorrido": "Entre 0,6 % y 0,9 %",
+   "detalle": "Mínimo en 2025 y máximo en 2024",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2024",
+     "hasta": "2025",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "0,9 % al año (2024 → 2025 · 2 periodos comunes)",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "produccion-industrial",
+   "nombre": "Producción industrial, variación anual",
+   "area": "Economía",
+   "media_del_mandato": "0,9 % al año",
+   "recorrido": "Entre −2,3 % y 5,0 %",
+   "detalle": "Mínimo en dic 2023 y máximo en nov 2025",
+   "como_se_compara": "Media del mandato",
+   "periodos_nacionales": {
+    "media": {
+     "desde": "2023-12",
+     "hasta": "2026-10",
+     "observaciones": 35
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "−0,3 % al año (dic 2023 → sep 2026 · 34 periodos comunes)",
+   "nota": "Es una tasa de variación: se resume con su media, no con dos fechas.",
+   "fuente": "INE, Índice de Producción Industrial"
+  }
+ ]
+}

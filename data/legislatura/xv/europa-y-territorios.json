@@ -1,0 +1,299 @@
+{
+ "consulta": "2026-12-10",
+ "periodo_analizado": {
+  "desde": "2023-11-17",
+  "hasta": "hoy",
+  "nota": "Contado desde uno de sus gobiernos, no desde el principio del mandato."
+ },
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "indicadores": [
+  {
+   "indicador": "confianza-ue",
+   "nombre": "Confianza en la Unión Europea",
+   "area": "Europa y territorios",
+   "unidad": "% de los encuestados",
+   "al_empezar": "45 %",
+   "al_acabar": "48 %",
+   "cambio": "+3,0 puntos",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-10",
+     "observaciones": 3
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-03",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "47 % → 50 % (Medias de doce meses hasta oct 2023 → mar 2026)",
+   "frente_a_la_ue": "Casi igual. De 2,0 a 1,5 puntos por debajo. España: 45 → 48 %; UE: 47 → 50 % (Medias de doce meses hasta oct 2023 → mar 2026).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, Eurobarómetro estándar"
+  },
+  {
+   "indicador": "confianza-gobierno",
+   "nombre": "Confianza en el Gobierno",
+   "area": "Europa y territorios",
+   "unidad": "% de los encuestados",
+   "al_empezar": "26 %",
+   "al_acabar": "32 %",
+   "cambio": "+5,2 puntos",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-10",
+     "observaciones": 3
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-03",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "33 % → 35 % (Medias de doce meses hasta oct 2023 → mar 2026)",
+   "frente_a_la_ue": "Se acerca. De 7,0 a 3,5 puntos por debajo. España: 26 → 32 %; UE: 33 → 35 % (Medias de doce meses hasta oct 2023 → mar 2026).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, Eurobarómetro estándar"
+  },
+  {
+   "indicador": "confianza-parlamento",
+   "nombre": "Confianza en el Parlamento",
+   "area": "Europa y territorios",
+   "unidad": "% de los encuestados",
+   "al_empezar": "21 %",
+   "al_acabar": "25 %",
+   "cambio": "+3,5 puntos",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-10",
+     "observaciones": 3
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-03",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "35 % → 36 % (Medias de doce meses hasta oct 2023 → mar 2026)",
+   "frente_a_la_ue": "Se acerca. De 14,0 a 11,0 puntos por debajo. España: 21 → 25 %; UE: 35 → 36 % (Medias de doce meses hasta oct 2023 → mar 2026).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, Eurobarómetro estándar"
+  },
+  {
+   "indicador": "imagen-ue-positiva",
+   "nombre": "Imagen positiva de la UE",
+   "area": "Europa y territorios",
+   "unidad": "% de los encuestados",
+   "al_empezar": "41 %",
+   "al_acabar": "41 %",
+   "cambio": "−0,5 puntos",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-10",
+     "observaciones": 3
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-03",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "45 % → 44 % (Medias de doce meses hasta oct 2023 → mar 2026)",
+   "frente_a_la_ue": "Casi igual. De 3,7 a 3,0 puntos por debajo. España: 41 → 41 %; UE: 45 → 44 % (Medias de doce meses hasta oct 2023 → mar 2026).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, Eurobarómetro estándar"
+  },
+  {
+   "indicador": "satisfaccion-democracia",
+   "nombre": "Satisfacción con la democracia",
+   "area": "Europa y territorios",
+   "unidad": "% de los encuestados",
+   "al_empezar": "50 %",
+   "al_acabar": "54 %",
+   "cambio": "+3,7 puntos",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-10",
+     "observaciones": 3
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-03",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "56 % → 57 % (Medias de doce meses hasta oct 2023 → mar 2026)",
+   "frente_a_la_ue": "Se acerca. De 6,0 a 3,0 puntos por debajo. España: 50 → 54 %; UE: 56 → 57 % (Medias de doce meses hasta oct 2023 → mar 2026).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, Eurobarómetro estándar"
+  },
+  {
+   "indicador": "rumbo-pais-correcto",
+   "nombre": "El país va en la buena dirección",
+   "area": "Europa y territorios",
+   "unidad": "% de los encuestados",
+   "al_empezar": "28 %",
+   "al_acabar": "32 %",
+   "cambio": "+3,7 puntos",
+   "como_se_compara": "Media de 2 semestres",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023-01",
+     "hasta": "2023-10",
+     "observaciones": 3
+    },
+    "al_acabar": {
+     "desde": "2025-10",
+     "hasta": "2026-03",
+     "observaciones": 2
+    }
+   },
+   "valoracion": "sin valorar",
+   "media_ue": "29 % → 32 % (Medias de doce meses hasta oct 2023 → mar 2026)",
+   "frente_a_la_ue": "Cruza la media. De 1,0 puntos por debajo a 0,5 por encima. España: 28 → 32 %; UE: 29 → 32 % (Medias de doce meses hasta oct 2023 → mar 2026).",
+   "nota": "Subir o bajar no es mejor ni peor por sí mismo.",
+   "fuente": "Comisión Europea, Eurobarómetro estándar"
+  },
+  {
+   "indicador": "pib-per-capita-ue100",
+   "nombre": "PIB por habitante frente a la UE",
+   "area": "Europa y territorios",
+   "unidad": "UE = 100",
+   "al_empezar": "91",
+   "al_acabar": "92",
+   "cambio": "+1,0 puntos",
+   "como_se_compara": "2023 → 2025",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2025",
+     "hasta": "2025",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "media_ue": "100 → 100 (2023 → 2025)",
+   "frente_a_la_ue": "Se acerca. De 9,0 a 8,0 puntos por debajo. España: 91 → 92; UE: 100 (2023 → 2025).",
+   "nota": "La media de la UE vale siempre 100.",
+   "fuente": "Eurostat"
+  },
+  {
+   "indicador": "renta-media",
+   "nombre": "Renta media por persona",
+   "area": "Europa y territorios",
+   "al_empezar": "15.036 €",
+   "al_acabar": "15.948 €",
+   "cambio": "+6,1 %",
+   "detalle": "+3,2 % descontando precios",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Atlas de Distribución de Renta de los Hogares"
+  },
+  {
+   "indicador": "renta-hogar",
+   "nombre": "Renta media por hogar",
+   "area": "Europa y territorios",
+   "al_empezar": "38.326 €",
+   "al_acabar": "40.605 €",
+   "cambio": "+5,9 %",
+   "detalle": "+3,1 % descontando precios",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Atlas de Distribución de Renta de los Hogares"
+  },
+  {
+   "indicador": "gini-renta",
+   "nombre": "Desigualdad de renta por territorio (Gini)",
+   "area": "Europa y territorios",
+   "unidad": "Puntos",
+   "al_empezar": "32,1",
+   "al_acabar": "31,9",
+   "cambio": "−0,6 %",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Atlas de Distribución de Renta de los Hogares"
+  },
+  {
+   "indicador": "renta-p80-p20",
+   "nombre": "Distancia de renta entre el 20 % más rico y el 20 % más pobre (P80/P20)",
+   "area": "Europa y territorios",
+   "al_empezar": "2,8 veces",
+   "al_acabar": "2,6 veces",
+   "cambio": "−0,2 veces",
+   "como_se_compara": "2023 → 2024",
+   "periodos_nacionales": {
+    "al_empezar": {
+     "desde": "2023",
+     "hasta": "2023",
+     "observaciones": 1
+    },
+    "al_acabar": {
+     "desde": "2024",
+     "hasta": "2024",
+     "observaciones": 1
+    }
+   },
+   "valoracion": "mejor",
+   "nota": "El último dato publicado es de 2024.",
+   "fuente": "INE, Atlas de Distribución de Renta de los Hogares"
+  }
+ ]
+}
