@@ -1,0 +1,133 @@
+{
+ "que_es": "Cotejo de las cifras de un texto con las series publicadas. Cada veredicto es sobre una cifra y lleva el periodo del dato con el que se ha comparado: no dice si el texto o quien lo firma aciertan o mienten.",
+ "fecha_del_texto": "2026-12-09",
+ "comprobado_el": "2026-12-10",
+ "datos_actualizados": "2026-12-09T19:03:30.000Z",
+ "cifras": [
+  {
+   "n": 1,
+   "cita": "El paro está por debajo del 10 %",
+   "fecha_de_corte": "2026-12-09",
+   "dato_actual": {
+    "periodo": "2026-Q3",
+    "periodo_texto": "tercer trimestre de 2026",
+    "meses": "julio a septiembre de 2026",
+    "valor": 10.18,
+    "texto": "10,18 % (tercer trimestre de 2026)"
+   },
+   "veredicto": "coincide",
+   "veredicto_texto": "Coincide",
+   "explicacion": "Edición archivada al 9 de diciembre de 2026. «Tasa de paro»: el último dato publicado es 10,18 % (tercer trimestre de 2026). El texto la da redondeada.",
+   "dato": {
+    "id": "tasa-paro",
+    "nombre": "Tasa de paro",
+    "unidad": "%",
+    "frecuencia": "trimestral",
+    "lugar": "España"
+   },
+   "nuestro_dato": {
+    "periodo": "2026-Q3",
+    "periodo_texto": "tercer trimestre de 2026",
+    "meses": "julio a septiembre de 2026",
+    "valor": 10.18,
+    "texto": "10,18 % (tercer trimestre de 2026)"
+   },
+   "en_un_anio": "Baja 0,27 puntos en un año",
+   "fuente": {
+    "nombre": "INE, Encuesta de Población Activa",
+    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=65334",
+    "codigo_serie": [
+     {
+      "organismo": "INE",
+      "codigo": "EPA452434",
+      "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/EPA452434?nult=24&tip=A"
+     },
+     {
+      "organismo": "INE, Encuesta de Población Activa",
+      "codigo": "años anteriores: data/historico/tasa-paro.json",
+      "parte": "años anteriores a la serie actual"
+     }
+    ]
+   },
+   "enlace": "https://comovaespana.es/indicador/tasa-paro/",
+   "como_citar": "Tasa de paro: 10,18 % (tercer trimestre de 2026). Fuente: INE, Encuesta de Población Activa, vía ¿Cómo va España? (https://comovaespana.es/indicador/tasa-paro/)."
+  },
+  {
+   "n": 2,
+   "cita": "la vivienda ha subido un 20 % en un año",
+   "fecha_de_corte": "2026-12-09",
+   "dato_actual": {
+    "periodo": "2026-Q3",
+    "periodo_texto": "tercer trimestre de 2026",
+    "meses": "julio a septiembre de 2026",
+    "valor": 11.9,
+    "texto": "11,9 % (tercer trimestre de 2026)"
+   },
+   "veredicto": "no_coincide",
+   "veredicto_texto": "No coincide",
+   "explicacion": "Edición archivada al 9 de diciembre de 2026. «Precio de la vivienda»: el último dato publicado es 11,9 % (tercer trimestre de 2026) y el texto dice 20 %. La diferencia es de 8,1 puntos. Tampoco es la cifra de los periodos inmediatamente anteriores ni la de un año antes.",
+   "dato": {
+    "id": "precio-vivienda",
+    "nombre": "Precio de la vivienda",
+    "unidad": "%",
+    "frecuencia": "trimestral",
+    "lugar": "España",
+    "que_mide": "Cuánto ha cambiado el precio de compra de la vivienda (nueva y usada) respecto al mismo trimestre del año anterior."
+   },
+   "nuestro_dato": {
+    "periodo": "2026-Q3",
+    "periodo_texto": "tercer trimestre de 2026",
+    "meses": "julio a septiembre de 2026",
+    "valor": 11.9,
+    "texto": "11,9 % (tercer trimestre de 2026)"
+   },
+   "avisos": [
+    "Este indicador ya es una variación anual: se ha cotejado la cifra del texto con su valor.",
+    "Antes de dar este veredicto, comprueba con `dato.que_mide` que el texto habla de esto mismo y no de otra estadística, otro ámbito o un total de varios periodos."
+   ],
+   "fuente": {
+    "nombre": "INE, Índice de Precios de Vivienda",
+    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=80270",
+    "codigo_serie": [
+     {
+      "organismo": "INE",
+      "codigo": "IPV1376",
+      "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPV1376?nult=24&tip=A"
+     }
+    ]
+   },
+   "enlace": "https://comovaespana.es/indicador/precio-vivienda/",
+   "como_citar": "Precio de la vivienda: 11,9 % (tercer trimestre de 2026). Fuente: INE, Índice de Precios de Vivienda, vía ¿Cómo va España? (https://comovaespana.es/indicador/precio-vivienda/)."
+  },
+  {
+   "n": 3,
+   "cita": "en Madrid hay más de 3 millones de habitantes",
+   "veredicto": "no_comprobable",
+   "veredicto_texto": "No comprobable",
+   "explicacion": "No hay una edición archivada de esta serie y ámbito para el 9 de diciembre de 2026. El dato actual se ofrece por separado.",
+   "fecha_de_corte": "2026-12-09",
+   "dato_actual": {
+    "periodo": "2026",
+    "periodo_texto": "1 de enero de 2026",
+    "valor": 3486621,
+    "texto": "3.486.621 personas (1 de enero de 2026)"
+   },
+   "motivo": "sin_edicion",
+   "dato": {
+    "id": "poblacion",
+    "nombre": "Población residente",
+    "lugar": "Madrid (municipio)"
+   },
+   "enlace": "https://comovaespana.es/municipio/madrid/#dato-poblacion"
+  }
+ ],
+ "recuento": {
+  "coincide": 1,
+  "no_coincide": 1,
+  "no_comprobable": 1
+ },
+ "como_presentarlo": "Una fila por cifra: la cita, el veredicto, nuestro dato con su periodo, la fuente y el enlace. No lo resumas en «verdadero» o «falso» ni pongas nota al texto. «Sin dato» y «no comparable» no son errores del texto: dilo así. «Coincide con un dato ya superado» quiere decir que la cifra fue cierta y ya hay otra más reciente: da las dos con su periodo. No atribuyas causas ni intención. El servidor no ha leído el texto: solo ha cotejado las cifras que le has pasado, así que revisa que cada una diga lo que dice el original.",
+ "fuente": "Series oficiales reunidas por ¿Cómo va España?; la fuente de cada cifra va en su fila.",
+ "enlace": "https://comovaespana.es/mcp/guia/herramientas/#comprobar_cifras",
+ "como_citar": "Cotejo con las series publicadas en ¿Cómo va España? (https://comovaespana.es) el 10 de diciembre de 2026. La fuente original de cada dato va en su fila."
+}

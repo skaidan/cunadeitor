@@ -1,0 +1,80 @@
+{
+  "cunadeitor.py": {
+    "mtime": 1796887124.347548,
+    "seen": 1796888223.0615823,
+    "ast_hash": "b0449e6b89174b0ab9e09f9e97bc469e",
+    "semantic_hash": ""
+  },
+  "declaraciones/2026-12-09-ejemplo.json": {
+    "mtime": 1796887359.3809128,
+    "seen": 1796888223.0615902,
+    "ast_hash": "5b4cd983446144e85da2ebd8aaed472c",
+    "semantic_hash": ""
+  },
+  "declaraciones/2026-12-10-ejemplo-afirmaciones.json": {
+    "mtime": 1796887911.8652947,
+    "seen": 1796888223.0615938,
+    "ast_hash": "75a5462a2fe730453f83aee667b5b8f3",
+    "semantic_hash": ""
+  },
+  "deploy/check_free.py": {
+    "mtime": 1796887162.430244,
+    "seen": 1796888223.061596,
+    "ast_hash": "6c0b0108b0b75f8cee0731afaed7b072",
+    "semantic_hash": ""
+  },
+  "deploy/setup.sh": {
+    "mtime": 1796887162.4252439,
+    "seen": 1796888223.0615973,
+    "ast_hash": "3db9af1c0739b8b9c69d4e672b8609b9",
+    "semantic_hash": ""
+  },
+  "deploy/test_check_free.py": {
+    "mtime": 1796887162.4422438,
+    "seen": 1796888223.0615988,
+    "ast_hash": "57dd45dd32cc087d2b1d766bfafa7734",
+    "semantic_hash": ""
+  },
+  "test_cunadeitor.py": {
+    "mtime": 1796887131.1351514,
+    "seen": 1796888223.0616002,
+    "ast_hash": "8d9d7bfd04a1e86499801baa413b11da",
+    "semantic_hash": ""
+  },
+  "test_verificar.py": {
+    "mtime": 1796887940.09633,
+    "seen": 1796888223.0616016,
+    "ast_hash": "163acc8397a2cdb956cb0717e292ec7b",
+    "semantic_hash": ""
+  },
+  "verificar.py": {
+    "mtime": 1796887940.0961027,
+    "seen": 1796888223.0616028,
+    "ast_hash": "be7739f87206ce2ba0cbf4da0a3649c8",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1796887970.0596569,
+    "seen": 1796888223.061604,
+    "ast_hash": "fc9f660162f6241f04de969d05f4b697",
+    "semantic_hash": ""
+  },
+  "PLAN.md": {
+    "mtime": 1796887971.7946222,
+    "seen": 1796888223.0616055,
+    "ast_hash": "be60e36c4e012163b181b117de01aa19",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796886678.4870687,
+    "seen": 1796888223.061607,
+    "ast_hash": "3c25b99b3e61f453edac32a8cca7dfbc",
+    "semantic_hash": ""
+  },
+  "declaraciones/README.md": {
+    "mtime": 1796887971.793813,
+    "seen": 1796888223.061608,
+    "ast_hash": "7fa9482849aaf8d5e82c6f1d0f366e0e",
+    "semantic_hash": ""
+  }
+}

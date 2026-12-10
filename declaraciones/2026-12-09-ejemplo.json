@@ -1,0 +1,11 @@
+{
+ "persona": "Ejemplo (ficticio)",
+ "fecha": "2026-12-09",
+ "fuente": "",
+ "texto": "El paro está por debajo del 10 %, la vivienda ha subido un 20 % en un año y en Madrid hay más de 3 millones de habitantes.",
+ "cifras": [
+  {"cita": "El paro está por debajo del 10 %", "dato": "tasa de paro", "valor": 10, "unidad": "%", "tipo": "nivel", "matiz": "menos_de"},
+  {"cita": "la vivienda ha subido un 20 % en un año", "dato": "precio de la vivienda", "valor": 20, "unidad": "%", "tipo": "variacion", "sentido": "sube", "desde": "hace un año"},
+  {"cita": "en Madrid hay más de 3 millones de habitantes", "dato": "población", "valor": 3, "unidad": "millones de personas", "lugar": "Madrid", "tipo_lugar": "municipio", "matiz": "mas_de"}
+ ]
+}

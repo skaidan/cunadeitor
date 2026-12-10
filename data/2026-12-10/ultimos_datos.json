@@ -1,0 +1,72 @@
+{
+ "ultimos_dias": 7,
+ "publicaciones": [
+  {
+   "fecha": "2026-12-04",
+   "hora": "09:00",
+   "que_se_publico": "Producción industrial",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "produccion-industrial",
+     "nombre": "Producción industrial, variación anual",
+     "ultimo_dato": "0,2 % (octubre de 2026, provisional)",
+     "unidad": "%",
+     "fuente": "INE, Índice de Producción Industrial",
+     "enlace": "https://comovaespana.es/indicador/produccion-industrial/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "09:00",
+   "que_se_publico": "Precio de la vivienda",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "precio-vivienda",
+     "nombre": "Precio de la vivienda",
+     "ultimo_dato": "11,9 % (tercer trimestre de 2026)",
+     "unidad": "%",
+     "fuente": "INE, Índice de Precios de Vivienda",
+     "enlace": "https://comovaespana.es/indicador/precio-vivienda/"
+    }
+   ],
+   "noticia": {
+    "titulo": "La vivienda, un 11,9 % más cara que hace un año (tercer trimestre de 2026)",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-04-precio-vivienda-tercer-trimestre-de-2026/",
+    "publicada": "2026-12-04T08:00:33Z"
+   }
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "09:00",
+   "que_se_publico": "Ejecuciones hipotecarias",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ejecuciones-hipotecarias",
+     "nombre": "Ejecuciones hipotecarias sobre vivienda habitual",
+     "ultimo_dato": "2.386 viviendas (tercer trimestre de 2026, provisional)",
+     "en_un_anio": "Sube 15,5 % en un año",
+     "contexto_historico": "Es el dato más alto en un tercer trimestre desde 2016, cuando fue de 3.941 viviendas.",
+     "fuente": "INE, Estadística sobre Ejecuciones Hipotecarias",
+     "enlace": "https://comovaespana.es/indicador/ejecuciones-hipotecarias/"
+    }
+   ],
+   "noticia": {
+    "titulo": "2.386 ejecuciones hipotecarias sobre vivienda habitual en el tercer trimestre de 2026, un 15,5 % más que hace un año",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-04-ejecuciones-hipotecarias-tercer-trimestre-de-2026/",
+    "publicada": "2026-12-04T08:00:30Z"
+   }
+  }
+ ],
+ "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
+ "datos_actualizados": "2026-12-09T19:03:30.000Z",
+ "hora": "Hora peninsular española.",
+ "enlace": "https://comovaespana.es/novedades/",
+ "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."
+}
