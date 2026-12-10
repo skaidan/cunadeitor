@@ -37,7 +37,7 @@ Se ejecuta por cron después de la descarga nocturna del sitio (por ejemplo, a l
 
 **Recomendación inicial: Oracle Always Free.** Es el único de los dos que sigue siendo gratis indefinidamente, y una sola VM ARM con cron + Caddy sirviendo los HTML estáticos lo resuelve todo.
 
-**Decisión del 10-12-2026: GitHub Actions + GitHub Pages**, por la complejidad de la consola de Oracle; además resuelve la copia de `data/` fuera de la máquina. El repo es público y la web se sirve en https://skaidan.github.io/cunadeitor/ (por eso los enlaces internos son relativos). Workflow: `.github/workflows/diario.yml` (diario a las 09:00 UTC, manual y en cada push a `main`: tests, los tres scripts, commit de `data/` y `resultados/`, y publicación de `site/`). Sin dependencias: se usa el `python3` de ubuntu-latest (3.12). El código no usa `match` ni `|` en tipos y su sintaxis parsea como 3.8, pero solo se ha ejecutado con 3.14.
+**Decisión del 10-12-2026: GitHub Actions + GitHub Pages**, por la complejidad de la consola de Oracle; además resuelve la copia de `data/` fuera de la máquina. El repo es público y la web se sirve en https://skaidan.github.io/cunadeitor/ (por eso los enlaces internos son relativos). Workflow: `.github/workflows/diario.yml` (diario a las 09:00 UTC, manual y en cada push a `main`: tests, los tres scripts, commit de `data/` y `resultados/`, y publicación de `site/`). Sin dependencias: se usa el `python3` de ubuntu-latest (3.12; probado en Actions el 10-12-2026). El código no usa `match` ni `|` en tipos y su sintaxis parsea como 3.8, pero solo se ha ejecutado con 3.14.
 
 ## 5. Vigilancia de que sigue saliendo gratis
 
@@ -47,7 +47,7 @@ Ya no hace falta: GitHub Actions y Pages son gratis en repos públicos.
 
 - [x] Plataforma: **GitHub Actions + Pages** (decidido el 10-12-2026; sustituye a Oracle).
 - [x] `.github/workflows/diario.yml`: tests, scripts, commit de `data/` y publicación. Copia de `data/` en el propio repo.
-- [ ] Hacer público el repo, activar Pages (Settings → Pages → Source: GitHub Actions) y comprobar la primera ejecución.
+- [x] Repo público, Pages activado y primera ejecución en verde (10-12-2026). Las fusiones se hacen en local, no desde la web de GitHub, que usa el correo personal de la cuenta.
 - [x] `cunadeitor.py`: informe diario (`site/`) + snapshot de datos (`data/AAAA-MM-DD/`). Tests: `python3 -m unittest test_cunadeitor`.
 - [ ] Elegir temas para informes adicionales.
 
