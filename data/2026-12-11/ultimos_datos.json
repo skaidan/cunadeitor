@@ -1,0 +1,64 @@
+{
+ "ultimos_dias": 7,
+ "informe_de_ultima_hora": {
+  "titulo": "La OCDE sitúa la presión fiscal media de sus países en el 34,2 % del PIB en 2025, la más alta registrada",
+  "organismo": "OCDE",
+  "publicado": "2026-12-10T10:51:39Z",
+  "entradilla": "La OCDE ha publicado sus Estadísticas tributarias 2026, que recogen cuánto recaudan en impuestos sus países miembros, entre ellos España. El informe da datos definitivos de 2024, datos provisionales de 2025 y un estudio sobre si los sistemas fiscales se parecen cada vez más.",
+  "enlace": "https://comovaespana.es/informes/2026-12-10-la-ocde-situa-la-presion-fiscal-media-de-sus-paises-en-el-34-2-del/",
+  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-10-la-ocde-situa-la-presion-fiscal-media-de-sus-paises-en-el-34-2-del\"` da el texto entero, sus gráficas y las series oficiales de contexto.",
+  "nota": "Resumen propio del informe de su organismo; sus conclusiones no son estadísticas oficiales de la web."
+ },
+ "publicaciones": [
+  {
+   "fecha": "2026-12-11",
+   "hora": "09:00",
+   "que_se_publico": "Sociedades mercantiles",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "sociedades-creadas",
+     "nombre": "Empresas creadas",
+     "ultimo_dato": "10.855 sociedades (octubre de 2026, provisional)",
+     "en_un_anio": "Baja 7,0 % en un año",
+     "fuente": "INE, Estadística de Sociedades Mercantiles",
+     "enlace": "https://comovaespana.es/indicador/sociedades-creadas/"
+    }
+   ],
+   "noticia": {
+    "titulo": "En octubre de 2026 se crearon 10.855 sociedades mercantiles en España",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-11-sociedades-creadas-octubre-de-2026/",
+    "publicada": "2026-12-11T08:56:15Z"
+   },
+   "para_tu_pieza": {
+    "cifra": "10.855 sociedades",
+    "periodo": "octubre de 2026",
+    "estado": "Dato provisional",
+    "cambios": [
+     "Frente a septiembre de 2026: un 18,3 % más (9.174 sociedades)",
+     "Frente a octubre de 2025: un 7,0 % menos (11.667 sociedades)"
+    ],
+    "comunidades": {
+     "periodo": "octubre de 2026",
+     "mas_alta": "Madrid, 2.455 sociedades",
+     "mas_baja": "Ceuta, 7 sociedades"
+    },
+    "cita": "Empresas creadas: 10.855 sociedades (octubre de 2026). Dato provisional. Fuente: INE, Estadística de Sociedades Mercantiles, vía ¿Cómo va España? (https://comovaespana.es/indicador/sociedades-creadas/).",
+    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/sociedades-creadas/\" title=\"Empresas creadas. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
+    "imagen": "https://comovaespana.es/grafica/sociedades-creadas.png",
+    "csv": "https://comovaespana.es/datos/sociedades-creadas.csv",
+    "csv_comunidades": "https://comovaespana.es/datos/sociedades-creadas.ccaa.csv",
+    "siguiente": "Siguiente dato (noviembre de 2026): 15 de enero de 2027, a las 09:00"
+   },
+   "otros_indicadores": [
+    "sociedades-disueltas"
+   ]
+  }
+ ],
+ "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
+ "datos_actualizados": "2026-12-11T09:37:52.831Z",
+ "hora": "Hora peninsular española.",
+ "enlace": "https://comovaespana.es/novedades/",
+ "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."
+}

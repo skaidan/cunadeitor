@@ -1,0 +1,395 @@
+{
+ "desde_hoy_hasta": "14 días",
+ "publicaciones": [
+  {
+   "fecha": "2026-12-15",
+   "hora": "09:00",
+   "que_se_publica": "IPC",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ipc-general",
+     "nombre": "Inflación (IPC)"
+    },
+    {
+     "id": "ipc-subyacente",
+     "nombre": "Inflación subyacente"
+    },
+    {
+     "id": "ipc-energia",
+     "nombre": "Precios de la energía"
+    },
+    {
+     "id": "ipc-servicios",
+     "nombre": "Precios de los servicios"
+    },
+    {
+     "id": "ipc-grupo-alimentos",
+     "nombre": "IPC: Alimentos y bebidas no alcohólicas"
+    },
+    {
+     "id": "ipc-grupo-alcohol-tabaco",
+     "nombre": "IPC: Bebidas alcohólicas y tabaco"
+    },
+    {
+     "id": "ipc-grupo-vestido",
+     "nombre": "IPC: Vestido y calzado"
+    },
+    {
+     "id": "ipc-grupo-vivienda",
+     "nombre": "IPC: Vivienda, agua, luz y gas"
+    },
+    {
+     "id": "ipc-grupo-hogar",
+     "nombre": "IPC: Muebles y artículos del hogar"
+    },
+    {
+     "id": "ipc-grupo-sanidad",
+     "nombre": "IPC: Sanidad"
+    },
+    {
+     "id": "ipc-grupo-transporte",
+     "nombre": "IPC: Transporte"
+    },
+    {
+     "id": "ipc-grupo-comunicaciones",
+     "nombre": "IPC: Información y comunicaciones"
+    },
+    {
+     "id": "ipc-grupo-ocio",
+     "nombre": "IPC: Ocio, deporte y cultura"
+    },
+    {
+     "id": "ipc-grupo-ensenanza",
+     "nombre": "IPC: Enseñanza"
+    },
+    {
+     "id": "ipc-grupo-restaurantes",
+     "nombre": "IPC: Restaurantes y alojamiento"
+    },
+    {
+     "id": "ipc-grupo-seguros",
+     "nombre": "IPC: Seguros y servicios financieros"
+    },
+    {
+     "id": "ipc-grupo-cuidado-personal",
+     "nombre": "IPC: Cuidado personal y otros"
+    },
+    {
+     "id": "cesta-pan",
+     "nombre": "Cesta básica: Pan"
+    },
+    {
+     "id": "cesta-leche",
+     "nombre": "Cesta básica: Leche"
+    },
+    {
+     "id": "cesta-huevos",
+     "nombre": "Cesta básica: Huevos"
+    },
+    {
+     "id": "cesta-aceite-oliva",
+     "nombre": "Cesta básica: Aceite de oliva"
+    },
+    {
+     "id": "cesta-carne",
+     "nombre": "Cesta básica: Carne"
+    },
+    {
+     "id": "cesta-pescado",
+     "nombre": "Cesta básica: Pescado fresco"
+    },
+    {
+     "id": "cesta-fruta",
+     "nombre": "Cesta básica: Fruta fresca"
+    },
+    {
+     "id": "cesta-patatas",
+     "nombre": "Cesta básica: Patatas"
+    },
+    {
+     "id": "cesta-cafe",
+     "nombre": "Cesta básica: Café"
+    },
+    {
+     "id": "cesta-electricidad",
+     "nombre": "Cesta básica: Luz"
+    },
+    {
+     "id": "cesta-gas",
+     "nombre": "Cesta básica: Gas natural"
+    },
+    {
+     "id": "cesta-gasolina",
+     "nombre": "Cesta básica: Gasolina"
+    },
+    {
+     "id": "cesta-alquiler",
+     "nombre": "Cesta básica: Alquiler"
+    },
+    {
+     "id": "cesta-restaurantes",
+     "nombre": "Cesta básica: Bares y restaurantes"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=ipc"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "10:15",
+   "que_se_publica": "Deuda pública",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "deuda-publica-euros",
+     "nombre": "Deuda pública en euros"
+    },
+    {
+     "id": "deuda-pib",
+     "nombre": "Deuda pública"
+    },
+    {
+     "id": "deuda-estado-euros",
+     "nombre": "Deuda del Estado y sus organismos"
+    },
+    {
+     "id": "deuda-estado-pib",
+     "nombre": "Deuda del Estado y sus organismos (% del PIB)"
+    },
+    {
+     "id": "deuda-comunidades-euros",
+     "nombre": "Deuda de las comunidades autónomas"
+    },
+    {
+     "id": "deuda-comunidades-pib",
+     "nombre": "Deuda de las comunidades autónomas (% del PIB)"
+    },
+    {
+     "id": "deuda-ayuntamientos-euros",
+     "nombre": "Deuda de ayuntamientos y diputaciones"
+    },
+    {
+     "id": "deuda-ayuntamientos-pib",
+     "nombre": "Deuda de ayuntamientos y diputaciones (% del PIB)"
+    },
+    {
+     "id": "deuda-seguridad-social-euros",
+     "nombre": "Deuda de la Seguridad Social"
+    },
+    {
+     "id": "deuda-seguridad-social-pib",
+     "nombre": "Deuda de la Seguridad Social (% del PIB)"
+    },
+    {
+     "id": "deuda-publica-exterior",
+     "nombre": "Deuda pública en manos extranjeras"
+    },
+    {
+     "id": "deuda-publica-por-habitante",
+     "nombre": "Deuda pública por habitante"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=deuda-publica"
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "09:00",
+   "que_se_publica": "Compraventas de viviendas",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "compraventas-vivienda",
+     "nombre": "Compraventas de vivienda"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=compraventas-de-viviendas"
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "11:00",
+   "que_se_publica": "PIB por comunidades y provincias",
+   "periodo": "2025",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "pib-per-capita-territorios",
+     "nombre": "PIB por habitante por territorio"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=pib-por-comunidades-y-provincias"
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "09:00",
+   "que_se_publica": "Coste laboral y salarios del trimestre",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "coste-salarial-trabajador",
+     "nombre": "Coste salarial por trabajador al mes"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=coste-laboral-y-salarios-del-trimestre"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "09:00",
+   "que_se_publica": "Hipotecas",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "hipotecas-vivienda",
+     "nombre": "Hipotecas sobre viviendas"
+    },
+    {
+     "id": "importe-medio-hipoteca",
+     "nombre": "Importe medio de las hipotecas sobre viviendas"
+    },
+    {
+     "id": "hipotecas-tipo-fijo",
+     "nombre": "Hipotecas a tipo fijo"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=hipotecas"
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "09:00",
+   "que_se_publica": "Hoteles (viajeros, noches, ocupación y precio)",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "pernoctaciones-hoteleras",
+     "nombre": "Noches en hoteles"
+    },
+    {
+     "id": "viajeros-hoteles",
+     "nombre": "Viajeros en hoteles"
+    },
+    {
+     "id": "ocupacion-hotelera",
+     "nombre": "Ocupación de los hoteles"
+    },
+    {
+     "id": "precio-habitacion-hotel",
+     "nombre": "Precio medio de una habitación de hotel"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=hoteles-viajeros-noches-ocupacion-y-precio"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publica": "Defunciones",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "defunciones",
+     "nombre": "Defunciones"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=defunciones"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publica": "Nacimientos",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "nacimientos",
+     "nombre": "Nacimientos"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=nacimientos"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publica": "PIB",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "pib-variacion-anual",
+     "nombre": "Crecimiento del PIB"
+    },
+    {
+     "id": "pib-euros",
+     "nombre": "PIB en euros (últimos cuatro trimestres)"
+    },
+    {
+     "id": "pib-consumo-hogares",
+     "nombre": "Consumo de los hogares, variación anual"
+    },
+    {
+     "id": "pib-consumo-publico",
+     "nombre": "Consumo público, variación anual"
+    },
+    {
+     "id": "pib-inversion",
+     "nombre": "Inversión, variación anual"
+    },
+    {
+     "id": "pib-exportaciones",
+     "nombre": "Exportaciones, variación anual"
+    },
+    {
+     "id": "pib-importaciones",
+     "nombre": "Importaciones, variación anual"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=pib"
+  }
+ ],
+ "avisos": "Cualquiera puede pedir que se le avise cuando salga una publicación (por correo, en el navegador, por RSS o en su calendario) en https://comovaespana.es/avisos/; el enlace `avisame` de cada una lleva directo a la suya. Allí también se puede seguir un tema entero (empleo, vivienda, sanidad…) o cualquier dato suelto, tenga o no fecha en el calendario (`seguir_este_dato` en `consultar_indicador`), y elegir si llega al momento, en un resumen diario o con el boletín de los lunes.",
+ "hora": "Hora peninsular española.",
+ "calendarios_oficiales": [
+  {
+   "organismo": "Instituto Nacional de Estadística",
+   "url": "https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+  },
+  {
+   "organismo": "Banco de España",
+   "url": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html"
+  },
+  {
+   "organismo": "Servicio Público de Empleo Estatal, datos de avance",
+   "url": "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html"
+  },
+  {
+   "organismo": "Seguridad Social, estadísticas de afiliación",
+   "url": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8"
+  }
+ ],
+ "enlace": "https://comovaespana.es/calendario/",
+ "como_citar": "Calendario de publicaciones de los organismos oficiales, vía ¿Cómo va España? (https://comovaespana.es/calendario/)."
+}

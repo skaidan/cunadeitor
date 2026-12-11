@@ -1,0 +1,338 @@
+{
+ "seguimiento": {
+  "situacion": "Gobierno en funciones desde el 30 de noviembre de 2026 (día 12). Las elecciones fueron el 29 de noviembre de 2026: van 12 días sin Gobierno nuevo. El marcador empezará a contar el día en que tome posesión el presidente.",
+  "pasos": [
+   {
+    "paso": "Elecciones generales",
+    "fecha": "2026-11-29",
+    "estado": "hecho"
+   },
+   {
+    "paso": "El Gobierno pasa a estar en funciones",
+    "fecha": "2026-11-30",
+    "estado": "hecho"
+   },
+   {
+    "paso": "Resultados definitivos de la Junta Electoral Central",
+    "fecha": null,
+    "estado": "es el paso en curso"
+   },
+   {
+    "paso": "Constitución de las Cortes",
+    "fecha": "2026-12-23",
+    "estado": "pendiente"
+   },
+   {
+    "paso": "Ronda de consultas del Rey",
+    "fecha": null,
+    "estado": "pendiente"
+   },
+   {
+    "paso": "Votación de investidura",
+    "fecha": null,
+    "estado": "pendiente"
+   },
+   {
+    "paso": "Nombramiento y toma de posesión del presidente",
+    "fecha": null,
+    "estado": "pendiente"
+   },
+   {
+    "paso": "Nombramiento de los ministros y primer Consejo",
+    "fecha": null,
+    "estado": "pendiente"
+   }
+  ]
+ },
+ "escanos": {
+  "legislatura": "XVI",
+  "estado": "provisional",
+  "nota": "Resultado provisional de las elecciones generales del 29 de noviembre de 2026 (escrutinio del 99,99 %). Este corte de la noche electoral excluye el voto exterior y los cambios del escrutinio general. Las Cortes aún no se han constituido y no hay Gobierno investido.",
+  "escanos": 350,
+  "mayoria_absoluta": 176,
+  "participacion": "79,52 % de los residentes en España (escrutinio provisional de Interior, sin el voto exterior)",
+  "fuente": {
+   "nombre": "Ministerio del Interior (escrutinio provisional), recogido por datosclaros.es",
+   "url": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
+  },
+  "reparto": [
+   {
+    "partido": "PP",
+    "escanos": 132,
+    "voto_pct": 32.53,
+    "cambio_de_escanos": -5
+   },
+   {
+    "partido": "PSOE",
+    "escanos": 116,
+    "voto_pct": 28.87,
+    "cambio_de_escanos": -5
+   },
+   {
+    "partido": "Vox",
+    "escanos": 52,
+    "voto_pct": 16.1,
+    "cambio_de_escanos": 19
+   },
+   {
+    "partido": "ERC",
+    "escanos": 11,
+    "voto_pct": 3,
+    "cambio_de_escanos": 4
+   },
+   {
+    "partido": "Frente Amplio",
+    "escanos": 10,
+    "voto_pct": 5.07,
+    "cambio_de_escanos": null
+   },
+   {
+    "partido": "EH Bildu",
+    "escanos": 7,
+    "voto_pct": 1.81,
+    "cambio_de_escanos": 1
+   },
+   {
+    "partido": "Junts",
+    "escanos": 5,
+    "voto_pct": 1.51,
+    "cambio_de_escanos": -2
+   },
+   {
+    "partido": "Adelante Andalucía",
+    "escanos": 4,
+    "voto_pct": 1.91,
+    "cambio_de_escanos": 4
+   },
+   {
+    "partido": "Compromís-EUPV-Podem",
+    "escanos": 3,
+    "voto_pct": 1.39,
+    "cambio_de_escanos": null
+   },
+   {
+    "partido": "BNG",
+    "escanos": 3,
+    "voto_pct": 1.01,
+    "cambio_de_escanos": 2
+   },
+   {
+    "partido": "EAJ-PNV",
+    "escanos": 3,
+    "voto_pct": 0.9,
+    "cambio_de_escanos": -2
+   },
+   {
+    "partido": "CCa",
+    "escanos": 2,
+    "voto_pct": 0.45,
+    "cambio_de_escanos": 1
+   },
+   {
+    "partido": "UPN-PP",
+    "escanos": 2,
+    "voto_pct": 0.41,
+    "cambio_de_escanos": 1
+   }
+  ]
+ },
+ "gobierno": {
+  "situacion": "Gobierno en funciones desde el 30 de noviembre de 2026. Elecciones generales del 29 de noviembre de 2026 (artículo 101 de la Constitución). Sigue en funciones hasta que tome posesión el nuevo Gobierno.",
+  "investido": false,
+  "presidente": {
+   "nombre": "Pedro Sánchez Pérez-Castejón",
+   "cargo": "Presidente del Gobierno",
+   "partido": "PSOE",
+   "en_el_cargo_desde": "2018-06-02",
+   "biografia_oficial": "https://www.lamoncloa.gob.es/presidente/biografia/Paginas/index.aspx"
+  },
+  "ministros": [
+   {
+    "nombre": "Carlos Cuerpo Caballero",
+    "cargo": "Vicepresidente primero y ministro de Economía, Comercio y Empresa",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Yolanda Díaz Pérez",
+    "cargo": "Vicepresidenta segunda y ministra de Trabajo y Economía Social",
+    "partido": "Sumar"
+   },
+   {
+    "nombre": "Sara Aagesen Muñoz",
+    "cargo": "Vicepresidenta tercera y ministra para la Transición Ecológica y el Reto Demográfico",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "José Manuel Albares Bueno",
+    "cargo": "Ministro de Asuntos Exteriores, Unión Europea y Cooperación",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Félix Bolaños García",
+    "cargo": "Ministro de la Presidencia, Justicia y Relaciones con las Cortes",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Margarita Robles Fernández",
+    "cargo": "Ministra de Defensa",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Arcadi España García",
+    "cargo": "Ministro de Hacienda",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Fernando Grande-Marlaska Gómez",
+    "cargo": "Ministro del Interior",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Milagros Tolón Jaime",
+    "cargo": "Ministra de Educación, Formación Profesional y Deportes",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Jordi Hereu Boher",
+    "cargo": "Ministro de Industria y Turismo",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Luis Planas Puchades",
+    "cargo": "Ministro de Agricultura, Pesca y Alimentación",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Ángel Víctor Torres Pérez",
+    "cargo": "Ministro de Política Territorial y Memoria Democrática",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Isabel Rodríguez García",
+    "cargo": "Ministra de Vivienda y Agenda Urbana",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Ernest Urtasun Domènech",
+    "cargo": "Ministro de Cultura",
+    "partido": "Comuns"
+   },
+   {
+    "nombre": "Mónica García Gómez",
+    "cargo": "Ministra de Sanidad",
+    "partido": "MM"
+   },
+   {
+    "nombre": "Pablo Bustinduy Amador",
+    "cargo": "Ministro de Derechos Sociales, Consumo y Agenda 2030",
+    "partido": "Sumar"
+   },
+   {
+    "nombre": "Diana Morant Ripoll",
+    "cargo": "Ministra de Ciencia, Innovación y Universidades",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Ana Redondo García",
+    "cargo": "Ministra de Igualdad",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Elma Saiz Delgado",
+    "cargo": "Ministra de Inclusión, Seguridad Social y Migraciones y portavoz del Gobierno",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Óscar López Águeda",
+    "cargo": "Ministro para la Transformación Digital y de la Función Pública",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Sira Rego",
+    "cargo": "Ministra de Juventud e Infancia",
+    "partido": "IU"
+   }
+  ]
+ },
+ "normas": {
+  "encontradas": 0,
+  "normas": []
+ },
+ "votaciones_xvi": {
+  "encontradas": 0,
+  "votaciones": []
+ },
+ "cis_actual": {
+  "barometro": {
+   "estudio": "3587",
+   "titulo": "Barómetro de noviembre 2026",
+   "fecha": "2026-11-17",
+   "publicado": "2026-11-23",
+   "trabajo_de_campo": "2026-11-10 a 2026-11-17",
+   "muestra": 8034,
+   "documento_oficial": "https://www.cis.es/documents/d/cis/es3587mar_a-pdf"
+  },
+  "problemas": [
+   {
+    "problema": "La vivienda",
+    "clave": "vivienda",
+    "lo_citan_pct": 59.5,
+    "en_primer_lugar_pct": 33.3
+   },
+   {
+    "problema": "La crisis económica, los problemas de índole económica",
+    "clave": "economia",
+    "lo_citan_pct": 24.7,
+    "en_primer_lugar_pct": 7.2
+   },
+   {
+    "problema": "Los problemas relacionados con la calidad del empleo",
+    "clave": "los-problemas-relacionados-con-la-calidad-del-empleo",
+    "lo_citan_pct": 23.9,
+    "en_primer_lugar_pct": 4.9
+   },
+   {
+    "problema": "La inmigración",
+    "clave": "inmigracion",
+    "lo_citan_pct": 23.1,
+    "en_primer_lugar_pct": 5.7
+   },
+   {
+    "problema": "Los problemas políticos en general",
+    "clave": "los-problemas-politicos-en-general",
+    "lo_citan_pct": 13.2,
+    "en_primer_lugar_pct": 6.9
+   },
+   {
+    "problema": "La sanidad",
+    "clave": "sanidad",
+    "lo_citan_pct": 12.7,
+    "en_primer_lugar_pct": 1.3
+   },
+   {
+    "problema": "El Gobierno y partidos o políticos/as concretos/as",
+    "clave": "el-gobierno-y-partidos-o-politicos-as-concretos-as",
+    "lo_citan_pct": 12.4,
+    "en_primer_lugar_pct": 10.1
+   },
+   {
+    "problema": "El paro",
+    "clave": "paro",
+    "lo_citan_pct": 9.1,
+    "en_primer_lugar_pct": 2.7
+   },
+   {
+    "problema": "El mal comportamiento de los/as políticos/as",
+    "clave": "el-mal-comportamiento-de-los-as-politicos-as",
+    "lo_citan_pct": 8.8,
+    "en_primer_lugar_pct": 4.5
+   },
+   {
+    "problema": "Los extremismos",
+    "clave": "los-extremismos",
+    "lo_citan_pct": 8,
+    "en_primer_lugar_pct": 3.3
+   }
+  ]
+ }
+}

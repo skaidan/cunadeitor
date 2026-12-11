@@ -1474,5 +1474,77 @@
   "correlacion": 0.915,
   "estacional": true,
   "frecuencia": "trimestral"
+ },
+ "fondos-recuperacion-territorio": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fondos-recuperacion-por-habitante": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fondos-recuperacion-beneficiarios": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fondos-recuperacion-obligaciones": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "puntualidad-ave-larga-distancia": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "puntualidad-media-distancia": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "puntualidad-cercanias": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "importe-medio-hipoteca": {
+  "fuerza": 0.628,
+  "correlacion": 0.58,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "viviendas-terminadas": {
+  "fuerza": 0.789,
+  "correlacion": 0.634,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "turismos-enchufables-pct": {
+  "fuerza": 0.051,
+  "correlacion": -0.746,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "turismos-electricos-pct": {
+  "fuerza": 0.071,
+  "correlacion": -0.793,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "turismos-enchufables-matriculados": {
+  "fuerza": 0.044,
+  "correlacion": -0.772,
+  "estacional": false,
+  "frecuencia": "mensual"
  }
 }
