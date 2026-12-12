@@ -185,5 +185,115 @@
   "noticia": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
   "tema": "Actualidad",
   "fecha": "2026-12-12"
+ },
+ {
+  "id": "d8dfd530c414",
+  "medio": "RTVE",
+  "orientacion": 4.44,
+  "titular": "La Junta Electoral Central rechaza 35 recursos de Vox contra el escrutinio del voto exterior en las generales",
+  "url": "https://www.rtve.es/noticias/20261212/junta-electoral-central-rechaza-35-recursos-vox-escrutinio-voto-exterior/17354968.shtml",
+  "hora": "12 de diciembre a las 15:23",
+  "noticia": "La JEC avala el rechazo de las juntas provinciales a los recursos de Vox contra el recuento del voto",
+  "tema": "Política",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "e97a59c0d129",
+  "medio": "El Mundo",
+  "orientacion": 6.6,
+  "titular": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+  "url": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html",
+  "hora": "12 de diciembre a las 15:04",
+  "noticia": "La JEC avala el rechazo de las juntas provinciales a los recursos de Vox contra el recuento del voto",
+  "tema": "Política",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "98493f451ff5",
+  "medio": "Deia",
+  "orientacion": null,
+  "titular": "La Junta Electoral rechaza los recursos de Vox contra el voto exterior en 35 provincias",
+  "url": "https://www.deia.eus/politica/2026/12/12/junta-electoral-central-desestima-recursos-vox-11850219.html",
+  "hora": "12 de diciembre a las 14:49",
+  "noticia": "La JEC avala el rechazo de las juntas provinciales a los recursos de Vox contra el recuento del voto",
+  "tema": "Política",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "4459bed61c64",
+  "medio": "Cadena SER",
+  "orientacion": 3.54,
+  "titular": "Los 12 diputados de Alicante no pueden recoger sus credenciales por un recurso de Vox contra el voto exterior",
+  "url": "https://cadenaser.com/comunitat-valenciana/2026/12/09/los-12-diputados-de-alicante-no-pueden-recoger-sus-credenciales-por-un-recurso-de-vox-contra-el-voto-exterior-radio-alicante/",
+  "hora": "9 de diciembre a las 16:52",
+  "noticia": "El recurso de Vox por el voto CERA paraliza la entrega de credenciales a diputados",
+  "tema": "Política",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "d5c49502d944",
+  "medio": "Antena 3",
+  "orientacion": 6.42,
+  "titular": "Al menos 11 muertos y más de 1.600 heridos tras la explosión de una fábrica de defensa cerca de Belgrado",
+  "url": "https://www.antena3.com/noticias/mundo/bombero-muerto-mas-1000-heridos-explosion-fabrica-defensa-cerca-belgrado_202612126b1d3cf2a2718e0ca320527a.html",
+  "hora": "12 de diciembre a las 14:43",
+  "noticia": "En fotos | Devastación tras la explosión de una fábrica de municiones en Serbia",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "f067da8951ce",
+  "medio": "COPE",
+  "orientacion": 7.78,
+  "titular": "Se eleva a 11 los muertos y a 1.600 los heridos en la explosión de la fábrica de explosivos en Serbia",
+  "url": "https://www.cope.es/actualidad/internacional/noticias/muerto-700-heridos-fuertes-detonaciones-fabrica-explosivos-serbia-20261212_3492750.html",
+  "hora": "12 de diciembre a las 14:51",
+  "noticia": "En fotos | Devastación tras la explosión de una fábrica de municiones en Serbia",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "9948b01bff52",
+  "medio": "Diario de Sevilla",
+  "orientacion": null,
+  "titular": "Serbia no descarta un sabotaje en la explosión con 1.600 heridos y al menos 11 muertos",
+  "url": "https://www.diariodesevilla.es/mundo/700-heridos-muerto-detonaciones-fabrica_0_2008721690.html",
+  "hora": "12 de diciembre a las 11:19",
+  "noticia": "En fotos | Devastación tras la explosión de una fábrica de municiones en Serbia",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "962d3158721a",
+  "medio": "Onda Cero",
+  "orientacion": 6.16,
+  "titular": "Puigdemont reivindica la \"legalidad\" del 1-O y llama a reactivar la vía independentista",
+  "url": "https://www.ondacero.es/noticias/espana/puigdemont-regresa-espana-barcelona-parlament-cataluna_202612126b1d1952ecb81f0eaee9bed3.html",
+  "hora": "12 de diciembre a las 10:52",
+  "noticia": "Puigdemont vuelve a Catalunya",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "b6918c04b7c8",
+  "medio": "Antena 3",
+  "orientacion": 6.42,
+  "titular": "Última hora de la vuelta de Puigdemont a Cataluña, en directo: el expresidente reivindica la \"legalidad\" del 1-O y llama a reactivar la vía independentista",
+  "url": "https://www.antena3.com/noticias/espana/ultima-hora-vuelta-puigdemont-cataluna-directo-expresidente-amnistiado-vuela-rumbo-espana_202612126b1d0095086add055fe9b7b3.html",
+  "hora": "12 de diciembre a las 15:19",
+  "noticia": "Puigdemont vuelve a Catalunya",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "3bd1f4594252",
+  "medio": "Diario de Sevilla",
+  "orientacion": null,
+  "titular": "Puigdemont reivindica en el 'Parlament' la \"legalidad\" del 1-O y llama a reactivar la vía independentista",
+  "url": "https://www.diariodesevilla.es/espana/puigdemont-reivindica-parlament-legalidad-1_0_2008722896.html",
+  "hora": "12 de diciembre a las 13:51",
+  "noticia": "Puigdemont vuelve a Catalunya",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
  }
 ]

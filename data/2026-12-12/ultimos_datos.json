@@ -140,21 +140,6 @@
       "enlace": "https://comovaespana.es/indicador/empresas-activas/"
      }
     ]
-   },
-   {
-    "que_se_publico": "Eurostat",
-    "periodo": "noviembre de 2026",
-    "llego_a_la_web": "2026-12-11, 11:31 (hora peninsular)",
-    "indicadores": [
-     {
-      "id": "bono-10-anos",
-      "nombre": "Bono del Estado a 10 años",
-      "ultimo_dato": "3,89 % (noviembre de 2026)",
-      "en_un_anio": "Sube 0,71 puntos en un año",
-      "fuente": "Eurostat",
-      "enlace": "https://comovaespana.es/indicador/bono-10-anos/"
-     }
-    ]
    }
   ]
  },
@@ -206,7 +191,7 @@
   }
  ],
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-12T09:33:31.024Z",
+ "datos_actualizados": "2026-12-12T14:30:57.000Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."

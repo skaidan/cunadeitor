@@ -18,8 +18,8 @@
     "informe": "Previsiones económicas",
     "cuando_publica": "mayo y noviembre",
     "ultima_edicion": "Previsiones de otoño de 2026",
-    "ediciones_guardadas": 9,
-    "desde": "noviembre de 2021",
+    "ediciones_guardadas": 12,
+    "desde": "noviembre de 2020",
     "web": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts_es"
    },
    {
@@ -573,8 +573,8 @@
     "informe": "Previsiones económicas",
     "cuando_publica": "mayo y noviembre",
     "ultima_edicion": "Previsiones de otoño de 2026",
-    "ediciones_guardadas": 9,
-    "desde": "noviembre de 2021",
+    "ediciones_guardadas": 12,
+    "desde": "noviembre de 2020",
     "web": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts_es"
    },
    {
@@ -640,6 +640,13 @@
         "prevision": 1.95,
         "desvio": -0.64,
         "texto": "Comisión Europea: 2,0 % (primavera de 2024)"
+       },
+       {
+        "edicion": "Previsiones de primavera de 2025",
+        "publicada": "mayo de 2025",
+        "prevision": 2.55,
+        "desvio": -0.04,
+        "texto": "Comisión Europea: 2,6 % (primavera de 2025)"
        },
        {
         "edicion": "Previsiones de otoño de 2025",
@@ -780,6 +787,13 @@
         "texto": "Comisión Europea: 2,3 % (primavera de 2024)"
        },
        {
+        "edicion": "Previsiones de primavera de 2025",
+        "publicada": "mayo de 2025",
+        "prevision": 2.25,
+        "desvio": -0.45,
+        "texto": "Comisión Europea: 2,3 % (primavera de 2025)"
+       },
+       {
         "edicion": "Previsiones de otoño de 2025",
         "publicada": "noviembre de 2025",
         "prevision": 2.55,
@@ -916,6 +930,13 @@
         "prevision": 11.1,
         "desvio": 0.59,
         "texto": "Comisión Europea: 11,1 % (primavera de 2024)"
+       },
+       {
+        "edicion": "Previsiones de primavera de 2025",
+        "publicada": "mayo de 2025",
+        "prevision": 10.4,
+        "desvio": -0.11,
+        "texto": "Comisión Europea: 10,4 % (primavera de 2025)"
        },
        {
         "edicion": "Previsiones de otoño de 2025",
@@ -1056,6 +1077,13 @@
         "texto": "Comisión Europea: -2,8 % del PIB (primavera de 2024)"
        },
        {
+        "edicion": "Previsiones de primavera de 2025",
+        "publicada": "mayo de 2025",
+        "prevision": -2.79,
+        "desvio": -0.39,
+        "texto": "Comisión Europea: -2,8 % del PIB (primavera de 2025)"
+       },
+       {
         "edicion": "Previsiones de otoño de 2025",
         "publicada": "noviembre de 2025",
         "prevision": -2.52,
@@ -1147,6 +1175,13 @@
         "texto": "Comisión Europea: 104,8 % del PIB (primavera de 2024)"
        },
        {
+        "edicion": "Previsiones de primavera de 2025",
+        "publicada": "mayo de 2025",
+        "prevision": 100.91,
+        "desvio": 0.41,
+        "texto": "Comisión Europea: 100,9 % del PIB (primavera de 2025)"
+       },
+       {
         "edicion": "Previsiones de otoño de 2025",
         "publicada": "noviembre de 2025",
         "prevision": 100.03,
@@ -1223,8 +1258,8 @@
     "informe": "Previsiones económicas",
     "cuando_publica": "mayo y noviembre",
     "ultima_edicion": "Previsiones de otoño de 2026",
-    "ediciones_guardadas": 9,
-    "desde": "noviembre de 2021",
+    "ediciones_guardadas": 12,
+    "desde": "noviembre de 2020",
     "web": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts_es"
    },
    {
@@ -1283,6 +1318,12 @@
      {
       "organismo": "Comisión Europea",
       "ediciones": [
+       {
+        "edicion": "Previsiones de primavera de 2025",
+        "publicada": "mayo de 2025",
+        "prevision": 2.05,
+        "texto": "Comisión Europea: 2,1 % (primavera de 2025)"
+       },
        {
         "edicion": "Previsiones de otoño de 2025",
         "publicada": "noviembre de 2025",
@@ -1408,6 +1449,12 @@
       "organismo": "Comisión Europea",
       "ediciones": [
        {
+        "edicion": "Previsiones de primavera de 2025",
+        "publicada": "mayo de 2025",
+        "prevision": 1.92,
+        "texto": "Comisión Europea: 1,9 % (primavera de 2025)"
+       },
+       {
         "edicion": "Previsiones de otoño de 2025",
         "publicada": "noviembre de 2025",
         "prevision": 1.98,
@@ -1531,6 +1578,12 @@
      {
       "organismo": "Comisión Europea",
       "ediciones": [
+       {
+        "edicion": "Previsiones de primavera de 2025",
+        "publicada": "mayo de 2025",
+        "prevision": 9.9,
+        "texto": "Comisión Europea: 9,9 % (primavera de 2025)"
+       },
        {
         "edicion": "Previsiones de otoño de 2025",
         "publicada": "noviembre de 2025",
@@ -1656,6 +1709,12 @@
       "organismo": "Comisión Europea",
       "ediciones": [
        {
+        "edicion": "Previsiones de primavera de 2025",
+        "publicada": "mayo de 2025",
+        "prevision": -2.5,
+        "texto": "Comisión Europea: -2,5 % del PIB (primavera de 2025)"
+       },
+       {
         "edicion": "Previsiones de otoño de 2025",
         "publicada": "noviembre de 2025",
         "prevision": -2.08,
@@ -1745,6 +1804,12 @@
       "organismo": "Comisión Europea",
       "ediciones": [
        {
+        "edicion": "Previsiones de primavera de 2025",
+        "publicada": "mayo de 2025",
+        "prevision": 100.8,
+        "texto": "Comisión Europea: 100,8 % del PIB (primavera de 2025)"
+       },
+       {
         "edicion": "Previsiones de otoño de 2025",
         "publicada": "noviembre de 2025",
         "prevision": 98.21,
@@ -1827,8 +1892,8 @@
     "informe": "Previsiones económicas",
     "cuando_publica": "mayo y noviembre",
     "ultima_edicion": "Previsiones de otoño de 2026",
-    "ediciones_guardadas": 9,
-    "desde": "noviembre de 2021",
+    "ediciones_guardadas": 12,
+    "desde": "noviembre de 2020",
     "web": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts_es"
    },
    {
