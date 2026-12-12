@@ -1,0 +1,79 @@
+[
+ {
+  "id": "ce83924174f8",
+  "medio": "Libertad Digital",
+  "orientacion": 7.26,
+  "titular": "Los médicos de Canarias siguen sin cerrar un acuerdo con Sanidad y reclaman los 180 millones comprometidos",
+  "url": "https://www.libertaddigital.com/canarias/2026-12-10/los-medicos-de-canarias-siguen-sin-cerrar-un-acuerdo-con-sanidad-y-reclaman-los-180-millones-comprometidos-7503665/",
+  "hora": "10 de diciembre a las 05:01",
+  "noticia": "Los médicos de Canarias siguen sin cerrar un acuerdo con Sanidad y reclaman los 180 millones comprometidos",
+  "tema": "Sociedad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "6bfd3ff6e9f9",
+  "medio": "El Confidencial",
+  "orientacion": 5.78,
+  "titular": "Detenida por estafar más de 3.000 a una compañera de trabajo con el alquiler de una vivienda en Manacor",
+  "url": "https://www.elconfidencial.com/espana/2026-12-11/detenida-estafa-alquiler-vivienda-manacor-1tna-1tps_4482179/",
+  "hora": "11 de diciembre a las 10:59",
+  "noticia": "Detenida por estafar más de 3.000 a una compañera de trabajo con el alquiler de una vivienda en Manacor",
+  "tema": "Economía",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "c728d5b9e0bc",
+  "medio": "20 Minutos",
+  "orientacion": 4.83,
+  "titular": "La Junta Electoral rechaza los recursos de PP y Vox contra la victoria del PSOE en Melilla y en otros 12 del voto exterior",
+  "url": "https://www.20minutos.es/nacional/junta-electoral-rechaza-los-recursos-pp-vox-contra-victoria-psoe-melilla_7072301_0.html",
+  "hora": "11 de diciembre a las 13:55",
+  "noticia": "La JEC rechaza los recursos de PP y Vox sobre el supuesto pucherazo en Melilla",
+  "tema": "Política",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "546ebee7db17",
+  "medio": "Onda Cero",
+  "orientacion": 6.16,
+  "titular": "La Junta Electoral Central rechaza los recursos de PP y Vox sobre las elecciones en Melilla y otros 12 sobre el voto exterior",
+  "url": "https://www.ondacero.es/noticias/espana/junta-electoral-central-rechaza-recursos-vox-elecciones-melilla-otros-12-voto-exterior_202612116b1bf2fad217125ea39b57f5.html",
+  "hora": "11 de diciembre a las 13:56",
+  "noticia": "La Junta Electoral Central rechaza los recursos de PP y Vox sobre las elecciones en Melilla",
+  "tema": "Política",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "2535cd0b0988",
+  "medio": "Diario de León",
+  "orientacion": null,
+  "titular": "Letizia, acompañada de la reina Sofía, preside el acto de celebración del 40 aniversario de FAD Juventud",
+  "url": "https://www.diariodeleon.es/nacional/261211/2105783/letizia-acompanada-sofia-preside-acto-celebracion-40-aniversario-fad-juventud.html",
+  "hora": "11 de diciembre a las 16:38",
+  "noticia": "La reina Letizia y la reina Sofía conmemoran 40 años de Fad Juventud",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "c89919026a26",
+  "medio": "OKdiario",
+  "orientacion": 7.64,
+  "titular": "La Policía identifica a otros 5 «altos cargos» de Marruecos en la frontera de Ceuta durante la invasión",
+  "url": "https://okdiario.com/espana/policia-identifica-otros-5-cinco-altos-cargos-marruecos-frontera-ceuta-durante-invasion-21382785",
+  "hora": "11 de diciembre a las 15:51",
+  "noticia": "La Policía identifica a siete altos cargos marroquíes en las inmediaciones el día del asalto",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "8ed33f3ab27d",
+  "medio": "COPE",
+  "orientacion": 7.78,
+  "titular": "La Policía sitúa a 7 altos cargos marroquíes en la frontera durante las entradas a Ceuta",
+  "url": "https://www.cope.es/actualidad/espana/noticias/policia-situa-7-altos-cargos-marroquies-frontera-entradas-ceuta-20261211_3492460.html",
+  "hora": "11 de diciembre a las 14:56",
+  "noticia": "La Policía identifica a siete altos cargos marroquíes en las inmediaciones el día del asalto",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ }
+]

@@ -1,0 +1,236 @@
+{
+ "ultimos_dias": 7,
+ "lo_nuevo_en_la_web": {
+  "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
+  "publicaciones": [
+   {
+    "que_se_publico": "Instituto Nacional de Estadística",
+    "periodo": "octubre de 2026",
+    "llego_a_la_web": "2026-12-12, 2:11 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "viajeros-transporte-urbano",
+      "nombre": "Viajeros del transporte urbano",
+      "ultimo_dato": "342.978 miles de viajeros (octubre de 2026, provisional)",
+      "en_un_anio": "Baja 1,3 % en un año",
+      "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
+      "enlace": "https://comovaespana.es/indicador/viajeros-transporte-urbano/"
+     },
+     {
+      "id": "viajeros-metro",
+      "nombre": "Viajeros del metro",
+      "ultimo_dato": "137.944 miles de viajeros (octubre de 2026, provisional)",
+      "en_un_anio": "Baja 1,5 % en un año",
+      "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
+      "enlace": "https://comovaespana.es/indicador/viajeros-metro/"
+     },
+     {
+      "id": "viajeros-autobus-urbano",
+      "nombre": "Viajeros del autobús urbano",
+      "ultimo_dato": "205.034 miles de viajeros (octubre de 2026, provisional)",
+      "en_un_anio": "Baja 1,2 % en un año",
+      "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
+      "enlace": "https://comovaespana.es/indicador/viajeros-autobus-urbano/"
+     },
+     {
+      "id": "viajeros-cercanias",
+      "nombre": "Viajeros de Cercanías",
+      "ultimo_dato": "52.111 miles de viajeros (octubre de 2026, provisional)",
+      "en_un_anio": "Baja 8,1 % en un año",
+      "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
+      "enlace": "https://comovaespana.es/indicador/viajeros-cercanias/"
+     }
+    ],
+    "otros_indicadores": [
+     "viajeros-alta-velocidad"
+    ]
+   },
+   {
+    "que_se_publico": "Eurostat",
+    "periodo": "2025",
+    "llego_a_la_web": "2026-12-12, 2:11 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "dependencia-energetica",
+      "nombre": "Dependencia energética del exterior",
+      "ultimo_dato": "69,673 % (2025)",
+      "en_un_anio": "Sube 0,98 puntos en un año",
+      "contexto_historico": "Es el dato más alto desde 2022, cuando fue de 74,059 %.",
+      "fuente": "Eurostat",
+      "enlace": "https://comovaespana.es/indicador/dependencia-energetica/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "Ministerio de Agricultura",
+    "periodo": "octubre de 2026",
+    "llego_a_la_web": "2026-12-12, 2:11 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "gasto-alimentacion-hogar",
+      "nombre": "Gasto en comida y bebida para casa por persona",
+      "ultimo_dato": "170 € (octubre de 2026)",
+      "en_un_anio": "Sube 1,8 % en un año",
+      "fuente": "Ministerio de Agricultura, Pesca y Alimentación, panel de consumo alimentario en hogares",
+      "enlace": "https://comovaespana.es/indicador/gasto-alimentacion-hogar/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "IMSERSO",
+    "periodo": "noviembre de 2026",
+    "llego_a_la_web": "2026-12-12, 2:11 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "dependencia-con-derecho",
+      "nombre": "Personas dependientes con derecho a ayuda",
+      "ultimo_dato": "1.937.449 personas (noviembre de 2026)",
+      "en_un_anio": "Sube 9,4 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en diciembre de 2018.",
+      "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual",
+      "enlace": "https://comovaespana.es/indicador/dependencia-con-derecho/"
+     },
+     {
+      "id": "dependencia-con-prestacion",
+      "nombre": "Personas dependientes que reciben ayuda",
+      "ultimo_dato": "1.829.636 personas (noviembre de 2026)",
+      "en_un_anio": "Sube 10,3 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en diciembre de 2018.",
+      "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual",
+      "enlace": "https://comovaespana.es/indicador/dependencia-con-prestacion/"
+     },
+     {
+      "id": "dependencia-lista-espera",
+      "nombre": "Lista de espera de la dependencia",
+      "ultimo_dato": "107.813 personas (noviembre de 2026)",
+      "en_un_anio": "Baja 4,1 % en un año",
+      "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual",
+      "enlace": "https://comovaespana.es/indicador/dependencia-lista-espera/"
+     },
+     {
+      "id": "dependencia-lista-espera-pct",
+      "nombre": "Dependientes con derecho que esperan la ayuda",
+      "ultimo_dato": "5,6 % (noviembre de 2026)",
+      "en_un_anio": "Baja 0,7 puntos en un año",
+      "contexto_historico": "Es el dato más bajo de toda la serie, que empieza en diciembre de 2018.",
+      "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual",
+      "enlace": "https://comovaespana.es/indicador/dependencia-lista-espera-pct/"
+     }
+    ],
+    "otros_indicadores": [
+     "dependencia-dias-espera",
+     "dependencia-teleasistencia",
+     "dependencia-ayuda-domicilio",
+     "dependencia-residencial",
+     "dependencia-cuidados-familiares"
+    ]
+   },
+   {
+    "que_se_publico": "INE",
+    "periodo": "2026",
+    "llego_a_la_web": "2026-12-12, 2:11 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "empresas-activas",
+      "nombre": "Empresas activas",
+      "ultimo_dato": "3.356.719 empresas (2026)",
+      "en_un_anio": "Sube 1,4 % en un año",
+      "contexto_historico": "Es el dato más alto desde 2022, cuando fue de 3.430.663 empresas.",
+      "fuente": "INE, Directorio Central de Empresas (DIRCE)",
+      "enlace": "https://comovaespana.es/indicador/empresas-activas/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "Eurostat",
+    "periodo": "noviembre de 2026",
+    "llego_a_la_web": "2026-12-11, 11:31 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "bono-10-anos",
+      "nombre": "Bono del Estado a 10 años",
+      "ultimo_dato": "3,89 % (noviembre de 2026)",
+      "en_un_anio": "Sube 0,71 puntos en un año",
+      "fuente": "Eurostat",
+      "enlace": "https://comovaespana.es/indicador/bono-10-anos/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "Sociedades mercantiles",
+    "periodo": "octubre de 2026",
+    "llego_a_la_web": "2026-12-11, 9:56 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "sociedades-creadas",
+      "nombre": "Empresas creadas",
+      "ultimo_dato": "10.855 sociedades (octubre de 2026, provisional)",
+      "en_un_anio": "Baja 7,0 % en un año",
+      "fuente": "INE, Estadística de Sociedades Mercantiles",
+      "enlace": "https://comovaespana.es/indicador/sociedades-creadas/"
+     },
+     {
+      "id": "sociedades-disueltas",
+      "nombre": "Empresas disueltas",
+      "ultimo_dato": "2.112 sociedades (octubre de 2026, provisional)",
+      "en_un_anio": "Baja 0,2 % en un año",
+      "fuente": "INE, Estadística de Sociedades Mercantiles",
+      "enlace": "https://comovaespana.es/indicador/sociedades-disueltas/"
+     }
+    ]
+   }
+  ]
+ },
+ "publicaciones": [
+  {
+   "fecha": "2026-12-11",
+   "hora": "09:00",
+   "que_se_publico": "Sociedades mercantiles",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "sociedades-creadas",
+     "nombre": "Empresas creadas",
+     "ultimo_dato": "10.855 sociedades (octubre de 2026, provisional)",
+     "en_un_anio": "Baja 7,0 % en un año",
+     "fuente": "INE, Estadística de Sociedades Mercantiles",
+     "enlace": "https://comovaespana.es/indicador/sociedades-creadas/"
+    }
+   ],
+   "noticia": {
+    "titulo": "En octubre de 2026 se crearon 10.855 sociedades mercantiles en España",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-11-sociedades-creadas-octubre-de-2026/",
+    "publicada": "2026-12-11T08:56:15Z"
+   },
+   "para_tu_pieza": {
+    "cifra": "10.855 sociedades",
+    "periodo": "octubre de 2026",
+    "estado": "Dato provisional",
+    "cambios": [
+     "Frente a septiembre de 2026: un 18,3 % más (9.174 sociedades)",
+     "Frente a octubre de 2025: un 7,0 % menos (11.667 sociedades)"
+    ],
+    "comunidades": {
+     "periodo": "octubre de 2026",
+     "mas_alta": "Madrid, 2.455 sociedades",
+     "mas_baja": "Ceuta, 7 sociedades"
+    },
+    "cita": "Empresas creadas: 10.855 sociedades (octubre de 2026). Dato provisional. Fuente: INE, Estadística de Sociedades Mercantiles, vía ¿Cómo va España? (https://comovaespana.es/indicador/sociedades-creadas/).",
+    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/sociedades-creadas/\" title=\"Empresas creadas. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
+    "imagen": "https://comovaespana.es/grafica/sociedades-creadas.png",
+    "csv": "https://comovaespana.es/datos/sociedades-creadas.csv",
+    "csv_comunidades": "https://comovaespana.es/datos/sociedades-creadas.ccaa.csv",
+    "siguiente": "Siguiente dato (noviembre de 2026): 15 de enero de 2027, a las 09:00"
+   },
+   "otros_indicadores": [
+    "sociedades-disueltas"
+   ]
+  }
+ ],
+ "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
+ "datos_actualizados": "2026-12-12T01:06:41.000Z",
+ "hora": "Hora peninsular española.",
+ "enlace": "https://comovaespana.es/novedades/",
+ "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."
+}

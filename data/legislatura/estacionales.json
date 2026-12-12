@@ -1546,5 +1546,251 @@
   "correlacion": -0.772,
   "estacional": false,
   "frecuencia": "mensual"
+ },
+ "operaciones-aeropuertos": {
+  "fuerza": 0.991,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "mercancias-aeropuertos": {
+  "fuerza": 0.888,
+  "correlacion": 0.902,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "mercancias-carretera": {
+  "fuerza": 0.569,
+  "correlacion": 0.548,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "licitacion-publica": {
+  "fuerza": 0.74,
+  "correlacion": 0.534,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "turistas-extranjeros": {
+  "fuerza": 0.996,
+  "correlacion": 0.995,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "precio-gas-mibgas": {
+  "fuerza": 0.179,
+  "correlacion": -0.056,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "personas-viven-solas": {
+  "fuerza": 0.662,
+  "correlacion": 0.693,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "nomina-pensiones": {
+  "fuerza": 0.995,
+  "correlacion": 0.997,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "deficit-estado-mes": {
+  "fuerza": 0.984,
+  "correlacion": 0.989,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "deficit-estado-mes-pib": {
+  "fuerza": 0.981,
+  "correlacion": 0.989,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "emisiones-co2-electricidad": {
+  "fuerza": 0.654,
+  "correlacion": 0.212,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "factor-emision-electricidad": {
+  "fuerza": 0.564,
+  "correlacion": 0.005,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "posicion-inversion-internacional-pib": {
+  "fuerza": 0.213,
+  "correlacion": -0.742,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-externa-pib": {
+  "fuerza": 0.438,
+  "correlacion": -0.108,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "inversion-extranjera-directa": {
+  "fuerza": 0.344,
+  "correlacion": -0.122,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "ipca-general": {
+  "fuerza": 0.126,
+  "correlacion": -0.372,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "precios-exportacion": {
+  "fuerza": 0.049,
+  "correlacion": -0.329,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "precios-importacion": {
+  "fuerza": 0.137,
+  "correlacion": -0.394,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "cifra-negocios-industria": {
+  "fuerza": 0.143,
+  "correlacion": -0.671,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "consumo-cemento": {
+  "fuerza": 0.745,
+  "correlacion": 0.742,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "produccion-construccion": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "confianza-empresarial": {
+  "fuerza": 0.652,
+  "correlacion": 0.593,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "tasa-actividad": {
+  "fuerza": 0.951,
+  "correlacion": 0.921,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "activos": {
+  "fuerza": 0.946,
+  "correlacion": 0.908,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "parados-epa": {
+  "fuerza": 0.929,
+  "correlacion": 0.904,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "inactivos": {
+  "fuerza": 0.949,
+  "correlacion": 0.924,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "tiempo-parcial-pct": {
+  "fuerza": 0.964,
+  "correlacion": 0.988,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "parcial-involuntario-pct": {
+  "fuerza": 0.048,
+  "correlacion": -0.599,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "tasa-paro-extranjeros": {
+  "fuerza": 0.839,
+  "correlacion": 1.0,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "tasa-paro-espanoles": {
+  "fuerza": 0.896,
+  "correlacion": 0.898,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "coste-laboral-trabajador": {
+  "fuerza": 0.997,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "horas-efectivas-mes": {
+  "fuerza": 0.952,
+  "correlacion": 0.901,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "vacantes": {
+  "fuerza": 0.363,
+  "correlacion": 0.511,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "parados-larga-duracion": {
+  "fuerza": 0.814,
+  "correlacion": 0.682,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "turismos-matriculados-mes": {
+  "fuerza": 0.939,
+  "correlacion": 0.932,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "pernoctaciones-apartamentos": {
+  "fuerza": 0.997,
+  "correlacion": 0.995,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "pernoctaciones-campings": {
+  "fuerza": 0.997,
+  "correlacion": 0.992,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "pernoctaciones-turismo-rural": {
+  "fuerza": 0.989,
+  "correlacion": 0.974,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "oro": {
+  "fuerza": 0.252,
+  "correlacion": 0.456,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "riqueza-financiera-hogares": {
+  "fuerza": 0.557,
+  "correlacion": 0.669,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "riqueza-financiera-neta-hogares": {
+  "fuerza": 0.393,
+  "correlacion": 0.308,
+  "estacional": false,
+  "frecuencia": "trimestral"
  }
 }
