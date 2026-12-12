@@ -75,5 +75,115 @@
   "noticia": "La Policía identifica a siete altos cargos marroquíes en las inmediaciones el día del asalto",
   "tema": "Actualidad",
   "fecha": "2026-12-12"
+ },
+ {
+  "id": "5ce5ad0a4bb7",
+  "medio": "OKdiario",
+  "orientacion": 7.64,
+  "titular": "Sánchez recibirá a Feijóo el lunes en La Moncloa para iniciar el traspaso de poderes 17 días después de las elecciones",
+  "url": "https://okdiario.com/espana/sanchez-recibira-feijoo-lunes-moncloa-iniciar-traspaso-poderes-17-dias-despues-elecciones-21366195",
+  "hora": "9 de diciembre a las 14:06",
+  "noticia": "Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes",
+  "tema": "Política",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "22c853211191",
+  "medio": "Cadena SER",
+  "orientacion": 3.54,
+  "titular": "Al menos 700 heridos tras una explosión en una instalación industrial de defensa en Serbia",
+  "url": "https://cadenaser.com/nacional/2026/12/12/al-menos-700-heridos-tras-una-explosion-en-una-instalacion-industrial-de-defensa-en-serbia-cadena-ser/",
+  "hora": "12 de diciembre a las 09:38",
+  "noticia": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "19735152100d",
+  "medio": "laSexta",
+  "orientacion": 3.77,
+  "titular": "Varios muertos y más de 700 heridos en una serie de explosiones en una instalación de la industria de defensa serbia en Belgrado",
+  "url": "https://www.lasexta.com/noticias/internacional/varios-muertos-mas-700-heridos-explosion-instalacion-industria-defensa-serbia-belgrado_202612126b1d04caa2718e0ca3203228.html",
+  "hora": "12 de diciembre a las 09:24",
+  "noticia": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "3722ef26d9aa",
+  "medio": "RTVE",
+  "orientacion": 4.44,
+  "titular": "Al menos 700 heridos tras una enorme explosión en una fábrica de explosivos en Serbia",
+  "url": "https://www.rtve.es/noticias/20261212/menos-700-heridos-tras-enorme-explosion-fabrica-explosivos-serbia/17354779.shtml",
+  "hora": "12 de diciembre a las 10:30",
+  "noticia": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "1c1e779da80c",
+  "medio": "Ara",
+  "orientacion": 4.51,
+  "titular": "Más de 700 heridos en la explosión de una fábrica de explosivos en Serbia",
+  "url": "https://es.ara.cat/internacional/700-heridos-explosion-fabrica-explosivos-serbia_1_5940568.html",
+  "hora": "12 de diciembre a las 09:29",
+  "noticia": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "d65792955af2",
+  "medio": "Heraldo de Aragón",
+  "orientacion": 5.77,
+  "titular": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
+  "url": "https://www.heraldo.es/noticias/internacional/2026/12/12/explosion-serbia-planta-explosivos-heridos-casas-destruidas-ventanas-volaron-2076598.html",
+  "hora": "12 de diciembre a las 09:44",
+  "noticia": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "e18a0a1a0f56",
+  "medio": "Faro de Vigo",
+  "orientacion": 6.11,
+  "titular": "Al menos un muerto y 700 heridos en Serbia en una serie de fuertes explosiones en una fábrica de armamento",
+  "url": "https://www.farodevigo.es/mundo/2026/12/12/300-heridos-serbia-serie-fuertes-137414889.html",
+  "hora": "12 de diciembre a las 08:43",
+  "noticia": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "7fc40943b3a0",
+  "medio": "Onda Cero",
+  "orientacion": 6.16,
+  "titular": "Al menos 700 heridos y un muerto en una serie de fuertes detonaciones en una fábrica de explosivos en Serbia",
+  "url": "https://www.ondacero.es/noticias/mundo/heridos-muertos-fuertes-detonaciones-fabrica-explosivos-serbia_202612126b1d0a9aa2718e0ca320351c.html",
+  "hora": "12 de diciembre a las 09:49",
+  "noticia": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "330203febd52",
+  "medio": "La Razón",
+  "orientacion": 7.25,
+  "titular": "Al menos un muerto y más de 700 heridos en una explosión en una fábrica de explosivos en Serbia",
+  "url": "https://www.larazon.es/internacional/menos-muerto-700-heridos-mas-700-heridos-explosion-fabrica-explosivos-serbiarado_202612126b1d0e37086add055fe9be4b.html",
+  "hora": "12 de diciembre a las 10:04",
+  "noticia": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
+ },
+ {
+  "id": "412898ad8b9d",
+  "medio": "Deia",
+  "orientacion": null,
+  "titular": "Un muerto y al menos 700 heridos por varias explosiones en una fábrica de explosivos en Serbia",
+  "url": "https://www.deia.eus/mundo/2026/12/12/heridos-explosiones-fabrica-serbia-explosivos-11848878.html",
+  "hora": "12 de diciembre a las 08:30",
+  "noticia": "Al menos 700 heridos, entre ellos 60 menores, y un bombero muerto al estallar una planta de munición en Serbia: \"Ha sido como una explosión nuclear, las ventanas volaron\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-12"
  }
 ]

@@ -63150,5 +63150,304 @@
    "comparado_con": "2024",
    "sentido": "sube"
   }
+ },
+ "consumo-energia-final": {
+  "periodo": "2025",
+  "valor": 84.4,
+  "texto": "84,4 millones de toneladas equivalentes de petróleo (2025)",
+  "serie": [
+   [
+    "2023",
+    80.7,
+    892.4
+   ],
+   [
+    "2024",
+    83,
+    894.9
+   ],
+   [
+    "2025",
+    84.4,
+    897.1
+   ]
+  ],
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2019, cuando fue de 86,3 millones de toneladas equivalentes de petróleo.",
+   "corto": "Máximo desde 2019",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2019",
+    "periodo_texto": "2019",
+    "valor": 86.3,
+    "texto": "86,3 millones de toneladas equivalentes de petróleo (2019)"
+   },
+   "anos": 6,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,7 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "poblacion-65-mas": {
+  "periodo": "2026-Q4",
+  "valor": 10632438,
+  "texto": "10.632.438 personas (1 de octubre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    9687776
+   ],
+   [
+    "2023-Q2",
+    9741321
+   ],
+   [
+    "2023-Q3",
+    9808031
+   ],
+   [
+    "2023-Q4",
+    9868702
+   ],
+   [
+    "2024-Q1",
+    9928368
+   ],
+   [
+    "2024-Q2",
+    9982430
+   ],
+   [
+    "2024-Q3",
+    10050225
+   ],
+   [
+    "2024-Q4",
+    10120048
+   ],
+   [
+    "2025-Q1",
+    10178625
+   ],
+   [
+    "2025-Q2",
+    10241366
+   ],
+   [
+    "2025-Q3",
+    10316610
+   ],
+   [
+    "2025-Q4",
+    10387767
+   ],
+   [
+    "2026-Q1",
+    10438474
+   ],
+   [
+    "2026-Q2",
+    10491930
+   ],
+   [
+    "2026-Q3",
+    10558807
+   ],
+   [
+    "2026-Q4",
+    10632438
+   ]
+  ],
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza el 1 de enero de 2002.",
+   "corto": "Máximo de toda la serie (desde 2002)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2002-Q1",
+   "serie_desde_texto": "1 de enero de 2002",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,4 % en un año",
+   "comparado_con": "T4 2025",
+   "sentido": "sube"
+  }
+ },
+ "poblacion-nacionalidad-espanola": {
+  "periodo": "2026-Q4",
+  "valor": 42417405,
+  "texto": "42.417.405 personas (1 de octubre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    41995741
+   ],
+   [
+    "2023-Q2",
+    41994115
+   ],
+   [
+    "2023-Q3",
+    42034958
+   ],
+   [
+    "2023-Q4",
+    42086016
+   ],
+   [
+    "2024-Q1",
+    42117413
+   ],
+   [
+    "2024-Q2",
+    42131746
+   ],
+   [
+    "2024-Q3",
+    42169185
+   ],
+   [
+    "2024-Q4",
+    42205667
+   ],
+   [
+    "2025-Q1",
+    42216326
+   ],
+   [
+    "2025-Q2",
+    42232855
+   ],
+   [
+    "2025-Q3",
+    42279250
+   ],
+   [
+    "2025-Q4",
+    42315884
+   ],
+   [
+    "2026-Q1",
+    42340488
+   ],
+   [
+    "2026-Q2",
+    42347447
+   ],
+   [
+    "2026-Q3",
+    42374065
+   ],
+   [
+    "2026-Q4",
+    42417405
+   ]
+  ],
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza el 1 de enero de 2002.",
+   "corto": "Máximo de toda la serie (desde 2002)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2002-Q1",
+   "serie_desde_texto": "1 de enero de 2002",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,2 % en un año",
+   "comparado_con": "T4 2025",
+   "sentido": "sube"
+  }
+ },
+ "poblacion-nacionalidad-extranjera": {
+  "periodo": "2026-Q4",
+  "valor": 7518237,
+  "texto": "7.518.237 personas (1 de octubre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    6089620
+   ],
+   [
+    "2023-Q2",
+    6211847
+   ],
+   [
+    "2023-Q3",
+    6285562
+   ],
+   [
+    "2023-Q4",
+    6400849
+   ],
+   [
+    "2024-Q1",
+    6502282
+   ],
+   [
+    "2024-Q2",
+    6569384
+   ],
+   [
+    "2024-Q3",
+    6652751
+   ],
+   [
+    "2024-Q4",
+    6794213
+   ],
+   [
+    "2025-Q1",
+    6911971
+   ],
+   [
+    "2025-Q2",
+    7003392
+   ],
+   [
+    "2025-Q3",
+    7078958
+   ],
+   [
+    "2025-Q4",
+    7205340
+   ],
+   [
+    "2026-Q1",
+    7278134
+   ],
+   [
+    "2026-Q2",
+    7351252
+   ],
+   [
+    "2026-Q3",
+    7431354
+   ],
+   [
+    "2026-Q4",
+    7518237
+   ]
+  ],
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza el 1 de enero de 2002.",
+   "corto": "Máximo de toda la serie (desde 2002)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2002-Q1",
+   "serie_desde_texto": "1 de enero de 2002",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,3 % en un año",
+   "comparado_con": "T4 2025",
+   "sentido": "sube"
+  }
  }
 }

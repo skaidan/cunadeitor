@@ -1792,5 +1792,23 @@
   "correlacion": 0.308,
   "estacional": false,
   "frecuencia": "trimestral"
+ },
+ "poblacion-65-mas": {
+  "fuerza": 0.818,
+  "correlacion": 0.869,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "poblacion-nacionalidad-espanola": {
+  "fuerza": 0.819,
+  "correlacion": 0.787,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "poblacion-nacionalidad-extranjera": {
+  "fuerza": 0.817,
+  "correlacion": 0.749,
+  "estacional": true,
+  "frecuencia": "trimestral"
  }
 }

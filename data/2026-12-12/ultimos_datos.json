@@ -155,29 +155,6 @@
       "enlace": "https://comovaespana.es/indicador/bono-10-anos/"
      }
     ]
-   },
-   {
-    "que_se_publico": "Sociedades mercantiles",
-    "periodo": "octubre de 2026",
-    "llego_a_la_web": "2026-12-11, 9:56 (hora peninsular)",
-    "indicadores": [
-     {
-      "id": "sociedades-creadas",
-      "nombre": "Empresas creadas",
-      "ultimo_dato": "10.855 sociedades (octubre de 2026, provisional)",
-      "en_un_anio": "Baja 7,0 % en un año",
-      "fuente": "INE, Estadística de Sociedades Mercantiles",
-      "enlace": "https://comovaespana.es/indicador/sociedades-creadas/"
-     },
-     {
-      "id": "sociedades-disueltas",
-      "nombre": "Empresas disueltas",
-      "ultimo_dato": "2.112 sociedades (octubre de 2026, provisional)",
-      "en_un_anio": "Baja 0,2 % en un año",
-      "fuente": "INE, Estadística de Sociedades Mercantiles",
-      "enlace": "https://comovaespana.es/indicador/sociedades-disueltas/"
-     }
-    ]
    }
   ]
  },
@@ -229,7 +206,7 @@
   }
  ],
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-12T01:06:41.000Z",
+ "datos_actualizados": "2026-12-12T09:33:31.024Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."
