@@ -1,0 +1,41 @@
+{
+ "scripts": {
+  "oficial": {
+   "boe": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "parametros_base": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "parametros": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   }
+  }
+ },
+ "mcp": {
+  "consultado_el": "2026-12-13",
+  "datos_actualizados": "2026-12-13T06:27:24.206Z",
+  "recogida": {
+   "ultima_descarga_completa": {
+    "el": "13 de diciembre a las 06:13",
+    "al_dia": true
+   },
+   "titulares_recogidos": {
+    "el": "13 de diciembre a las 13:23",
+    "al_dia": true
+   },
+   "que_es": "Cada hora se comprueba que la recogida no se ha parado: los titulares, cada hora (aviso a las 3 horas), y la descarga de todos los datos, cada noche (aviso a las 30 horas)."
+  },
+  "indicadores_que_no_estan_al_dia": 9,
+  "datos_retenidos_ahora": 0
+ }
+}

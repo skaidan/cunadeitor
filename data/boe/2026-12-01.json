@@ -1,0 +1,38 @@
+{
+ "fecha": "2026-12-01",
+ "seccion_i_total": 2,
+ "seccion_i": [
+  {
+   "identificador": "BOE-A-2026-25183",
+   "titulo": "Orden PJC/1285/2026, de 28 de noviembre, por la que se crea el órgano administrativo encargado de la ejecución del programa de apoyo a la celebración del acontecimiento de excepcional interés público «Viaje Apostólico de Su Santidad el Papa León XIV a España».",
+   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "epigrafe": "Organización",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25183"
+  },
+  {
+   "identificador": "BOE-A-2026-25184",
+   "titulo": "Orden PJC/1286/2026, de 28 de noviembre, por la que se modifica la Orden PJC/439/2024, de 10 de mayo, por la que se crean y regulan Juntas de Contratación y Mesas de Contratación en el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.",
+   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "epigrafe": "Organización",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25184"
+  }
+ ],
+ "nombramientos_encontradas": 17,
+ "nombramientos_devueltas": 17,
+ "nombramientos": [
+  {
+   "identificador": "BOE-A-2026-25185",
+   "titulo": "Real Decreto 1084/2026, de 30 de noviembre, por el que se declara el cese de don Pedro Sánchez Pérez-Castejón como Presidente del Gobierno.",
+   "departamento": "PRESIDENCIA DEL GOBIERNO",
+   "epigrafe": "Ceses",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185"
+  },
+  {
+   "identificador": "BOE-A-2026-25186",
+   "titulo": "Real Decreto 1085/2026, de 30 de noviembre, por el que se declara el cese de los miembros del Gobierno.",
+   "departamento": "PRESIDENCIA DEL GOBIERNO",
+   "epigrafe": "Ceses",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+  }
+ ]
+}

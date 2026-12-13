@@ -32,7 +32,7 @@ article{{border-top:1px solid #ccc;padding:.5rem 0}}blockquote{{margin:.3rem 0;c
 </head><body><nav><a href="../">Inicio</a></nav>
 {body}
 <footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). El estado de las promesas con indicador es
-un cálculo sobre la línea base del 29-11-2026 y no atribuye el resultado a nadie.</p></footer></body></html>
+un cálculo sobre la línea base del 29-11-2026 y no atribuye el resultado a nadie. <a href="../metodologia.html">Metodología</a></p></footer></body></html>
 """
 
 

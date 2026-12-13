@@ -74,12 +74,13 @@ def render(day, data, p=""):
 <style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left}}</style>
 </head><body>
-<nav><a href="{p or './'}">Inicio</a> · <a href="{p}legislatura/">Legislatura</a> · <a href="{p}verificaciones/">Verificaciones</a> · <a href="{p}promesas/">Promesas</a> · <a href="{p}memoria/">Memoria</a> · <a href="{p}titulares/">Titulares</a> · <a href="{p}informes/">Informes anteriores</a></nav>
+<nav><a href="{p or './'}">Inicio</a> · <a href="{p}legislatura/">Legislatura</a> · <a href="{p}verificaciones/">Verificaciones</a> · <a href="{p}promesas/">Promesas</a> · <a href="{p}memoria/">Memoria</a> · <a href="{p}titulares/">Titulares</a> · <a href="{p}estado.html">Estado</a> · <a href="{p}metodologia.html">Metodología</a> · <a href="{p}informes/">Informes anteriores</a></nav>
 <h1>¿Cómo va España? · {day}</h1>
 <h2>Cifras principales</h2>
 <table><tr><th>Indicador</th><th>Último dato</th><th>En un año</th><th>Fuente</th></tr>{rows}</table>
 <h2>Publicado en los últimos días</h2><ul>{publicado}</ul>
 <h2>Próximas publicaciones</h2><ul>{agenda}</ul>
+<p>Seguimiento oficial: <a href="{p}boe.html">BOE diario</a> · <a href="{p}parametros.html">Parámetros oficiales</a></p>
 <footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="{p}feed.xml">Suscríbete (RSS/Atom)</a></p></footer>
 </body></html>
 """

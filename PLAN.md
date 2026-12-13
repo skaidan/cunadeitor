@@ -37,7 +37,7 @@ Se ejecuta por cron después de la descarga nocturna del sitio (por ejemplo, a l
 
 **Recomendación inicial: Oracle Always Free.** Es el único de los dos que sigue siendo gratis indefinidamente, y una sola VM ARM con cron + Caddy sirviendo los HTML estáticos lo resuelve todo.
 
-**Decisión del 10-12-2026: GitHub Actions + GitHub Pages**, por la complejidad de la consola de Oracle; además resuelve la copia de `data/` fuera de la máquina. El repo es público y la web se sirve en https://skaidan.github.io/cunadeitor/ (por eso los enlaces internos son relativos). Workflow: `.github/workflows/diario.yml` (diario a las 09:00 UTC, manual y en cada push a `main`: tests, los tres scripts, commit de `data/` y `resultados/`, y publicación de `site/`). Sin dependencias: se usa el `python3` de ubuntu-latest (3.12; probado en Actions el 10-12-2026). El código no usa `match` ni `|` en tipos y su sintaxis parsea como 3.8, pero solo se ha ejecutado con 3.14.
+**Decisión del 10-12-2026: GitHub Actions + GitHub Pages**, por la complejidad de la consola de Oracle; además resuelve la copia de `data/` fuera de la máquina. El repo es público y la web se sirve en https://skaidan.github.io/cunadeitor/ (por eso los enlaces internos son relativos). Workflow: `.github/workflows/diario.yml` (diario a las 07:17 UTC, fuera de la hora en punto porque GitHub retrasa mucho las programadas a esa hora, y antes de la tarea de titulares de las 10:00 UTC; manual y en cada push a `main`: tests, los tres scripts, commit de `data/` y `resultados/`, y publicación de `site/`). Sin dependencias: se usa el `python3` de ubuntu-latest (3.12). Probado con 3.11 en local y con 3.12 en Actions; las f-strings no llevan comillas ni barras invertidas dentro de la expresión, que antes de 3.12 son un `SyntaxError`.
 
 ## 5. Vigilancia de que sigue saliendo gratis
 
@@ -147,12 +147,16 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
   Además: `interanual` en cada fila, en las páginas y en `datos.csv` (`interanual_base`, `interanual_ahora`, con la serie actual). Fuera: los 7 indicadores nuevos del catálogo y la copia de hoy no traen `variacion_anual` del MCP hasta la próxima copia; las series con saltos anuales (pensiones, salario mínimo) salen estacionales.
 - **Revisiones mezcladas.** Marcar cuándo el cambio frente a la base viene sobre todo de una revisión del pasado y no de un dato nuevo (enlazar con `memoria.py`).
 - **Estado de los datos.** Página `site/estado.html` con los fallos no críticos de cada bloque (territorios, UE, desgloses, municipios, titulares) y cuándo se actualizó cada uno por última vez, sin tener que mirar el log de Actions.
+  **Hecho (12-12-2026):** `estado.py` → `site/estado.html`, último paso del workflow tras `feed.py`. `anotar` (en `legislatura.py`) guarda en `data/estado.json`, por script y bloque, `ultima_ejecucion`, `ultima_sin_fallos`, `n_fallos` y los 20 primeros motivos (solo fechas, sin horas, para no generar un commit por ejecución); lo llaman `legislatura.py`, `memoria.py`, `oficial.py` y la recogida diaria de `titulares.py` (no `--pendientes`, `--extraer` ni `--verificar`). La página añade la recogida del MCP (`sobre_los_datos`, con aviso si algo no está al día; si la llamada falla, conserva el último dato y lo dice, sin poner el job en rojo), las copias diarias de `data/AAAA-MM-DD/` y la vigilancia de titulares. Tests en `test_estado.py`.
 - **Despliegue.** Un reintento en `deploy-pages` para el error transitorio «No artifacts named github-pages» (visto el 10-12-2026).
+  **Hecho (12-12-2026):** el paso Publicar lleva `continue-on-error`; si falla, espera 30 s y lo repite en «Publicar (reintento)» (sin `continue-on-error`: si también falla, el job queda en rojo). La URL del environment es la del que haya funcionado.
 
-- **Redondeo de `cambio`** (pendiente): 84,00 → 84,05 años se muestra como «84,0 → 84,1» y «Cambio: +0,0» (0,05 redondeado a la baja en coma flotante). Usar `Decimal` con ROUND_HALF_UP, igual que en los textos del MCP.
+- **Redondeo de `cambio`**: 84,00 → 84,05 años se mostraba como «84,0 → 84,1» y «Cambio: +0,0» (0,05 redondeado a la baja en coma flotante).
+  **Hecho (12-12-2026):** `redondear` (`Decimal` con ROUND_HALF_UP, que en los negativos aleja del cero) lo usan `cambio`, que también resta en `Decimal`, y el `sin_cambio` de `valorar`, para que coincidan.
 
 **6.2 Seguimiento del Gobierno y del Parlamento (MCP, sin usar aún).**
 - **BOE diario** (`en_directo`, `boe_de_hoy`): leyes, decretos-ley y nombramientos de la XVI, con lista acumulada y entrada en el feed.
+  **Hecho (13-12-2026):** `oficial.py` → `site/boe.html`. Un fichero por día en `data/boe/AAAA-MM-DD.json` desde el 30-11-2026 (incremental e idempotente): sección I completa y, de los nombramientos, solo los de la sección II.A cuyo título empieza por «Real Decreto». Un día pasado sin BOE se guarda como `{"sin_boe": true}`; hoy sin BOE no se guarda (puede salir luego); un error no guarda nada y se reintenta. La página lleva el recuento por tipo (estatales y autonómicas, con `clasificar`), la lista acumulada de leyes, leyes orgánicas y reales decretos-ley estatales, los nombramientos y ceses por real decreto y lo demás de la sección I de los últimos 14 días, con aviso si el MCP recortó la lista. Feed: entrada `boe` por día. Fuera: la sección II.A que no es real decreto (universidades, jueces), las secciones III a V, y las votaciones y los presupuestos de este apartado.
 - **Votaciones por grupo** (`buscar_votaciones`): balance de cada grupo en la XVI (con el Gobierno, votaciones ajustadas, derrotas).
 - **Presupuestos** (`presupuestos_del_estado`): aprobados o prorrogados, y gasto por políticas en la base y ahora.
 - **Contratos y subvenciones** (`contratos_y_subvenciones`): totales por mes y las mayores adjudicaciones.
@@ -180,6 +184,7 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 
 **6.7 Más fuentes del MCP (revisadas el 10-12-2026, sin usar aún).**
 - **Parámetros oficiales** (`parametros_oficiales`): salario mínimo, IPREM, IRAV, IRPH, pensiones, cotización, impuestos y energía. Copia diaria; cuando uno cambia (por BOE), entrada en el feed con la norma y su enlace. Página con el valor en la base y ahora.
+  **Hecho (13-12-2026):** `oficial.py` → `site/parametros.html`. Base fijada una vez en `data/legislatura/parametros-base.json` (con `recogido`) y copia en `data/AAAA-MM-DD/parametros.json` solo si cambia (valor, texto o norma) frente a la última copia; sin horas ni `actualizado`. Sin valorar. Feed: entrada `parametros` por día de copia con cambios (antes → ahora, norma y enlace; la primera se compara con la base). Las copias y los bloques del script salen en `estado.html`.
 - **El bolsillo** (`calculadoras` y `calcular_tu_inflacion`): unos pocos perfiles fijos y declarados (por ejemplo, sueldo mediano, hogar con hijos o pensionista; inflación por tipo de hogar y comunidad). Se calculan en la base y ahora: «lo que ha subido la vida», «sueldo frente a precios», «años de sueldo para un piso» y cuota de hipoteca. Sin valorar; los perfiles se explican en la página.
 - **A fondo** (`datos_a_fondo`), con copia semanal y página cada uno:
   - ejecución de la inversión del Estado (seguimiento del Gobierno);
@@ -193,6 +198,7 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 - **Luz** (`en_directo`, `precio_luz_pvpc` y `precio_luz_mayorista`): precio diario desde la base, con gráfica.
 - **Gobierno** (`gobierno` y `seguimiento_del_gobierno`):
   - Copia diaria del Gobierno; cuando cambia un ministro o una cartera, entrada en el feed.
+    **Hecho (13-12-2026):** entrada `gobierno` en el feed, comparando el bloque `gobierno` de `data/AAAA-MM-DD/politica.json` entre copias consecutivas que lo tengan (clave `nombre`, incluido el presidente): quién entra, sale o cambia de cargo, sin valorar. Una copia sin el bloque no cuenta como cambio. Lo demás de «Gobierno» (días en funciones, marcador de doce datos, quién gobierna en cada comunidad) sigue pendiente.
   - Días en funciones frente a otras legislaturas.
   - El marcador de doce datos desde la toma de posesión, al lado del nuestro desde el 29-N.
   - En cada página de comunidad, quién gobierna allí (`ver: comunidades`), como contexto.
@@ -209,6 +215,8 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 
 **6.8 Producto y confianza.**
 - **Metodología**: una página `metodologia.html` con:
+  **Hecho (13-12-2026):** `metodologia.py` → `site/metodologia.html` (sin red, antes de `estado.py`). Siete secciones con ancla: línea base de cada bloque, cómo se valora (con las constantes de estacionalidad), verificación, qué hace una IA y qué no, qué se guarda y las revisiones, limitaciones y fuentes. Si existe `linea-base.json`, dice cuántos indicadores la tienen y el rango de ediciones. Enlazada en la navegación de la portada y de estado y en el pie de legislatura (también territorios y municipios), memoria, promesas, titulares y verificaciones. Fuera, todavía: fe de erratas, JSON por página, tarjetas para compartir e iframe.
+  Contenido:
   - qué es la línea base de cada bloque (29-N archivado o primer dato recogido);
   - cómo se valora y por qué hay indicadores neutrales;
   - qué hace una IA (la extracción de titulares) y qué no;
@@ -218,6 +226,7 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 - **Tarjetas para compartir**: etiquetas Open Graph (título, descripción y la cifra principal) en cada página de indicador, territorio y municipio.
 - **Insertar en otra web**: una tarjeta mínima por indicador y territorio para usar en un iframe, como la que ofrece el MCP (`insertar_en_tu_web`).
 - **Vigilancia de la tarea de titulares**: la página de estado muestra la última extracción y la última verificación (por fechas de `data/titulares/`). Si pasa más de un día sin ninguna, se ve.
+  **Hecho (12-12-2026):** `estado.html` muestra los pendientes, la última extracción y la última verificación, y avisa solo si el pendiente más antiguo es de hace más de un día: se mide así, y no por la última extracción o verificación, porque un día sin candidatos, o sin cifras comprobables, no es una avería.
 - **Prueba de contrato semanal** con el MCP: un job que llama una vez a cada herramienta que usamos y comprueba las claves que leemos. Completa «Vigilar el MCP» (sección Calidad).
 
 **Orden recomendado:** estacionalidad → estado de los datos (con la recogida del MCP y la tarea de titulares) y reintento del despliegue → metodología → BOE diario, parámetros oficiales y cambios de Gobierno en el feed → resumen semanal → buscador y feed por territorio → el bolsillo y «a fondo» → crecimiento de `data/`. El resto, después.

@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Fuente Atom (site/feed.xml) con lo que ya hay en data/: no pide nada a la red. Ejecutar el último.
+"""Fuente Atom (site/feed.xml) con lo que ya hay en data/: no pide nada a la red.
 
 Entradas, solo de los últimos 30 días:
   novedades   por día: indicadores cuyo dato cambió entre dos copias diarias, con su valoración frente a la línea base
   records     una por récord (contexto_historico) que no estaba en la copia anterior
   titulares   por día de verificación (`verificado_el` en data/titulares/verificados/; si falta, la fecha del titular)
   revisiones  por día: periodos ya publicados cuyo valor cambió entre copias (memoria.py)
-Uso: python3 feed.py
+  boe         por día: leyes, leyes orgánicas y reales decretos-ley estatales y nombramientos o ceses por real decreto (oficial.py)
+  parametros  por día de copia con cambios frente a la copia anterior (la primera, frente a la base) (oficial.py)
+  gobierno    por día: personas que entran, salen o cambian de cargo entre dos copias de `gobierno` (legislatura.py)
+Uso: python3 feed.py   (sin red; estado.py se ejecuta después)
 """
 import datetime
 import pathlib
@@ -15,6 +18,7 @@ from html import escape
 
 from legislatura import cargar_copias, leer, novedades, slug, valoracion
 from memoria import revisiones
+from oficial import ESTATALES, cargar_boe, clasificar, copias_parametros, diferencias, enlace, fecha_es
 from titulares import cargar_candidatos, ficheros
 
 BASE_URL = "https://skaidan.github.io/cunadeitor/"
@@ -110,13 +114,76 @@ def entradas_revisiones(copias, base):
     return out
 
 
+def entradas_boe(root):
+    out = []
+    for fecha, d in cargar_boe(root):
+        leyes = [x for x in d.get("seccion_i", []) if clasificar(x["titulo"], x["departamento"])[0] in ESTATALES and not clasificar(x["titulo"], x["departamento"])[1]]
+        nombr = d.get("nombramientos", [])
+        if not leyes and not nombr:
+            continue
+        items = [f"<li>{enlace(x['enlace'], x['titulo'] or x['identificador'] or '')} ({escape(x['departamento'] or '')})</li>" for x in leyes + nombr]
+        html = ("<p>Del BOE de ese día: leyes, leyes orgánicas y reales decretos-ley estatales, y nombramientos y ceses por real decreto. "
+                "No se valora.</p>" + lista(items, len(items)))
+        out.append(entrada("boe", fecha, None, f"BOE del {fecha_es(fecha)}: {len(leyes)} normas y {len(nombr)} nombramientos o ceses por real decreto",
+                           f"{BASE_URL}boe.html", html))
+    return out
+
+
+def entradas_parametros(root):
+    base = leer(root / "data" / "legislatura" / "parametros-base.json")
+    previo, out = base or None, []
+    for fecha, datos in copias_parametros(root):
+        dif = diferencias(previo, datos) if previo else []
+        previo = datos
+        if not dif:
+            continue
+        items = []
+        for antes, ahora in dif:
+            p = ahora or antes
+            cambio = (f"{escape(antes['texto'] or '')} → {escape(ahora['texto'] or '')}" if antes and ahora
+                      else f"nuevo: {escape(ahora['texto'] or '')}" if ahora else "ya no aparece")
+            items.append(f"<li>{escape(p['nombre'])}: {cambio}. Norma: {escape(p['norma'] or '')} {enlace(p['enlace'], 'Fuente')}</li>")
+        html = "<p>Parámetros oficiales cuyo valor, texto o norma ha cambiado desde la copia anterior. No se valora.</p>" + lista(items, len(items))
+        out.append(entrada("parametros", fecha, None, f"Parámetros oficiales del {fecha_es(fecha)}: {len(dif)} cambios", f"{BASE_URL}parametros.html", html))
+    return out
+
+
+def personas(g):
+    """{nombre: cargo} del presidente y los ministros de un bloque `gobierno`."""
+    out = {m["nombre"]: m.get("cargo") for m in g.get("ministros") or [] if m.get("nombre")}
+    p = g.get("presidente") or {}
+    if p.get("nombre"):
+        out[p["nombre"]] = p.get("cargo")
+    return out
+
+
+def entradas_gobierno(root):
+    """Compara el bloque `gobierno` de copias consecutivas que lo tengan: una copia sin él no es un cambio."""
+    copias = [(p.parent.name, leer(p).get("gobierno")) for p in sorted((root / "data").glob("????-??-??/politica.json"))]
+    copias = [(f, g) for f, g in copias if g]
+    out = []
+    for (_, a), (fecha, b) in zip(copias, copias[1:]):
+        antes, ahora = personas(a), personas(b)
+        entran, salen = [n for n in ahora if n not in antes], [n for n in antes if n not in ahora]
+        cargo = [n for n in ahora if n in antes and ahora[n] != antes[n]]
+        if not (entran or salen or cargo):
+            continue
+        items = ([f"<li>Entra: {escape(n)} ({escape(ahora[n] or '')})</li>" for n in entran]
+                 + [f"<li>Sale: {escape(n)} ({escape(antes[n] or '')})</li>" for n in salen]
+                 + [f"<li>Cambia de cargo: {escape(n)} ({escape(antes[n] or '')} → {escape(ahora[n] or '')})</li>" for n in cargo])
+        html = "<p>Cambios en el Gobierno entre dos copias diarias. No se valora.</p>" + lista(items, len(items))
+        out.append(entrada("gobierno", fecha, None, f"Cambios en el Gobierno el {fecha_es(fecha)}: {len(items)}", f"{BASE_URL}legislatura/", html))
+    return out
+
+
 def entradas(root, hoy):
     """Todas las entradas de los últimos DIAS días, las más recientes primero."""
     copias = cargar_copias(root)
     base = leer(root / "data" / "legislatura" / "linea-base.json")
     est = leer(root / "data" / "legislatura" / "estacionales.json")
     todas = (entradas_novedades(copias, base, frozenset(i for i, e in est.items() if e["estacional"])) + entradas_records(copias, base)
-             + entradas_titulares(root) + entradas_revisiones(copias, base))
+             + entradas_titulares(root) + entradas_revisiones(copias, base)
+             + entradas_boe(root) + entradas_parametros(root) + entradas_gobierno(root))
     desde = (hoy - datetime.timedelta(days=DIAS)).isoformat()
     return sorted((e for e in todas if desde <= e["fecha"] <= hoy.isoformat()), key=lambda e: (e["fecha"], e["id"]), reverse=True)
 

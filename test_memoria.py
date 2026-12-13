@@ -112,6 +112,9 @@ class Salida(unittest.TestCase):
             with mock.patch("memoria.call_tool", return_value=r):
                 self.assertEqual(M.main(d), {})
             self.assertTrue((d / "data" / "memoria" / "encuestas-acierto-2026.json").exists())
+            e = json.loads((d / "data" / "estado.json").read_text())["scripts"]["memoria"]
+            self.assertEqual(set(e), {"series_base", "encuestas", "previsiones"})
+            self.assertEqual(e["previsiones"]["n_fallos"], 0)
 
 
 if __name__ == "__main__":

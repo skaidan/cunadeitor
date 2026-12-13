@@ -121,6 +121,64 @@ class Feed(unittest.TestCase):
         self.assertIn("Paro &lt;alto&gt;", contenido)  # el HTML llega escapado dentro del XML y escapado dentro del HTML
         self.assertNotIn("Paro <alto>", contenido)
 
+    def test_boe_solo_leyes_estatales_y_nombramientos(self):
+        base = {"identificador": "BOE-A-1", "epigrafe": "e", "enlace": "https://www.boe.es/1"}
+        escribir(self.root, "data/boe/2026-12-10.json", {"fecha": "2026-12-10", "seccion_i": [
+            {**base, "titulo": "Ley 3/2026 & <b>", "departamento": "JEFATURA DEL ESTADO"},
+            {**base, "identificador": "BOE-A-2", "titulo": "Ley 5/2026", "departamento": "COMUNIDAD AUTÓNOMA DE CANTABRIA"},
+            {**base, "identificador": "BOE-A-3", "titulo": "Orden HAC/1/2026", "departamento": "MINISTERIO DE HACIENDA"}],
+            "nombramientos": [{**base, "identificador": "BOE-A-4", "titulo": "Real Decreto 9/2026, por el que se cesa", "departamento": "JEFATURA DEL ESTADO"}]})
+        escribir(self.root, "data/boe/2026-12-11.json", {"sin_boe": True})
+        escribir(self.root, "data/boe/2026-12-09.json", {"fecha": "2026-12-09", "seccion_i": [
+            {**base, "titulo": "Orden HAC/2/2026", "departamento": "MINISTERIO DE HACIENDA"}], "nombramientos": []})
+        es = F.entradas(self.root, HOY)
+        self.assertEqual([e["id"] for e in es], ["tag:skaidan.github.io,2026:cunadeitor/boe/2026-12-10"])
+        html = es[0]["html"]
+        self.assertIn("Ley 3/2026 &amp; &lt;b&gt;", html)
+        self.assertIn("Real Decreto 9/2026", html)
+        self.assertNotIn("Ley 5/2026", html)
+        self.assertNotIn("Orden HAC/1", html)
+        self.assertEqual(es[0]["fecha"], "2026-12-10")
+
+    def test_parametros_compara_con_la_base_y_la_copia_anterior(self):
+        def p(valor, texto, norma="RD 1"):
+            return {"grupos": [{"grupo": "Salario", "id": "s", "parametros": [
+                {"id": "smi", "nombre": "SMI <x>", "valor": valor, "unidad": "€", "texto": texto, "norma": norma, "enlace": "https://x/smi"}]}]}
+        escribir(self.root, "data/legislatura/parametros-base.json", {"recogido": "2026-12-08", **p(1184, "1184 €")})
+        escribir(self.root, "data/2026-12-08/parametros.json", p(1184, "1184 €"))  # es la propia base: sin entrada
+        escribir(self.root, "data/2026-12-10/parametros.json", p(1250, "1250 €", "RD 2"))
+        es = F.entradas(self.root, HOY)
+        self.assertEqual([e["id"] for e in es], ["tag:skaidan.github.io,2026:cunadeitor/parametros/2026-12-10"])
+        self.assertIn("SMI &lt;x&gt;: 1184 € → 1250 €", es[0]["html"])
+        self.assertIn("RD 2", es[0]["html"])
+        self.assertIn('href="https://x/smi"', es[0]["html"])
+
+    def test_parametros_sin_base_no_inventa_cambios(self):
+        escribir(self.root, "data/2026-12-10/parametros.json", {"grupos": []})
+        self.assertEqual(self.ids(), [])
+
+    def test_gobierno_compara_con_la_anterior_que_tenga_el_bloque(self):
+        def g(*ministros, presidente="Pedro <S>"):
+            return {"gobierno": {"presidente": {"nombre": presidente, "cargo": "Presidente del Gobierno"},
+                                 "ministros": [{"nombre": n, "cargo": c} for n, c in ministros]}}
+        escribir(self.root, "data/2026-12-08/politica.json", g(("Ana", "Hacienda"), ("Luis", "Interior")))
+        escribir(self.root, "data/2026-12-09/politica.json", {"escanos": {}})  # sin bloque: no es un cambio
+        escribir(self.root, "data/2026-12-10/politica.json", g(("Ana", "Hacienda"), ("Luis", "Interior")))  # igual que la 08: sin entrada
+        escribir(self.root, "data/2026-12-11/politica.json", g(("Ana", "Economía"), ("Eva", "Interior"), presidente="Otro"))
+        es = [e for e in F.entradas(self.root, HOY) if "/gobierno/" in e["id"]]
+        self.assertEqual([e["fecha"] for e in es], ["2026-12-11"])
+        html = es[0]["html"]
+        self.assertIn("Entra: Eva", html)
+        self.assertIn("Entra: Otro", html)
+        self.assertIn("Sale: Luis", html)
+        self.assertIn("Sale: Pedro &lt;S&gt;", html)
+        self.assertIn("Cambia de cargo: Ana (Hacienda → Economía)", html)
+
+    def test_dia_con_solo_parametros_no_rompe_las_demas_entradas(self):
+        montar(self.root, {"2026-12-10": {"x": dato("2026-Q2", 10.0)}, "2026-12-11": {"x": dato("2026-Q3", 9.0)}})
+        escribir(self.root, "data/2026-12-12/parametros.json", {"grupos": []})
+        self.assertEqual(self.ids(), ["tag:skaidan.github.io,2026:cunadeitor/novedades/2026-12-11"])
+
     def test_main_escribe_el_fichero(self):
         montar(self.root, {"2026-12-10": {"x": dato("2026-Q2", 10.0)}})
         with unittest.mock.patch("builtins.print"):

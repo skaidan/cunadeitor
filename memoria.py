@@ -16,7 +16,7 @@ from decimal import Decimal
 from html import escape
 
 from cunadeitor import call_tool
-from legislatura import BASE_DIA, cargar_copias, completar, fijar, guardar, leer, motivo
+from legislatura import BASE_DIA, anotar, cargar_copias, completar, fijar, guardar, leer, motivo
 
 ANIOS = (2024, 2025, 2026, 2027)
 CICLOS = (2026, 2023)
@@ -29,7 +29,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;
 .aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
 </head><body><nav><a href="../">Inicio</a> · <a href="./">Memoria</a></nav>
 {body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). {extra}</p></footer></body></html>
+<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). {extra} <a href="../metodologia.html">Metodología</a></p></footer></body></html>
 """
 
 
@@ -218,6 +218,7 @@ def main(root=pathlib.Path(".")):
     (out / "index.html").write_text(render_index())
     print(f"ok {day}: {len(revisiones(copias))} revisiones entre copias, {len(rev_base)} frente a la edición base, {out}")
     print("fallos fijados:", {**f_series, **f_enc} or "ninguno", "| fallos del día:", fallos_dia or "ninguno")
+    anotar(root, "memoria", {"series_base": f_series, "encuestas": f_enc, "previsiones": fallos_dia})
     return fallos_dia
 
 

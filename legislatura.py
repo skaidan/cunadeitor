@@ -17,6 +17,7 @@ import re
 import statistics
 import unicodedata
 from collections import Counter
+from decimal import ROUND_HALF_UP, Decimal
 from html import escape
 
 from cunadeitor import call_tool, read_resource
@@ -51,8 +52,13 @@ article{{border-top:1px solid #ccc;padding:.5rem 0}}svg{{max-width:100%;height:a
 </head><body><nav><a href="../">Inicio</a></nav>
 {body}
 <footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0); cada indicador cita su fuente.
-<a href="index.html">Informe de la legislatura</a> · <a href="datos.csv">datos.csv</a></p></footer></body></html>
+<a href="index.html">Informe de la legislatura</a> · <a href="datos.csv">datos.csv</a> · <a href="../metodologia.html">Metodología</a></p></footer></body></html>
 """
+
+
+def redondear(x, decimales):
+    """Redondea como los textos («84,05» con 1 decimal es 84,1): mitad hacia arriba, lejos del cero, sin errores de coma flotante."""
+    return Decimal(str(x)).quantize(Decimal(1).scaleb(-decimales), rounding=ROUND_HALF_UP)
 
 
 def valorar(base, actual, mejor_si, decimales):
@@ -60,7 +66,7 @@ def valorar(base, actual, mejor_si, decimales):
         return "sin_dato_nuevo"
     if base["valor"] is None or actual["valor"] is None:
         return "sin_valorar"
-    if round(base["valor"], decimales) == round(actual["valor"], decimales):
+    if redondear(base["valor"], decimales) == redondear(actual["valor"], decimales):
         return "sin_cambio"
     if mejor_si not in ("sube", "baja"):  # nulo o «neutral»
         return "sin_valorar"
@@ -226,13 +232,14 @@ def slug(texto):
 
 
 def leer(path):
-    return json.loads(path.read_text()) if path.exists() else {}
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
 def guardar(path, datos, compacto=False):
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_name(path.name + ".tmp")
-    tmp.write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")) if compacto else json.dumps(datos, ensure_ascii=False, indent=1))
+    tmp.write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")) if compacto else json.dumps(datos, ensure_ascii=False, indent=1),
+                   encoding="utf-8")
     os.replace(tmp, path)  # un corte no deja el fichero fijado a medias
 
 
@@ -479,11 +486,29 @@ POLITICA_HOY = {"seguimiento": seguimiento, "escanos": escanos, "gobierno": gobi
                 "votaciones_xvi": votaciones_xvi, "cis_actual": cis}
 
 
+MAX_FALLOS_ESTADO = 20  # motivos que se guardan por bloque en data/estado.json
+
+
+def anotar(root, script, fallos, hoy=None):
+    """Registra en data/estado.json el resultado de cada bloque de un script: fallos = {bloque: {clave: motivo}}.
+    Solo fechas (no horas), para no generar un commit por ejecución. Llamarlo con todos los bloques, también los vacíos."""
+    hoy = (hoy or datetime.date.today()).isoformat()
+    path = root / "data" / "estado.json"
+    datos = leer(path)
+    previos = datos.setdefault("scripts", {}).setdefault(script, {})
+    for bloque, f in fallos.items():
+        f = f or {}
+        previos[bloque] = {"ultima_ejecucion": hoy,
+                           "ultima_sin_fallos": previos.get(bloque, {}).get("ultima_sin_fallos") if f else hoy,
+                           "n_fallos": len(f), "fallos": dict(list(f.items())[:MAX_FALLOS_ESTADO])}
+    guardar(path, datos)
+
+
 def cambio(b, a):
     if b["periodo"] == a["periodo"] or b["valor"] is None or a["valor"] is None:
         return ""
-    d = a["valor"] - b["valor"]
-    return f"{d:+.{b['decimales']}f} {b['unidad']}".replace(".", ",")
+    d = redondear(Decimal(str(a["valor"])) - Decimal(str(b["valor"])), b["decimales"])
+    return f"{d:+f} {b['unidad']}".replace(".", ",")
 
 
 def historico(snapshots):
@@ -595,7 +620,7 @@ def render_indicador(f, terr=None):
     else:
         cuerpo += f"<p class=\"sin_datos\">Sin datos suficientes (línea base: {'sí' if b else 'no'}, dato actual: {'sí' if a else 'no'}).</p>"
     if x:
-        cuerpo += (f"<p>Legislatura XV, hasta el día de la consulta ({escape(x['consulta'])}): {escape(x['al_empezar'] + ' → ' + x['al_acabar'] if 'al_empezar' in x else 'media ' + x.get('media_del_mandato', ''))}"
+        cuerpo += (f"<p>Desde el inicio del Gobierno (17-11-2023), hasta el día de la consulta ({escape(x['consulta'])}): {escape(x['al_empezar'] + ' → ' + x['al_acabar'] if 'al_empezar' in x else 'media ' + x.get('media_del_mandato', ''))}"
                    f" ({escape(x['valoracion'])}). {escape(x.get('frente_a_la_ue', ''))}</p>")
     if a:
         cuerpo += sparkline(a["serie"], b["periodo"] if b else None, c["nombre"], b["decimales"] if b else None)
@@ -615,7 +640,7 @@ def texto_recuento(vals):
 
 
 def render_politica(xv, hoy, cis_b):
-    out = f"<h2>Política</h2><h3>Legislatura XV ({XV_DESDE} a {XV_HASTA})</h3><ul>"
+    out = f"<h2>Política</h2><h3>Desde el inicio del Gobierno, 17-11-2023 ({XV_DESDE} a {XV_HASTA})</h3><ul>"
     if "leyes" in xv:
         L = xv["leyes"]
         out += f"<li>Leyes: {L['ley']}; leyes orgánicas: {L['ley-organica']}; reales decretos-ley: {L['real-decreto-ley']}.</li>"
@@ -653,7 +678,8 @@ def recorte(devueltas, total):
 
 def render_xvi(hoy, dia):
     dias = (datetime.date.fromisoformat(dia) - datetime.date.fromisoformat(BASE_DIA)).days
-    out = f"<h2>Legislatura XVI (desde el 29-N)</h2><p>Días transcurridos desde las elecciones del {BASE_DIA}: {dias}.</p>"
+    out = (f"<h2>Legislatura XVI (desde el 29-N)</h2><p>Días transcurridos desde las elecciones del {BASE_DIA}: {dias}. "
+           f"<a href=\"../boe.html\">BOE diario</a> · <a href=\"../parametros.html\">Parámetros oficiales</a>.</p>")
     if "seguimiento" in hoy:
         s = hoy["seguimiento"]
         pasos = "".join(f"<li>{escape(p['paso'])}{(' (' + escape(p['fecha']) + ')') if p['fecha'] else ''}: {escape(p['estado'])}</li>" for p in s["pasos"])
@@ -736,13 +762,13 @@ def render_sin_base(sin_base, fs):
 def render_area(area, fs, aviso, consulta):
     body = (f"<h1>{escape(area)}</h1><p><a href=\"index.html\">Volver al resumen</a></p>"
             f"<p class=\"aviso\">{escape(aviso)}</p><p>{texto_recuento(f['val'] for f in fs)}</p>"
-            f"<p>Contexto de la legislatura XV: desde 2023-11-17 hasta el día de la consulta ({escape(consulta)}).</p>"
+            f"<p>Contexto desde el inicio del Gobierno (17-11-2023) hasta el día de la consulta ({escape(consulta)}).</p>"
             + "".join(render_indicador(f) for f in fs))
     return PAGE.format(title=escape(f"{area} · Legislatura"), body=body)
 
 
 TERR_PAGE = (PAGE.replace('href="../"', 'href="../../"').replace('href="index.html"', 'href="../index.html"')
-             .replace('href="datos.csv"', 'href="../datos.csv"'))  # una carpeta más abajo que el resto de la legislatura
+             .replace('href="datos.csv"', 'href="../datos.csv"').replace('href="../metodologia.html"', 'href="../../metodologia.html"'))  # una carpeta más abajo que el resto de la legislatura
 NOTA_BASE = (f"La línea base es la edición archivada más cercana al {BASE_DIA} (29-N) de cada indicador. "
              "Solo se muestran los indicadores con datos para este nivel territorial; los puestos siguen el orden indicado "
              "y no dicen qué es mejor: la valoración sale solo de lo que la web considera mejor para cada indicador.")
@@ -786,10 +812,11 @@ def render_fila_territorio(nivel, f, por_id):
     antes = f"{escape(b['texto'])} ({escape(tb['periodo'])})" if b else "sin dato en la línea base"
     orden = (th or tb)["orden"]
     es = " → ".join(escape(t["espana"]) if t and t.get("espana") else "sin dato" for t in (tb, th))
+    marca = '<p class="aviso">' + escape(MARCA_ESTACIONAL_TERR) + '</p>' if f.get("ritmo") else ""
     return (f'<article id="{escape(f["id"])}"><h3><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></h3>'
             f"<p>Línea base: {antes} → ahora: {ahora}. {('Cambio: ' + escape(f['cambio']) + '. ') if f['cambio'] else ''}"
             f"Valoración del indicador: <strong class=\"{f['val']}\">{escape(f['val'].replace('_', ' '))}</strong></p>"
-            f"{('<p class=\"aviso\">' + escape(MARCA_ESTACIONAL_TERR) + '</p>') if f.get('ritmo') else ''}"
+            f"{marca}"
             f"<p>Puesto entre {NOMBRE_NIVEL[nivel]} ({escape(orden)}): {escape(puesto(b, tb))} → {escape(puesto(a, th))}.</p>"
             f"<p>España (referencia, no cuenta en el puesto): {es}.</p></article>")
 
@@ -916,7 +943,7 @@ def render_diferencias(ids, por_id, bal_base, bal_hoy, aviso):
                 continue
             c = por_id[i]["c"]
             filas_ += (f'<tr><td><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></td><td>{celda(db)}</td><td>{celda(dh)}</td>'
-                       f"<td>{escape(cambio_dispersion(db, dh)) if c.get("unidad") not in UNIDADES_TOTALES else TOTAL}</td></tr>")
+                       f"<td>{escape(cambio_dispersion(db, dh)) if c.get('unidad') not in UNIDADES_TOTALES else TOTAL}</td></tr>")
         secciones += (f"<h2>Entre {NOMBRE_NIVEL[nivel]}</h2>"
                       + (f"<table><tr><th>Indicador</th><th>Línea base</th><th>Ahora</th><th>Dispersión</th></tr>{filas_}</table>"
                          if filas_ else "<p>Todavía no hay datos de este nivel.</p>"))
@@ -998,7 +1025,7 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
             f"las ediciones van del {min(b['edicion'] for b in base.values())} al {max(b['edicion'] for b in base.values())}. "
             f"Ediciones usadas: {ediciones}. Se compara con el último dato publicado; «mejor» y «peor» dicen cómo se movió el indicador, "
             f"según lo que la web considera mejor, y no se atribuyen a nadie.</p>"
-            f"<p>Contexto de la legislatura XV: el balance va desde 2023-11-17 hasta el día de la consulta ({escape(consulta)}); "
+            f"<p>Contexto desde el inicio del Gobierno (17-11-2023): el balance va hasta el día de la consulta ({escape(consulta)}); "
             f"su «al acabar» es ese día.</p>"
             f"<p>Series estacionales: un indicador mensual o trimestral con al menos 3 años de datos es estacional aquí si su fuerza estacional "
             f"(parte de la variación que explica el patrón repetido de cada mes o trimestre, de 0 a 1) es de {UMBRAL_ESTACIONAL:.1f} o más; se calcula una vez, "
@@ -1078,6 +1105,7 @@ def main(root=pathlib.Path(".")):
               "estacionales": f_es, "ids_territoriales": f_it, "ue_base": f_ub, "ue_hoy": f_uh, "desgloses_base": f_db, "desgloses_hoy": f_dh, "municipios_lista": f_ml, "municipios_base": f_mb, "municipios_hoy": f_mh, "balance_base": f_bb, "balance_hoy": f_bh, "politica_xv": f_px, "politica_hoy": f_ph, "contexto": f_ctx}
     print(f"ok {day}: {len(base)} con línea base, {len(actual)} con dato actual, {len(fs)} indicadores, {n_terr} páginas de territorio, {n_muni} de municipio, {out}")
     print("recuento:", texto_recuento(f["val"] for f in fs))
+    anotar(root, "legislatura", fallos)
     print("fallos:", {k: len(v) for k, v in fallos.items() if v} or "ninguno", f"({datetime.datetime.now() - t0})")
     return fallos
 

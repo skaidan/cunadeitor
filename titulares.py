@@ -17,7 +17,7 @@ from collections import defaultdict
 from html import escape
 
 from cunadeitor import call_tool
-from legislatura import fijar, guardar, leer, motivo
+from legislatura import anotar, fijar, guardar, leer, motivo
 
 TEMAS = ("economia", "politica", "sociedad", "actualidad")
 MAX_CIFRAS = 20  # por llamada a comprobar_cifras
@@ -44,7 +44,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;
 .aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
 </head><body><nav><a href="../">Inicio</a></nav>
 {body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). {cita}</p></footer></body></html>
+<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). {cita} <a href="../metodologia.html">Metodología</a></p></footer></body></html>
 """
 
 
@@ -316,9 +316,9 @@ def pedir_tema(tema, limite=25, por_noticia=30, minimo=10):
 
 
 def recoger(root, fecha):
-    """Devuelve (nuevos candidatos, fallos)."""
+    """Devuelve (nuevos candidatos, {tema: motivo de los que han fallado})."""
     vistos = {c["id"] for c in cargar_candidatos(root)}
-    todos, fallos = [], 0
+    todos, fallos = [], {}
     for tema in TEMAS:  # en serie
         try:
             r, limite = pedir_tema(tema)
@@ -326,15 +326,15 @@ def recoger(root, fecha):
                 print(f"aviso {tema}: respuesta demasiado extensa, recogido con limite={limite}", file=sys.stderr)
             todos += aplanar(r, fecha)
         except Exception as e:
-            fallos += 1
-            print("fallo", tema, motivo(e), file=sys.stderr)
+            fallos[tema] = motivo(e)
+            print("fallo", tema, fallos[tema], file=sys.stderr)
     nuevos = candidatos_nuevos(todos, vistos)
     if nuevos:
         path = root / "data" / "titulares" / "candidatos" / f"{fecha}.json"
         guardar(path, leer(path) + nuevos if path.exists() else nuevos)
     # la referencia del CIS se fija una vez, tal como la da la tool; si falla se reintenta, sin poner el job en rojo
     fijar(root / "data" / "titulares" / "medios.json", pedir_medios, {})
-    print(f"ok {fecha}: {len(todos)} titulares, {len(nuevos)} candidatos nuevos con cifras, {fallos} fallos")
+    print(f"ok {fecha}: {len(todos)} titulares, {len(nuevos)} candidatos nuevos con cifras, {len(fallos)} fallos")
     return nuevos, fallos
 
 
@@ -361,6 +361,7 @@ def main(argv, root=pathlib.Path(".")):
         generar(root)
         return 1 if fallos else 0
     _, fallos = recoger(root, datetime.date.today().isoformat())
+    anotar(root, "titulares", {"recogida": fallos})
     generar(root)
     return 1 if fallos else 0
 

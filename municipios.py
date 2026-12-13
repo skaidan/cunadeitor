@@ -148,13 +148,14 @@ def render_csv(filas_, cabecera_extra=(), extra=()):
 
 def render_municipio(m, filas_, enlace, recogido, aviso):
     from legislatura import CITA_CSV, TERR_PAGE, texto_recuento
+    marca = '<p class="aviso">Serie estacional con otro mes o trimestre que la línea base: sin serie por municipio, no se valora.</p>'
     cuerpo = "".join(
         f'<article id="{escape(f["id"])}"><h3>{escape(f["nombre"])}</h3>'
         f"<p>Línea base: {escape(f['b']['texto'])} ({escape(str(f['b']['periodo']))}) → ahora: "
         f"{escape(f['a']['texto']) + ' (' + escape(str(f['a']['periodo'])) + ')' if f['a'] else 'sin dato'}. "
         f"{('Cambio: ' + escape(f['cambio']) + '. ') if f['cambio'] else ''}"
         f"Valoración del indicador: <strong class=\"{f['val']}\">{escape(f['val'].replace('_', ' '))}</strong></p>"
-        f"{'<p class=\"aviso\">Serie estacional con otro mes o trimestre que la línea base: sin serie por municipio, no se valora.</p>' if f.get('ritmo') else ''}"
+        f"{marca if f.get('ritmo') else ''}"
         f"{('<p>' + escape((f['a'] or f['b']).get('en_espana') or '') + '</p>') if (f['a'] or f['b']).get('en_espana') else ''}</article>"
         for f in filas_)
     body = (f"<h1>{escape(m['nombre'])} ({escape(m['provincia'])})</h1><p><a href=\"index.html\">Todos los municipios</a> · "

@@ -2,7 +2,9 @@ name: diario
 
 on:
   schedule:
-    - cron: '0 9 * * *'  # 09:00 UTC = 10:00 en Madrid en invierno (11:00 en verano)
+    # 07:17 UTC (08:17 en Madrid en invierno, 09:17 en verano). Fuera de la hora en punto porque GitHub retrasa mucho las programadas a esa hora
+    # (la de las 09:00 llegó a salir de madrugada), y antes de la tarea de titulares de las 10:00 UTC.
+    - cron: '17 7 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -24,13 +26,13 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.reintento.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
       - name: Tests
         id: tests
-        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed
+        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial
 
       - name: cunadeitor.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
@@ -52,6 +54,10 @@ jobs:
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 memoria.py
 
+      - name: oficial.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 oficial.py
+
       - name: titulares.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 titulares.py
@@ -59,6 +65,14 @@ jobs:
       - name: feed.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 feed.py
+
+      - name: metodologia.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 metodologia.py
+
+      - name: estado.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 estado.py
 
       - name: Commit de data/, resultados/ y promesas/
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
@@ -82,4 +96,14 @@ jobs:
       - name: Publicar
         id: deployment
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        continue-on-error: true  # error transitorio «No artifacts named github-pages»: se reintenta abajo
+        uses: actions/deploy-pages@v4
+
+      - name: Esperar antes del reintento
+        if: ${{ !cancelled() && steps.deployment.outcome == 'failure' }}
+        run: sleep 30
+
+      - name: Publicar (reintento)
+        id: reintento
+        if: ${{ !cancelled() && steps.deployment.outcome == 'failure' }}
         uses: actions/deploy-pages@v4

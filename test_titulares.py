@@ -71,7 +71,7 @@ class Datos(unittest.TestCase):
         r = {"noticias": [{"noticia": "N", "tema": "x", "titulares": [{"medio": "A", "titular": "Sube un 5 %", "url": "u1"}]}]}
         with mock.patch("titulares.call_tool", return_value=r) as m, mock.patch("builtins.print"):
             nuevos, fallos = T.recoger(self.root, "2026-12-10")
-            self.assertEqual((len(nuevos), fallos), (1, 0))  # 4 temas devuelven lo mismo: un solo candidato
+            self.assertEqual((len(nuevos), fallos), (1, {}))  # 4 temas devuelven lo mismo: un solo candidato
             pedidas = [c.args for c in m.call_args_list if c.args[0] == "titulares_de_prensa"]
             self.assertEqual(len(pedidas), 4)
             self.assertEqual(T.recoger(self.root, "2026-12-11")[0], [])
@@ -93,7 +93,7 @@ class Datos(unittest.TestCase):
             return ok
         with mock.patch("titulares.call_tool", side_effect=falso), mock.patch("builtins.print"), mock.patch("sys.stderr"):
             nuevos, fallos = T.recoger(self.root, "2026-12-10")
-        self.assertEqual(fallos, 0)
+        self.assertEqual(fallos, {})
         act = [a for a in llamadas if a["tema"] == "actualidad"]
         self.assertEqual([a["limite"] for a in act], [25, 12])
         self.assertEqual({a["limite"] for a in llamadas if a["tema"] != "actualidad"}, {25})  # los demás temas, sin tocar
@@ -112,6 +112,13 @@ class Datos(unittest.TestCase):
         with mock.patch("titulares.call_tool", side_effect=RuntimeError("caído")), mock.patch("builtins.print"), mock.patch("sys.stderr"):
             self.assertEqual(T.main([], self.root), 1)
         self.assertTrue((self.root / "site" / "titulares" / "index.html").exists())
+        e = json.loads((self.root / "data" / "estado.json").read_text())["scripts"]["titulares"]["recogida"]
+        self.assertEqual((e["n_fallos"], sorted(e["fallos"])), (4, sorted(T.TEMAS)))
+        with mock.patch("titulares.call_tool", return_value={"noticias": []}), mock.patch("builtins.print"):
+            self.assertEqual(T.main([], self.root), 0)
+            self.assertEqual(T.main(["--pendientes"], self.root), 0)
+        e = json.loads((self.root / "data" / "estado.json").read_text())["scripts"]["titulares"]["recogida"]
+        self.assertEqual((e["n_fallos"], e["ultima_sin_fallos"] is not None), (0, True))
 
     def test_fusion_no_pisa(self):
         e, nuevos = T.fusionar({"a": {"cifras": [], "motivo": "x"}}, {"a": {"cifras": [cifra()]}, "b": {"cifras": [], "motivo": "y"}})

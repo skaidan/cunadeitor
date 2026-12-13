@@ -1,4 +1,5 @@
 import csv
+import datetime
 import io
 import json
 import pathlib
@@ -27,6 +28,29 @@ class T(unittest.TestCase):
         self.assertEqual(v(B, a("2026-Q3", 11), "baja", 2), "peor")
         self.assertEqual(v(B, a("2026-Q3", 11), "sube", 2), "mejor")
         self.assertEqual(v(B, a("2026-Q3", 9), "sube", 2), "peor")
+
+    def test_redondeo_coherente_entre_cambio_y_valorar(self):
+        b = {"periodo": "2026-Q2", "valor": 84.0, "decimales": 1, "unidad": "años"}
+        s = a("2026-Q3", 84.05)
+        self.assertEqual(L.cambio(b, s), "+0,1 años")  # 84,0 → 84,1: la coma flotante daba +0,0
+        self.assertEqual(L.valorar(b, s, "sube", 1), "mejor")
+        self.assertEqual(L.cambio({**b, "valor": 84.05}, {**s, "valor": 84.0}), "-0,1 años")  # lejos del cero
+        self.assertEqual(str(L.redondear(2.675, 2)), "2.68")
+
+    def test_anotar_conserva_ultima_sin_fallos_y_otros_scripts(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = pathlib.Path(d)
+            L.anotar(d, "otro", {"x": {}}, datetime.date(2026, 12, 1))
+            L.anotar(d, "leg", {"a": {}, "b": {"k": "m"}}, datetime.date(2026, 12, 10))
+            L.anotar(d, "leg", {"a": {"k": "caído"}, "b": {}}, datetime.date(2026, 12, 11))
+            e = json.loads((d / "data" / "estado.json").read_text())["scripts"]
+            self.assertEqual(e["leg"]["a"], {"ultima_ejecucion": "2026-12-11", "ultima_sin_fallos": "2026-12-10", "n_fallos": 1, "fallos": {"k": "caído"}})
+            self.assertEqual(e["leg"]["b"]["ultima_sin_fallos"], "2026-12-11")
+            self.assertEqual(e["otro"]["x"]["ultima_ejecucion"], "2026-12-01")
+            L.anotar(d, "leg", {"c": {"k": "m"}}, datetime.date(2026, 12, 11))  # nunca sin fallos
+            L.anotar(d, "leg", {"c": {f"k{i}": "m" for i in range(30)}}, datetime.date(2026, 12, 12))
+            c = json.loads((d / "data" / "estado.json").read_text())["scripts"]["leg"]["c"]
+            self.assertEqual((c["ultima_sin_fallos"], c["n_fallos"], len(c["fallos"])), (None, 30, 20))
 
     def test_valorar_neutral_y_decimales(self):
         self.assertEqual(L.valorar(B, a("2026-Q3", 9), "ni una cosa ni otra (indicador neutral)", 2), "sin_valorar")
