@@ -19,6 +19,9 @@ class Revisiones(unittest.TestCase):
         r = M.revisiones(c)
         self.assertEqual([(x["id"], x["periodo"], x["antes"], x["ahora"], x["diferencia"], x["visto"]) for x in r],
                          [("p", "2026-Q2", 9.0, 9.5, 0.5, "2026-12-10"), ("q", "2026-Q1", 1.0, 0.5, -0.5, "2026-12-10")])
+        # un indicador que falta un día y vuelve revisado no pierde la revisión
+        c2 = [("2026-12-09", copia(p=[["2026-Q1", 10.0]])), ("2026-12-10", copia(q=[["2026-Q1", 1.0]])), ("2026-12-11", copia(p=[["2026-Q1", 11.0]]))]
+        self.assertEqual([(x["id"], x["antes"], x["ahora"], x["visto"]) for x in M.revisiones(c2)], [("p", 10.0, 11.0, "2026-12-11")])
         self.assertEqual(M.revisiones(c[:1]), [])
         self.assertEqual(M.revisiones([]), [])
 

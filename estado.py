@@ -47,7 +47,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;
 .peor{{color:#a00}}.mejor{{color:#060}}.sin_datos{{color:#666}}
 .aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
 </head><body>
-<nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a> · <a href="informes/">Informes anteriores</a></nav>
+<nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a> · <a href="informes/">Informes anteriores</a></nav>
 {body}
 <footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Estado a {hoy}.</p></footer></body></html>
 """

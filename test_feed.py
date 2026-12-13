@@ -93,7 +93,9 @@ class Feed(unittest.TestCase):
     def test_ventana_de_30_dias(self):
         montar(self.root, {"2026-10-01": {"x": dato("2026-Q1", 10.0)}, "2026-10-02": {"x": dato("2026-Q2", 9.0)},
                            "2026-12-01": {"x": dato("2026-Q2", 9.0)}, "2026-12-02": {"x": dato("2026-Q3", 8.0)}})
-        self.assertEqual(self.ids(), ["tag:skaidan.github.io,2026:cunadeitor/novedades/2026-12-02"])
+        # la semana 2026-W49 (30-11 a 6-12) ya está completa y su entrada lleva la fecha del lunes siguiente (7-12); las de octubre quedan fuera
+        self.assertEqual(self.ids(), ["tag:skaidan.github.io,2026:cunadeitor/semanal/2026-W49",
+                                      "tag:skaidan.github.io,2026:cunadeitor/novedades/2026-12-02"])
 
     def test_titulares_y_revisiones(self):
         montar(self.root, {"2026-12-10": {"x": dato("2026-Q2", 10.0)}, "2026-12-11": {"x": dato("2026-Q2", 11.0)}})

@@ -307,6 +307,8 @@ def dato_actual(id_):
     r = call_tool("consultar_indicador", {"indicador": id_, "desde": "2023", "max_puntos": 60})
     u = r["ultimo_dato"]
     out = {"periodo": u["periodo"], "valor": u["valor"], "texto": u["texto"], "serie": r["serie"]["puntos"]}
+    if (r.get("indicador") or {}).get("nombre"):  # para nombrar los indicadores que no están en la línea base
+        out["nombre"] = r["indicador"]["nombre"]
     if r.get("contexto_historico"):  # récords y mínimos; solo si los hay
         out["contexto_historico"] = r["contexto_historico"]
     if r.get("variacion_anual"):  # la del MCP (texto, comparado_con, sentido), para contrastarla con la calculada

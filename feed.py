@@ -9,6 +9,7 @@ Entradas, solo de los últimos 30 días:
   boe         por día: leyes, leyes orgánicas y reales decretos-ley estatales y nombramientos o ceses por real decreto (oficial.py)
   parametros  por día de copia con cambios frente a la copia anterior (la primera, frente a la base) (oficial.py)
   gobierno    por día: personas que entran, salen o cambian de cargo entre dos copias de `gobierno` (legislatura.py)
+  semanal     una por semana ISO completa (lunes a domingo) con copias, con fecha del lunes siguiente; la página es semanal.py
 Uso: python3 feed.py   (sin red; estado.py se ejecuta después)
 """
 import datetime
@@ -32,52 +33,95 @@ def url_indicador(id_, base):
     return f"{BASE_URL}legislatura/{slug(b['seccion'])}.html#{id_}" if b else f"https://comovaespana.es/indicador/{id_}/"
 
 
+def etiqueta(val):
+    """Cómo se muestra una valoración en el feed y en la semana (la clave interna no cambia)."""
+    return "mismo periodo que la línea base, cifra revisada" if val == "sin_dato_nuevo" else val.replace("_", " ")
+
+
+def nombres_indicadores(root):
+    """{id: nombre} con lo guardado en data/: indicadores.json (desde que se guarda), ultimos_datos, proximas_publicaciones y resumen_de_espana."""
+    out = {}
+    for d in sorted(p for p in (root / "data").glob("????-??-??") if p.is_dir()):
+        for f in ("ultimos_datos", "proximas_publicaciones"):
+            for pub in leer(d / f"{f}.json").get("publicaciones") or []:
+                out.update({x["id"]: x["nombre"] for x in pub.get("indicadores") or [] if x.get("id") and x.get("nombre")})
+        out.update({c["id"]: c["nombre"] for c in leer(d / "resumen_de_espana.json").get("cifras_principales") or [] if c.get("id") and c.get("nombre")})
+        out.update({i: v["nombre"] for i, v in leer(d / "indicadores.json").items() if v.get("nombre")})
+    return out
+
+
+def nombre_de(i, base, nombres):
+    """Línea base; si no la hay, lo guardado en data/; el id es el último recurso."""
+    return base[i]["nombre"] if i in base else (nombres or {}).get(i, i)
+
+
 def entrada(tipo, fecha, id_, titulo, enlace, html):
     return {"id": f"{TAG}/{tipo}/{fecha}" + (f"/{id_}" if id_ else ""), "titulo": titulo, "fecha": fecha,
             "enlace": enlace, "html": html}
 
 
-def lista(items, total):
-    mas = f"<p>Se muestran {MAX_LISTA} de {total}.</p>" if total > MAX_LISTA else ""
-    return f"<ul>{''.join(items[:MAX_LISTA])}</ul>{mas}"
+def lista(items, total, tope=MAX_LISTA):
+    """tope=None: sin recorte (las páginas lo muestran todo; el feed recorta a MAX_LISTA)."""
+    if tope is None:
+        tope = len(items)
+    mas = f"<p>Se muestran {tope} de {total}.</p>" if total > tope else ""
+    return f"<ul>{''.join(items[:tope])}</ul>{mas}"
 
 
-def entradas_novedades(copias, base, estac=frozenset()):
+def items_novedades(nov, base, estac, nombres=None):
+    """([<li>], [valoración frente a la línea base]) de una lista de `novedades`."""
+    items, vals = [], []
+    for i, antes, ahora in nov:
+        val = valoracion(base[i], ahora, i in estac)[0] if i in base else "sin_valorar"
+        nombre = nombre_de(i, base, nombres)
+        vals.append(val)
+        items.append(f'<li><a href="{escape(url_indicador(i, base))}">{escape(nombre)}</a>: {escape(antes["texto"])} → '
+                     f'{escape(ahora["texto"])} (frente a la línea base: {escape(etiqueta(val))})</li>')
+    return items, vals
+
+
+def novedades_por_copia(copias):
+    """[(fecha, novedades)]: cada copia frente a la última aparición anterior de cada indicador (uno que falta un día no pierde su cambio)."""
+    ultimo, out = {}, []
+    for fecha, b in copias:
+        if ultimo:
+            out.append((fecha, novedades(ultimo, b)))
+        ultimo.update(b)
+    return out
+
+
+def entradas_novedades(copias, base, estac=frozenset(), tope=MAX_LISTA, nombres=None):
     out = []
-    for (_, a), (fecha, b) in zip(copias, copias[1:]):
-        nov = novedades(a, b)
+    for fecha, nov in novedades_por_copia(copias):
         if not nov:
             continue
-        items = []
-        for i, antes, ahora in nov:
-            val = valoracion(base[i], ahora, i in estac)[0] if i in base else "sin_valorar"
-            nombre = base[i]["nombre"] if i in base else i
-            items.append(f'<li><a href="{escape(url_indicador(i, base))}">{escape(nombre)}</a>: {escape(antes["texto"])} → '
-                         f'{escape(ahora["texto"])} (frente a la línea base: {escape(val.replace("_", " "))})</li>')
+        items, _ = items_novedades(nov, base, estac, nombres)
         html = ("<p>Indicadores cuyo dato ha cambiado desde la copia anterior; la valoración es frente a la línea base del 29-N "
-                "y solo dice cómo se movió el indicador.</p>" + lista(items, len(items)))
+                "y solo dice cómo se movió el indicador.</p>" + lista(items, len(items), tope))
         out.append(entrada("novedades", fecha, None, f"Novedades del {fecha}: {len(nov)} indicadores con dato nuevo",
                            f"{BASE_URL}legislatura/", html))
     return out
 
 
-def entradas_records(copias, base):
-    out = []
-    for (_, a), (fecha, b) in zip(copias, copias[1:]):
-        if not any(d.get("contexto_historico") for d in a.values()):
-            continue  # la copia anterior no guardaba récords: no se sabe cuáles son nuevos
+def entradas_records(copias, base, nombres=None):
+    """Récords que no estaban en la última aparición anterior del indicador. Sin aparición anterior (indicador recién entrado) o con
+    una anterior de una copia en la que nadie guardaba récords no se sabe si es nuevo, y no sale."""
+    out, visto = [], {}  # visto: id -> (texto del récord o None, ¿esa copia guardaba récords?)
+    for n, (fecha, b) in enumerate(copias):
+        con = any(d.get("contexto_historico") for d in b.values())
         for i, d in b.items():
             ch = d.get("contexto_historico")
-            if not ch or (a.get(i, {}).get("contexto_historico") or {}).get("texto") == ch.get("texto"):
-                continue
-            nombre = base[i]["nombre"] if i in base else i
-            html = (f'<p><a href="{escape(url_indicador(i, base))}">{escape(nombre)}</a>: {escape(d["texto"])}.</p>'
-                    f'<p>{escape(ch.get("texto", ""))}</p><p>{escape(ch.get("aviso", ""))}</p>')
-            out.append(entrada("record", fecha, i, f"{nombre}: {ch.get('corto') or ch.get('texto', '')}", url_indicador(i, base), html))
+            prev = visto.get(i)
+            if n and ch and prev and prev[1] and prev[0] != ch.get("texto"):
+                nombre = nombre_de(i, base, nombres)
+                html = (f'<p><a href="{escape(url_indicador(i, base))}">{escape(nombre)}</a>: {escape(d["texto"])}.</p>'
+                        f'<p>{escape(ch.get("texto", ""))}</p>')
+                out.append(entrada("record", fecha, i, f"{nombre}: {ch.get('corto') or ch.get('texto', '')}", url_indicador(i, base), html))
+            visto[i] = ((ch or {}).get("texto"), con)
     return out
 
 
-def entradas_titulares(root):
+def entradas_titulares(root, tope=MAX_LISTA):
     """Una entrada por día de verificación (`verificado_el`; si falta, la fecha del titular)."""
     cands = {c["id"]: c for c in cargar_candidatos(root)}
     por_dia = {}
@@ -96,25 +140,25 @@ def entradas_titulares(root):
             enlace = f'<a href="{escape(url)}">{titular}</a>' if url.startswith(("http://", "https://")) else titular
             items.append(f"<li>{enlace} ({escape(c.get('medio', ''))}): {resumen}</li>")
         html = ("<p>Cifras de titulares comparadas con el dato oficial. Las extrae un modelo de IA y pueden estar mal interpretadas; "
-                "cada veredicto es sobre una cifra, no sobre el medio.</p>" + lista(items, len(items)))
+                "cada veredicto es sobre una cifra, no sobre el medio.</p>" + lista(items, len(items), tope))
         out.append(entrada("titulares", fecha, None, f"Titulares verificados el {fecha}: {len(vs)}", f"{BASE_URL}titulares/", html))
     return out
 
 
-def entradas_revisiones(copias, base):
+def entradas_revisiones(copias, base, tope=MAX_LISTA, nombres=None):
     por_dia = {}
     for r in revisiones(copias):
         por_dia.setdefault(r["visto"], []).append(r)
     out = []
     for fecha, rs in por_dia.items():
-        items = [f'<li>{escape(base[r["id"]]["nombre"] if r["id"] in base else r["id"])} ({escape(r["periodo"])}): '
+        items = [f'<li>{escape(nombre_de(r["id"], base, nombres))} ({escape(r["periodo"])}): '
                  f'{escape(str(r["antes"]))} → {escape(str(r["ahora"]))}</li>' for r in rs]
-        html = "<p>Periodos ya publicados cuyo valor ha cambiado desde la copia anterior. No se valora.</p>" + lista(items, len(items))
+        html = "<p>Periodos ya publicados cuyo valor ha cambiado desde la copia anterior. No se valora.</p>" + lista(items, len(items), tope)
         out.append(entrada("revisiones", fecha, None, f"Revisiones de datos del {fecha}: {len(rs)} periodos", f"{BASE_URL}memoria/revisiones.html", html))
     return out
 
 
-def entradas_boe(root):
+def entradas_boe(root, tope=MAX_LISTA):
     out = []
     for fecha, d in cargar_boe(root):
         leyes = [x for x in d.get("seccion_i", []) if clasificar(x["titulo"], x["departamento"])[0] in ESTATALES and not clasificar(x["titulo"], x["departamento"])[1]]
@@ -123,13 +167,13 @@ def entradas_boe(root):
             continue
         items = [f"<li>{enlace(x['enlace'], x['titulo'] or x['identificador'] or '')} ({escape(x['departamento'] or '')})</li>" for x in leyes + nombr]
         html = ("<p>Del BOE de ese día: leyes, leyes orgánicas y reales decretos-ley estatales, y nombramientos y ceses por real decreto. "
-                "No se valora.</p>" + lista(items, len(items)))
+                "No se valora.</p>" + lista(items, len(items), tope))
         out.append(entrada("boe", fecha, None, f"BOE del {fecha_es(fecha)}: {len(leyes)} normas y {len(nombr)} nombramientos o ceses por real decreto",
                            f"{BASE_URL}boe.html", html))
     return out
 
 
-def entradas_parametros(root):
+def entradas_parametros(root, tope=MAX_LISTA):
     base = leer(root / "data" / "legislatura" / "parametros-base.json")
     previo, out = base or None, []
     for fecha, datos in copias_parametros(root):
@@ -143,7 +187,7 @@ def entradas_parametros(root):
             cambio = (f"{escape(antes['texto'] or '')} → {escape(ahora['texto'] or '')}" if antes and ahora
                       else f"nuevo: {escape(ahora['texto'] or '')}" if ahora else "ya no aparece")
             items.append(f"<li>{escape(p['nombre'])}: {cambio}. Norma: {escape(p['norma'] or '')} {enlace(p['enlace'], 'Fuente')}</li>")
-        html = "<p>Parámetros oficiales cuyo valor, texto o norma ha cambiado desde la copia anterior. No se valora.</p>" + lista(items, len(items))
+        html = "<p>Parámetros oficiales cuyo valor, texto o norma ha cambiado desde la copia anterior. No se valora.</p>" + lista(items, len(items), tope)
         out.append(entrada("parametros", fecha, None, f"Parámetros oficiales del {fecha_es(fecha)}: {len(dif)} cambios", f"{BASE_URL}parametros.html", html))
     return out
 
@@ -157,7 +201,7 @@ def personas(g):
     return out
 
 
-def entradas_gobierno(root):
+def entradas_gobierno(root, tope=MAX_LISTA):
     """Compara el bloque `gobierno` de copias consecutivas que lo tengan: una copia sin él no es un cambio."""
     copias = [(p.parent.name, leer(p).get("gobierno")) for p in sorted((root / "data").glob("????-??-??/politica.json"))]
     copias = [(f, g) for f, g in copias if g]
@@ -171,8 +215,113 @@ def entradas_gobierno(root):
         items = ([f"<li>Entra: {escape(n)} ({escape(ahora[n] or '')})</li>" for n in entran]
                  + [f"<li>Sale: {escape(n)} ({escape(antes[n] or '')})</li>" for n in salen]
                  + [f"<li>Cambia de cargo: {escape(n)} ({escape(antes[n] or '')} → {escape(ahora[n] or '')})</li>" for n in cargo])
-        html = "<p>Cambios en el Gobierno entre dos copias diarias. No se valora.</p>" + lista(items, len(items))
+        html = "<p>Cambios en el Gobierno entre dos copias diarias. No se valora.</p>" + lista(items, len(items), tope)
         out.append(entrada("gobierno", fecha, None, f"Cambios en el Gobierno el {fecha_es(fecha)}: {len(items)}", f"{BASE_URL}legislatura/", html))
+    return out
+
+
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+SECCIONES = [("novedades", "Datos nuevos: cambio neto de la semana (la valoración es frente a la línea base del 29-N)"),
+             ("records", "Récords"), ("revisiones", "Revisiones de datos"), ("titulares", "Titulares verificados"),
+             ("boe", "BOE"), ("parametros", "Parámetros oficiales"), ("gobierno", "Gobierno")]
+
+
+def clave_semana(lunes):
+    iso = lunes.isocalendar()
+    return f"{iso[0]}-W{iso[1]:02d}"
+
+
+def semanas(root, hoy):
+    """Lunes de las semanas ISO completas (su domingo es anterior a hoy) con alguna copia diaria en data/AAAA-MM-DD/."""
+    lunes = set()
+    for p in (root / "data").glob("????-??-??"):
+        try:
+            d = datetime.date.fromisoformat(p.name)
+        except ValueError:
+            continue
+        if p.is_dir():
+            lunes.add(d - datetime.timedelta(days=d.isoweekday() - 1))
+    return sorted(l for l in lunes if l + datetime.timedelta(days=6) < hoy)
+
+
+def rango_semana(lunes):
+    """«del 7 al 13 de diciembre de 2026»; contempla cambios de mes y de año."""
+    d = lunes + datetime.timedelta(days=6)
+    if lunes.year != d.year:
+        return f"del {lunes.day} de {MESES[lunes.month - 1]} de {lunes.year} al {d.day} de {MESES[d.month - 1]} de {d.year}"
+    if lunes.month != d.month:
+        return f"del {lunes.day} de {MESES[lunes.month - 1]} al {d.day} de {MESES[d.month - 1]} de {d.year}"
+    return f"del {lunes.day} al {d.day} de {MESES[d.month - 1]} de {d.year}"
+
+
+def contexto(root, tope=None):
+    """Lo común a todas las semanas: copias, base y las entradas diarias (sin recorte por defecto)."""
+    copias = cargar_copias(root)
+    base = leer(root / "data" / "legislatura" / "linea-base.json")
+    est = leer(root / "data" / "legislatura" / "estacionales.json")
+    nombres = nombres_indicadores(root)
+    return {"copias": copias, "base": base, "nombres": nombres, "estac": frozenset(i for i, e in est.items() if e["estacional"]),
+            "records": entradas_records(copias, base, nombres), "titulares": entradas_titulares(root, tope),
+            "revisiones": entradas_revisiones(copias, base, tope, nombres), "boe": entradas_boe(root, tope),
+            "parametros": entradas_parametros(root, tope), "gobierno": entradas_gobierno(root, tope), "tope": tope}
+
+
+def contenido_semana(root, lunes, ctx=None):
+    """Secciones de la semana lunes-domingo: {clave, lunes, domingo, desde, comparacion, secciones: [{clave, titulo, n, partes}]}.
+    partes: [(subtítulo o None, html)]. Datos nuevos es el cambio neto (última copia anterior al lunes, o la primera de la semana
+    si no hay, frente a la última de la semana); lo demás, lo de los días de la semana (de cada récord, solo el último)."""
+    ctx = ctx or contexto(root)
+    ini, fin = lunes.isoformat(), (lunes + datetime.timedelta(days=6)).isoformat()
+    copias = ctx["copias"]
+    en_semana = [c for c in copias if ini <= c[0] <= fin]
+    previas = [c for c in copias if c[0] < ini]
+    comparacion, nov = None, []
+    if en_semana:
+        # por indicador: última aparición anterior al lunes y, si no la hay, la primera de la semana; frente a su última de la semana
+        ref, final = {}, {}
+        for _, d in previas:
+            ref.update(d)
+        for _, d in en_semana:
+            for i, v in d.items():
+                ref.setdefault(i, v)
+            final.update(d)
+        comparacion = ((previas or en_semana)[-1 if previas else 0][0], en_semana[-1][0])
+        nov = novedades(ref, final)
+    items, vals = items_novedades(nov, ctx["base"], ctx["estac"], ctx["nombres"])
+    recuento = ", ".join(f"{n} {escape(etiqueta(v))}" for v, n in sorted(Counter(vals).items()))
+    html_nov = ("<p>Indicadores cuyo periodo o valor es distinto entre la última copia de la semana y la de referencia; si cambió dos veces "
+                "sale una y si volvió a su valor no sale.</p>")
+    if nov:
+        html_nov += (f"<p>Valoración frente a la línea base del 29-N (no frente a la semana anterior): {recuento}. "
+                     "Solo dice cómo se movió el indicador desde entonces, no por qué.</p>" + lista(items, len(items), ctx["tope"]))
+    secciones = {"novedades": {"n": len(nov), "partes": [(None, html_nov)]}}
+    records = {}
+    for e in sorted((e for e in ctx["records"] if ini <= e["fecha"] <= fin), key=lambda e: e["fecha"]):
+        records[e["id"].rsplit("/", 1)[-1]] = e  # el último de cada indicador
+    secciones["records"] = {"n": len(records), "partes": [(e["titulo"], e["html"]) for e in records.values()]}
+    for k in ("revisiones", "titulares", "boe", "parametros", "gobierno"):
+        es = sorted((e for e in ctx[k] if ini <= e["fecha"] <= fin), key=lambda e: e["fecha"])
+        secciones[k] = {"n": sum(e["html"].count("<li>") for e in es), "partes": [(e["titulo"], e["html"]) for e in es]}
+    return {"clave": clave_semana(lunes), "lunes": lunes, "domingo": lunes + datetime.timedelta(days=6), "comparacion": comparacion,
+            "desde": None if previas or not en_semana else en_semana[0][0],
+            "secciones": [{"clave": k, "titulo": t, **secciones[k]} for k, t in SECCIONES]}
+
+
+def entradas_semanales(root, hoy):
+    """Una entrada por semana completa, con fecha del lunes siguiente y el recuento por sección."""
+    lunes = semanas(root, hoy)
+    if not lunes:
+        return []
+    ctx = contexto(root)
+    out = []
+    for l in lunes:
+        c = contenido_semana(root, l, ctx)
+        enlace = f"{BASE_URL}semanal/{c['clave']}.html"
+        items = "".join(f"<li>{escape(s['titulo'].split(':')[0].split(' (')[0])}: {s['n']}</li>" for s in c["secciones"])
+        html = (f"<p>Resumen de la semana {rango_semana(l)}: lo que cambió en los datos, no por qué.</p><ul>{items}</ul>"
+                f'<p><a href="{escape(enlace)}">Ver el resumen completo</a></p>')
+        out.append({"id": f"{TAG}/semanal/{c['clave']}", "titulo": f"Resumen de la semana {rango_semana(l)}",
+                    "fecha": (l + datetime.timedelta(days=7)).isoformat(), "enlace": enlace, "html": html})
     return out
 
 
@@ -181,9 +330,10 @@ def entradas(root, hoy):
     copias = cargar_copias(root)
     base = leer(root / "data" / "legislatura" / "linea-base.json")
     est = leer(root / "data" / "legislatura" / "estacionales.json")
-    todas = (entradas_novedades(copias, base, frozenset(i for i, e in est.items() if e["estacional"])) + entradas_records(copias, base)
-             + entradas_titulares(root) + entradas_revisiones(copias, base)
-             + entradas_boe(root) + entradas_parametros(root) + entradas_gobierno(root))
+    nombres = nombres_indicadores(root)
+    todas = (entradas_novedades(copias, base, frozenset(i for i, e in est.items() if e["estacional"]), nombres=nombres)
+             + entradas_records(copias, base, nombres) + entradas_titulares(root) + entradas_revisiones(copias, base, nombres=nombres)
+             + entradas_boe(root) + entradas_parametros(root) + entradas_gobierno(root) + entradas_semanales(root, hoy))
     desde = (hoy - datetime.timedelta(days=DIAS)).isoformat()
     return sorted((e for e in todas if desde <= e["fecha"] <= hoy.isoformat()), key=lambda e: (e["fecha"], e["id"]), reverse=True)
 
@@ -194,7 +344,7 @@ def render(es, hoy):
         f"<entry><id>{escape(e['id'])}</id><title>{escape(e['titulo'])}</title><updated>{e['fecha']}T00:00:00Z</updated>"
         f"<link href=\"{escape(e['enlace'])}\"/><content type=\"html\">{escape(e['html'])}</content></entry>\n" for e in es)
     return (f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
-            f"<id>{TAG}</id><title>Cuñadeitor</title><subtitle>Novedades, récords, titulares verificados y revisiones de los datos de ¿Cómo va España? (CC BY 4.0)</subtitle>\n"
+            f"<id>{TAG}</id><title>Cuñadeitor</title><subtitle>Novedades, récords, titulares verificados, revisiones de los datos y resumen semanal de ¿Cómo va España? (CC BY 4.0)</subtitle>\n"
             f'<updated>{actualizado}</updated><link rel="self" href="{BASE_URL}feed.xml"/><link rel="alternate" href="{BASE_URL}"/>'
             f"<author><name>Cuñadeitor</name></author>\n{items}</feed>\n")
 

@@ -2,7 +2,7 @@
 
 Informes y verificación de declaraciones con el MCP de https://comovaespana.es/mcp (CC BY 4.0). Python sin dependencias. Estado y decisiones: [PLAN.md](PLAN.md).
 
-- Tests: `python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial`.
+- Tests: `python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial test_semanal`.
 - Despliegue: GitHub Actions + Pages ([.github/workflows/diario.yml](.github/workflows/diario.yml)); la web está en https://skaidan.github.io/cunadeitor/, así que los enlaces internos deben ser relativos. Actions hace commit de `data/` cada día: haz `git pull --rebase` antes de trabajar.
 - Llamar al MCP desde Python: `from cunadeitor import call_tool, read_resource; call_tool("tool", {...})`.
 - Promesas: `python3 promesas.py` (genera `site/promesas/`). Memoria: `python3 memoria.py` (revisiones, previsiones y encuestas; genera `site/memoria/`).
@@ -10,6 +10,7 @@ Informes y verificación de declaraciones con el MCP de https://comovaespana.es/
 - BOE y parámetros oficiales: `python3 oficial.py` (incremental e idempotente; guarda `data/boe/AAAA-MM-DD.json` desde el 30-11-2026 y los parámetros solo si cambian; genera `site/boe.html` y `site/parametros.html`; un fallo no pone el job en rojo y se ve en `estado.html`).
 - Metodología: `python3 metodologia.py` (sin red; genera `site/metodologia.html` con las constantes de los scripts; ejecutar antes de `estado.py`).
 - Fuente Atom: `python3 feed.py` (sin red; genera `site/feed.xml` con lo que hay en `data/`, últimos 30 días: novedades, récords, titulares, revisiones, BOE, parámetros y cambios de Gobierno).
+- Resumen semanal: `python3 semanal.py` (sin red, después de `feed.py`; genera `site/semanal/` con una página por semana ISO completa a partir de `data/` y no guarda nada).
 - Estado de los datos: `python3 estado.py` (el último, después de `feed.py`; consulta `sobre_los_datos` y genera `site/estado.html` con la recogida del MCP, las copias diarias, los fallos por bloque de `data/estado.json` y la vigilancia de titulares).
 - Informe de la legislatura: `python3 legislatura.py` (incremental e idempotente; genera `site/legislatura/`, con una página por comunidad y provincia en `territorios/`; la primera vez tarda varios minutos). Fija datos en `data/legislatura/` y guarda cada día `data/AAAA-MM-DD/`.
 
@@ -72,7 +73,7 @@ La recogida diaria (`titulares.py` en el workflow) deja candidatos con cifras en
    - Los titulares de un grupo suelen decir lo mismo: añade `"ids": ["id2", "id3"]` a la entrada para aplicar la misma extracción a esos titulares. **Si los titulares de un grupo dicen cifras distintas, extráelos por separado.**
    - Si `--extraer` sale con 1, lee el error de stderr, corrige **solo las entradas rechazadas** (las válidas ya están guardadas) y vuelve a ejecutarlo con un JSON que contenga solo esas.
 4. `python3 titulares.py --verificar`. Pide `comprobar_cifras` solo para lo que no está verificado y regenera `site/titulares/`. Si sale con 1, anota los fallos de stderr: los ids fallidos se reintentan en la siguiente ejecución, pero **lo ya verificado se sube igualmente**.
-5. Ejecuta los tests: `python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial`. Si fallan, **no hagas commit ni push**: informa y termina.
+5. Ejecuta los tests: `python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial test_semanal`. Si fallan, **no hagas commit ni push**: informa y termina.
 6. Commit solo si `git status --porcelain data/titulares` muestra cambios. Primero la identidad: `git config user.name skaidan` y `git config user.email 12232701+skaidan@users.noreply.github.com` (ya es la identidad pública de los commits del repo); después `git add data/titulares` (explícito) y `git commit -m "Titulares AAAA-MM-DD"`, sin mencionar a Claude ni poner `Co-Authored-By`.
 7. `git push` a main. Si falla, `git pull --rebase` y otro push, **como máximo 2 reintentos**. Si hay conflicto: `git rebase --abort`, termina sin push e informa del problema (los datos quedan para la siguiente ejecución).
 8. Informa de cuántos grupos extraíste, cuántas cifras se verificaron y de los fallos, si los hubo.

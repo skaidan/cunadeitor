@@ -21,7 +21,7 @@ PAGE = """<!DOCTYPE html>
 <title>Metodología</title>
 <style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
 .aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body><nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
+</head><body><nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
 {body}
 <footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Código: <a href="{repo}">{repo}</a></p></footer></body></html>
 """
@@ -128,7 +128,8 @@ def seccion_datos():
             f"<p><strong>Revisiones.</strong> Las fuentes corrigen a veces datos ya publicados. Cada copia diaria se compara con la anterior y, para los "
             f"indicadores principales, la serie actual con la de su edición base; la sección <a href=\"memoria/\">Memoria</a> lista los periodos cuyo valor "
             f"cambió, sin valorarlos. También guarda las previsiones frente a lo que pasó y las encuestas frente a las elecciones. "
-            f"La fuente Atom (<a href=\"feed.xml\">feed.xml</a>) recoge las novedades de los últimos {DIAS_FEED} días.</p>")
+            f"La fuente Atom (<a href=\"feed.xml\">feed.xml</a>) recoge las novedades de los últimos {DIAS_FEED} días, y cada semana completa tiene su "
+            f"<a href=\"semanal/\">resumen semanal</a> con el cambio neto de los datos, calculado solo con lo guardado.</p>")
 
 
 def seccion_limitaciones():

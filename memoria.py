@@ -58,11 +58,12 @@ def revisiones_entre(antes, ahora, visto, redondeado=False, **extra):
 
 def revisiones(copias):
     """copias: [(fecha, {id: {serie}})] por orden de fecha. Cambios de valor de un periodo entre copias consecutivas."""
-    out = []
-    for (_, a), (f1, b) in zip(copias, copias[1:]):
+    out, ultimo = [], {}  # ultimo: última aparición de cada indicador (uno que falta un día no pierde su revisión)
+    for f1, b in copias:
         for id_, d in b.items():
-            if id_ in a:
-                out += revisiones_entre(a[id_].get("serie", []), d.get("serie", []), f1, id=id_)
+            if id_ in ultimo:
+                out += revisiones_entre(ultimo[id_].get("serie", []), d.get("serie", []), f1, id=id_)
+        ultimo.update(b)
     return out
 
 

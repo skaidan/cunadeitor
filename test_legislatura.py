@@ -457,6 +457,10 @@ class Territorios(unittest.TestCase):
                 "ultimo_dato": {"periodo": "2026", "valor": 1, "texto": "1"}, "serie": {"puntos": []},
                 "contexto_historico": None}):
             self.assertNotIn("contexto_historico", L.dato_actual("x"))
+        with mock.patch("legislatura.call_tool", return_value={
+                "indicador": {"id": "x", "nombre": "Médicos colegiados"}, "ultimo_dato": {"periodo": "2026", "valor": 1, "texto": "1"},
+                "serie": {"puntos": []}}):
+            self.assertEqual(L.dato_actual("x")["nombre"], "Médicos colegiados")
         self.assertIn('href="territorios/"', L.render_index([], None, {"x": {"edicion": "2026-11-29"}}, "", "", "", {}, {}))
 
 
