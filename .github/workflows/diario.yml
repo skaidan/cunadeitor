@@ -32,7 +32,7 @@ jobs:
 
       - name: Tests
         id: tests
-        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial test_semanal
+        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial test_semanal test_buscador
 
       - name: cunadeitor.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
@@ -69,6 +69,10 @@ jobs:
       - name: semanal.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 semanal.py
+
+      - name: buscador.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 buscador.py
 
       - name: metodologia.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}

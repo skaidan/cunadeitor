@@ -176,6 +176,7 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 
 **6.5 Uso.**
 - **Buscador** en la web: índice JSON estático y JS mínimo, sin dependencias (indicadores, territorios, municipios).
+  **Hecho (13-12-2026):** `buscador.py` → `site/buscar.html` y `site/buscar.json` (sin red, después de `semanal.py`). Índice `{t, g, u, d}` con los indicadores con línea base (ancla en `legislatura/<área>.html`; los que no la tienen no se sabe en qué área están y no se incluyen), comunidades, provincias, municipios con página, parámetros oficiales (cada fila de `parametros.html` lleva ahora `id="<grupo>-<parámetro>"`) y las páginas principales y las áreas de la legislatura. La búsqueda es del lado del cliente: sin distinguir mayúsculas ni tildes, todas las palabras en título o contexto; primero el título que empieza por la consulta, luego palabra que empieza, luego el resto; máximo 50 resultados; `?q=` compartible. Sin `innerHTML`. «Buscar» en los menús completos y formulario GET en la portada. Tests en `test_buscador.py`.
 - **Comparar dos territorios** en una página, a partir de los CSV.
 - **Feed por territorio** (comunidad, provincia o municipio).
 - **Móvil y accesibilidad**: tablas con desplazamiento, contraste y texto alternativo en todas las gráficas.

@@ -243,7 +243,7 @@ def render_parametros(base, copias):
         for p in g["parametros"]:
             b = pb.get((g["id"], p["id"]))
             cambio = "" if b and (b["valor"], b["texto"], b["norma"]) == (p["valor"], p["texto"], p["norma"]) else " <strong>(ha cambiado)</strong>"
-            filas += (f"<tr><td>{escape(p['nombre'])}</td><td>{escape(b['texto'] if b else 'no estaba')}</td><td>{escape(p['texto'] or '')}{cambio}</td>"
+            filas += (f"<tr id=\"{escape(g['id'])}-{escape(p['id'])}\"><td>{escape(p['nombre'])}</td><td>{escape(b['texto'] if b else 'no estaba')}</td><td>{escape(p['texto'] or '')}{cambio}</td>"
                       f"<td>{escape(p['norma'] or '')}</td><td>{enlace(p['enlace'], 'Fuente') if p['enlace'] else ''}</td></tr>")
         cuerpo += (f"<h2>{escape(g['grupo'])}</h2><table><tr><th>Parámetro</th><th>Base</th><th>Actual</th><th>Norma</th><th>Enlace</th></tr>{filas}</table>")
     desaparecidos = [b["nombre"] for k, b in pb.items() if k not in pa]
