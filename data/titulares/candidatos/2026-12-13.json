@@ -1,0 +1,46 @@
+[
+ {
+  "id": "1edb882f07b9",
+  "medio": "20 Minutos",
+  "orientacion": 4.83,
+  "titular": "La Junta Electoral Central rechaza los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+  "url": "https://www.20minutos.es/nacional/junta-electoral-central-rechaza-los-recursos-vox-contra-escrutinio-voto-exterior-35-provincias_7072629_0.html",
+  "hora": "12 de diciembre a las 15:00",
+  "noticia": "La JEC avala el rechazo de las juntas provinciales a los recursos de Vox contra el recuento del voto",
+  "tema": "Política",
+  "fecha": "2026-12-13"
+ },
+ {
+  "id": "775cf924bca9",
+  "medio": "OKdiario",
+  "orientacion": 7.64,
+  "titular": "La Junta Electoral Central desestima los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+  "url": "https://okdiario.com/espana/junta-electoral-central-desestima-recursos-vox-contra-escrutinio-del-voto-exterior-35-provincias-21388343",
+  "hora": "12 de diciembre a las 15:25",
+  "noticia": "La JEC avala el rechazo de las juntas provinciales a los recursos de Vox contra el recuento del voto",
+  "tema": "Política",
+  "fecha": "2026-12-13"
+ },
+ {
+  "id": "0e1f93ce9274",
+  "medio": "El Correo",
+  "orientacion": 5.53,
+  "titular": "La Junta Electoral Central rechaza los recursos de Vox por el voto CERA en 35 provincias",
+  "url": "https://www.elcorreo.com/politica/junta-electoral-central-rechaza-recursos-vox-voto-20261212151349-ntrc.html",
+  "hora": "12 de diciembre a las 15:31",
+  "noticia": "La Junta Electoral Central rechaza los recursos de Vox por el voto CERA en 35 provincias",
+  "tema": "Política",
+  "fecha": "2026-12-13"
+ },
+ {
+  "id": "6994ae15a5f2",
+  "medio": "El Correo",
+  "orientacion": 5.53,
+  "titular": "La deflagración de una fábrica de explosivos conmociona Serbia y deja al menos 11 muertos y 1.774 heridos",
+  "url": "https://www.elcorreo.com/internacional/europa/muerto-700-heridos-tras-detonar-fabrica-explosivos-20261212123243-ntrc.html",
+  "hora": "13 de diciembre a las 00:07",
+  "noticia": "La deflagración de una fábrica de explosivos conmociona Serbia y deja al menos 11 muertos y 1.774 heridos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-13"
+ }
+]
