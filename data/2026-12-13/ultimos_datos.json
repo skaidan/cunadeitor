@@ -2,6 +2,8 @@
  "ultimos_dias": 7,
  "lo_nuevo_en_la_web": {
   "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
+  "dia": "2026-12-12",
+  "nota": "En las últimas 24 horas no ha llegado ningún dato nuevo: esto es lo último que llegó.",
   "publicaciones": [
    {
     "que_se_publico": "Instituto Nacional de Estadística",
@@ -190,7 +192,7 @@
   }
  ],
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-12T20:51:40.000Z",
+ "datos_actualizados": "2026-12-13T06:27:24.206Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."

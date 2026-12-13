@@ -42,5 +42,60 @@
   "noticia": "La deflagración de una fábrica de explosivos conmociona Serbia y deja al menos 11 muertos y 1.774 heridos",
   "tema": "Actualidad",
   "fecha": "2026-12-13"
+ },
+ {
+  "id": "983797ad1662",
+  "medio": "Cadena SER",
+  "orientacion": 3.54,
+  "titular": "Localizan la avioneta caída al mar en Oia a 70 metros de profundidad tras una semana de búsqueda",
+  "url": "https://cadenaser.com/galicia/2026/12/12/localizan-la-avioneta-caida-al-mar-en-oia-a-70-metros-de-profundidad-tras-una-semana-de-busqueda-radio-vigo/",
+  "hora": "12 de diciembre a las 13:45",
+  "noticia": "Localizan a 70 metros de profundidad en aguas de Pontevedra la avioneta portuguesa que se estrelló con tres personas a bordo",
+  "tema": "Actualidad",
+  "fecha": "2026-12-13"
+ },
+ {
+  "id": "061fb1456450",
+  "medio": "RTVE",
+  "orientacion": 4.44,
+  "titular": "Localizan a 76 metros de profundidad los cuerpos de los tres ocupantes de la avioneta que cayó al mar en Pontevedra",
+  "url": "https://www.rtve.es/noticias/20261212/localizan-70-metros-profundidad-restos-avioneta-oia-pontevedra/17354925.shtml",
+  "hora": "12 de diciembre a las 14:54",
+  "noticia": "Localizan a 70 metros de profundidad en aguas de Pontevedra la avioneta portuguesa que se estrelló con tres personas a bordo",
+  "tema": "Actualidad",
+  "fecha": "2026-12-13"
+ },
+ {
+  "id": "2595e71759db",
+  "medio": "Información",
+  "orientacion": 5.25,
+  "titular": "Localizan a 70 metros de profundidad en aguas de Pontevedra la avioneta portuguesa que se estrelló con tres personas a bordo",
+  "url": "https://www.informacion.es/sucesos/2026/12/12/localizan-70-metros-profundidad-aguas-137422516.html",
+  "hora": "12 de diciembre a las 15:27",
+  "noticia": "Localizan a 70 metros de profundidad en aguas de Pontevedra la avioneta portuguesa que se estrelló con tres personas a bordo",
+  "tema": "Actualidad",
+  "fecha": "2026-12-13"
+ },
+ {
+  "id": "7e212ea08b5a",
+  "medio": "Faro de Vigo",
+  "orientacion": 6.11,
+  "titular": "Localizan a 70 metros de profundidad la avioneta siniestrada en Oia en la que viajaban tres personas",
+  "url": "https://www.farodevigo.es/comarcas/baixo-mino/2026/12/12/localizan-avioneta-accidente-oia-portugueses-137419618.html",
+  "hora": "12 de diciembre a las 13:15",
+  "noticia": "Localizan a 70 metros de profundidad en aguas de Pontevedra la avioneta portuguesa que se estrelló con tres personas a bordo",
+  "tema": "Actualidad",
+  "fecha": "2026-12-13"
+ },
+ {
+  "id": "fd986d2daa30",
+  "medio": "OKdiario",
+  "orientacion": 7.64,
+  "titular": "Localizan a 70 metros de profundidad los tres cuerpos de los ocupantes de la avioneta siniestrada en Oya (Pontevedra)",
+  "url": "https://okdiario.com/espana/localizan-70-metros-profundidad-tres-cuerpos-ocupantes-avioneta-siniestrada-oya-pontevedra-21389494",
+  "hora": "12 de diciembre a las 20:40",
+  "noticia": "Localizan a 70 metros de profundidad en aguas de Pontevedra la avioneta portuguesa que se estrelló con tres personas a bordo",
+  "tema": "Actualidad",
+  "fecha": "2026-12-13"
  }
 ]

@@ -250,30 +250,15 @@
   }
  ],
  "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
- "datos_actualizados": "2026-12-12T20:51:40.000Z",
+ "datos_actualizados": "2026-12-13T06:27:24.206Z",
  "enlace": "https://comovaespana.es",
  "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
  "lo_ultimo": {
-  "titular": "Ayuda a domicilio de la dependencia: 430.333 prestaciones en noviembre de 2026",
+  "titular": "La subida salarial pactada en convenio fue del 3,08 % en 2026 (avance)",
   "metodo": "plantillas",
   "version_editorial": 3,
-  "generado": "2026-12-12T23:47:12.369Z",
+  "generado": "2026-12-13T09:47:54.296Z",
   "puntos": [
-   {
-    "texto": "Ayuda a domicilio de la dependencia: 430.333 prestaciones en noviembre de 2026. El dato anterior (octubre de 2026) era de 425.041 prestaciones. Prestaciones de ayuda a domicilio del sistema de dependencia en vigor a final de mes.",
-    "indicador": "dependencia-ayuda-domicilio",
-    "periodo": "2026-11",
-    "texto_periodo": "noviembre de 2026",
-    "fuente": {
-     "name": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual",
-     "url": "https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual"
-    },
-    "estado": null,
-    "publicado_fuente": null,
-    "observado_en_web": "2026-12-12T01:11:53.000Z",
-    "recogido": "2026-12-12T20:43:35.000Z",
-    "valido_hasta": "2026-12-13T01:11:53.000Z"
-   },
    {
     "texto": "La subida salarial pactada en convenio fue del 3,08 % en 2026 (avance). Se ha corregido el valor del mismo periodo: antes figuraba 3,06 %. El avance recoge los convenios registrados hasta el último mes disponible, antes de las revisiones por garantía salarial. No abarca todos los salarios.",
     "indicador": "convenios-subida-salarial",
@@ -290,19 +275,19 @@
     "valido_hasta": "2026-12-17T18:54:34.576Z"
    },
    {
-    "texto": "La gasolina 95 costaba de media 1,449 €/litro el 12 de diciembre de 2026. Se ha corregido el valor del mismo periodo: antes figuraba 1,450 €/litro. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
+    "texto": "La gasolina 95 costaba de media 1,448 €/litro el 13 de diciembre de 2026. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
     "indicador": "gasolina-95-estaciones",
-    "periodo": "2026-12-12",
-    "texto_periodo": "12 de diciembre de 2026",
+    "periodo": "2026-12-13",
+    "texto_periodo": "13 de diciembre de 2026",
     "fuente": {
      "name": "Ministerio para la Transición Ecológica, precios de carburantes en las estaciones de servicio (media calculada por ¿Cómo va España?)",
      "url": "https://geoportalgasolineras.es/"
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-12T15:07:09.901Z",
-    "recogido": "2026-12-12T20:35:12.000Z",
-    "valido_hasta": "2026-12-15T00:00:00.000Z"
+    "observado_en_web": "2026-12-13T04:59:08.000Z",
+    "recogido": "2026-12-13T04:54:02.000Z",
+    "valido_hasta": "2026-12-16T00:00:00.000Z"
    },
    {
     "texto": "Los embalses estaban al 57,1 % de su capacidad el 8 de diciembre de 2026. Es una medición semanal de las reservas de los embalses españoles.",
@@ -316,23 +301,23 @@
     "estado": null,
     "publicado_fuente": null,
     "observado_en_web": "2026-12-10T16:36:03.000Z",
-    "recogido": "2026-12-12T04:25:19.505Z",
+    "recogido": "2026-12-13T04:26:13.089Z",
     "valido_hasta": "2026-12-17T16:36:03.000Z"
    },
    {
-    "texto": "El precio mayorista de la electricidad fue de 201,89 €/MWh el 12 de diciembre de 2026. El 12 de diciembre de 2025, el dato era de 97,19 €/MWh. Es la media diaria del mercado diario peninsular, zona española de OMIE. No es el precio de la factura doméstica, que incluye otros componentes.",
+    "texto": "El precio mayorista de la electricidad fue de 201,41 €/MWh el 13 de diciembre de 2026. El 13 de diciembre de 2025, el dato era de 79,20 €/MWh. Es la media diaria del mercado diario peninsular, zona española de OMIE. No es el precio de la factura doméstica, que incluye otros componentes.",
     "indicador": "precio-electricidad",
-    "periodo": "2026-12-12",
-    "texto_periodo": "12 de diciembre de 2026",
+    "periodo": "2026-12-13",
+    "texto_periodo": "13 de diciembre de 2026",
     "fuente": {
      "name": "OMIE, operador del mercado ibérico de electricidad",
      "url": "https://www.omie.es/es/market-results/daily/daily-market/daily-hourly-price"
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-12T01:11:53.000Z",
-    "recogido": "2026-12-12T04:25:19.505Z",
-    "valido_hasta": "2026-12-15T00:00:00.000Z"
+    "observado_en_web": "2026-12-13T04:59:08.000Z",
+    "recogido": "2026-12-13T04:26:13.089Z",
+    "valido_hasta": "2026-12-16T00:00:00.000Z"
    },
    {
     "texto": "El euríbor a 12 meses se situó en el 3,281 % el 10 de diciembre de 2026. El 10 de diciembre de 2025, el dato era del 2,284 %. Es una observación diaria, no la media mensual que se emplea como referencia en muchas hipotecas.",
@@ -346,7 +331,7 @@
     "estado": null,
     "publicado_fuente": null,
     "observado_en_web": "2026-12-11T12:23:18.000Z",
-    "recogido": "2026-12-12T04:25:19.505Z",
+    "recogido": "2026-12-13T04:26:13.089Z",
     "valido_hasta": "2026-12-16T00:00:00.000Z"
    }
   ],
