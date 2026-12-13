@@ -19,6 +19,165 @@
     "n_fallos": 0,
     "fallos": {}
    }
+  },
+  "legislatura": {
+   "linea_base": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": null,
+    "n_fallos": 150,
+    "fallos": {
+     "discapacidad-tasa-actividad": "El historial de «Tasa de actividad de las personas con discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
+     "discapacidad-tasa-empleo": "El historial de «Tasa de empleo de las personas con discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
+     "discapacidad-tasa-paro": "El historial de «Tasa de paro de las personas con discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
+     "sin-discapacidad-tasa-paro": "El historial de «Tasa de paro de las personas sin discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
+     "discapacidad-salario-medio": "El historial de «Salario medio anual de las personas con discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
+     "discapacidad-salario-ratio": "El historial de «Salario de las personas con discapacidad frente a las que no la tienen» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
+     "fondos-recuperacion-territorio": "El historial de «Fondos de recuperación resueltos en el territorio» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
+     "fondos-recuperacion-por-habitante": "El historial de «Fondos de recuperación por habitante» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
+     "fondos-recuperacion-beneficiarios": "El historial de «Beneficiarios de los fondos de recuperación» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
+     "fondos-recuperacion-obligaciones": "El historial de «Fondos de recuperación con el pago reconocido por el Estado» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
+     "puntualidad-ave-larga-distancia": "El historial de «Puntualidad del AVE y la Larga Distancia» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
+     "puntualidad-media-distancia": "El historial de «Puntualidad de la Media Distancia» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
+     "puntualidad-cercanias": "El historial de «Puntualidad de Cercanías» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
+     "operaciones-aeropuertos": "El historial de «Vuelos en los aeropuertos» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
+     "mercancias-aeropuertos": "El historial de «Mercancías de los aeropuertos» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
+     "mercancias-carretera": "El historial de «Mercancías transportadas por carretera» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
+     "licitacion-publica": "El historial de «Licitación de obra pública» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
+     "usuarios-internet": "El historial de «Personas que usan internet» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
+     "poblacion-estudios-superiores": "El historial de «Personas con estudios superiores» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
+     "alumnos-no-universitarios": "El historial de «Alumnos de infantil a FP» empieza el 2026-12-12: no se puede saber cómo estaba antes."
+    }
+   },
+   "actual": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "territorios_base": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "territorios_hoy": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "estacionales": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "ids_territoriales": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "ue_base": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "ue_hoy": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "desgloses_base": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "desgloses_hoy": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "municipios_lista": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "municipios_base": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "municipios_hoy": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "balance_base": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "balance_hoy": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "politica_xv": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "politica_hoy": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "contexto": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   }
+  },
+  "memoria": {
+   "series_base": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "encuestas": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "previsiones": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   }
+  },
+  "titulares": {
+   "recogida": {
+    "ultima_ejecucion": "2026-12-13",
+    "ultima_sin_fallos": "2026-12-13",
+    "n_fallos": 0,
+    "fallos": {}
+   }
   }
  },
  "mcp": {
