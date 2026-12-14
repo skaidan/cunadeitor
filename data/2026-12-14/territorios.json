@@ -1,0 +1,463 @@
+{
+ "tasa-paro": {
+  "paises_ue": {
+   "periodo": "2026-Q3",
+   "puesto": 1,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": {
+   "periodo": "2026-Q3",
+   "valores": {
+    "Melilla": 18.87,
+    "Ceuta": 18.5,
+    "Andalucía": 14.91,
+    "Extremadura": 13.01,
+    "Comunidad Valenciana": 11.82,
+    "Castilla-La Mancha": 11.36,
+    "Canarias": 10.92,
+    "Murcia": 10.8,
+    "Asturias": 10.04,
+    "Aragón": 9.23,
+    "Galicia": 9.17,
+    "Navarra": 9.16,
+    "La Rioja": 8.63,
+    "Cataluña": 8.3,
+    "Madrid": 8.18,
+    "Castilla y León": 7.75,
+    "Cantabria": 7.56,
+    "País Vasco": 7.17,
+    "Baleares": 4.63
+   }
+  }
+ },
+ "pib-variacion-anual": {
+  "paises_ue": {
+   "periodo": "2026-Q3",
+   "puesto": 10,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": {
+   "periodo": "2026-Q3",
+   "valores": {
+    "Baleares": 3.39,
+    "Comunidad Valenciana": 2.88,
+    "Madrid": 2.88,
+    "Canarias": 2.85,
+    "Andalucía": 2.81,
+    "Cataluña": 2.64,
+    "Murcia": 2.59,
+    "Castilla-La Mancha": 2.5,
+    "Castilla y León": 2.44,
+    "Cantabria": 2.43,
+    "Aragón": 2.38,
+    "Galicia": 2.3,
+    "Navarra": 2.22,
+    "La Rioja": 2.22,
+    "País Vasco": 2.19,
+    "Asturias": 2.14,
+    "Extremadura": 2.11
+   }
+  }
+ },
+ "ipc-general": {
+  "paises_ue": {
+   "periodo": "2026-11",
+   "puesto": 8,
+   "de": 21,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": {
+   "periodo": "2026-11",
+   "valores": {}
+  }
+ },
+ "deuda-pib": {
+  "paises_ue": {
+   "periodo": "2026-Q2",
+   "puesto": 5,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": null
+ },
+ "deficit-pib": {
+  "paises_ue": {
+   "periodo": "2025",
+   "puesto": 13,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": null
+ },
+ "euribor-12m": {
+  "paises_ue": null,
+  "comunidades": null
+ },
+ "prima-riesgo": {
+  "paises_ue": null,
+  "comunidades": null
+ },
+ "afiliados-ss-ultimo-dia": {
+  "paises_ue": null,
+  "comunidades": {
+   "periodo": "2026-11",
+   "valores": {
+    "Madrid": 4022471,
+    "Cataluña": 4021853,
+    "Andalucía": 3660024,
+    "Comunidad Valenciana": 2364606,
+    "Galicia": 1121504,
+    "País Vasco": 1057568,
+    "Castilla y León": 1012270,
+    "Canarias": 994276,
+    "Castilla-La Mancha": 838345,
+    "Murcia": 709490,
+    "Aragón": 653579,
+    "Baleares": 531719,
+    "Extremadura": 424958,
+    "Asturias": 404334,
+    "Navarra": 327204,
+    "Cantabria": 240568,
+    "La Rioja": 145468,
+    "Ceuta": 26957,
+    "Melilla": 26605
+   }
+  }
+ },
+ "salario-medio": {
+  "paises_ue": null,
+  "comunidades": {
+   "periodo": "2024",
+   "valores": {
+    "País Vasco": 35170.28,
+    "Madrid": 34410.01,
+    "Navarra": 32605.28,
+    "Cataluña": 31730.05,
+    "Baleares": 29075.06,
+    "Asturias": 28562.31,
+    "Aragón": 28061.94,
+    "La Rioja": 27855.4,
+    "Cantabria": 27097.17,
+    "Comunidad Valenciana": 26816.98,
+    "Galicia": 26547.27,
+    "Murcia": 26349.36,
+    "Castilla y León": 26177.28,
+    "Andalucía": 26089.7,
+    "Castilla-La Mancha": 26062.05,
+    "Canarias": 25120.38,
+    "Extremadura": 24979.44
+   }
+  }
+ },
+ "salario-minimo": {
+  "paises_ue": null,
+  "comunidades": null
+ },
+ "abandono-escolar": {
+  "paises_ue": {
+   "periodo": "2025",
+   "puesto": 3,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": {
+   "periodo": "2025",
+   "valores": {
+    "Murcia": 20.58,
+    "Canarias": 15.92,
+    "Castilla-La Mancha": 15.72,
+    "La Rioja": 15.53,
+    "Baleares": 15.22,
+    "Extremadura": 15.03,
+    "Andalucía": 14.49,
+    "Comunidad Valenciana": 14.39,
+    "Melilla": 14.16,
+    "Cataluña": 13.47,
+    "Aragón": 12.25,
+    "Ceuta": 11.65,
+    "Asturias": 10.63,
+    "Galicia": 10.42,
+    "Castilla y León": 10.23,
+    "Madrid": 9.57,
+    "Cantabria": 8.86,
+    "Navarra": 7.83,
+    "País Vasco": 3.63
+   }
+  }
+ },
+ "riesgo-pobreza": {
+  "paises_ue": {
+   "periodo": "2025",
+   "puesto": 5,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": {
+   "periodo": "2025",
+   "valores": {
+    "Melilla": 43.7,
+    "Ceuta": 40.8,
+    "Andalucía": 34.7,
+    "Castilla-La Mancha": 34,
+    "Murcia": 32.5,
+    "Canarias": 31.2,
+    "Comunidad Valenciana": 30.7,
+    "Extremadura": 30.4,
+    "Castilla y León": 24.1,
+    "La Rioja": 22.8,
+    "Asturias": 22.4,
+    "Galicia": 22.1,
+    "Cataluña": 21.3,
+    "Madrid": 19.4,
+    "Cantabria": 19.2,
+    "Aragón": 19.1,
+    "Navarra": 16.5,
+    "Baleares": 15.2,
+    "País Vasco": 14.7
+   }
+  }
+ },
+ "gini": {
+  "paises_ue": {
+   "periodo": "2025",
+   "puesto": 9,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": {
+   "periodo": "2025",
+   "valores": {
+    "Melilla": 42.3,
+    "Ceuta": 37.1,
+    "Comunidad Valenciana": 31.8,
+    "Andalucía": 31.2,
+    "Canarias": 30.7,
+    "Madrid": 30.6,
+    "Castilla y León": 29.8,
+    "Castilla-La Mancha": 29.6,
+    "Murcia": 29.6,
+    "Navarra": 29.2,
+    "Cataluña": 29.1,
+    "Asturias": 28.8,
+    "Galicia": 28.4,
+    "País Vasco": 28.4,
+    "La Rioja": 28.4,
+    "Extremadura": 28.3,
+    "Baleares": 27.7,
+    "Cantabria": 27.5,
+    "Aragón": 27.1
+   }
+  }
+ },
+ "pobreza-infantil": {
+  "paises_ue": {
+   "periodo": "2025",
+   "puesto": 1,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": null
+ },
+ "alquiler-indice": {
+  "paises_ue": null,
+  "comunidades": {
+   "periodo": "2024",
+   "valores": {
+    "Comunidad Valenciana": 129.196,
+    "Baleares": 128.808,
+    "Canarias": 124.014,
+    "Cataluña": 123.561,
+    "Castilla-La Mancha": 123.071,
+    "Andalucía": 123.029,
+    "Madrid": 122.246,
+    "Murcia": 121.613,
+    "Aragón": 119.907,
+    "La Rioja": 119.62,
+    "Cantabria": 118.981,
+    "Galicia": 118.206,
+    "Extremadura": 117.849,
+    "Castilla y León": 116.655,
+    "Asturias": 114.919,
+    "Ceuta": 110.191,
+    "Melilla": 108.771
+   }
+  }
+ },
+ "precio-vivienda-m2": {
+  "paises_ue": null,
+  "comunidades": {
+   "periodo": "2026-Q2",
+   "valores": {
+    "Madrid": 4089.6,
+    "Baleares": 3980.8,
+    "País Vasco": 3102.3,
+    "Cataluña": 2752.9,
+    "Canarias": 2279.4,
+    "Ceuta": 2214.9,
+    "Melilla": 2164.5,
+    "Cantabria": 2122,
+    "Andalucía": 1981.6,
+    "Navarra": 1936.4,
+    "Comunidad Valenciana": 1935,
+    "Asturias": 1798.5,
+    "Aragón": 1762.8,
+    "Galicia": 1656.8,
+    "La Rioja": 1476.8,
+    "Murcia": 1350.1,
+    "Castilla y León": 1349.6,
+    "Castilla-La Mancha": 1215.4,
+    "Extremadura": 996.6
+   }
+  }
+ },
+ "emisiones-gei": {
+  "paises_ue": null,
+  "comunidades": null
+ },
+ "edad-emancipacion": {
+  "paises_ue": {
+   "periodo": "2025",
+   "puesto": 4,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": null
+ },
+ "temporalidad": {
+  "paises_ue": {
+   "periodo": "2025",
+   "puesto": 3,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": null
+ },
+ "presion-fiscal": {
+  "paises_ue": {
+   "periodo": "2025",
+   "puesto": 14,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": null
+ },
+ "pib-per-capita-ue100": {
+  "paises_ue": {
+   "periodo": "2025",
+   "puesto": 14,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": null
+ },
+ "deuda-publica-euros": {
+  "paises_ue": null,
+  "comunidades": null
+ },
+ "electricidad-renovables": {
+  "paises_ue": {
+   "periodo": "2026-09",
+   "puesto": 16,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": null
+ },
+ "justicia-asuntos-pendientes": {
+  "paises_ue": null,
+  "comunidades": {
+   "periodo": "2025",
+   "valores": {
+    "Andalucía": 870003,
+    "Madrid": 825114,
+    "Cataluña": 760155,
+    "Comunidad Valenciana": 480974,
+    "Canarias": 266068,
+    "Murcia": 221790,
+    "Castilla-La Mancha": 220858,
+    "Galicia": 210166,
+    "Castilla y León": 170240,
+    "País Vasco": 158625,
+    "Baleares": 120884,
+    "Aragón": 72469,
+    "Extremadura": 67586,
+    "Asturias": 63004,
+    "Cantabria": 38280,
+    "Navarra": 33249,
+    "La Rioja": 21250
+   }
+  }
+ },
+ "criminalidad-tasa": {
+  "paises_ue": null,
+  "comunidades": {
+   "periodo": "2026-Q3",
+   "valores": {
+    "Baleares": 68.79320646904962,
+    "Cataluña": 56.878052846382445,
+    "Madrid": 56.08875079288154,
+    "Comunidad Valenciana": 53.66627411035382,
+    "Navarra": 51.28193979448382,
+    "Melilla": 49.67998616156375,
+    "País Vasco": 49.43594002822629,
+    "Ceuta": 49.35277965980815,
+    "Murcia": 48.63877925419625,
+    "Canarias": 48.48723324081836,
+    "Andalucía": 47.73826856956701,
+    "Cantabria": 44.346313708488104,
+    "Castilla-La Mancha": 42.55655354798589,
+    "Aragón": 42.23415315519836,
+    "Castilla y León": 42.04685435793132,
+    "La Rioja": 37.26308831867369,
+    "Asturias": 36.9526778833553,
+    "Galicia": 35.835957430284985,
+    "Extremadura": 35.58116630996799
+   }
+  }
+ },
+ "productividad-hora": {
+  "paises_ue": {
+   "periodo": "2025",
+   "puesto": 12,
+   "de": 27,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": null
+ },
+ "desahucios": {
+  "paises_ue": null,
+  "comunidades": {
+   "periodo": "2026-Q2",
+   "valores": {
+    "Cataluña": 983,
+    "Madrid": 778,
+    "Andalucía": 737,
+    "Comunidad Valenciana": 629,
+    "País Vasco": 219,
+    "Murcia": 178,
+    "Canarias": 167,
+    "Galicia": 145,
+    "Castilla y León": 144,
+    "Baleares": 119,
+    "Asturias": 103,
+    "Castilla-La Mancha": 93,
+    "Aragón": 61,
+    "Cantabria": 42,
+    "Extremadura": 39,
+    "Navarra": 24,
+    "La Rioja": 13
+   }
+  }
+ },
+ "medicos": {
+  "paises_ue": {
+   "periodo": "2024",
+   "puesto": 10,
+   "de": 26,
+   "orden": "de mayor a menor"
+  },
+  "comunidades": null
+ }
+}
