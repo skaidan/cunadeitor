@@ -250,14 +250,14 @@
   }
  ],
  "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
- "datos_actualizados": "2026-12-14T08:23:49.355Z",
+ "datos_actualizados": "2026-12-14T14:57:17.000Z",
  "enlace": "https://comovaespana.es",
  "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
  "lo_ultimo": {
   "titular": "Producción de la construcción, variación anual: −17,2 % en octubre de 2026 (provisional)",
   "metodo": "plantillas",
   "version_editorial": 3,
-  "generado": "2026-12-14T09:38:18.256Z",
+  "generado": "2026-12-14T16:25:11.506Z",
   "puntos": [
    {
     "texto": "Producción de la construcción, variación anual: −17,2 % en octubre de 2026 (provisional). El dato anterior (septiembre de 2026, provisional) era del −13,3 %. Cuánto ha cambiado en un año la actividad de las empresas de construcción, edificios y obra civil, en volumen (sin el efecto de los precios).",
@@ -290,7 +290,7 @@
     "valido_hasta": "2026-12-17T18:54:34.576Z"
    },
    {
-    "texto": "La gasolina 95 costaba de media 1,447 €/litro el 14 de diciembre de 2026. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
+    "texto": "La gasolina 95 costaba de media 1,445 €/litro el 14 de diciembre de 2026. Se ha corregido el valor del mismo periodo: antes figuraba 1,447 €/litro. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
     "indicador": "gasolina-95-estaciones",
     "periodo": "2026-12-14",
     "texto_periodo": "14 de diciembre de 2026",
@@ -300,8 +300,8 @@
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-14T04:59:09.000Z",
-    "recogido": "2026-12-14T04:53:18.000Z",
+    "observado_en_web": "2026-12-14T14:57:26.132Z",
+    "recogido": "2026-12-14T14:57:17.000Z",
     "valido_hasta": "2026-12-17T00:00:00.000Z"
    },
    {
@@ -335,19 +335,19 @@
     "valido_hasta": "2026-12-17T00:00:00.000Z"
    },
    {
-    "texto": "El euríbor a 12 meses se situó en el 3,281 % el 10 de diciembre de 2026. El 10 de diciembre de 2025, el dato era del 2,284 %. Es una observación diaria, no la media mensual que se emplea como referencia en muchas hipotecas.",
+    "texto": "El euríbor a 12 meses se situó en el 3,298 % el 11 de diciembre de 2026. El 11 de diciembre de 2025, el dato era del 2,298 %. Es una observación diaria, no la media mensual que se emplea como referencia en muchas hipotecas.",
     "indicador": "euribor-12m-diario",
-    "periodo": "2026-12-10",
-    "texto_periodo": "10 de diciembre de 2026",
+    "periodo": "2026-12-11",
+    "texto_periodo": "11 de diciembre de 2026",
     "fuente": {
      "name": "Banco de España, tipos de interés (cuadro 1.7)",
      "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/ti_1_7.csv"
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-11T12:23:18.000Z",
-    "recogido": "2026-12-14T04:25:36.429Z",
-    "valido_hasta": "2026-12-16T00:00:00.000Z"
+    "observado_en_web": "2026-12-14T14:57:21.000Z",
+    "recogido": "2026-12-14T14:30:35.855Z",
+    "valido_hasta": "2026-12-17T00:00:00.000Z"
    }
   ],
   "nota": "Selección automática mediante reglas y plantillas; cada titular cuenta un hecho con su periodo y fuente. La recogida no acredita la fecha de publicación de la fuente."

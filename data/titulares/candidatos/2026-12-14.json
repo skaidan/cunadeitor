@@ -86,5 +86,82 @@
   "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
   "tema": "Actualidad",
   "fecha": "2026-12-14"
+ },
+ {
+  "id": "7ef3d0571169",
+  "medio": "laSexta",
+  "orientacion": 3.77,
+  "titular": "El Gobierno en funciones aprobará este martes la subida de las pensiones del 3,5 % para 2027",
+  "url": "https://www.lasexta.com/noticias/nacional/gobierno-funciones-aprobara-este-martes-subida-pensiones-35-2027_202612146b1fb842d217125ea39d33ee.html",
+  "hora": "14 de diciembre a las 10:34",
+  "noticia": "El Gobierno aprobará este martes la subida de las pensiones del 3,5% para 2027",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "6dcdd50f1017",
+  "medio": "RTVE",
+  "orientacion": 4.44,
+  "titular": "El Gobierno en funciones prevé aprobar este martes la subida de las pensiones del 3,5% para 2027",
+  "url": "https://www.rtve.es/noticias/20261214/gobierno-funciones-subida-pensiones-2027/17356161.shtml",
+  "hora": "14 de diciembre a las 12:01",
+  "noticia": "El Gobierno aprobará este martes la subida de las pensiones del 3,5% para 2027",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "1f54910727ae",
+  "medio": "El Confidencial",
+  "orientacion": 5.78,
+  "titular": "El Gobierno aprobará este martes la subida de las pensiones del 3,5% para 2027",
+  "url": "https://www.elconfidencial.com/espana/2026-12-14/subida-pensiones-contributivas-2027-1tps_4483611/",
+  "hora": "14 de diciembre a las 10:28",
+  "noticia": "El Gobierno aprobará este martes la subida de las pensiones del 3,5% para 2027",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "0251ef477c4d",
+  "medio": "Onda Cero",
+  "orientacion": 6.16,
+  "titular": "El Gobierno en funciones aprobará este martes la subida de las pensiones del 3,5% para 2027",
+  "url": "https://www.ondacero.es/noticias/espana/gobierno-funciones-aprobara-este-martes-subida-pensiones-35-2027_202612146b1fbba7a2718e0ca3218711.html",
+  "hora": "14 de diciembre a las 10:49",
+  "noticia": "El Gobierno aprobará este martes la subida de las pensiones del 3,5% para 2027",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "1bbd4105d670",
+  "medio": "Antena 3",
+  "orientacion": 6.42,
+  "titular": "El Gobierno aprobará este martes la subida de las pensiones del 3,5% para 2027: así quedarán las cuantías",
+  "url": "https://www.antena3.com/noticias/economia/gobierno-preve-aprobar-este-martes-subida-pensiones-35-2027-asi-quedaran-cuantias_202612146b1fd976086add055feb24e6.html",
+  "hora": "14 de diciembre a las 12:56",
+  "noticia": "El Gobierno aprobará este martes la subida de las pensiones del 3,5% para 2027",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "df4d28665127",
+  "medio": "OKdiario",
+  "orientacion": 7.64,
+  "titular": "Al menos 61 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
+  "url": "https://okdiario.com/internacional/menos-61-muertos-terremoto-magnitud-58-noroeste-china-21394939",
+  "hora": "14 de diciembre a las 11:09",
+  "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "d155f93eac9e",
+  "medio": "COPE",
+  "orientacion": 7.78,
+  "titular": "Decenas de muertos por el terremoto de magnitud 5,8 en el noroeste de China",
+  "url": "https://www.cope.es/actualidad/internacional/noticias/decenas-muertos-terremoto-magnitud-5-8-noroeste-china-20261214_3493344.html",
+  "hora": "14 de diciembre a las 13:08",
+  "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
  }
 ]
