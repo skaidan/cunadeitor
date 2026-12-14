@@ -28,7 +28,7 @@ jobs:
       name: github-pages
       url: ${{ steps.reintento.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Tests
         id: tests
@@ -109,10 +109,10 @@ jobs:
             git push || { git pull --rebase && git push; }
           fi
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         with:
           path: site
@@ -121,7 +121,7 @@ jobs:
         id: deployment
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         continue-on-error: true  # error transitorio «No artifacts named github-pages»: se reintenta abajo
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       - name: Esperar antes del reintento
         if: ${{ !cancelled() && steps.deployment.outcome == 'failure' }}
@@ -130,4 +130,4 @@ jobs:
       - name: Publicar (reintento)
         id: reintento
         if: ${{ !cancelled() && steps.deployment.outcome == 'failure' }}
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
