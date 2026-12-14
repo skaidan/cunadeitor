@@ -184,6 +184,7 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 
 **6.6 Mantenimiento.**
 - **Crecimiento de `data/`**: ~1,4 MB/día sin comprimir. Opciones: copias completas solo de los últimos 90 días y diferencias después, o mover el histórico a un release mensual. Decidir antes de que pese.
+  **Hecho (2026-12-14):** medido: `data/` crece ~1,9 MB al día (un año ≈ 660 MB en disco, pero solo unos pocos MB en git, que comprime por diferencias). Lo que pesaba era la memoria: `cargar_copias` (`legislatura.py`) con 365 copias simuladas ocupaba 1.126 MB. Ahora los campos que no cambian entre copias (serie, contexto…) comparten objeto con la última aparición del indicador (comparados con su tipo, así que 6 y 6.0 no se confunden): 50 MB (pico de 56 MB) y resultado idéntico (json, `revisiones`, `novedades_por_copia`, récords e `historico`); la carga pasa de ~8 s a ~11-13 s y `feed.entradas` tarda 40-46 s con el año simulado. Los consumidores (`legislatura`, `feed`, `semanal`, `memoria`) no modifican las copias en el sitio. **Decisión:** se conservan todas las copias y no se mueve ni se reescribe nada de `data/`; volver a mirarlo si `feed.py` pasa de un minuto (hoy < 1 s; con un año simulado, ~40 s).
 - **Actions en Node 20**: subir las versiones de checkout y pages antes de que GitHub las retire.
 
 **6.7 Más fuentes del MCP (revisadas el 10-12-2026, sin usar aún).**

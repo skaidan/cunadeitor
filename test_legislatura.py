@@ -765,5 +765,81 @@ class Enlaces(unittest.TestCase):
         self.assertNotIn('href="/', L.TERR_PAGE)
 
 
+class CargarCopias(unittest.TestCase):
+    """cargar_copias comparte los campos que no cambian entre copias, sin cambiar nunca un valor."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = pathlib.Path(self.tmp.name)
+
+    def escribir(self, dia, datos):
+        p = self.root / "data" / dia
+        p.mkdir(parents=True, exist_ok=True)
+        (p / "indicadores.json").write_text(json.dumps(datos), encoding="utf-8")
+
+    def ind(self, valor, serie=None, **extra):
+        return {"periodo": "2026-10", "valor": valor, "serie": serie if serie is not None else [["2026-09", 1], ["2026-10", valor]],
+                "contexto_historico": {"texto": "x"}, **extra}
+
+    def test_sin_copias_lista_vacia(self):
+        self.assertEqual(L.cargar_copias(self.root), [])
+
+    def test_resultado_igual_al_de_leer_cada_fichero(self):
+        self.escribir("2026-12-01", {"a": self.ind(5), "b": self.ind(7)})
+        self.escribir("2026-12-02", {"a": self.ind(5), "b": self.ind(8)})
+        self.escribir("2026-12-03", {"a": self.ind(5, serie=[["2026-10", 5]]), "b": "no es un dict", "c": self.ind(1)})
+        esperado = [(p.parent.name, json.loads(p.read_text(encoding="utf-8"))) for p in sorted((self.root / "data").glob("????-??-??/indicadores.json"))]
+        r = L.cargar_copias(self.root)
+        self.assertEqual(json.dumps(r), json.dumps(esperado))
+        self.assertEqual([f for f, _ in r], ["2026-12-01", "2026-12-02", "2026-12-03"])
+
+    def test_la_serie_repetida_es_el_mismo_objeto_y_el_indicador_igual_tambien(self):
+        self.escribir("2026-12-01", {"a": self.ind(5), "b": self.ind(7)})
+        self.escribir("2026-12-02", {"a": self.ind(5), "b": self.ind(8)})
+        r = dict(L.cargar_copias(self.root))
+        self.assertIs(r["2026-12-02"]["a"], r["2026-12-01"]["a"])
+        self.assertIsNot(r["2026-12-02"]["b"], r["2026-12-01"]["b"])
+        self.assertEqual(r["2026-12-02"]["b"]["valor"], 8)
+
+    def test_cero_y_cero_negativo_no_se_confunden(self):
+        self.escribir("2026-12-01", {"a": self.ind(0.0)})
+        self.escribir("2026-12-02", {"a": self.ind(-0.0)})
+        r = dict(L.cargar_copias(self.root))
+        self.assertEqual(repr(r["2026-12-01"]["a"]["valor"]), "0.0")
+        self.assertEqual(repr(r["2026-12-02"]["a"]["valor"]), "-0.0")
+
+    def test_serie_igual_con_otro_valor_comparte_la_serie(self):
+        self.escribir("2026-12-01", {"a": self.ind(5, serie=[["2026-10", 5]])})
+        self.escribir("2026-12-02", {"a": self.ind(6, serie=[["2026-10", 5]])})
+        r = dict(L.cargar_copias(self.root))
+        self.assertIs(r["2026-12-02"]["a"]["serie"], r["2026-12-01"]["a"]["serie"])
+        self.assertEqual(r["2026-12-02"]["a"]["valor"], 6)
+
+    def test_indicador_que_falta_un_dia_reutiliza_la_ultima_aparicion(self):
+        self.escribir("2026-12-01", {"a": self.ind(5)})
+        self.escribir("2026-12-02", {"b": self.ind(1)})
+        self.escribir("2026-12-03", {"a": self.ind(5)})
+        r = dict(L.cargar_copias(self.root))
+        self.assertNotIn("a", r["2026-12-02"])
+        self.assertIs(r["2026-12-03"]["a"], r["2026-12-01"]["a"])
+
+    def test_6_y_6_0_no_se_confunden(self):
+        self.escribir("2026-12-01", {"a": self.ind(6, serie=[["2026-10", 6]])})
+        self.escribir("2026-12-02", {"a": self.ind(6.0, serie=[["2026-10", 6.0]])})
+        self.escribir("2026-12-03", {"a": self.ind(True, serie=[["2026-10", True]])})
+        r = dict(L.cargar_copias(self.root))
+        for dia, esperado in (("2026-12-01", "6"), ("2026-12-02", "6.0"), ("2026-12-03", "true")):
+            self.assertEqual(json.dumps(r[dia]["a"]["valor"]), esperado)
+            self.assertEqual(json.dumps(r[dia]["a"]["serie"][0][1]), esperado)
+        self.assertIsNot(r["2026-12-02"]["a"]["serie"], r["2026-12-01"]["a"]["serie"])
+
+    def test_orden_de_claves_nuevas_y_campo_nuevo(self):
+        self.escribir("2026-12-01", {"a": self.ind(5)})
+        self.escribir("2026-12-02", {"a": {"valor": 5, "extra": 1, "periodo": "2026-10"}})
+        r = dict(L.cargar_copias(self.root))
+        self.assertEqual(list(r["2026-12-02"]["a"]), ["valor", "extra", "periodo"])
+
+
 if __name__ == "__main__":
     unittest.main()

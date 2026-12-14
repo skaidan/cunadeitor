@@ -536,7 +536,35 @@ def novedades(anterior, actual):
 
 
 def cargar_copias(root):
-    return [(p.parent.name, leer(p)) for p in sorted((root / "data").glob("????-??-??/indicadores.json"))]
+    """[(fecha, {id: indicador})] por orden. Los campos que no cambian entre copias (serie, contexto…) comparten objeto con la última aparición del
+    indicador: un año de copias idénticas ocupaba 1,1 GB en memoria. Se comparan con su tipo (6 y 6.0 son distintos); los consumidores no los modifican."""
+    out, ultimo, reprs = [], {}, {}  # ultimo: id -> última aparición (un indicador puede faltar un día); reprs: (id, campo) -> (objeto, repr)
+    for p in sorted((root / "data").glob("????-??-??/indicadores.json")):
+        copia = leer(p)
+        for id_, v in copia.items():
+            a = ultimo.get(id_)
+            if isinstance(v, dict) and isinstance(a, dict):
+                nuevo = {k: a[k] if k in a and _mismo(a[k], w, reprs, (id_, k)) else w for k, w in v.items()}
+                if list(nuevo) == list(a) and all(nuevo[k] is a[k] for k in nuevo):
+                    nuevo = a
+                copia[id_] = nuevo
+        ultimo.update(copia)
+        out.append((p.parent.name, copia))
+    return out
+
+
+def _mismo(x, y, reprs, clave):
+    """Igual y del mismo tipo en todo el valor (== daría 1 == 1.0 == True); los float, también por su repr (0.0 y -0.0 son ==); en listas y dicts, por su repr, que se guarda para no repetirlo."""
+    if type(x) is not type(y) or x != y:
+        return False
+    if isinstance(x, float):
+        return repr(x) == repr(y)
+    if not isinstance(x, (list, dict)):
+        return True
+    r = reprs.get(clave)
+    if r is None or r[0] is not x:
+        r = reprs[clave] = (x, repr(x))
+    return r[1] == repr(y)
 
 
 def filas(catalogo, base, actual, xv, hist=None, estac=frozenset()):
