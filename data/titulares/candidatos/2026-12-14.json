@@ -163,5 +163,159 @@
   "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
   "tema": "Actualidad",
   "fecha": "2026-12-14"
+ },
+ {
+  "id": "0271216cddd6",
+  "medio": "Levante-EMV",
+  "orientacion": 4.86,
+  "titular": "El comité de empresa de Ford exige que el nuevo ERTE garantice a la plantilla el 90 % del salario",
+  "url": "https://www.levante-emv.com/economia/2026/12/14/comite-empresa-ford-exige-nuevo-ford-almussafes-137479488.html",
+  "hora": "14 de diciembre a las 17:32",
+  "noticia": "El comité de empresa de Ford exige que el nuevo ERTE garantice a la plantilla el 90 % del salario",
+  "tema": "Economía",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "e5ea3c06dbac",
+  "medio": "La Razón",
+  "orientacion": 7.25,
+  "titular": "La plantilla de Ford insiste en reclamar el 90% de los salarios durante el futuro ERTE",
+  "url": "https://www.larazon.es/comunidad-valenciana/valencia/plantilla-ford-insiste-reclamar-90-salarios-futuro-erte_202612146b202eb5ecb81f0eaeeb5fd6.html",
+  "hora": "14 de diciembre a las 19:00",
+  "noticia": "El comité de empresa de Ford exige que el nuevo ERTE garantice a la plantilla el 90 % del salario",
+  "tema": "Economía",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "07b87b4daf36",
+  "medio": "El Comercio",
+  "orientacion": 5.15,
+  "titular": "Asturias supera los 2.300 casos activos de violencia machista, un 13% más que hace dos años",
+  "url": "https://www.elcomercio.es/asturias/asturias-supera-2300-casos-activos-violencia-machista-20261214180434-nt.html",
+  "hora": "14 de diciembre a las 18:04",
+  "noticia": "Asturias suma más de 2.300 casos de violencia machista bajo seguimiento policial",
+  "tema": "Sociedad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "6aa8e129067c",
+  "medio": "La Nueva España",
+  "orientacion": 5.4,
+  "titular": "Asturias suma más de 2.300 casos de violencia machista bajo seguimiento policial",
+  "url": "https://www.lne.es/asturias/2026/12/14/asturias-suma-2-300-casos-137487913.html",
+  "hora": "14 de diciembre a las 20:46",
+  "noticia": "Asturias suma más de 2.300 casos de violencia machista bajo seguimiento policial",
+  "tema": "Sociedad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "a6e13b7dc03c",
+  "medio": "laSexta",
+  "orientacion": 3.77,
+  "titular": "Redsys reconoce un ciberataque a 500.000 tarjetas durante Cyber Monday sin causar daños a clientes",
+  "url": "https://www.lasexta.com/noticias/economia/redsys-reconoce-ciberataque-500000-tarjetas-cyber-monday-causar-danos-clientes_202612146b206097a2718e0ca321ff00.html",
+  "hora": "14 de diciembre a las 22:33",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "dd73139d237d",
+  "medio": "RTVE",
+  "orientacion": 4.44,
+  "titular": "La plataforma de pagos Redsys reconoce un ciberataque el pasado 30 de noviembre que afectó a 500.000 tarjetas",
+  "url": "https://www.rtve.es/noticias/20261214/plataforma-pagos-redsys-reconoce-ciberataque-pasado-30-noviembre-pero-sin-danos-a-clientes/17357763.shtml",
+  "hora": "14 de diciembre a las 23:23",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "000d3d67dfc2",
+  "medio": "Ara",
+  "orientacion": 4.51,
+  "titular": "Un ciberataque a la red Redsys afecta datos de 500.000 tarjetas de crédito de bancos españoles",
+  "url": "https://es.ara.cat/economia/banca/redsys-red-utilizan-bancos-detecta-fraude-500-000-tarjetas_1_5943386.html",
+  "hora": "14 de diciembre a las 21:10",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "4e74af9075bd",
+  "medio": "El Correo",
+  "orientacion": 5.53,
+  "titular": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "url": "https://www.elcorreo.com/economia/ciberataque-redsys-compromete-datos-500000-tarjetas-bancarias-20261214215402-ntrc.html",
+  "hora": "14 de diciembre a las 22:22",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "5ec716b2ecba",
+  "medio": "Heraldo de Aragón",
+  "orientacion": 5.77,
+  "titular": "Un ciberataque a Redsys roba los datos bancarios de 500.000 tarjetas de crédito en España",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/14/ciberataque-redys-roba-datos-tarjetas-credito-bancos-espana-2077239.html",
+  "hora": "14 de diciembre a las 22:06",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "57a4afbc08ca",
+  "medio": "Faro de Vigo",
+  "orientacion": 6.11,
+  "titular": "Redsys sufrió un ciberataque en pleno Black Friday que comprometió los datos de 500.000 tarjetas bancarias en España",
+  "url": "https://www.farodevigo.es/economia/2026/12/14/redsys-sufrio-ciberataque-pleno-black-137489674.html",
+  "hora": "14 de diciembre a las 21:52",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "72f41842e5bf",
+  "medio": "OKdiario",
+  "orientacion": 7.64,
+  "titular": "Un ciberataque a Redsys en pleno Black Friday compromete los datos de 500.000 tarjetas bancarias en España",
+  "url": "https://okdiario.com/economia/ciberataque-redsys-pleno-black-friday-compromete-datos-500-000-tarjetas-bancarias-espana-21400864",
+  "hora": "14 de diciembre a las 21:16",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "a277db41cfec",
+  "medio": "COPE",
+  "orientacion": 7.78,
+  "titular": "Redsys reconoce un ciberataque a 500.000 tarjetas de crédito españolas exponiendo el número, el CVV y la fecha de caducidad",
+  "url": "https://www.cope.es/actualidad/tecnologia/noticias/redsys-reconoce-ciberataque-500-000-tarjetas-credito-espanolas-exponiendo-numero-cvv-fecha-caducidad-20261214_3493760.html",
+  "hora": "14 de diciembre a las 22:11",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "34fd1af541fc",
+  "medio": "Deia",
+  "orientacion": null,
+  "titular": "Redsys reconoce ciberataque a 500.000 tarjetas en Cyber Monday, pero sin daños para los clientes",
+  "url": "https://www.deia.eus/economia/2026/12/14/redsys-reconoce-ciberataque-500-000-11857227.html",
+  "hora": "14 de diciembre a las 22:29",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "b1b172c3c580",
+  "medio": "El Faro de Ceuta",
+  "orientacion": null,
+  "titular": "Redsys reconoce ciberataque a 500.000 tarjetas en Cyber Monday, pero sin daños a clientes",
+  "url": "https://elfarodeceuta.es/actualidad/sucesos/redsys-ciberataque-tarjetas-cyber-monday-clientes/",
+  "hora": "14 de diciembre a las 22:48",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
  }
 ]
