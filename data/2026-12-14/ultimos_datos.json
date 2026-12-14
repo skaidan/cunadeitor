@@ -2,149 +2,67 @@
  "ultimos_dias": 7,
  "lo_nuevo_en_la_web": {
   "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
-  "dia": "2026-12-12",
-  "nota": "En las últimas 24 horas no ha llegado ningún dato nuevo: esto es lo último que llegó.",
   "publicaciones": [
    {
-    "que_se_publico": "Instituto Nacional de Estadística",
+    "que_se_publico": "Producción de la construcción",
     "periodo": "octubre de 2026",
-    "llego_a_la_web": "2026-12-12, 2:11 (hora peninsular)",
+    "llego_a_la_web": "2026-12-14, 9:00 (hora peninsular)",
     "indicadores": [
      {
-      "id": "viajeros-transporte-urbano",
-      "nombre": "Viajeros del transporte urbano",
-      "ultimo_dato": "342.978 miles de viajeros (octubre de 2026, provisional)",
-      "en_un_anio": "Baja 1,3 % en un año",
-      "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
-      "enlace": "https://comovaespana.es/indicador/viajeros-transporte-urbano/"
-     },
-     {
-      "id": "viajeros-metro",
-      "nombre": "Viajeros del metro",
-      "ultimo_dato": "137.944 miles de viajeros (octubre de 2026, provisional)",
-      "en_un_anio": "Baja 1,5 % en un año",
-      "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
-      "enlace": "https://comovaespana.es/indicador/viajeros-metro/"
-     },
-     {
-      "id": "viajeros-autobus-urbano",
-      "nombre": "Viajeros del autobús urbano",
-      "ultimo_dato": "205.034 miles de viajeros (octubre de 2026, provisional)",
-      "en_un_anio": "Baja 1,2 % en un año",
-      "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
-      "enlace": "https://comovaespana.es/indicador/viajeros-autobus-urbano/"
-     },
-     {
-      "id": "viajeros-cercanias",
-      "nombre": "Viajeros de Cercanías",
-      "ultimo_dato": "52.111 miles de viajeros (octubre de 2026, provisional)",
-      "en_un_anio": "Baja 8,1 % en un año",
-      "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
-      "enlace": "https://comovaespana.es/indicador/viajeros-cercanias/"
+      "id": "produccion-construccion",
+      "nombre": "Producción de la construcción, variación anual",
+      "ultimo_dato": "-17,2 % (octubre de 2026, provisional)",
+      "en_un_anio": "Baja 52,5 puntos en un año",
+      "fuente": "INE, Índice de Producción de la Construcción",
+      "enlace": "https://comovaespana.es/indicador/produccion-construccion/"
      }
-    ],
-    "otros_indicadores": [
-     "viajeros-alta-velocidad"
     ]
    },
    {
     "que_se_publico": "Eurostat",
     "periodo": "2025",
-    "llego_a_la_web": "2026-12-12, 2:11 (hora peninsular)",
+    "llego_a_la_web": "2026-12-14, 5:59 (hora peninsular)",
     "indicadores": [
      {
-      "id": "dependencia-energetica",
-      "nombre": "Dependencia energética del exterior",
-      "ultimo_dato": "69,673 % (2025)",
-      "en_un_anio": "Sube 0,98 puntos en un año",
-      "contexto_historico": "Es el dato más alto desde 2022, cuando fue de 74,059 %.",
+      "id": "red-alta-velocidad",
+      "nombre": "Red de alta velocidad",
+      "ultimo_dato": "3.192 km (2025)",
+      "en_un_anio": "Sin cambios en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en 2008. En 2024 se registró la misma cifra.",
       "fuente": "Eurostat",
-      "enlace": "https://comovaespana.es/indicador/dependencia-energetica/"
-     }
-    ]
-   },
-   {
-    "que_se_publico": "Ministerio de Agricultura",
-    "periodo": "octubre de 2026",
-    "llego_a_la_web": "2026-12-12, 2:11 (hora peninsular)",
-    "indicadores": [
-     {
-      "id": "gasto-alimentacion-hogar",
-      "nombre": "Gasto en comida y bebida para casa por persona",
-      "ultimo_dato": "170 € (octubre de 2026)",
-      "en_un_anio": "Sube 1,8 % en un año",
-      "fuente": "Ministerio de Agricultura, Pesca y Alimentación, panel de consumo alimentario en hogares",
-      "enlace": "https://comovaespana.es/indicador/gasto-alimentacion-hogar/"
-     }
-    ]
-   },
-   {
-    "que_se_publico": "IMSERSO",
-    "periodo": "noviembre de 2026",
-    "llego_a_la_web": "2026-12-12, 2:11 (hora peninsular)",
-    "indicadores": [
-     {
-      "id": "dependencia-con-derecho",
-      "nombre": "Personas dependientes con derecho a ayuda",
-      "ultimo_dato": "1.937.449 personas (noviembre de 2026)",
-      "en_un_anio": "Sube 9,4 % en un año",
-      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en diciembre de 2018.",
-      "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual",
-      "enlace": "https://comovaespana.es/indicador/dependencia-con-derecho/"
+      "enlace": "https://comovaespana.es/indicador/red-alta-velocidad/"
      },
      {
-      "id": "dependencia-con-prestacion",
-      "nombre": "Personas dependientes que reciben ayuda",
-      "ultimo_dato": "1.829.636 personas (noviembre de 2026)",
-      "en_un_anio": "Sube 10,3 % en un año",
-      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en diciembre de 2018.",
-      "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual",
-      "enlace": "https://comovaespana.es/indicador/dependencia-con-prestacion/"
-     },
-     {
-      "id": "dependencia-lista-espera",
-      "nombre": "Lista de espera de la dependencia",
-      "ultimo_dato": "107.813 personas (noviembre de 2026)",
-      "en_un_anio": "Baja 4,1 % en un año",
-      "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual",
-      "enlace": "https://comovaespana.es/indicador/dependencia-lista-espera/"
-     },
-     {
-      "id": "dependencia-lista-espera-pct",
-      "nombre": "Dependientes con derecho que esperan la ayuda",
-      "ultimo_dato": "5,6 % (noviembre de 2026)",
-      "en_un_anio": "Baja 0,7 puntos en un año",
-      "contexto_historico": "Es el dato más bajo de toda la serie, que empieza en diciembre de 2018.",
-      "fuente": "IMSERSO, Sistema para la Autonomía y Atención a la Dependencia (SAAD): informe mensual",
-      "enlace": "https://comovaespana.es/indicador/dependencia-lista-espera-pct/"
-     }
-    ],
-    "otros_indicadores": [
-     "dependencia-dias-espera",
-     "dependencia-teleasistencia",
-     "dependencia-ayuda-domicilio",
-     "dependencia-residencial",
-     "dependencia-cuidados-familiares"
-    ]
-   },
-   {
-    "que_se_publico": "INE",
-    "periodo": "2026",
-    "llego_a_la_web": "2026-12-12, 2:11 (hora peninsular)",
-    "indicadores": [
-     {
-      "id": "empresas-activas",
-      "nombre": "Empresas activas",
-      "ultimo_dato": "3.356.719 empresas (2026)",
-      "en_un_anio": "Sube 1,4 % en un año",
-      "fuente": "INE, Directorio Central de Empresas (DIRCE)",
-      "enlace": "https://comovaespana.es/indicador/empresas-activas/"
+      "id": "red-ferroviaria",
+      "nombre": "Red ferroviaria",
+      "ultimo_dato": "16.306 km (2025)",
+      "en_un_anio": "Sube 0,3 % en un año",
+      "contexto_historico": "Es el dato más alto desde 2022, cuando fue de 16.421 km.",
+      "fuente": "Eurostat",
+      "enlace": "https://comovaespana.es/indicador/red-ferroviaria/"
      }
     ]
    }
   ]
  },
  "publicaciones": [
+  {
+   "fecha": "2026-12-14",
+   "hora": "09:00",
+   "que_se_publico": "Producción de la construcción",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "produccion-construccion",
+     "nombre": "Producción de la construcción, variación anual",
+     "ultimo_dato": "-17,2 % (octubre de 2026, provisional)",
+     "en_un_anio": "Baja 52,5 puntos en un año",
+     "fuente": "INE, Índice de Producción de la Construcción",
+     "enlace": "https://comovaespana.es/indicador/produccion-construccion/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-11",
    "hora": "09:00",
@@ -192,7 +110,7 @@
   }
  ],
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-13T14:55:35.000Z",
+ "datos_actualizados": "2026-12-14T08:23:49.355Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."

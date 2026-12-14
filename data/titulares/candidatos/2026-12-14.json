@@ -1,0 +1,90 @@
+[
+ {
+  "id": "c3b3aeaadf41",
+  "medio": "Cadena SER",
+  "orientacion": 3.54,
+  "titular": "Al menos 61 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
+  "url": "https://cadenaser.com/nacional/2026/12/14/al-menos-61-muertos-por-un-terremoto-de-magnitud-58-en-el-noroeste-de-china-cadena-ser/",
+  "hora": "14 de diciembre a las 07:13",
+  "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "1c7e1ec66a90",
+  "medio": "laSexta",
+  "orientacion": 3.77,
+  "titular": "Al menos 61 muertos en un terremoto de magnitud 5,8 en el noroeste de China",
+  "url": "https://www.lasexta.com/noticias/internacional/menos-61-muertos-terremoto-magnitud-58-noroeste-china_202612146b1f863e086add055feaec2b.html",
+  "hora": "14 de diciembre a las 07:01",
+  "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "3ee13a39e9be",
+  "medio": "RTVE",
+  "orientacion": 4.44,
+  "titular": "Un terremoto de magnitud 5,8 en el noroeste de China deja al menos 61 muertos y centenares de heridos",
+  "url": "https://www.rtve.es/noticias/20261214/terremoto-china-muertos/17355926.shtml",
+  "hora": "14 de diciembre a las 05:27",
+  "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "01f9281f8667",
+  "medio": "Faro de Vigo",
+  "orientacion": 6.11,
+  "titular": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "url": "https://www.farodevigo.es/mundo/2026/12/14/terremoto-magnitud-5-8-china-137455070.html",
+  "hora": "14 de diciembre a las 07:09",
+  "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "5dc2837936aa",
+  "medio": "Antena 3",
+  "orientacion": 6.42,
+  "titular": "Un terremoto de magnitud 5,8 sacude el noroeste de China deja al menos 61 muertos y decenas de heridos",
+  "url": "https://www.antena3.com/noticias/mundo/terremoto-magnitud-58-sacude-noroeste-china-deja-menos-39-muertos-decenas-heridos_202612146b1f7ffbecb81f0eaeeae274.html",
+  "hora": "14 de diciembre a las 06:34",
+  "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "de4f833cedd8",
+  "medio": "La Razón",
+  "orientacion": 7.25,
+  "titular": "Al menos 61 muertos y 121 heridos por un terremoto de magnitud 5,8 en el noroeste de China",
+  "url": "https://www.larazon.es/internacional/menos-16-muertos-terremoto-magnitud-58-noroeste-china_202612146b1f53d1ecb81f0eaeead15e.html",
+  "hora": "14 de diciembre a las 03:26",
+  "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "1bccb18c5c00",
+  "medio": "Deia",
+  "orientacion": null,
+  "titular": "Un terremoto de magnitud 5,8 en el noroeste de China deja al menos 39 muertos",
+  "url": "https://www.deia.eus/mundo/2026/12/14/terremoto-magnitud-5-8-noroeste-11853330.html",
+  "hora": "14 de diciembre a las 06:56",
+  "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "id": "bd4a183a3d98",
+  "medio": "Diario de León",
+  "orientacion": null,
+  "titular": "Un terremoto de 5,8 grados en China deja ya 61 muertos cientos de heridos",
+  "url": "https://www.diariodeleon.es/internacional/261214/2106019/aumenta-61-numero-muertos-terremoto-magnitud-5-8-noroeste-china.html",
+  "hora": "14 de diciembre a las 07:55",
+  "noticia": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-14"
+ }
+]

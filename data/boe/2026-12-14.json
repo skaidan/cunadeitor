@@ -1,0 +1,38 @@
+{
+ "fecha": "2026-12-14",
+ "seccion_i_total": 2,
+ "seccion_i": [
+  {
+   "identificador": "BOE-A-2026-26175",
+   "titulo": "Resolución de 10 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publican los nuevos precios de venta, antes de impuestos, de los gases licuados del petróleo por canalización.",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "epigrafe": "Productos petrolíferos. Precios",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26175"
+  },
+  {
+   "identificador": "BOE-A-2026-26176",
+   "titulo": "Resolución de 27 de noviembre de 2026, de la Mutualidad General de Funcionarias y Funcionarios Civiles del Estado, O.A., por la que se habilita la expedición y tramitación por medios electrónicos de los partes médicos para las situaciones de incapacidad temporal, riesgo durante el embarazo y riesgo durante la lactancia natural mediante el sistema repositorio electrónico de partes médicos de MUFACE (eParteIT).",
+   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+   "epigrafe": "Seguridad Social. Régimen Especial de los Funcionarios Civiles del Estado",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26176"
+  }
+ ],
+ "nombramientos_encontradas": 13,
+ "nombramientos_devueltas": 13,
+ "nombramientos": [
+  {
+   "identificador": "BOE-A-2026-26177",
+   "titulo": "Real Decreto 1096/2026, de 10 de diciembre, por el que se adjudica en propiedad la plaza de Magistrada de la Sala Segunda del Tribunal Supremo correspondiente al turno de especialista a doña Susana Polo García.",
+   "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+   "epigrafe": "Destinos",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26177"
+  },
+  {
+   "identificador": "BOE-A-2026-26178",
+   "titulo": "Real Decreto 1097/2026, de 10 de diciembre, por el que se adjudica en propiedad la plaza 7 de la Sección de lo Contencioso-Administrativo del Tribunal Central de Instancia al Magistrado don Eduardo Ángel Perdiguero Bautista.",
+   "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+   "epigrafe": "Destinos",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26178"
+  }
+ ]
+}

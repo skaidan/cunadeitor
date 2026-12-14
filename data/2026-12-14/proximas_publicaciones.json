@@ -2,22 +2,6 @@
  "desde_hoy_hasta": "14 días",
  "publicaciones": [
   {
-   "fecha": "2026-12-14",
-   "hora": "09:00",
-   "que_se_publica": "Producción de la construcción",
-   "periodo": "octubre de 2026",
-   "organismo": "INE",
-   "indicadores": [
-    {
-     "id": "produccion-construccion",
-     "nombre": "Producción de la construcción, variación anual"
-    }
-   ],
-   "la_web_lo_recoge": "a los pocos minutos de publicarse",
-   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
-   "avisame": "https://comovaespana.es/avisos/?tema=produccion-de-la-construccion"
-  },
-  {
    "fecha": "2026-12-15",
    "hora": "09:00",
    "que_se_publica": "IPC",
