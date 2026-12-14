@@ -776,6 +776,14 @@ NOTA_BASE = (f"La línea base es la edición archivada más cercana al {BASE_DIA
              "y no dicen qué es mejor: la valoración sale solo de lo que la web considera mejor para cada indicador.")
 
 
+def con_atom(html, href, titulo):
+    """Añade al <head> el <link rel="alternate"> de un feed Atom."""
+    return html.replace("</head>", f'<link rel="alternate" type="application/atom+xml" title="{escape(titulo, quote=True)}" href="{escape(href)}"></head>', 1)
+
+
+SUSCRIBETE = "Suscríbete (RSS/Atom)"
+
+
 def pagina_territorio(nivel, nombre):
     return f"{PREFIJO[nivel]}{slug(nombre)}.html"
 
@@ -851,9 +859,11 @@ def render_territorio(nivel, nombre, filas_, por_id, aviso):
     body = (f"<h1>{escape(nombre)} ({'comunidad autónoma' if nivel == 'comunidades' else 'provincia'})</h1>"
             f"<p><a href=\"index.html\">Todos los territorios</a></p><p class=\"aviso\">{escape(aviso)}</p>"
             f"<p>{escape(NOTA_BASE)}</p><p>{texto_recuento(f['val'] for f in filas_)}</p>"
-            f"<p><a href=\"{pagina_territorio(nivel, nombre)[:-5]}.csv\">Descargar CSV</a>. {escape(CITA_CSV)}</p>"
+            f"<p><a href=\"{pagina_territorio(nivel, nombre)[:-5]}.csv\">Descargar CSV</a>. {escape(CITA_CSV)} "
+            f"<a href=\"{pagina_territorio(nivel, nombre)[:-5]}.xml\">{SUSCRIBETE}</a>.</p>"
             + "".join(render_fila_territorio(nivel, f, por_id) for f in filas_))
-    return TERR_PAGE.format(title=escape(f"{nombre} · Legislatura"), body=body)
+    return con_atom(TERR_PAGE.format(title=escape(f"{nombre} · Legislatura"), body=body), f"{pagina_territorio(nivel, nombre)[:-5]}.xml",
+                    f"{nombre}: indicadores con dato nuevo")
 
 
 def render_territorios_index(tablas, aviso):
@@ -867,7 +877,8 @@ def render_territorios_index(tablas, aviso):
                          else "<p>Todavía no hay datos de este nivel.</p>"))
     body = (f"<h1>Balance de la legislatura por territorio</h1><p><a href=\"../index.html\">Informe de la legislatura</a> · <a href=\"diferencias.html\">Diferencias entre territorios</a></p>"
             f"<p class=\"aviso\">{escape(aviso)}</p><p>{escape(NOTA_BASE)}</p>"
-            f"<p><a href=\"datos.csv\">Descargar CSV de todos los territorios</a>. {escape(CITA_CSV)}</p>{secciones}")
+            f"<p><a href=\"datos.csv\">Descargar CSV de todos los territorios</a>. {escape(CITA_CSV)}</p>"
+            f"<p>Cada comunidad y cada provincia tiene su propio feed Atom ({SUSCRIBETE}) en su página, con los indicadores que cambian.</p>{secciones}")
     return TERR_PAGE.format(title="Por territorio · Legislatura", body=body)
 
 
@@ -1021,7 +1032,8 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
             f"<p class=\"aviso\">{escape(aviso)}</p>{novedades_html}"
             f"<p><a href=\"territorios/\">Por territorio</a>: el balance de cada comunidad autónoma y de cada provincia. "
             f"<a href=\"territorios/diferencias.html\">Diferencias entre territorios</a>: cuánto se separan entre sí. "
-            f"<a href=\"municipios/\">Municipios grandes y capitales</a> · <a href=\"europa.html\">España frente a la UE</a> · <a href=\"desgloses.html\">Desgloses por sexo y edad</a>.</p>"
+            f"<a href=\"municipios/\">Municipios grandes y capitales</a> · <a href=\"europa.html\">España frente a la UE</a> · <a href=\"desgloses.html\">Desgloses por sexo y edad</a> · "
+            f"<a href=\"../feed.xml\">{SUSCRIBETE}</a> a las novedades.</p>"
             f"<h2>Qué es la línea base</h2><p>El valor de cada indicador tal como estaba publicado el {BASE_DIA} (día de las elecciones). "
             f"Cada indicador usa la edición archivada más cercana al 29-N (la primera disponible, hasta el {BASE_LIMITE}); "
             f"las ediciones van del {min(b['edicion'] for b in base.values())} al {max(b['edicion'] for b in base.values())}. "
@@ -1038,7 +1050,7 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
             f"<table><tr><th>Área</th><th>Recuento</th></tr>{por_area}</table>"
             f"{render_sin_base(sin_base or {}, fs)}"
             f"<h2>Indicadores principales</h2><p>Gráficas: España (línea continua), media UE (discontinua) y línea base (vertical).</p>{prin}{politica}")
-    return PAGE.format(title="Informe de la legislatura", body=body)
+    return con_atom(PAGE.format(title="Informe de la legislatura", body=body), "../feed.xml", "Cuñadeitor: novedades")
 
 
 def main(root=pathlib.Path(".")):

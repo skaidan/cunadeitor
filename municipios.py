@@ -147,7 +147,7 @@ def render_csv(filas_, cabecera_extra=(), extra=()):
 
 
 def render_municipio(m, filas_, enlace, recogido, aviso):
-    from legislatura import CITA_CSV, TERR_PAGE, texto_recuento
+    from legislatura import CITA_CSV, SUSCRIBETE, TERR_PAGE, con_atom, texto_recuento
     marca = '<p class="aviso">Serie estacional con otro mes o trimestre que la línea base: sin serie por municipio, no se valora.</p>'
     cuerpo = "".join(
         f'<article id="{escape(f["id"])}"><h3>{escape(f["nombre"])}</h3>'
@@ -161,8 +161,10 @@ def render_municipio(m, filas_, enlace, recogido, aviso):
     body = (f"<h1>{escape(m['nombre'])} ({escape(m['provincia'])})</h1><p><a href=\"index.html\">Todos los municipios</a> · "
             f"<a href=\"{escape(enlace)}\">Ficha en ¿Cómo va España?</a></p><p class=\"aviso\">{escape(aviso)}</p>"
             f"<p>{escape(NOTA.format(recogido=recogido))}</p><p>{texto_recuento(f['val'] for f in filas_)}</p>"
-            f"<p><a href=\"{pagina(m)[:-5]}.csv\">Descargar CSV</a>. {escape(CITA_CSV)}</p>{cuerpo}")
-    return TERR_PAGE.format(title=escape(f"{m['nombre']} · Legislatura"), body=body)
+            f"<p><a href=\"{pagina(m)[:-5]}.csv\">Descargar CSV</a>. {escape(CITA_CSV)} "
+            f"<a href=\"{pagina(m)[:-5]}.xml\">{SUSCRIBETE}</a>.</p>{cuerpo}")
+    return con_atom(TERR_PAGE.format(title=escape(f"{m['nombre']} · Legislatura"), body=body), f"{pagina(m)[:-5]}.xml",
+                    f"{m['nombre']}: indicadores con dato nuevo")
 
 
 def miles(n):
@@ -171,7 +173,7 @@ def miles(n):
 
 def render_indice(tablas, recogido, aviso):
     """tablas: [(comunidad, [(municipio, filas)])]."""
-    from legislatura import CITA_CSV, TERR_PAGE, texto_recuento
+    from legislatura import CITA_CSV, SUSCRIBETE, TERR_PAGE, texto_recuento
     secciones = ""
     for comunidad, lista in tablas:
         filas_ = "".join(f"<tr><td><a href=\"{pagina(m)}\">{escape(m['nombre'])}</a></td><td>{miles(m['poblacion'])}</td>"
@@ -181,6 +183,7 @@ def render_indice(tablas, recogido, aviso):
     body = (f"<h1>Municipios grandes y capitales</h1><p><a href=\"../index.html\">Informe de la legislatura</a></p>"
             f"<p class=\"aviso\">{escape(aviso)}</p><p>{escape(NOTA.format(recogido=recogido))}</p>"
             f"<p><a href=\"datos.csv\">Descargar CSV de todos los municipios</a>. {escape(CITA_CSV)}</p>"
+            f"<p>Cada municipio tiene su propio feed Atom ({SUSCRIBETE}) en su página, con los indicadores que cambian.</p>"
             f"{secciones or '<p>Todavía no hay datos.</p>'}")
     return TERR_PAGE.format(title="Municipios · Legislatura", body=body)
 

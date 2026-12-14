@@ -36,15 +36,15 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1797180842.2869568,
-    "seen": 1797180866.6529472,
-    "ast_hash": "007c4ac4854675eadc8c1e6b12f10cd5",
+    "mtime": 1797196049.809371,
+    "seen": 1797196060.1064243,
+    "ast_hash": "c7734f149b03dd0b6cdaabf99ea861c7",
     "semantic_hash": ""
   },
   "PLAN.md": {
-    "mtime": 1797180842.2879572,
-    "seen": 1797180866.6529472,
-    "ast_hash": "fb7f8f5d94780490647b4e62e616728e",
+    "mtime": 1797196049.809371,
+    "seen": 1797196060.1064243,
+    "ast_hash": "1ac60aae741da0813a4e14e7c2b4e146",
     "semantic_hash": ""
   },
   "README.md": {
@@ -66,21 +66,21 @@
     "semantic_hash": ""
   },
   ".claude/agents/Explore.md": {
-    "mtime": 1797180817.2979014,
-    "seen": 1797180866.6529472,
-    "ast_hash": "acd53ef9260e54c8169b97ab77cecd24",
+    "mtime": 1797196049.809371,
+    "seen": 1797196060.1064243,
+    "ast_hash": "272eb451a21e8cb8f6ed9e337ab90761",
     "semantic_hash": ""
   },
   ".claude/agents/coder.md": {
-    "mtime": 1797180817.2838686,
-    "seen": 1797180866.6529472,
-    "ast_hash": "04b4eeeb70fe47526e4465c13e8a3b7d",
+    "mtime": 1797196049.809371,
+    "seen": 1797196060.1064243,
+    "ast_hash": "f0cb731252409d41880b68c273abcd53",
     "semantic_hash": ""
   },
   "legislatura.py": {
-    "mtime": 1797175319.9669065,
-    "seen": 1797177073.1329799,
-    "ast_hash": "5d64d52bc4bb7de7690738074186d3d3",
+    "mtime": 1797195466.9591107,
+    "seen": 1797196060.1064243,
+    "ast_hash": "d3619b363cc39156f90271e8f432865b",
     "semantic_hash": ""
   },
   "test_legislatura.py": {
@@ -90,9 +90,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/diario.yml": {
-    "mtime": 1797180842.2849517,
-    "seen": 1797180866.6529472,
-    "ast_hash": "0d4e29ef91c24cf6167e9f25ae4b9249",
+    "mtime": 1797196049.809371,
+    "seen": 1797196060.1064243,
+    "ast_hash": "792cb259c60a1045a351e7b937ced17e",
     "semantic_hash": ""
   },
   "memoria.py": {
@@ -138,9 +138,9 @@
     "semantic_hash": ""
   },
   "feed.py": {
-    "mtime": 1797175319.9639063,
-    "seen": 1797177073.1329799,
-    "ast_hash": "9dcd54a31d88dbf6de13a39f3465ae80",
+    "mtime": 1797195455.4650545,
+    "seen": 1797196060.1064243,
+    "ast_hash": "aed13845f393813d4faa7b8cc4fcfb9f",
     "semantic_hash": ""
   },
   "test_feed.py": {
@@ -162,15 +162,15 @@
     "semantic_hash": ""
   },
   "metodologia.py": {
-    "mtime": 1797178619.332221,
-    "seen": 1797180866.6529472,
-    "ast_hash": "06861e5ca9f88d02fe944315e37de07a",
+    "mtime": 1797196049.809371,
+    "seen": 1797196060.1064243,
+    "ast_hash": "1e9a21942fb1c434bad34991f6e24cbf",
     "semantic_hash": ""
   },
   "municipios.py": {
-    "mtime": 1797174089.2807121,
-    "seen": 1797175164.056547,
-    "ast_hash": "e88bd51e4930cd2361557acacc9bcd86",
+    "mtime": 1797195466.9601116,
+    "seen": 1797196060.1064243,
+    "ast_hash": "f9df0593e8b5a5a2caf71e9b7b9ffbf9",
     "semantic_hash": ""
   },
   "oficial.py": {
@@ -219,6 +219,18 @@
     "mtime": 1797180854.8523564,
     "seen": 1797180866.6529472,
     "ast_hash": "f7408b6b2153aaf6475c394f18abf1f9",
+    "semantic_hash": ""
+  },
+  "feed_territorios.py": {
+    "mtime": 1797195991.4635563,
+    "seen": 1797196060.1064243,
+    "ast_hash": "725f075df0d7fca5e73c973b509110a0",
+    "semantic_hash": ""
+  },
+  "test_feed_territorios.py": {
+    "mtime": 1797196055.2245693,
+    "seen": 1797196060.1064243,
+    "ast_hash": "a5057a4a9b2e732800c493fad3d41c54",
     "semantic_hash": ""
   }
 }

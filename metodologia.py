@@ -129,7 +129,8 @@ def seccion_datos():
             f"indicadores principales, la serie actual con la de su edición base; la sección <a href=\"memoria/\">Memoria</a> lista los periodos cuyo valor "
             f"cambió, sin valorarlos. También guarda las previsiones frente a lo que pasó y las encuestas frente a las elecciones. "
             f"La fuente Atom (<a href=\"feed.xml\">feed.xml</a>) recoge las novedades de los últimos {DIAS_FEED} días, y cada semana completa tiene su "
-            f"<a href=\"semanal/\">resumen semanal</a> con el cambio neto de los datos, calculado solo con lo guardado.</p>")
+            f"<a href=\"semanal/\">resumen semanal</a> con el cambio neto de los datos, calculado solo con lo guardado. Cada comunidad, provincia y municipio con página "
+            f"tiene además su propio feed Atom (junto a su página), con los indicadores que cambian frente a su última aparición en ese territorio.</p>")
 
 
 def seccion_limitaciones():

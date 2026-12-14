@@ -338,14 +338,17 @@ def entradas(root, hoy):
     return sorted((e for e in todas if desde <= e["fecha"] <= hoy.isoformat()), key=lambda e: (e["fecha"], e["id"]), reverse=True)
 
 
-def render(es, hoy):
-    actualizado = f"{es[0]['fecha'] if es else hoy.isoformat()}T00:00:00Z"
+def render(es, hoy, id_=TAG, titulo="Cuñadeitor",
+           subtitulo="Novedades, récords, titulares verificados, revisiones de los datos y resumen semanal de ¿Cómo va España? (CC BY 4.0)",
+           propio=f"{BASE_URL}feed.xml", alterno=BASE_URL, vacio=None):
+    """Atom 1.0. Por defecto, el feed principal; vacio: fecha de `updated` si no hay entradas (por defecto, hoy)."""
+    actualizado = f"{es[0]['fecha'] if es else vacio or hoy.isoformat()}T00:00:00Z"
     items = "".join(
         f"<entry><id>{escape(e['id'])}</id><title>{escape(e['titulo'])}</title><updated>{e['fecha']}T00:00:00Z</updated>"
         f"<link href=\"{escape(e['enlace'])}\"/><content type=\"html\">{escape(e['html'])}</content></entry>\n" for e in es)
     return (f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
-            f"<id>{TAG}</id><title>Cuñadeitor</title><subtitle>Novedades, récords, titulares verificados, revisiones de los datos y resumen semanal de ¿Cómo va España? (CC BY 4.0)</subtitle>\n"
-            f'<updated>{actualizado}</updated><link rel="self" href="{BASE_URL}feed.xml"/><link rel="alternate" href="{BASE_URL}"/>'
+            f"<id>{escape(id_)}</id><title>{escape(titulo)}</title><subtitle>{escape(subtitulo)}</subtitle>\n"
+            f'<updated>{actualizado}</updated><link rel="self" href="{escape(propio)}"/><link rel="alternate" href="{escape(alterno)}"/>'
             f"<author><name>Cuñadeitor</name></author>\n{items}</feed>\n")
 
 
