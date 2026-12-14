@@ -8,6 +8,7 @@ Entradas, solo de los últimos 30 días:
   revisiones  por día: periodos ya publicados cuyo valor cambió entre copias (memoria.py)
   boe         por día: leyes, leyes orgánicas y reales decretos-ley estatales y nombramientos o ceses por real decreto (oficial.py)
   parametros  por día de copia con cambios frente a la copia anterior (la primera, frente a la base) (oficial.py)
+  bolsillo    por día en que llega un mes nuevo de inflación por tipo de hogar: todos los hogares, antes → ahora (bolsillo.py)
   gobierno    por día: personas que entran, salen o cambian de cargo entre dos copias de `gobierno` (legislatura.py)
   semanal     una por semana ISO completa (lunes a domingo) con copias, con fecha del lunes siguiente; la página es semanal.py
 Uso: python3 feed.py   (sin red; estado.py se ejecuta después)
@@ -19,6 +20,7 @@ from html import escape
 
 from legislatura import cargar_copias, leer, novedades, slug, valoracion
 from memoria import revisiones
+from bolsillo import copias_bolsillo, pct as pct_es, por_clave
 from oficial import ESTATALES, cargar_boe, clasificar, copias_parametros, diferencias, enlace, fecha_es
 from titulares import cargar_candidatos, ficheros
 
@@ -192,6 +194,24 @@ def entradas_parametros(root, tope=MAX_LISTA):
     return out
 
 
+def entradas_bolsillo(root, tope=MAX_LISTA):
+    """Una entrada cuando el periodo de la inflación por hogar cambia frente a la copia anterior (la primera, frente a la base)."""
+    previo, out = leer(root / "data" / "legislatura" / "bolsillo-base.json").get("hogares"), []
+    for fecha, datos in copias_bolsillo(root):
+        h = datos.get("hogares")
+        if not h:
+            continue
+        if previo and previo["periodo"] != h["periodo"]:
+            antes = por_clave(previo)
+            items = [f"<li>{escape(nombre)}: {escape(pct_es(antes[c][1])) if c in antes else 'no estaba'} → {escape(pct_es(valor))}</li>"
+                     for c, (nombre, valor) in por_clave(h).items()]
+            html = (f"<p>Inflación por tipo de hogar (cálculo propio de ¿Cómo va España?, no una estadística oficial), de {escape(previo['periodo'])} "
+                    f"a {escape(h['periodo'])}, con el IPC oficial al lado. No se valora.</p>" + lista(items, len(items), tope))
+            out.append(entrada("bolsillo", fecha, None, f"Inflación por tipo de hogar de {h['periodo']}", f"{BASE_URL}bolsillo.html", html))
+        previo = h
+    return out
+
+
 def personas(g):
     """{nombre: cargo} del presidente y los ministros de un bloque `gobierno`."""
     out = {m["nombre"]: m.get("cargo") for m in g.get("ministros") or [] if m.get("nombre")}
@@ -223,7 +243,7 @@ def entradas_gobierno(root, tope=MAX_LISTA):
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 SECCIONES = [("novedades", "Datos nuevos: cambio neto de la semana (la valoración es frente a la línea base del 29-N)"),
              ("records", "Récords"), ("revisiones", "Revisiones de datos"), ("titulares", "Titulares verificados"),
-             ("boe", "BOE"), ("parametros", "Parámetros oficiales"), ("gobierno", "Gobierno")]
+             ("boe", "BOE"), ("parametros", "Parámetros oficiales"), ("bolsillo", "El bolsillo"), ("gobierno", "Gobierno")]
 
 
 def clave_semana(lunes):
@@ -263,7 +283,7 @@ def contexto(root, tope=None):
     return {"copias": copias, "base": base, "nombres": nombres, "estac": frozenset(i for i, e in est.items() if e["estacional"]),
             "records": entradas_records(copias, base, nombres), "titulares": entradas_titulares(root, tope),
             "revisiones": entradas_revisiones(copias, base, tope, nombres), "boe": entradas_boe(root, tope),
-            "parametros": entradas_parametros(root, tope), "gobierno": entradas_gobierno(root, tope), "tope": tope}
+            "parametros": entradas_parametros(root, tope), "bolsillo": entradas_bolsillo(root, tope), "gobierno": entradas_gobierno(root, tope), "tope": tope}
 
 
 def contenido_semana(root, lunes, ctx=None):
@@ -299,7 +319,7 @@ def contenido_semana(root, lunes, ctx=None):
     for e in sorted((e for e in ctx["records"] if ini <= e["fecha"] <= fin), key=lambda e: e["fecha"]):
         records[e["id"].rsplit("/", 1)[-1]] = e  # el último de cada indicador
     secciones["records"] = {"n": len(records), "partes": [(e["titulo"], e["html"]) for e in records.values()]}
-    for k in ("revisiones", "titulares", "boe", "parametros", "gobierno"):
+    for k in ("revisiones", "titulares", "boe", "parametros", "bolsillo", "gobierno"):
         es = sorted((e for e in ctx[k] if ini <= e["fecha"] <= fin), key=lambda e: e["fecha"])
         secciones[k] = {"n": sum(e["html"].count("<li>") for e in es), "partes": [(e["titulo"], e["html"]) for e in es]}
     return {"clave": clave_semana(lunes), "lunes": lunes, "domingo": lunes + datetime.timedelta(days=6), "comparacion": comparacion,
@@ -333,7 +353,7 @@ def entradas(root, hoy):
     nombres = nombres_indicadores(root)
     todas = (entradas_novedades(copias, base, frozenset(i for i, e in est.items() if e["estacional"]), nombres=nombres)
              + entradas_records(copias, base, nombres) + entradas_titulares(root) + entradas_revisiones(copias, base, nombres=nombres)
-             + entradas_boe(root) + entradas_parametros(root) + entradas_gobierno(root) + entradas_semanales(root, hoy))
+             + entradas_boe(root) + entradas_parametros(root) + entradas_bolsillo(root) + entradas_gobierno(root) + entradas_semanales(root, hoy))
     desde = (hoy - datetime.timedelta(days=DIAS)).isoformat()
     return sorted((e for e in todas if desde <= e["fecha"] <= hoy.isoformat()), key=lambda e: (e["fecha"], e["id"]), reverse=True)
 

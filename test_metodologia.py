@@ -11,6 +11,7 @@ import legislatura as L
 import memoria
 import metodologia as M
 import municipios
+import bolsillo as B
 import oficial
 import promesas
 import titulares
@@ -23,17 +24,17 @@ class Metodologia(unittest.TestCase):
             M.main(root)
         return (root / "site" / "metodologia.html").read_text(encoding="utf-8")
 
-    def test_sin_data_genera_las_siete_secciones_con_las_constantes(self):
+    def test_sin_data_genera_las_ocho_secciones_con_las_constantes(self):
         with tempfile.TemporaryDirectory() as t:
             html = self.generar(pathlib.Path(t))
-        for ancla in ("linea-base", "valoracion", "verificacion", "ia", "datos-guardados", "limitaciones", "fuentes"):
+        for ancla in ("linea-base", "valoracion", "verificacion", "ia", "datos-guardados", "limitaciones", "bolsillo", "fuentes"):
             self.assertIn(f'id="{ancla}"', html)
             self.assertIn(f'href="#{ancla}"', html)
         for texto in (oficial.fecha_es(L.BASE_DIA), oficial.fecha_es(L.BASE_LIMITE), oficial.fecha_es(oficial.BOE_DESDE),
                       M.num(L.UMBRAL_ESTACIONAL), M.num(L.CORRELACION_MINIMA), M.miles(municipios.UMBRAL),
                       str(oficial.LIMITE), str(oficial.DIAS_RECIENTES), str(titulares.MAX_CIFRAS_TITULAR),
                       M.pct(verificar.TOLERANCIA["exacta"]), M.pct(verificar.TOLERANCIA["aproximada"]),
-                      "CC BY 4.0", "https://github.com/skaidan/cunadeitor", "no por qué ni quién lo causó", "No calcula"):
+                      M.miles(B.IMPORTE), M.miles(B.HIPOTECA["capital"]), "bolsillo-base.json", "CC BY 4.0", "https://github.com/skaidan/cunadeitor", "no por qué ni quién lo causó", "No calcula"):
             self.assertIn(texto, html)
         self.assertNotIn("indicadores tienen línea base", html)  # sin linea-base.json se omite la frase
 

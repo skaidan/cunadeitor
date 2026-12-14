@@ -17,8 +17,8 @@ COPIAS = [("resumen_de_espana", "Resumen de España"), ("ultimos_datos", "Últim
           ("proximas_publicaciones", "Próximas publicaciones"), ("indicadores", "Indicadores"),
           ("territorios", "Territorios"), ("territorios-balance", "Balance por territorio"), ("ue", "España frente a la UE"),
           ("desgloses", "Desgloses por sexo y edad"), ("municipios", "Municipios"), ("politica", "Política"),
-          ("previsiones", "Previsiones"), ("parametros", "Parámetros oficiales")]
-SOLO_SI_CAMBIA = {"previsiones", "parametros"}  # memoria.py y oficial.py solo las guardan cuando cambian: un día sin copia es normal
+          ("previsiones", "Previsiones"), ("parametros", "Parámetros oficiales"), ("bolsillo", "El bolsillo")]
+SOLO_SI_CAMBIA = {"previsiones", "parametros", "bolsillo"}  # memoria.py, oficial.py y bolsillo.py solo las guardan cuando cambian: un día sin copia es normal
 
 BLOQUES = {
     "legislatura": {"linea_base": "Línea base", "actual": "Dato actual", "territorios_base": "Territorios: base",
@@ -31,6 +31,8 @@ BLOQUES = {
     "memoria": {"series_base": "Series de la base", "encuestas": "Encuestas", "previsiones": "Previsiones"},
     "titulares": {"recogida": "Recogida de titulares"},
     "oficial": {"boe": "BOE diario", "parametros_base": "Parámetros oficiales: base", "parametros": "Parámetros oficiales: copia diaria"},
+    "bolsillo": {"hogares": "Inflación por tipo de hogar", "comunidades": "Inflación por comunidad", "vida": "Lo que ha subido la vida",
+                 "sueldo": "Salario mínimo frente a precios", "vivienda": "Vivienda (cotejo con la calculadora)"},
 }
 ESPERADO_BASE = ("Se pide con el historial del MCP, que empieza después del 29-N: sin historial anterior no se puede saber cómo estaba "
                  "el indicador. Se reintenta en cada ejecución.")
@@ -47,7 +49,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;
 .peor{{color:#a00}}.mejor{{color:#060}}.sin_datos{{color:#666}}
 .aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
 </head><body>
-<nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="buscar.html">Buscar</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a> · <a href="informes/">Informes anteriores</a></nav>
+<nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="buscar.html">Buscar</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a> · <a href="informes/">Informes anteriores</a></nav>
 {body}
 <footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Estado a {hoy}.</p></footer></body></html>
 """

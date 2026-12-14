@@ -27,10 +27,6 @@ def terr(periodo, **v):
     return {"comunidades": t, "provincias": t}
 
 
-def dato_m(periodo, valor, en_espana=("encima", 50, 100, None)):
-    return ["x", [periodo, valor, f"{valor} %", list(en_espana)]][1]
-
-
 def ficha_m(**datos):
     return {"recogido_el": "2026-12-10", "enlace": "https://e/x", "datos": datos}
 
@@ -79,6 +75,17 @@ class FeedTerritorios(unittest.TestCase):
         self.assertIn("puesto 3.º de 19 → 2.º de 19", html)
         self.assertIn("frente a la línea base: mejor", html)
         self.assertIn("legislatura/territorios/ccaa-madrid.html#x", html)
+
+    def test_entrada_de_un_dia_pasado_se_valora_con_el_dato_de_ese_dia(self):
+        self.dia("2026-12-11", {"x": terr("2026-Q1", Madrid=(3, 10.0))})
+        self.dia("2026-12-12", {"x": terr("2026-Q2", Madrid=(3, 9.0))})  # baja: mejor frente a la base (10,0)
+        self.dia("2026-12-13", {"x": terr("2026-Q3", Madrid=(3, 12.0))})  # hoy sube: peor
+        self.generar()
+        por_dia = {e.find("a:updated", NS).text[:10]: e.find("a:content", NS).text for e in self.entradas("territorios/ccaa-madrid.xml")[1]}
+        self.assertIn("frente a la línea base: mejor", por_dia["2026-12-12"])
+        self.assertIn("9.0 %", por_dia["2026-12-12"])
+        self.assertNotIn("peor", por_dia["2026-12-12"])
+        self.assertIn("frente a la línea base: peor", por_dia["2026-12-13"])
 
     def test_solo_cambia_el_puesto_no_es_novedad(self):
         self.dia("2026-12-11", {"x": terr("2026-Q1", Madrid=(3, 10.0))})

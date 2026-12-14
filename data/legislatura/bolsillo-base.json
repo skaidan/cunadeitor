@@ -1,0 +1,216 @@
+{
+ "hogares": {
+  "periodo": "octubre de 2026",
+  "ipc": {
+   "inflacion_pct": 4.9
+  },
+  "todos": {
+   "grupo": "Todos los hogares",
+   "clave": "todos",
+   "inflacion_pct": 4.8,
+   "diferencia": -0.1,
+   "gasto": 2257
+  },
+  "secciones": [
+   {
+    "clave": "segun_la_renta",
+    "titulo": "Según la renta",
+    "hogares": [
+     {
+      "grupo": "El 20 % con menos renta",
+      "clave": "q1",
+      "inflacion_pct": 4.6,
+      "diferencia": -0.3,
+      "gasto": 1530.07
+     },
+     {
+      "grupo": "Segundo quintil",
+      "clave": "q2",
+      "inflacion_pct": 4.8,
+      "diferencia": -0.1,
+      "gasto": 1861.47
+     },
+     {
+      "grupo": "Quintil central",
+      "clave": "q3",
+      "inflacion_pct": 4.8,
+      "diferencia": -0.1,
+      "gasto": 2101.86
+     },
+     {
+      "grupo": "Cuarto quintil",
+      "clave": "q4",
+      "inflacion_pct": 4.8,
+      "diferencia": -0.1,
+      "gasto": 2564.98
+     },
+     {
+      "grupo": "El 20 % con más renta",
+      "clave": "q5",
+      "inflacion_pct": 4.8,
+      "diferencia": -0.1,
+      "gasto": 3098.94
+     }
+    ]
+   },
+   {
+    "clave": "segun_la_edad_de_quien_mas_aporta",
+    "titulo": "Según la edad de quien más aporta",
+    "hogares": [
+     {
+      "grupo": "Menos de 30 años",
+      "clave": "menos-30",
+      "inflacion_pct": 4.4,
+      "diferencia": -0.5,
+      "gasto": 1970.33
+     },
+     {
+      "grupo": "De 30 a 44 años",
+      "clave": "30-44",
+      "inflacion_pct": 4.7,
+      "diferencia": -0.2,
+      "gasto": 2369.38
+     },
+     {
+      "grupo": "De 45 a 64 años",
+      "clave": "45-64",
+      "inflacion_pct": 4.8,
+      "diferencia": -0.1,
+      "gasto": 2526.94
+     },
+     {
+      "grupo": "65 años o más",
+      "clave": "65-mas",
+      "inflacion_pct": 4.8,
+      "diferencia": -0.1,
+      "gasto": 1823.32
+     }
+    ]
+   },
+   {
+    "clave": "segun_el_tipo_de_hogar",
+    "titulo": "Según el tipo de hogar",
+    "hogares": [
+     {
+      "grupo": "Persona sola de menos de 65 años",
+      "clave": "sola-menos-65",
+      "inflacion_pct": 4.9,
+      "diferencia": 0,
+      "gasto": 1487.18
+     },
+     {
+      "grupo": "Persona sola de 65 años o más",
+      "clave": "sola-65",
+      "inflacion_pct": 4.6,
+      "diferencia": -0.3,
+      "gasto": 1235.1
+     },
+     {
+      "grupo": "Pareja sin hijos",
+      "clave": "pareja-sin-hijos",
+      "inflacion_pct": 4.8,
+      "diferencia": -0.1,
+      "gasto": 2288.73
+     },
+     {
+      "grupo": "Pareja con un hijo",
+      "clave": "pareja-1-hijo",
+      "inflacion_pct": 4.8,
+      "diferencia": -0.1,
+      "gasto": 2637.97
+     },
+     {
+      "grupo": "Pareja con dos hijos",
+      "clave": "pareja-2-hijos",
+      "inflacion_pct": 4.8,
+      "diferencia": -0.1,
+      "gasto": 3211.15
+     },
+     {
+      "grupo": "Pareja con tres o más hijos",
+      "clave": "pareja-3-hijos",
+      "inflacion_pct": 4.8,
+      "diferencia": -0.1,
+      "gasto": 3343.46
+     },
+     {
+      "grupo": "Un adulto con hijos",
+      "clave": "monoparental",
+      "inflacion_pct": 4.7,
+      "diferencia": -0.2,
+      "gasto": 1970.12
+     },
+     {
+      "grupo": "Otro tipo de hogar",
+      "clave": "otros",
+      "inflacion_pct": 4.6,
+      "diferencia": -0.3,
+      "gasto": 2592.3
+     }
+    ]
+   },
+   {
+    "clave": "segun_la_vivienda",
+    "titulo": "Según la vivienda",
+    "hogares": [
+     {
+      "grupo": "En propiedad, ya pagada",
+      "clave": "propiedad",
+      "inflacion_pct": 4.9,
+      "diferencia": 0,
+      "gasto": 2142.27
+     },
+     {
+      "grupo": "En propiedad, con hipoteca",
+      "clave": "hipoteca",
+      "inflacion_pct": 4.9,
+      "diferencia": 0,
+      "gasto": 2581.47
+     },
+     {
+      "grupo": "De alquiler",
+      "clave": "alquiler",
+      "inflacion_pct": 4.3,
+      "diferencia": -0.6,
+      "gasto": 2254.79
+     },
+     {
+      "grupo": "Cedida gratis o casi",
+      "clave": "cedida",
+      "inflacion_pct": 4.9,
+      "diferencia": 0,
+      "gasto": 1721.51
+     }
+    ]
+   }
+  ],
+  "aviso": "Cálculo propio de ¿Cómo va España?, no una estadística oficial: los índices oficiales del IPC de 45 subgrupos (INE) ponderados con lo que gasta cada tipo de hogar según la Encuesta de Presupuestos Familiares 2025 (INE). Para el conjunto de los hogares da 4,8 % frente al 4,9 % oficial en octubre de 2026. Dilo siempre como cálculo propio y da el IPC oficial al lado.",
+  "recogido": "2026-12-14"
+ },
+ "comunidades": {
+  "periodo": "octubre de 2026",
+  "espana": 4.9,
+  "comunidades": {
+   "Galicia": 5.3,
+   "Castilla y León": 5.3,
+   "Castilla-La Mancha": 5.3,
+   "Murcia": 5.2,
+   "Cantabria": 5.2,
+   "Extremadura": 5.1,
+   "Madrid": 5.1,
+   "Baleares": 4.9,
+   "Comunidad Valenciana": 4.8,
+   "Navarra": 4.8,
+   "País Vasco": 4.8,
+   "Cataluña": 4.8,
+   "Asturias": 4.7,
+   "La Rioja": 4.6,
+   "Aragón": 4.5,
+   "Canarias": 4.5,
+   "Andalucía": 4.4,
+   "Ceuta": 4.2,
+   "Melilla": 4.1
+  },
+  "recogido": "2026-12-14"
+ }
+}

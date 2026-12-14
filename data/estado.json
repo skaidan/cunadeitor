@@ -178,6 +178,38 @@
     "n_fallos": 0,
     "fallos": {}
    }
+  },
+  "bolsillo": {
+   "hogares": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "comunidades": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "vida": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "sueldo": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "vivienda": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   }
   }
  },
  "mcp": {

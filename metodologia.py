@@ -10,6 +10,7 @@ from html import escape
 
 import municipios
 from feed import DIAS as DIAS_FEED
+from bolsillo import DESDE as DESDE_BOLSILLO, HIPOTECA, IMPORTE, PISO_M2, ingredientes, periodo_es, ultimos_indicadores
 from legislatura import BASE_DIA, BASE_LIMITE, CORRELACION_MINIMA, UMBRAL_ESTACIONAL, leer
 from oficial import BOE_DESDE, DIAS_RECIENTES, LIMITE as LIMITE_BOE, fecha_es
 from titulares import MAX_CIFRAS_TITULAR
@@ -21,7 +22,7 @@ PAGE = """<!DOCTYPE html>
 <title>Metodología</title>
 <style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
 .aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body><nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="buscar.html">Buscar</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
+</head><body><nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="buscar.html">Buscar</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
 {body}
 <footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Código: <a href="{repo}">{repo}</a></p></footer></body></html>
 """
@@ -148,22 +149,46 @@ def seccion_limitaciones():
             f"<li>La web se actualiza una vez al día, por la mañana. Un dato publicado después aparecerá al día siguiente.</li></ul>")
 
 
+def seccion_bolsillo(ing=None):
+    """ing: ingredientes del último indicadores.json guardado (para decir sus periodos); None si no hay."""
+    sueldo = escape(periodo_es(ing["sueldo"]["periodo"])) if ing else "un periodo anterior al del IPC"
+    mezcla = (f"El piso mezcla el precio del {escape(periodo_es(ing['precio']['periodo']))} con el salario medio de {sueldo}." if ing
+              else "El piso mezcla el precio de un periodo con el salario medio de otro anterior.")
+
+    return (f"<h2 id=\"bolsillo\">7. El bolsillo</h2>"
+            f"<p>La página <a href=\"bolsillo.html\">El bolsillo</a> reúne cuatro bloques. No valora nada y son ejemplos, no recomendaciones ni estadísticas oficiales.</p><ul>"
+            f"<li><strong>Inflación por tipo de hogar.</strong> Cálculo propio de ¿Cómo va España?: los índices del IPC por subgrupos (INE) ponderados con lo que gasta "
+            f"cada tipo de hogar según la Encuesta de Presupuestos Familiares (INE), con el IPC oficial al lado. La base es el primer dato recogido, fijado una vez en "
+            f"<code>data/legislatura/bolsillo-base.json</code>: el MCP no archiva este cálculo, así que no es el valor del 29-N. Mientras el mes sea el mismo que el de la base, "
+            f"la página dice que todavía no hay un mes nuevo. La calculadora «Tu inflación» puede dar otra cifra para el mismo hogar porque aplica la subida de 13 grupos enteros del IPC y este cálculo usa 45 subgrupos; no es un error de ninguna de las dos. La inflación por comunidad es el IPC oficial de cada comunidad, no un cálculo por hogar. "
+            f"No se mezclan.</li>"
+            f"<li><strong>Lo que ha subido la vida.</strong> {miles(IMPORTE)} € desde {' y desde '.join(str(d) for d in DESDE_BOLSILLO)} hasta el último IPC (el mismo mes del año de partida y "
+            f"de llegada), con la calculadora del MCP, que solo da el cálculo de hoy; si el último IPC es un avance del INE, se avisa.</li>"
+            f"<li><strong>Salario mínimo frente a precios.</strong> El salario mínimo mensual (14 pagas) del mes de partida y del de llegada sale de la serie guardada, y el poder de compra "
+            f"lo da la calculadora. No se usa el salario medio: su último dato guardado es de {sueldo} y el IPC llega a un mes posterior, así que compararía periodos distintos.</li>"
+            f"<li><strong>Vivienda.</strong> Cuota de una hipoteca de ejemplo ({miles(HIPOTECA['capital'])} € a {HIPOTECA['anos']} años, euríbor a 12 meses de la media mensual más "
+            f"{HIPOTECA['diferencial']:.0f} punto, préstamo francés sin comisiones ni seguros) y años de salario medio para un piso de {PISO_M2} m², calculados aquí con los "
+            f"indicadores guardados, en la base del 29-N y ahora. El «ahora» se coteja con la calculadora (la del piso con sus propios precio y sueldo, para probar también los ingredientes) y, si difiere más del redondeo, "
+            f"se conserva el último «ahora» cotejado, con su fecha, y si nunca hubo uno, no se publica. {mezcla}</li></ul>"
+            f"<p>Un fallo del MCP no pone el job en rojo: la página usa la última copia buena y dice de cuándo es. La copia diaria solo se guarda si algo cambia.</p>")
+
+
 def seccion_fuentes():
-    return (f"<h2 id=\"fuentes\">7. Fuentes y licencia</h2>"
+    return (f"<h2 id=\"fuentes\">8. Fuentes y licencia</h2>"
             f"<p>Los datos vienen de <a href=\"https://comovaespana.es/\">¿Cómo va España?</a> a través de su MCP "
             f"(<a href=\"https://comovaespana.es/mcp\">comovaespana.es/mcp</a>), que a su vez cita cada fuente oficial (INE, Eurostat, Banco de España, "
             f"BOE, Congreso y otras). Se reutilizan con la licencia <strong>CC BY 4.0</strong>: se puede copiar y reutilizar citando la fuente. "
             f"El código es público: <a href=\"{REPO}\">{REPO}</a>. Si encuentras un error, abre una incidencia allí.</p>")
 
 
-def render(base, sin_base):
+def render(base, sin_base, ing=None):
     indice = "".join(f"<li><a href=\"#{a}\">{t}</a></li>" for a, t in (
         ("linea-base", "Qué es la línea base"), ("valoracion", "Cómo se valora"), ("verificacion", "Verificación de declaraciones, titulares y promesas"),
         ("ia", "Qué hace una IA y qué no"), ("datos-guardados", "Qué guardamos y las revisiones"), ("limitaciones", "Limitaciones conocidas"),
-        ("fuentes", "Fuentes y licencia")))
+        ("bolsillo", "El bolsillo"), ("fuentes", "Fuentes y licencia")))
     body = ("<h1>Metodología</h1><p>Cómo se calculan las cifras de esta web y qué parte hace una IA.</p>"
             f"<ol>{indice}</ol>" + seccion_base(base, sin_base) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
-            + seccion_datos() + seccion_limitaciones() + seccion_fuentes())
+            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_fuentes())
     return PAGE.format(body=body, repo=escape(REPO))
 
 
@@ -171,7 +196,7 @@ def main(root=pathlib.Path(".")):
     leg = root / "data" / "legislatura"
     out = root / "site" / "metodologia.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(render(leer(leg / "linea-base.json"), leer(leg / "sin-linea-base.json")), encoding="utf-8")
+    out.write_text(render(leer(leg / "linea-base.json"), leer(leg / "sin-linea-base.json"), ingredientes(ultimos_indicadores(root))), encoding="utf-8")
     print(f"ok: {out}")
 
 

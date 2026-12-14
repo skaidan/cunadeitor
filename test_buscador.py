@@ -119,6 +119,10 @@ class Pagina(unittest.TestCase):
         self.assertIn("replaceState", self.html)
         self.assertIn('fetch("buscar.json")', self.html)
 
+    def test_el_bolsillo_esta_en_el_indice_y_en_el_menu(self):
+        self.assertIn("bolsillo.html", {u for _, u, _ in B.PAGINAS})
+        self.assertIn('href="bolsillo.html">Bolsillo</a>', self.html)
+
     def test_nav_enlaza_paginas_del_indice(self):
         paginas = {u for _, u, _ in B.PAGINAS} | {"./", "buscar.html"}
         for href in re.findall(r'href="([^"]+)"', re.search(r"<nav>(.*?)</nav>", self.html, re.S)[1]):
