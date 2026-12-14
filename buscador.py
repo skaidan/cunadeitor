@@ -15,6 +15,7 @@ import erratas
 from afondo import TEMAS
 from legislatura import leer, nombres_territorios, pagina_territorio, slug
 from oficial import copias_parametros
+import pagina
 
 MAX_RESULTADOS = 50
 LEG = "legislatura/"
@@ -42,16 +43,8 @@ PAGINAS = [  # (título, URL, contexto)
 ]
 NOMBRE_NIVEL = {"comunidades": "Comunidad", "provincias": "Provincia"}
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Buscar</title>
-<style>body{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}
-input[type=search]{font:inherit;padding:.3rem;width:min(30rem,100%)}button{font:inherit;padding:.3rem .8rem}
-li{margin:.4rem 0}.tipo{background:#eee;border-radius:3px;padding:0 .4rem;font-size:.85em}
-.aviso{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #a00}</style>
-</head><body>
-<nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="fondo/">A fondo</a> · <a href="buscar.html">Buscar</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
-<h1>Buscar</h1>
+PAGE = (pagina.abrir("", "Buscar", "Buscar", css="input[type=search]{width:min(30rem,100%)}button{padding:.3rem .8rem}li{margin:.4rem 0}.tipo{background:#eee;border-radius:3px;padding:0 .4rem;font-size:.85em}.aviso{border-left-color:#a00}")
+        + """<h1>Buscar</h1>
 <form id="formulario" action="buscar.html" method="get" role="search">
 <label for="q">Indicadores, territorios, municipios y páginas</label><br>
 <input id="q" name="q" type="search" autocomplete="off"> <button type="submit">Buscar</button>
@@ -65,8 +58,7 @@ li{margin:.4rem 0}.tipo{background:#eee;border-radius:3px;padding:0 .4rem;font-s
 <script>
 %%SCRIPT%%
 </script>
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="metodologia.html">Metodología</a> · <a href="erratas.html">Erratas</a></p></footer></body></html>
-"""
+""" + pagina.cerrar('<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="metodologia.html">Metodología</a> · <a href="erratas.html">Erratas</a></p>'))
 
 SCRIPT = """var MAX = %%MAX%%;
 function normalizar(s) { return String(s).normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase(); }

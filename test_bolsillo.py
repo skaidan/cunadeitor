@@ -1,3 +1,4 @@
+import re
 import datetime
 import json
 import pathlib
@@ -280,7 +281,7 @@ class Recogida(Base):
 
     def test_sin_valorar_ni_colores(self):
         self.ejecutar(falso())
-        html = self.pagina()
+        html = re.sub(r"<style>.*?</style>", "", self.pagina(), flags=re.S)  # el estilo común sí lleva color en los enlaces
         for palabra in ("class=\"mejor\"", "class=\"peor\"", "color:"):
             self.assertNotIn(palabra, html)
 

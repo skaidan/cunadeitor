@@ -16,6 +16,7 @@ from collections import defaultdict
 from html import escape
 
 from cunadeitor import call_tool
+import pagina
 
 UNIDADES = re.compile(r"\b(miles de millones|mil millones|billones|billón|billon|millones|millón|millon|miles|mil)\b")
 FACTOR = {"miles de millones": 1e9, "mil millones": 1e9, "billones": 1e12, "billón": 1e12, "billon": 1e12,
@@ -160,17 +161,8 @@ def fila(cifra, r):
             f"<td>{dato_html}</td><td>{escape(r.get('explicacion', ''))}</td></tr>")
 
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title>
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
-.coincide{{color:#060}}.no_coincide{{color:#a00}}.no_comprobable{{color:#666}}</style>
-</head><body><nav><a href="../">Inicio</a></nav>
-{body}
-<footer><p>Cotejo con <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Cada veredicto es sobre una cifra o un hecho,
-no sobre si la persona miente. <a href="index.html">Todas las verificaciones</a> · <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p></footer></body></html>
-"""
+PAGE = pagina.Plantilla(pagina.plantilla('../', 'Verificaciones', '{title}', '<p>Cotejo con <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Cada veredicto es sobre una cifra o un hecho,\nno sobre si la persona miente. <a href="index.html">Todas las verificaciones</a> · <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p>',
+                                      css='.coincide{color:#060}.no_coincide{color:#a00}.no_comprobable{color:#666}'))
 
 
 def fila_afirmacion(a, r):

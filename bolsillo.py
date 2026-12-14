@@ -21,6 +21,7 @@ from html import escape
 
 from cunadeitor import call_tool
 from legislatura import anotar, guardar, leer, motivo
+import pagina
 
 DESDE = (2019, 2023)  # años de partida de «lo que ha subido la vida»; el último sirve también para el salario mínimo
 IMPORTE = 1000
@@ -36,17 +37,8 @@ N_HOGARES = {"segun_la_renta": 5, "segun_la_edad_de_quien_mas_aporta": 4, "segun
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 TRIMESTRES = {"1": "primer", "2": "segundo", "3": "tercer", "4": "cuarto"}
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>El bolsillo</title>
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
-.aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body>
-<nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="fondo/">A fondo</a> · <a href="buscar.html">Buscar</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a> · <a href="informes/">Informes anteriores</a></nav>
-{body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0), con el IPC y la Encuesta de Presupuestos Familiares del INE. <a href="metodologia.html#bolsillo">Metodología</a> · <a href="erratas.html">Erratas</a></p></footer></body></html>
-"""
+PAGE = pagina.Plantilla(pagina.plantilla('', 'Bolsillo', 'El bolsillo', '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0), con el IPC y la Encuesta de Presupuestos Familiares del INE. <a href="metodologia.html#bolsillo">Metodología</a> · <a href="erratas.html">Erratas</a></p>',
+                                      css=''))
 
 
 class RespuestaInvalida(RuntimeError):

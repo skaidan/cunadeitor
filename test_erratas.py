@@ -144,7 +144,7 @@ class Pies(unittest.TestCase):
 
     def test_no_esta_en_el_menu(self):
         for html in (M.PAGE.format(body="b", repo="r"), E.PAGE.format(body="b")):
-            self.assertNotIn("erratas.html", re.search(r"<nav>.*?</nav>", html, re.S).group(0))
+            self.assertNotIn("erratas.html", re.search(r"<nav[^>]*>.*?</nav>", html, re.S).group(0))
 
 
 class Integraciones(Base):

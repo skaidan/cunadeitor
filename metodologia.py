@@ -16,17 +16,11 @@ from legislatura import BASE_DIA, BASE_LIMITE, CORRELACION_MINIMA, UMBRAL_ESTACI
 from oficial import BOE_DESDE, DIAS_RECIENTES, LIMITE as LIMITE_BOE, fecha_es
 from titulares import MAX_CIFRAS_TITULAR
 from verificar import TOLERANCIA
+import pagina
 
 REPO = "https://github.com/skaidan/cunadeitor"
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Metodología</title>
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-.aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body><nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="fondo/">A fondo</a> · <a href="buscar.html">Buscar</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
-{body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Código: <a href="{repo}">{repo}</a> · <a href="erratas.html">Erratas</a></p></footer></body></html>
-"""
+PAGE = pagina.Plantilla(pagina.plantilla('', 'Metodología', 'Metodología', '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Código: <a href="{repo}">{repo}</a> · <a href="erratas.html">Erratas</a></p>',
+                                      css=''))
 
 
 def num(x):
@@ -191,8 +185,26 @@ def seccion_afondo():
             f"El texto de esa licencia se guarda con los datos, en el campo <code>textos.licencia</code> de <code>data/legislatura/fondo-base/electricidad.json</code>.</li></ul>")
 
 
+def seccion_accesibilidad():
+    return ("<h2 id=\"accesibilidad\">9. Accesibilidad</h2>"
+            "<p>Lo que se ha comprobado:</p><ul>"
+            "<li>Que ninguna página se sale de la pantalla a 375 píxeles de ancho: el 15-12-2026 se midieron en Edge las 280 páginas generadas con los datos del 14-12-2026 "
+            "y ninguna se sale. Es una medición hecha a mano con el navegador, no un test automático. Las tablas anchas se desplazan dentro de su caja.</li>"
+            "<li>Que cada página tiene un solo título principal, que los encabezados no se saltan niveles, que el contenido va dentro de un único <code>&lt;main&gt;</code>, "
+            "que hay un enlace «Saltar al contenido» y que las tablas marcan sus cabeceras de columna y de fila (los tests lo repasan en todas las páginas).</li>"
+            "<li>Que los colores del texto y de las líneas de las gráficas tienen un contraste mínimo de 4,5 a 1 en el texto y de 3 a 1 en las líneas (se calcula en un test), "
+            "y que la valoración («mejor», «peor», «sin cambio») siempre va escrita, no solo en color.</li>"
+            "<li>Que los enlaces y los campos tienen un contorno visible al recibir el foco del teclado y que el menú se parte en varias líneas con botones de al menos 24 píxeles de alto. "
+            "Esto se ha comprobado en el estilo. El salto al contenido se probó con el teclado en la portada, el informe de la legislatura y el buscador; "
+            "el resto de las páginas no se ha recorrido con el teclado.</li>"
+            "<li>Que las gráficas llevan una descripción en texto.</li></ul>"
+            "<p>Lo que no se ha comprobado: no se ha probado con lectores de pantalla ni con otras tecnologías de apoyo, y no hay una auditoría externa. "
+            "No afirmamos que la web cumpla ninguna norma de accesibilidad. Si encuentras una barrera, avísanos abriendo una incidencia en "
+            f"<a href=\"{REPO}/issues\">{REPO}/issues</a>.</p>")
+
+
 def seccion_fuentes():
-    return (f"<h2 id=\"fuentes\">9. Fuentes y licencia</h2>"
+    return (f"<h2 id=\"fuentes\">10. Fuentes y licencia</h2>"
             f"<p>Los datos vienen de <a href=\"https://comovaespana.es/\">¿Cómo va España?</a> a través de su MCP "
             f"(<a href=\"https://comovaespana.es/mcp\">comovaespana.es/mcp</a>), que a su vez cita cada fuente oficial (INE, Eurostat, Banco de España, "
             f"BOE, Congreso y otras). Se reutilizan con la licencia <strong>CC BY 4.0</strong>: se puede copiar y reutilizar citando la fuente. "
@@ -204,10 +216,10 @@ def render(base, sin_base, ing=None):
     indice = "".join(f"<li><a href=\"#{a}\">{t}</a></li>" for a, t in (
         ("linea-base", "Qué es la línea base"), ("valoracion", "Cómo se valora"), ("verificacion", "Verificación de declaraciones, titulares y promesas"),
         ("ia", "Qué hace una IA y qué no"), ("datos-guardados", "Qué guardamos y las revisiones"), ("limitaciones", "Limitaciones conocidas"),
-        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("fuentes", "Fuentes y licencia")))
+        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
     body = ("<h1>Metodología</h1><p>Cómo se calculan las cifras de esta web y qué parte hace una IA.</p>"
             f"<ol>{indice}</ol>" + seccion_base(base, sin_base) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
-            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_fuentes())
+            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_accesibilidad() + seccion_fuentes())
     return PAGE.format(body=body, repo=escape(REPO))
 
 

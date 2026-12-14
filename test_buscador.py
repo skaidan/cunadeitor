@@ -114,7 +114,7 @@ class Pagina(unittest.TestCase):
         self.assertIn('aria-live="polite"', self.html)
         self.assertIn("<noscript>", self.html)
         self.assertIn('href="metodologia.html"', self.html)
-        self.assertIn('href="buscar.html">Buscar</a>', self.html)
+        self.assertIn('href="buscar.html" aria-current="page">Buscar</a>', self.html)
         self.assertIn(f"var MAX = {B.MAX_RESULTADOS};", self.html)
         self.assertIn("replaceState", self.html)
         self.assertIn('fetch("buscar.json")', self.html)
@@ -125,7 +125,7 @@ class Pagina(unittest.TestCase):
 
     def test_nav_enlaza_paginas_del_indice(self):
         paginas = {u for _, u, _ in B.PAGINAS} | {"./", "buscar.html"}
-        for href in re.findall(r'href="([^"]+)"', re.search(r"<nav>(.*?)</nav>", self.html, re.S)[1]):
+        for href in re.findall(r'href="([^"]+)"', re.search(r"<nav[^>]*>(.*?)</nav>", self.html, re.S)[1]):
             self.assertIn(href, paginas)
 
 

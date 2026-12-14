@@ -16,24 +16,15 @@ from html import escape
 
 from cunadeitor import call_tool
 from legislatura import BASE_DIA, guardar, leer, motivo
+import pagina
 
 TIPOS = ("indicador", "ley", "otra")
 SENTIDOS = ("sube", "baja", "alcanzar")
 ESTADOS = [("cumplida", "cumplida"), ("en_camino", "en camino"), ("sin_avance", "sin avance"), ("en_contra", "en contra"),
            ("vencida", "vencida"), ("sin_datos", "sin datos"), ("pendiente", "pendiente de revisar")]
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Promesas electorales</title>
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
-article{{border-top:1px solid #ccc;padding:.5rem 0}}blockquote{{margin:.3rem 0;color:#333}}
-.cumplida,.en_camino{{color:#060}}.en_contra,.vencida{{color:#a00}}.sin_avance,.sin_datos,.pendiente{{color:#666}}</style>
-</head><body><nav><a href="../">Inicio</a></nav>
-{body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). El estado de las promesas con indicador es
-un cálculo sobre la línea base del 29-11-2026 y no atribuye el resultado a nadie. <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p></footer></body></html>
-"""
+PAGE = pagina.Plantilla(pagina.plantilla('../', 'Promesas', 'Promesas electorales', '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). El estado de las promesas con indicador es\nun cálculo sobre la línea base del 29-11-2026 y no atribuye el resultado a nadie. <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p>',
+                                      css='blockquote{margin:.3rem 0;color:#333}.cumplida,.en_camino{color:#060}.en_contra,.vencida{color:#a00}.sin_avance,.sin_datos,.pendiente{color:#666}'))
 
 
 def estado_indicador(base, actual, obj, hoy):

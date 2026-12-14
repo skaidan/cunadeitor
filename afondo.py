@@ -22,24 +22,15 @@ from html import escape
 from bolsillo import MESES, RespuestaInvalida, es_num, es_txt, exigir, fecha_es, num, pct, periodo_es, puntos, sin_instrucciones
 from cunadeitor import call_tool
 from legislatura import anotar, guardar, leer, motivo
+import pagina
 
 DIAS = 7
 ESPERA_AVISO = 8  # estado.py avisa si pasan más de estos días sin una ejecución
 LICENCIA = "Datos de ¿Cómo va España? (CC BY 4.0), de las fuentes oficiales citadas."
 AZUL, NARANJA = "#1a73b8", "#c0562b"  # validados con la skill dataviz (CVD ΔE ≥ 20, contraste ≥ 3:1)
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{titulo}</title>
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
-td.n,th.n{{text-align:right}}.tabla{{overflow-x:auto}}svg{{max-width:100%;height:auto}}
-.aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body>
-<nav><a href="../">Inicio</a> · <a href="../legislatura/">Legislatura</a> · <a href="../verificaciones/">Verificaciones</a> · <a href="../promesas/">Promesas</a> · <a href="../memoria/">Memoria</a> · <a href="../titulares/">Titulares</a> · <a href="../semanal/">Semanal</a> · <a href="../bolsillo.html">Bolsillo</a> · <a href="./">A fondo</a> · <a href="../buscar.html">Buscar</a> · <a href="../estado.html">Estado</a> · <a href="../metodologia.html">Metodología</a> · <a href="../informes/">Informes anteriores</a></nav>
-{body}
-<footer><p>{pie} <a href="../metodologia.html#afondo">Metodología</a> · <a href="../erratas.html">Erratas</a></p></footer></body></html>
-"""
+PAGE = pagina.Plantilla(pagina.plantilla('../', 'A fondo', '{titulo}', '<p>{pie} <a href="../metodologia.html#afondo">Metodología</a> · <a href="../erratas.html">Erratas</a></p>',
+                                      css='td.n,th.n{text-align:right}'))
 
 
 # --- validación -------------------------------------------------------------------------------------------------------

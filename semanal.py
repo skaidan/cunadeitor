@@ -13,19 +13,10 @@ from html import escape
 
 from feed import BASE_URL, clave_semana, contenido_semana, contexto, rango_semana, semanas
 from oficial import fecha_es
+import pagina
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title>
-<link rel="alternate" type="application/atom+xml" title="Cuñadeitor" href="../feed.xml">
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
-.aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body>
-<nav><a href="../">Inicio</a> · <a href="../legislatura/">Legislatura</a> · <a href="../verificaciones/">Verificaciones</a> · <a href="../promesas/">Promesas</a> · <a href="../memoria/">Memoria</a> · <a href="../titulares/">Titulares</a> · <a href="./">Semanal</a> · <a href="../bolsillo.html">Bolsillo</a> · <a href="../fondo/">A fondo</a> · <a href="../buscar.html">Buscar</a> · <a href="../estado.html">Estado</a> · <a href="../metodologia.html">Metodología</a> · <a href="../informes/">Informes anteriores</a></nav>
-{body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a> · <a href="../feed.xml">Suscríbete (RSS/Atom)</a></p></footer></body></html>
-"""
+PAGE = pagina.Plantilla(pagina.plantilla('../', 'Semanal', '{title}', '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a> · <a href="../feed.xml">Suscríbete (RSS/Atom)</a></p>',
+                                      css='', head='<link rel="alternate" type="application/atom+xml" title="Cuñadeitor" href="../feed.xml">\n'))
 
 
 def fechas_es(texto):

@@ -10,6 +10,7 @@ import pathlib
 import sys
 import urllib.request
 from html import escape
+import pagina
 
 URL = "https://comovaespana.es/mcp"
 SNAPSHOT_TOOLS = ["resumen_de_espana", "ultimos_datos", "proximas_publicaciones"]
@@ -67,35 +68,22 @@ def render(day, data, p=""):
     agenda = "".join(
         f"<li>{escape(p['fecha'])} {escape(p.get('hora', ''))} · {escape(p['que_se_publica'])} "
         f"({escape(p['periodo'])}, {escape(p['organismo'])})</li>" for p in proximas.get("publicaciones", []))
-    return f"""<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cuñadeitor · {day}</title>
-<link rel="alternate" type="application/atom+xml" title="Cuñadeitor" href="{p}feed.xml">
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left}}</style>
-</head><body>
-<nav><a href="{p or './'}">Inicio</a> · <a href="{p}legislatura/">Legislatura</a> · <a href="{p}verificaciones/">Verificaciones</a> · <a href="{p}promesas/">Promesas</a> · <a href="{p}memoria/">Memoria</a> · <a href="{p}titulares/">Titulares</a> · <a href="{p}semanal/">Semanal</a> · <a href="{p}bolsillo.html">Bolsillo</a> · <a href="{p}fondo/">A fondo</a> · <a href="{p}buscar.html">Buscar</a> · <a href="{p}estado.html">Estado</a> · <a href="{p}metodologia.html">Metodología</a> · <a href="{p}informes/">Informes anteriores</a></nav>
-<h1>¿Cómo va España? · {day}</h1>
+    cuerpo = f"""<h1>¿Cómo va España? · {day}</h1>
 <form action="{p}buscar.html" method="get" role="search"><label for="q">Buscar indicadores, territorios y páginas</label> <input id="q" name="q" type="search"> <button type="submit">Buscar</button></form>
 <h2>Cifras principales</h2>
 <table><tr><th>Indicador</th><th>Último dato</th><th>En un año</th><th>Fuente</th></tr>{rows}</table>
 <h2>Publicado en los últimos días</h2><ul>{publicado}</ul>
 <h2>Próximas publicaciones</h2><ul>{agenda}</ul>
-<p>Seguimiento oficial: <a href="{p}boe.html">BOE diario</a> · <a href="{p}parametros.html">Parámetros oficiales</a></p>
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="{p}feed.xml">Suscríbete (RSS/Atom)</a> · <a href="{p}erratas.html">Erratas</a></p></footer>
-</body></html>
-"""
+<p>Seguimiento oficial: <a href="{p}boe.html">BOE diario</a> · <a href="{p}parametros.html">Parámetros oficiales</a></p>"""
+    pie = f'<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="{p}feed.xml">Suscríbete (RSS/Atom)</a> · <a href="{p}erratas.html">Erratas</a></p>'
+    cabecera = pagina.abrir(p, "Informes anteriores" if p else "Inicio", f"Cuñadeitor · {day}", head=f'<link rel="alternate" type="application/atom+xml" title="Cuñadeitor" href="{p}feed.xml">\n')
+    return pagina.preparar(cabecera + cuerpo + pagina.cerrar(pie))
 
 
 def render_indice(days):
     items = "".join(f'<li><a href="{d}.html">{d}</a></li>' for d in days)
-    return f"""<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cuñadeitor · Informes</title></head><body>
-<nav><a href="../">Inicio</a></nav>
-<h1>Informes anteriores</h1><ul>{items}</ul>
-</body></html>
-"""
+    pie = '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="../erratas.html">Erratas</a></p>'
+    return pagina.abrir("../", "Informes anteriores", "Cuñadeitor · Informes") + f"<h1>Informes anteriores</h1><ul>{items}</ul>" + pagina.cerrar(pie)
 
 
 def generar_informes(out):

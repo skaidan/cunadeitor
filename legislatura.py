@@ -23,6 +23,7 @@ from html import escape
 from cunadeitor import call_tool, read_resource
 from desgloses import POR_ID, recoger, render_desgloses
 import municipios as M
+import pagina
 
 BASE_DIA = "2026-11-29"
 BASE_LIMITE = "2026-12-06"  # una edición posterior a esta ya no es «la del 29-N»
@@ -41,19 +42,9 @@ HIST_COLS = ["fecha_vista", "id", "periodo", "valor", "revisado"]
 CSV_COLS = ["id", "nombre", "seccion", "unidad", "base_periodo", "base_valor", "edicion_base", "actual_periodo",
             "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion", "interanual_base", "interanual_ahora"]
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title>
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
-article{{border-top:1px solid #ccc;padding:.5rem 0}}svg{{max-width:100%;height:auto}}
-.mejor{{color:#060}}.peor{{color:#a00}}.sin_cambio,.sin_dato_nuevo,.sin_valorar,.sin_datos{{color:#666}}
-.aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body><nav><a href="../">Inicio</a></nav>
-{body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0); cada indicador cita su fuente.
-<a href="index.html">Informe de la legislatura</a> · <a href="datos.csv">datos.csv</a> · <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p></footer></body></html>
-"""
+CSS_PAGE = ".mejor{color:#060}.peor{color:#a00}.sin_cambio,.sin_dato_nuevo,.sin_valorar,.sin_datos{color:#666}"
+PIE_PAGE = '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0); cada indicador cita su fuente.\n<a href="index.html">Informe de la legislatura</a> · <a href="datos.csv">datos.csv</a> · <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p>'
+PAGE = pagina.Plantilla(pagina.plantilla("../", "Legislatura", "{title}", PIE_PAGE, css=CSS_PAGE))
 
 
 def redondear(x, decimales):
@@ -628,9 +619,9 @@ def bloque_territorios(tb, th, mejor_si):
     return f"<ul>{out}</ul>" if out else ""
 
 
-def render_indicador(f, terr=None):
+def render_indicador(f, terr=None, nivel=3):
     c, b, a, x = f["c"], f["b"], f["a"], f["xv"]
-    cuerpo = f'<h3><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></h3>'
+    cuerpo = f'<h{nivel}><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></h{nivel}>'
     if b and a:
         cuerpo += (f"<p>Línea base (edición {escape(b['edicion'])}): {escape(b['texto'])} → ahora: {escape(a['texto'])}. "
                    f"{('Cambio: ' + escape(f['cambio']) + '. ') if f['cambio'] else ''}"
@@ -793,13 +784,14 @@ def render_area(area, fs, aviso, consulta):
     body = (f"<h1>{escape(area)}</h1><p><a href=\"index.html\">Volver al resumen</a></p>"
             f"<p class=\"aviso\">{escape(aviso)}</p><p>{texto_recuento(f['val'] for f in fs)}</p>"
             f"<p>Contexto desde el inicio del Gobierno (17-11-2023) hasta el día de la consulta ({escape(consulta)}).</p>"
-            + "".join(render_indicador(f) for f in fs))
+            + "".join(render_indicador(f, nivel=2) for f in fs))
     return PAGE.format(title=escape(f"{area} · Legislatura"), body=body)
 
 
-TERR_PAGE = (PAGE.replace('href="../"', 'href="../../"').replace('href="index.html"', 'href="../index.html"')
-             .replace('href="datos.csv"', 'href="../datos.csv"').replace('href="../metodologia.html"', 'href="../../metodologia.html"')
-             .replace('href="../erratas.html"', 'href="../../erratas.html"'))  # una carpeta más abajo que el resto de la legislatura
+# una carpeta más abajo que el resto de la legislatura
+TERR_PAGE = pagina.Plantilla(pagina.plantilla("../../", "Legislatura", "{title}", PIE_PAGE.replace('href="index.html"', 'href="../index.html"')
+                                              .replace('href="datos.csv"', 'href="../datos.csv"').replace('href="../metodologia.html"', 'href="../../metodologia.html"')
+                                              .replace('href="../erratas.html"', 'href="../../erratas.html"'), css=CSS_PAGE))
 NOTA_BASE = (f"La línea base es la edición archivada más cercana al {BASE_DIA} (29-N) de cada indicador. "
              "Solo se muestran los indicadores con datos para este nivel territorial; los puestos siguen el orden indicado "
              "y no dicen qué es mejor: la valoración sale solo de lo que la web considera mejor para cada indicador.")
@@ -852,7 +844,7 @@ def render_fila_territorio(nivel, f, por_id):
     orden = (th or tb)["orden"]
     es = " → ".join(escape(t["espana"]) if t and t.get("espana") else "sin dato" for t in (tb, th))
     marca = '<p class="aviso">' + escape(MARCA_ESTACIONAL_TERR) + '</p>' if f.get("ritmo") else ""
-    return (f'<article id="{escape(f["id"])}"><h3><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></h3>'
+    return (f'<article id="{escape(f["id"])}"><h2><a href="{escape(c["enlace"])}">{escape(c["nombre"])}</a></h2>'
             f"<p>Línea base: {antes} → ahora: {ahora}. {('Cambio: ' + escape(f['cambio']) + '. ') if f['cambio'] else ''}"
             f"Valoración del indicador: <strong class=\"{f['val']}\">{escape(f['val'].replace('_', ' '))}</strong></p>"
             f"{marca}"

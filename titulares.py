@@ -18,6 +18,7 @@ from html import escape
 
 from cunadeitor import call_tool
 from legislatura import anotar, fijar, guardar, leer, motivo
+import pagina
 
 TEMAS = ("economia", "politica", "sociedad", "actualidad")
 MAX_CIFRAS = 20  # por llamada a comprobar_cifras
@@ -35,17 +36,8 @@ RE_NO_CIFRA = re.compile(rf"\b\d+\s+años\b|\b(?:lunes|martes|miércoles|jueves|
 RE_NUM = re.compile(r"\d[\d.,]*")
 RE_UNIDAD = re.compile(r"%|por ciento|millon|mil millones|miles de|euros?\b|€|\bpuntos?\b|dólares|toneladas|kilómetros|\bbillon", re.I)
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Titulares con cifras</title>
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
-.coincide{{color:#060}}.no_coincide{{color:#a00}}.no_comprobable{{color:#666}}
-.aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body><nav><a href="../">Inicio</a></nav>
-{body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). {cita} <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p></footer></body></html>
-"""
+PAGE = pagina.Plantilla(pagina.plantilla('../', 'Titulares', 'Titulares con cifras', '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). {cita} <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p>',
+                                      css='.coincide{color:#060}.no_coincide{color:#a00}.no_comprobable{color:#666}'))
 
 
 def id_titular(medio, titular, url):

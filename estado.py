@@ -13,6 +13,7 @@ from afondo import ESPERA_AVISO, TEMAS
 from cunadeitor import call_tool
 from legislatura import guardar, leer, motivo
 from titulares import ficheros, pendientes
+import pagina
 
 COPIAS = [("resumen_de_espana", "Resumen de España"), ("ultimos_datos", "Últimos datos publicados"),
           ("proximas_publicaciones", "Próximas publicaciones"), ("indicadores", "Indicadores"),
@@ -44,18 +45,8 @@ ESPERADO_TERR = ("Las bases y el balance territoriales se piden en el periodo ex
 ESPERADOS = {("legislatura", "linea_base"): ESPERADO_BASE,
              **{("legislatura", b): ESPERADO_TERR for b in ("territorios_base", "territorios_hoy", "balance_base", "balance_hoy")}}
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Estado de los datos</title>
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
-.peor{{color:#a00}}.mejor{{color:#060}}.sin_datos{{color:#666}}
-.aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body>
-<nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="fondo/">A fondo</a> · <a href="buscar.html">Buscar</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a> · <a href="informes/">Informes anteriores</a></nav>
-{body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Estado a {hoy}. <a href="erratas.html">Erratas</a></p></footer></body></html>
-"""
+PAGE = pagina.Plantilla(pagina.plantilla('', 'Estado', 'Estado de los datos', '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Estado a {hoy}. <a href="erratas.html">Erratas</a></p>',
+                                      css='.peor{color:#a00}.mejor{color:#060}.sin_datos{color:#666}'))
 
 
 def resumen_mcp(r, hoy):

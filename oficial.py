@@ -16,6 +16,7 @@ from html import escape
 
 from cunadeitor import call_tool
 from legislatura import anotar, guardar, leer, motivo
+import pagina
 
 BOE_DESDE = "2026-11-30"
 LIMITE = 60  # disposiciones por llamada a en_directo
@@ -38,16 +39,10 @@ TIPO_SINGULAR = {"ley-organica": "Ley orgánica", "ley": "Ley", "real-decreto-le
 AUTONOMICOS = ("COMUNIDAD", "COMUNITAT", "CIUDAD AUTÓNOMA", "PRINCIPADO", "REGIÓN DE", "GENERALITAT")
 RE_DECRETO_LEY = re.compile(r"decreto-ley\b")
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title>
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
-.aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body><nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="metodologia.html">Metodología</a></nav>
-{body}
-<footer><p>{fuente} <a href="metodologia.html">Metodología</a> · <a href="erratas.html">Erratas</a></p></footer></body></html>
-"""
+PAGE = pagina.Plantilla(pagina.plantilla('', 'BOE', '{title}', '<p>{fuente} <a href="metodologia.html">Metodología</a> · <a href="erratas.html">Erratas</a></p>',
+                                      css=''))
+PAGE_PARAMETROS = pagina.Plantilla(pagina.plantilla('', 'Parámetros', '{title}', '<p>{fuente} <a href="metodologia.html">Metodología</a> · <a href="erratas.html">Erratas</a></p>',
+                                      css=''))
 FUENTE_BOE = "Datos: Boletín Oficial del Estado, vía <a href=\"https://comovaespana.es/\">¿Cómo va España?</a> (CC BY 4.0)."
 FUENTE_PARAMETROS = "Datos: <a href=\"https://comovaespana.es/parametros/\">¿Cómo va España?</a> (CC BY 4.0); cada parámetro cita su norma."
 
@@ -231,7 +226,7 @@ def render_boe(dias, hoy):
 
 def render_parametros(base, copias):
     if not base:
-        return PAGE.format(title="Parámetros oficiales", body="<h1>Parámetros oficiales</h1><p>Todavía no hay parámetros guardados.</p>",
+        return PAGE_PARAMETROS.format(title="Parámetros oficiales", body="<h1>Parámetros oficiales</h1><p>Todavía no hay parámetros guardados.</p>",
                            fuente=FUENTE_PARAMETROS)
     actual = copias[-1][1] if copias else base
     pb, pa = parametros_por_clave(base), parametros_por_clave(actual)
@@ -249,7 +244,7 @@ def render_parametros(base, copias):
     desaparecidos = [b["nombre"] for k, b in pb.items() if k not in pa]
     if desaparecidos:
         cuerpo += f"<p>Ya no aparecen: {escape(', '.join(desaparecidos))}.</p>"
-    return PAGE.format(title="Parámetros oficiales", body=cuerpo, fuente=FUENTE_PARAMETROS)
+    return PAGE_PARAMETROS.format(title="Parámetros oficiales", body=cuerpo, fuente=FUENTE_PARAMETROS)
 
 
 def main(root=pathlib.Path("."), hoy=None):

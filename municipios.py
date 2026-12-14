@@ -150,7 +150,7 @@ def render_municipio(m, filas_, enlace, recogido, aviso):
     from legislatura import CITA_CSV, SUSCRIBETE, TERR_PAGE, con_atom, texto_recuento
     marca = '<p class="aviso">Serie estacional con otro mes o trimestre que la línea base: sin serie por municipio, no se valora.</p>'
     cuerpo = "".join(
-        f'<article id="{escape(f["id"])}"><h3>{escape(f["nombre"])}</h3>'
+        f'<article id="{escape(f["id"])}"><h2>{escape(f["nombre"])}</h2>'
         f"<p>Línea base: {escape(f['b']['texto'])} ({escape(str(f['b']['periodo']))}) → ahora: "
         f"{escape(f['a']['texto']) + ' (' + escape(str(f['a']['periodo'])) + ')' if f['a'] else 'sin dato'}. "
         f"{('Cambio: ' + escape(f['cambio']) + '. ') if f['cambio'] else ''}"

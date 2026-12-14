@@ -17,20 +17,13 @@ from html import escape
 
 from cunadeitor import call_tool
 from legislatura import BASE_DIA, anotar, cargar_copias, completar, fijar, guardar, leer, motivo
+import pagina
 
 ANIOS = (2024, 2025, 2026, 2027)
 CICLOS = (2026, 2023)
 
-PAGE = """<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title>
-<style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
-table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;padding:.3rem;text-align:left;vertical-align:top}}
-.aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body><nav><a href="../">Inicio</a> · <a href="./">Memoria</a></nav>
-{body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). {extra} <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p></footer></body></html>
-"""
+PAGE = pagina.Plantilla(pagina.plantilla('../', 'Memoria', '{title}', '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). {extra} <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p>',
+                                      css=''))
 
 
 def fmt(x, signo=False):
