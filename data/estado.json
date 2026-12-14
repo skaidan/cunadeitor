@@ -210,6 +210,56 @@
     "n_fallos": 0,
     "fallos": {}
    }
+  },
+  "afondo": {
+   "inversion": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "embalses": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "electricidad": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "alimentos-precios": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "alimentos-consumo": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "zonas": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "viviendas": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "poblacion": {
+    "ultima_ejecucion": "2026-12-14",
+    "ultima_sin_fallos": "2026-12-14",
+    "n_fallos": 0,
+    "fallos": {}
+   }
   }
  },
  "mcp": {

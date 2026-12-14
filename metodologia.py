@@ -9,6 +9,7 @@ import pathlib
 from html import escape
 
 import municipios
+from afondo import DIAS as DIAS_AFONDO, TEMAS
 from feed import DIAS as DIAS_FEED
 from bolsillo import DESDE as DESDE_BOLSILLO, HIPOTECA, IMPORTE, PISO_M2, ingredientes, periodo_es, ultimos_indicadores
 from legislatura import BASE_DIA, BASE_LIMITE, CORRELACION_MINIMA, UMBRAL_ESTACIONAL, leer
@@ -22,7 +23,7 @@ PAGE = """<!DOCTYPE html>
 <title>Metodología</title>
 <style>body{{font-family:system-ui,sans-serif;max-width:60rem;margin:auto;padding:1rem;line-height:1.5}}
 .aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
-</head><body><nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="buscar.html">Buscar</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
+</head><body><nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="fondo/">A fondo</a> · <a href="buscar.html">Buscar</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
 {body}
 <footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Código: <a href="{repo}">{repo}</a></p></footer></body></html>
 """
@@ -173,11 +174,29 @@ def seccion_bolsillo(ing=None):
             f"<p>Un fallo del MCP no pone el job en rojo: la página usa la última copia buena y dice de cuándo es. La copia diaria solo se guarda si algo cambia.</p>")
 
 
+def seccion_afondo():
+    temas = ", ".join(escape(t["titulo"].lower()) for t in TEMAS)
+    return (f"<h2 id=\"afondo\">8. A fondo</h2>"
+            f"<p>Las páginas de <a href=\"fondo/\">A fondo</a> ({temas}) usan <code>datos_a_fondo</code> del MCP. No valoran nada ni explican causas.</p><ul>"
+            f"<li><strong>Cuándo se piden.</strong> Cada tema se pide cuando han pasado {DIAS_AFONDO} días o más desde su última recogida correcta o cuando la última falló; un despliegue normal no llama al MCP. "
+            f"El dato lleva su propio periodo, que se muestra en cada página; las cifras de un tema pueden ser de periodos distintos y la página lo dice.</li>"
+            f"<li><strong>Línea base.</strong> El primer dato recogido de cada tema, fijado una vez en <code>data/legislatura/fondo-base/&lt;tema&gt;.json</code>: no es el valor del 29-N. "
+            f"Cada página compara la base con el dato actual, con el periodo de cada uno, y si es el mismo dice que todavía no hay un dato nuevo. "
+            f"En los embalses, el agua embalsada es estacional: la comparación con la base mezcla la estación del año y la tendencia, y por sí sola no dice si hay una o la otra.</li>"
+            f"<li><strong>Qué se guarda.</strong> Solo lo que se muestra o se compara, en <code>data/fondo/&lt;tema&gt;/AAAA-MM-DD.json</code>, y solo si el contenido cambia. "
+            f"Antes de guardar se valida con rigor (tipos, números finitos, listas completas, claves únicas y sumas); si un dato no cuadra es un fallo anotado en la página de estado, "
+            f"se conserva la copia anterior, no se fija la base y el resto de los temas sigue.</li>"
+            f"<li><strong>Avisos y licencia.</strong> Los avisos para el lector son los de la respuesta del MCP, sin las instrucciones para quien redacta. "
+            f"Los datos de generación eléctrica son de Red Eléctrica y <strong>no van con la licencia CC BY 4.0</strong>, sino con las condiciones de su aviso legal: uso informativo y no comercial, citándola como fuente, sin alterar su sentido y con la fecha de la última actualización (la página muestra el último mes del dato y la fecha de recogida). "
+            f"El texto de esa licencia se guarda con los datos, en el campo <code>textos.licencia</code> de <code>data/legislatura/fondo-base/electricidad.json</code>.</li></ul>")
+
+
 def seccion_fuentes():
-    return (f"<h2 id=\"fuentes\">8. Fuentes y licencia</h2>"
+    return (f"<h2 id=\"fuentes\">9. Fuentes y licencia</h2>"
             f"<p>Los datos vienen de <a href=\"https://comovaespana.es/\">¿Cómo va España?</a> a través de su MCP "
             f"(<a href=\"https://comovaespana.es/mcp\">comovaespana.es/mcp</a>), que a su vez cita cada fuente oficial (INE, Eurostat, Banco de España, "
             f"BOE, Congreso y otras). Se reutilizan con la licencia <strong>CC BY 4.0</strong>: se puede copiar y reutilizar citando la fuente. "
+            f"La excepción son los datos de generación eléctrica de Red Eléctrica, que van con sus propias condiciones (informativo y no comercial, citándola; véase «A fondo»). "
             f"El código es público: <a href=\"{REPO}\">{REPO}</a>. Si encuentras un error, abre una incidencia allí.</p>")
 
 
@@ -185,10 +204,10 @@ def render(base, sin_base, ing=None):
     indice = "".join(f"<li><a href=\"#{a}\">{t}</a></li>" for a, t in (
         ("linea-base", "Qué es la línea base"), ("valoracion", "Cómo se valora"), ("verificacion", "Verificación de declaraciones, titulares y promesas"),
         ("ia", "Qué hace una IA y qué no"), ("datos-guardados", "Qué guardamos y las revisiones"), ("limitaciones", "Limitaciones conocidas"),
-        ("bolsillo", "El bolsillo"), ("fuentes", "Fuentes y licencia")))
+        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("fuentes", "Fuentes y licencia")))
     body = ("<h1>Metodología</h1><p>Cómo se calculan las cifras de esta web y qué parte hace una IA.</p>"
             f"<ol>{indice}</ol>" + seccion_base(base, sin_base) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
-            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_fuentes())
+            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_fuentes())
     return PAGE.format(body=body, repo=escape(REPO))
 
 

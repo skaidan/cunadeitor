@@ -11,6 +11,7 @@ import json
 import pathlib
 
 import municipios as M
+from afondo import TEMAS
 from legislatura import leer, nombres_territorios, pagina_territorio, slug
 from oficial import copias_parametros
 
@@ -31,6 +32,8 @@ PAGINAS = [  # (título, URL, contexto)
     ("BOE diario", "boe.html", "Disposiciones generales publicadas"),
     ("Parámetros oficiales", "parametros.html", "Salario mínimo, IPREM, pensiones, impuestos y más"),
     ("El bolsillo", "bolsillo.html", "Inflación por tipo de hogar y comunidad, lo que ha subido la vida, salario mínimo y vivienda"),
+    ("A fondo", "fondo/", "Inversión del Estado, embalses, electricidad, alimentos, zonas tensionadas, viviendas sin residentes y población"),
+    *(("A fondo: " + t["titulo"], f"fondo/{t['slug']}.html", t["mide"]) for t in TEMAS),
     ("Estado de los datos", "estado.html", "Recogida y fallos"),
     ("Metodología", "metodologia.html", "Cómo se calcula y qué hace una IA y qué no"),
     ("Informes anteriores", "informes/", "Un informe por día"),
@@ -45,7 +48,7 @@ input[type=search]{font:inherit;padding:.3rem;width:min(30rem,100%)}button{font:
 li{margin:.4rem 0}.tipo{background:#eee;border-radius:3px;padding:0 .4rem;font-size:.85em}
 .aviso{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #a00}</style>
 </head><body>
-<nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="buscar.html">Buscar</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
+<nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="fondo/">A fondo</a> · <a href="buscar.html">Buscar</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
 <h1>Buscar</h1>
 <form id="formulario" action="buscar.html" method="get" role="search">
 <label for="q">Indicadores, territorios, municipios y páginas</label><br>
