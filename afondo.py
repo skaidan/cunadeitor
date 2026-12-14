@@ -38,7 +38,7 @@ td.n,th.n{{text-align:right}}.tabla{{overflow-x:auto}}svg{{max-width:100%;height
 </head><body>
 <nav><a href="../">Inicio</a> · <a href="../legislatura/">Legislatura</a> · <a href="../verificaciones/">Verificaciones</a> · <a href="../promesas/">Promesas</a> · <a href="../memoria/">Memoria</a> · <a href="../titulares/">Titulares</a> · <a href="../semanal/">Semanal</a> · <a href="../bolsillo.html">Bolsillo</a> · <a href="./">A fondo</a> · <a href="../buscar.html">Buscar</a> · <a href="../estado.html">Estado</a> · <a href="../metodologia.html">Metodología</a> · <a href="../informes/">Informes anteriores</a></nav>
 {body}
-<footer><p>{pie} <a href="../metodologia.html#afondo">Metodología</a></p></footer></body></html>
+<footer><p>{pie} <a href="../metodologia.html#afondo">Metodología</a> · <a href="../erratas.html">Erratas</a></p></footer></body></html>
 """
 
 

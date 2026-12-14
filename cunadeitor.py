@@ -82,7 +82,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;
 <h2>Publicado en los últimos días</h2><ul>{publicado}</ul>
 <h2>Próximas publicaciones</h2><ul>{agenda}</ul>
 <p>Seguimiento oficial: <a href="{p}boe.html">BOE diario</a> · <a href="{p}parametros.html">Parámetros oficiales</a></p>
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="{p}feed.xml">Suscríbete (RSS/Atom)</a></p></footer>
+<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="{p}feed.xml">Suscríbete (RSS/Atom)</a> · <a href="{p}erratas.html">Erratas</a></p></footer>
 </body></html>
 """
 

@@ -25,7 +25,7 @@ PAGE = """<!DOCTYPE html>
 .aviso{{background:#f4f4f4;padding:.5rem 1rem;border-left:4px solid #666}}</style>
 </head><body><nav><a href="./">Inicio</a> · <a href="legislatura/">Legislatura</a> · <a href="verificaciones/">Verificaciones</a> · <a href="promesas/">Promesas</a> · <a href="memoria/">Memoria</a> · <a href="titulares/">Titulares</a> · <a href="semanal/">Semanal</a> · <a href="bolsillo.html">Bolsillo</a> · <a href="fondo/">A fondo</a> · <a href="buscar.html">Buscar</a> · <a href="boe.html">BOE</a> · <a href="parametros.html">Parámetros</a> · <a href="estado.html">Estado</a> · <a href="metodologia.html">Metodología</a></nav>
 {body}
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Código: <a href="{repo}">{repo}</a></p></footer></body></html>
+<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Código: <a href="{repo}">{repo}</a> · <a href="erratas.html">Erratas</a></p></footer></body></html>
 """
 
 
@@ -197,7 +197,7 @@ def seccion_fuentes():
             f"(<a href=\"https://comovaespana.es/mcp\">comovaespana.es/mcp</a>), que a su vez cita cada fuente oficial (INE, Eurostat, Banco de España, "
             f"BOE, Congreso y otras). Se reutilizan con la licencia <strong>CC BY 4.0</strong>: se puede copiar y reutilizar citando la fuente. "
             f"La excepción son los datos de generación eléctrica de Red Eléctrica, que van con sus propias condiciones (informativo y no comercial, citándola; véase «A fondo»). "
-            f"El código es público: <a href=\"{REPO}\">{REPO}</a>. Si encuentras un error, abre una incidencia allí.</p>")
+            f"El código es público: <a href=\"{REPO}\">{REPO}</a>. Si encuentras un error, abre una incidencia allí. Los errores que se llegaron a publicar y ya están corregidos están en la <a href=\"erratas.html\">fe de erratas</a>.</p>")
 
 
 def render(base, sin_base, ing=None):

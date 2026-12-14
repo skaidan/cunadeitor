@@ -169,7 +169,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ccc;
 </head><body><nav><a href="../">Inicio</a></nav>
 {body}
 <footer><p>Cotejo con <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). Cada veredicto es sobre una cifra o un hecho,
-no sobre si la persona miente. <a href="index.html">Todas las verificaciones</a> · <a href="../metodologia.html">Metodología</a></p></footer></body></html>
+no sobre si la persona miente. <a href="index.html">Todas las verificaciones</a> · <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p></footer></body></html>
 """
 
 

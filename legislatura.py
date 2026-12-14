@@ -52,7 +52,7 @@ article{{border-top:1px solid #ccc;padding:.5rem 0}}svg{{max-width:100%;height:a
 </head><body><nav><a href="../">Inicio</a></nav>
 {body}
 <footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0); cada indicador cita su fuente.
-<a href="index.html">Informe de la legislatura</a> · <a href="datos.csv">datos.csv</a> · <a href="../metodologia.html">Metodología</a></p></footer></body></html>
+<a href="index.html">Informe de la legislatura</a> · <a href="datos.csv">datos.csv</a> · <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p></footer></body></html>
 """
 
 
@@ -798,7 +798,8 @@ def render_area(area, fs, aviso, consulta):
 
 
 TERR_PAGE = (PAGE.replace('href="../"', 'href="../../"').replace('href="index.html"', 'href="../index.html"')
-             .replace('href="datos.csv"', 'href="../datos.csv"').replace('href="../metodologia.html"', 'href="../../metodologia.html"'))  # una carpeta más abajo que el resto de la legislatura
+             .replace('href="datos.csv"', 'href="../datos.csv"').replace('href="../metodologia.html"', 'href="../../metodologia.html"')
+             .replace('href="../erratas.html"', 'href="../../erratas.html"'))  # una carpeta más abajo que el resto de la legislatura
 NOTA_BASE = (f"La línea base es la edición archivada más cercana al {BASE_DIA} (29-N) de cada indicador. "
              "Solo se muestran los indicadores con datos para este nivel territorial; los puestos siguen el orden indicado "
              "y no dicen qué es mejor: la valoración sale solo de lo que la web considera mejor para cada indicador.")

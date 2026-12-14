@@ -1,0 +1,23 @@
+name: contrato
+
+on:
+  schedule:
+    # miércoles 06:41 UTC; fuera de la hora en punto porque GitHub retrasa las programadas a esa hora
+    - cron: '41 6 * * 3'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contrato
+  cancel-in-progress: false
+
+jobs:
+  contrato:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prueba de contrato del MCP
+        run: python3 contrato.py

@@ -11,6 +11,7 @@ import json
 import pathlib
 
 import municipios as M
+import erratas
 from afondo import TEMAS
 from legislatura import leer, nombres_territorios, pagina_territorio, slug
 from oficial import copias_parametros
@@ -35,6 +36,7 @@ PAGINAS = [  # (título, URL, contexto)
     ("A fondo", "fondo/", "Inversión del Estado, embalses, electricidad, alimentos, zonas tensionadas, viviendas sin residentes y población"),
     *(("A fondo: " + t["titulo"], f"fondo/{t['slug']}.html", t["mide"]) for t in TEMAS),
     ("Estado de los datos", "estado.html", "Recogida y fallos"),
+    ("Erratas", erratas.PAGINA, "Errores que se llegaron a publicar y ya están corregidos"),
     ("Metodología", "metodologia.html", "Cómo se calcula y qué hace una IA y qué no"),
     ("Informes anteriores", "informes/", "Un informe por día"),
 ]
@@ -63,7 +65,7 @@ li{margin:.4rem 0}.tipo{background:#eee;border-radius:3px;padding:0 .4rem;font-s
 <script>
 %%SCRIPT%%
 </script>
-<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="metodologia.html">Metodología</a></p></footer></body></html>
+<footer><p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="metodologia.html">Metodología</a> · <a href="erratas.html">Erratas</a></p></footer></body></html>
 """
 
 SCRIPT = """var MAX = %%MAX%%;
@@ -162,6 +164,10 @@ def indice_parametros(root):
             for g in (datos or {}).get("grupos", []) for p in g["parametros"]]
 
 
+def indice_erratas(root):
+    return [{"t": e["titulo"], "g": "Errata", "u": f"{erratas.PAGINA}#{e['id']}", "d": f"Corregida el {erratas.fecha_es(e['corregido'])}"} for e in erratas.cargar(root)]
+
+
 def construir(root):
     leg = root / "data" / "legislatura"
     base = leer(leg / "linea-base.json")
@@ -171,6 +177,7 @@ def construir(root):
            *indice_territorios(leer(leg / "territorios-balance-base.json"), ultima_copia(root, "territorios-balance.json")),
            *indice_municipios(lista if isinstance(lista, list) else [], leer(leg / "municipios-base.json")),
            *indice_parametros(root),
+           *indice_erratas(root),
            *({"t": t, "g": "Página", "u": u, "d": d} for t, u, d in paginas)]
     return sorted(out, key=lambda e: (e["g"], e["t"], e["u"]))
 

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "records-falsos",
+  "titulo": "Récords falsos en la fuente Atom",
+  "publicado": "2026-12-12",
+  "corregido": "2026-12-13",
+  "que": "La fuente Atom anunciaba como récords indicadores que el catálogo acababa de añadir, como si fueran datos nuevos. El 13-12-2026 eran falsas 77 de las 85 entradas de récords.",
+  "correcto": "Los récords eran 8.",
+  "como": "Un indicador solo da récord si ya estaba en una copia anterior y su dato ha cambiado.",
+  "paginas": [["Fuente Atom", "feed.xml"]]
+ },
+ {
+  "id": "estacionales",
+  "titulo": "Indicadores estacionales comparados con otro mes",
+  "publicado": "2026-12-10",
+  "corregido": "2026-12-10",
+  "que": "Tres indicadores que cambian con la época del año se comparaban con otro mes y salían como «mejor»: Afiliados a la Seguridad Social, Paro registrado y Electricidad renovable, según Red Eléctrica (octubre frente a noviembre).",
+  "correcto": "Con la variación interanual salen «sin cambio», «peor» y «peor», por ese orden.",
+  "como": "Los indicadores que cambian con la época del año se valoran con la variación interanual.",
+  "paginas": [["Informe de la legislatura", "legislatura/"]]
+ },
+ {
+  "id": "esperanza-vida",
+  "titulo": "Esperanza de vida: cambio mal redondeado",
+  "publicado": "2026-12-10",
+  "corregido": "2026-12-13",
+  "que": "El paso de 84,00 a 84,05 años salía como «84,0 → 84,1» con «Cambio: +0,0», por un redondeo.",
+  "correcto": "El cambio es +0,1.",
+  "como": "Se corrigió el redondeo del cambio que se muestra.",
+  "paginas": [["Informe de la legislatura", "legislatura/"], ["Demografía", "legislatura/demografia.html"]]
+ },
+ {
+  "id": "legislatura-xv",
+  "titulo": "«Legislatura XV» para un periodo que empieza con el Gobierno",
+  "publicado": "2026-12-10",
+  "corregido": "2026-12-13",
+  "que": "Se llamaba «Legislatura XV» a un periodo que se cuenta desde el inicio del Gobierno, el 17-11-2023.",
+  "correcto": "«Desde el inicio del Gobierno, 17-11-2023». No cambió ninguna cifra.",
+  "como": "Se cambió el nombre del periodo.",
+  "paginas": [["Informe de la legislatura", "legislatura/"]]
+ }
+]
