@@ -6,7 +6,7 @@ ya preparada: cada <table> dentro de un <div class="tabla"> (que desplaza en hor
 import re
 
 SECCIONES = [("Inicio", ""), ("Legislatura", "legislatura/"), ("Verificaciones", "verificaciones/"), ("Promesas", "promesas/"), ("Memoria", "memoria/"),
-             ("Titulares", "titulares/"), ("Semanal", "semanal/"), ("Bolsillo", "bolsillo.html"), ("A fondo", "fondo/"), ("Buscar", "buscar.html"),
+             ("Titulares", "titulares/"), ("Semanal", "semanal/"), ("Bolsillo", "bolsillo.html"), ("Votaciones", "votaciones.html"), ("A fondo", "fondo/"), ("Buscar", "buscar.html"),
              ("BOE", "boe.html"), ("Parámetros", "parametros.html"), ("Estado", "estado.html"), ("Informes anteriores", "informes/"), ("Metodología", "metodologia.html")]
 
 # (descripción, texto o línea, fondo, mínimo): el test calcula el ratio de contraste de cada par

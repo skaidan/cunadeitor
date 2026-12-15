@@ -11,6 +11,7 @@ Entradas, solo de los últimos 30 días:
   bolsillo    por día en que llega un mes nuevo de inflación por tipo de hogar: todos los hogares, antes → ahora (bolsillo.py)
   afondo      por tema y día con dato nuevo: la cifra principal antes → ahora (afondo.py)
   errata      una por errata, en su fecha de corrección: qué estaba mal y lo correcto (erratas.py)
+  votaciones  por día de Pleno de la XVI: cuántas votaciones, cuántas aprobadas y cuántas ajustadas (votaciones.py)
   gobierno    por día: personas que entran, salen o cambian de cargo entre dos copias de `gobierno` (legislatura.py)
   semanal     una por semana ISO completa (lunes a domingo) con copias, con fecha del lunes siguiente; la página es semanal.py
 Uso: python3 feed.py   (sin red; estado.py se ejecuta después)
@@ -27,6 +28,7 @@ from afondo import TEMAS, novedades as novedades_afondo
 from bolsillo import copias_bolsillo, pct as pct_es, por_clave
 from oficial import ESTATALES, cargar_boe, clasificar, copias_parametros, diferencias, enlace, fecha_es
 from titulares import cargar_candidatos, ficheros
+from votaciones import AJUSTADA, cargar_dias
 
 BASE_URL = "https://skaidan.github.io/cunadeitor/"
 TAG = "tag:skaidan.github.io,2026:cunadeitor"
@@ -226,6 +228,22 @@ def entradas_afondo(root, tope=MAX_LISTA):
     return out
 
 
+def entradas_votaciones(root, tope=MAX_LISTA):
+    """Una entrada por día de Pleno de la XVI guardado en data/votaciones/."""
+    out = []
+    for fecha, vs in cargar_dias(root):
+        if not vs:
+            continue
+        aprobadas = sum(v["resultado"] == "aprobada" for v in vs)
+        ajustadas = sum(abs(v["diferencia_entre_si_y_no"]) <= AJUSTADA for v in vs)
+        items = [f"<li>{escape(v.get('asunto') or v['id'])}: {escape(v['resultado'])}</li>" for v in vs]
+        html = (f"<p>Votaciones del Pleno del Congreso, con el recuento por grupo en la página. Ajustada: diferencia de {AJUSTADA} votos o menos entre síes y noes. No se valora.</p>"
+                + lista(items, len(items), tope))
+        out.append(entrada("votaciones", fecha, None, f"Votaciones del Pleno del {fecha_es(fecha)}: {len(vs)}, aprobadas {aprobadas}, ajustadas {ajustadas}",
+                           f"{BASE_URL}votaciones.html", html))
+    return out
+
+
 def personas(g):
     """{nombre: cargo} del presidente y los ministros de un bloque `gobierno`."""
     out = {m["nombre"]: m.get("cargo") for m in g.get("ministros") or [] if m.get("nombre")}
@@ -267,7 +285,7 @@ def entradas_gobierno(root, tope=MAX_LISTA):
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 SECCIONES = [("novedades", "Datos nuevos: cambio neto de la semana (la valoración es frente a la línea base del 29-N)"),
              ("records", "Récords"), ("revisiones", "Revisiones de datos"), ("titulares", "Titulares verificados"),
-             ("boe", "BOE"), ("parametros", "Parámetros oficiales"), ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("gobierno", "Gobierno"), ("erratas", "Correcciones")]
+             ("boe", "BOE"), ("parametros", "Parámetros oficiales"), ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("gobierno", "Gobierno"), ("erratas", "Correcciones")]
 
 
 def clave_semana(lunes):
@@ -307,7 +325,7 @@ def contexto(root, tope=None):
     return {"copias": copias, "base": base, "nombres": nombres, "estac": frozenset(i for i, e in est.items() if e["estacional"]),
             "records": entradas_records(copias, base, nombres), "titulares": entradas_titulares(root, tope),
             "revisiones": entradas_revisiones(copias, base, tope, nombres), "boe": entradas_boe(root, tope),
-            "parametros": entradas_parametros(root, tope), "bolsillo": entradas_bolsillo(root, tope), "afondo": entradas_afondo(root, tope), "gobierno": entradas_gobierno(root, tope), "erratas": entradas_erratas(root), "tope": tope}
+            "parametros": entradas_parametros(root, tope), "bolsillo": entradas_bolsillo(root, tope), "afondo": entradas_afondo(root, tope), "votaciones": entradas_votaciones(root, tope), "gobierno": entradas_gobierno(root, tope), "erratas": entradas_erratas(root), "tope": tope}
 
 
 def contenido_semana(root, lunes, ctx=None):
@@ -343,7 +361,7 @@ def contenido_semana(root, lunes, ctx=None):
     for e in sorted((e for e in ctx["records"] if ini <= e["fecha"] <= fin), key=lambda e: e["fecha"]):
         records[e["id"].rsplit("/", 1)[-1]] = e  # el último de cada indicador
     secciones["records"] = {"n": len(records), "partes": [(e["titulo"], e["html"]) for e in records.values()]}
-    for k in ("revisiones", "titulares", "boe", "parametros", "bolsillo", "afondo", "gobierno", "erratas"):
+    for k in ("revisiones", "titulares", "boe", "parametros", "bolsillo", "afondo", "votaciones", "gobierno", "erratas"):
         es = sorted((e for e in ctx[k] if ini <= e["fecha"] <= fin), key=lambda e: e["fecha"])
         secciones[k] = {"n": sum(e["html"].count("<li>") for e in es), "partes": [(e["titulo"], e["html"]) for e in es]}
     return {"clave": clave_semana(lunes), "lunes": lunes, "domingo": lunes + datetime.timedelta(days=6), "comparacion": comparacion,
@@ -377,7 +395,7 @@ def entradas(root, hoy):
     nombres = nombres_indicadores(root)
     todas = (entradas_novedades(copias, base, frozenset(i for i, e in est.items() if e["estacional"]), nombres=nombres)
              + entradas_records(copias, base, nombres) + entradas_titulares(root) + entradas_revisiones(copias, base, nombres=nombres)
-             + entradas_boe(root) + entradas_parametros(root) + entradas_bolsillo(root) + entradas_afondo(root) + entradas_gobierno(root) + entradas_erratas(root) + entradas_semanales(root, hoy))
+             + entradas_boe(root) + entradas_parametros(root) + entradas_bolsillo(root) + entradas_afondo(root) + entradas_votaciones(root) + entradas_gobierno(root) + entradas_erratas(root) + entradas_semanales(root, hoy))
     desde = (hoy - datetime.timedelta(days=DIAS)).isoformat()
     return sorted((e for e in todas if desde <= e["fecha"] <= hoy.isoformat()), key=lambda e: (e["fecha"], e["id"]), reverse=True)
 

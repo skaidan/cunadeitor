@@ -1,0 +1,337 @@
+{
+ "periodo": "2023-09-19 a 2026-10-02",
+ "votaciones_del_pleno": {
+  "legislatura": "XV",
+  "periodo": "2023-09-19 a 2026-10-02",
+  "total": 2185,
+  "aprobadas": 1000,
+  "rechazadas": 1185,
+  "grupos": [
+   {
+    "grupo": "PP",
+    "nombre": "Grupo Popular",
+    "escanos": 137,
+    "en_el_gobierno": false,
+    "votaciones": 2185,
+    "si": 1317,
+    "no": 636,
+    "abstencion": 228,
+    "voto_dividido": 0,
+    "ausente": 2,
+    "sin_datos": 2,
+    "del_lado_del_resultado_pct": 67.4,
+    "asistencia_pct": 99.3
+   },
+   {
+    "grupo": "PSOE",
+    "nombre": "Grupo Socialista",
+    "escanos": 121,
+    "en_el_gobierno": true,
+    "votaciones": 2185,
+    "si": 716,
+    "no": 1307,
+    "abstencion": 160,
+    "voto_dividido": 0,
+    "ausente": 0,
+    "sin_datos": 2,
+    "del_lado_del_resultado_pct": 83.9,
+    "asistencia_pct": 99.3
+   },
+   {
+    "grupo": "VOX",
+    "nombre": "Grupo VOX",
+    "escanos": 32,
+    "en_el_gobierno": false,
+    "votaciones": 2185,
+    "si": 1026,
+    "no": 851,
+    "abstencion": 304,
+    "voto_dividido": 0,
+    "ausente": 2,
+    "sin_datos": 2,
+    "del_lado_del_resultado_pct": 55.4,
+    "asistencia_pct": 99.1
+   },
+   {
+    "grupo": "SUMAR",
+    "nombre": "Grupo Plurinacional SUMAR",
+    "escanos": 26,
+    "en_el_gobierno": true,
+    "votaciones": 2185,
+    "si": 862,
+    "no": 1216,
+    "abstencion": 105,
+    "voto_dividido": 0,
+    "ausente": 0,
+    "sin_datos": 2,
+    "del_lado_del_resultado_pct": 73.5,
+    "asistencia_pct": 97.4
+   },
+   {
+    "grupo": "ERC",
+    "nombre": "Grupo Republicano",
+    "escanos": 7,
+    "en_el_gobierno": false,
+    "votaciones": 2185,
+    "si": 1036,
+    "no": 903,
+    "abstencion": 233,
+    "voto_dividido": 7,
+    "ausente": 4,
+    "sin_datos": 2,
+    "del_lado_del_resultado_pct": 66,
+    "asistencia_pct": 99.1
+   },
+   {
+    "grupo": "JUNTS",
+    "nombre": "Grupo Junts per Catalunya",
+    "escanos": 7,
+    "en_el_gobierno": false,
+    "votaciones": 2185,
+    "si": 895,
+    "no": 916,
+    "abstencion": 353,
+    "voto_dividido": 1,
+    "ausente": 18,
+    "sin_datos": 2,
+    "del_lado_del_resultado_pct": 80.7,
+    "asistencia_pct": 97.2
+   },
+   {
+    "grupo": "BILDU",
+    "nombre": "Grupo EH Bildu",
+    "escanos": 6,
+    "en_el_gobierno": false,
+    "votaciones": 2185,
+    "si": 948,
+    "no": 1022,
+    "abstencion": 206,
+    "voto_dividido": 1,
+    "ausente": 6,
+    "sin_datos": 2,
+    "del_lado_del_resultado_pct": 63.2,
+    "asistencia_pct": 97.8
+   },
+   {
+    "grupo": "PNV",
+    "nombre": "Grupo Vasco (EAJ-PNV)",
+    "escanos": 5,
+    "en_el_gobierno": false,
+    "votaciones": 2185,
+    "si": 837,
+    "no": 997,
+    "abstencion": 318,
+    "voto_dividido": 5,
+    "ausente": 26,
+    "sin_datos": 2,
+    "del_lado_del_resultado_pct": 83.5,
+    "asistencia_pct": 96.7
+   },
+   {
+    "grupo": "MIXTO",
+    "nombre": "Grupo Mixto",
+    "escanos": 9,
+    "en_el_gobierno": false,
+    "votaciones": 2185,
+    "si": 586,
+    "no": 539,
+    "abstencion": 6,
+    "voto_dividido": 1052,
+    "ausente": 0,
+    "sin_datos": 2,
+    "asistencia_pct": 95.2
+   }
+  ],
+  "coincidencia_entre_grupos_pct": {
+   "PP": {
+    "PSOE": 38.7,
+    "VOX": 62.6,
+    "SUMAR": 31.4,
+    "ERC": 25.9,
+    "JUNTS": 38,
+    "BILDU": 22.7,
+    "PNV": 37.6
+   },
+   "PSOE": {
+    "PP": 38.7,
+    "VOX": 29.6,
+    "SUMAR": 83.2,
+    "ERC": 65.1,
+    "JUNTS": 62.3,
+    "BILDU": 67.1,
+    "PNV": 75
+   },
+   "VOX": {
+    "PP": 62.6,
+    "PSOE": 29.6,
+    "SUMAR": 21.6,
+    "ERC": 16.8,
+    "JUNTS": 28.9,
+    "BILDU": 15.3,
+    "PNV": 27.4
+   },
+   "SUMAR": {
+    "PP": 31.4,
+    "PSOE": 83.2,
+    "VOX": 21.6,
+    "ERC": 73.3,
+    "JUNTS": 60.3,
+    "BILDU": 78.9,
+    "PNV": 70.2
+   },
+   "ERC": {
+    "PP": 25.9,
+    "PSOE": 65.1,
+    "VOX": 16.8,
+    "SUMAR": 73.3,
+    "JUNTS": 67,
+    "BILDU": 85,
+    "PNV": 64.3
+   },
+   "JUNTS": {
+    "PP": 38,
+    "PSOE": 62.3,
+    "VOX": 28.9,
+    "SUMAR": 60.3,
+    "ERC": 67,
+    "BILDU": 64.2,
+    "PNV": 67.2
+   },
+   "BILDU": {
+    "PP": 22.7,
+    "PSOE": 67.1,
+    "VOX": 15.3,
+    "SUMAR": 78.9,
+    "ERC": 85,
+    "JUNTS": 64.2,
+    "PNV": 64.3
+   },
+   "PNV": {
+    "PP": 37.6,
+    "PSOE": 75,
+    "VOX": 27.4,
+    "SUMAR": 70.2,
+    "ERC": 64.3,
+    "JUNTS": 67.2,
+    "BILDU": 64.3
+   }
+  },
+  "como_leer_la_coincidencia": "Porcentaje de votaciones en las que dos grupos votaron lo mismo.",
+  "como_leer_el_voto": "El voto de un grupo es «sí», «no» o «abstención» cuando al menos el 80 % de sus diputados que votaron lo hicieron igual. «Dividido» indica que no llegaron a ese acuerdo. «No votó» significa que todos sus diputados figuran como ausentes. «Sin datos» indica que falta el desglose nominal del grupo.",
+  "del_lado_del_resultado": "Porcentaje de votaciones en las que el grupo votó lo que acabó saliendo.",
+  "fuente": {
+   "nombre": "Escaño Abierto, a partir de los datos abiertos del Congreso de los Diputados",
+   "url": "https://github.com/jorgegarcelan/escano-abierto"
+  },
+  "licencia": "CC BY 4.0",
+  "datos_oficiales": "https://www.congreso.es/es/opendata/votaciones"
+ },
+ "grupos": {
+  "PP": {
+   "derrotas": {
+    "si_rechazada": 521,
+    "no_aprobada": 115,
+    "total": 636
+   },
+   "derrotas_ajustadas": {
+    "si_rechazada": 130,
+    "no_aprobada": 30,
+    "total": 160
+   }
+  },
+  "PSOE": {
+   "derrotas": {
+    "si_rechazada": 88,
+    "no_aprobada": 238,
+    "total": 326
+   },
+   "derrotas_ajustadas": {
+    "si_rechazada": 17,
+    "no_aprobada": 44,
+    "total": 61
+   }
+  },
+  "VOX": {
+   "derrotas": {
+    "si_rechazada": 514,
+    "no_aprobada": 323,
+    "total": 837
+   },
+   "derrotas_ajustadas": {
+    "si_rechazada": 127,
+    "no_aprobada": 31,
+    "total": 158
+   }
+  },
+  "SUMAR": {
+   "derrotas": {
+    "si_rechazada": 244,
+    "no_aprobada": 306,
+    "total": 550
+   },
+   "derrotas_ajustadas": {
+    "si_rechazada": 17,
+    "no_aprobada": 43,
+    "total": 60
+   }
+  },
+  "ERC": {
+   "derrotas": {
+    "si_rechazada": 440,
+    "no_aprobada": 219,
+    "total": 659
+   },
+   "derrotas_ajustadas": {
+    "si_rechazada": 19,
+    "no_aprobada": 35,
+    "total": 54
+   }
+  },
+  "JUNTS": {
+   "derrotas": {
+    "si_rechazada": 247,
+    "no_aprobada": 103,
+    "total": 350
+   },
+   "derrotas_ajustadas": {
+    "si_rechazada": 5,
+    "no_aprobada": 23,
+    "total": 28
+   }
+  },
+  "BILDU": {
+   "derrotas": {
+    "si_rechazada": 411,
+    "no_aprobada": 313,
+    "total": 724
+   },
+   "derrotas_ajustadas": {
+    "si_rechazada": 19,
+    "no_aprobada": 40,
+    "total": 59
+   }
+  },
+  "PNV": {
+   "derrotas": {
+    "si_rechazada": 175,
+    "no_aprobada": 128,
+    "total": 303
+   },
+   "derrotas_ajustadas": {
+    "si_rechazada": 17,
+    "no_aprobada": 28,
+    "total": 45
+   }
+  }
+ },
+ "ajustadas": 222,
+ "textos": {
+  "fuente": {
+   "nombre": "Escaño Abierto, a partir de los datos abiertos del Congreso de los Diputados",
+   "url": "https://github.com/jorgegarcelan/escano-abierto"
+  },
+  "licencia": "CC BY 4.0",
+  "datos_oficiales": "https://www.congreso.es/es/opendata/votaciones",
+  "como_citar": "Votaciones del Pleno del Congreso (legislatura XV). Fuente: Escaño Abierto, a partir de los datos abiertos del Congreso de los Diputados, vía ¿Cómo va España? (https://comovaespana.es/gobierno/votaciones/)."
+ }
+}

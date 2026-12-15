@@ -13,6 +13,7 @@ import pathlib
 import municipios as M
 import erratas
 from afondo import TEMAS
+import votaciones
 from legislatura import leer, nombres_territorios, pagina_territorio, slug
 from oficial import copias_parametros
 import pagina
@@ -33,6 +34,7 @@ PAGINAS = [  # (título, URL, contexto)
     ("Resumen semanal", "semanal/", "Qué cambió cada semana"),
     ("BOE diario", "boe.html", "Disposiciones generales publicadas"),
     ("Parámetros oficiales", "parametros.html", "Salario mínimo, IPREM, pensiones, impuestos y más"),
+    ("Votaciones del Pleno", "votaciones.html", "Balance por grupo: derrotas, votaciones ajustadas y coincidencia"),
     ("El bolsillo", "bolsillo.html", "Inflación por tipo de hogar y comunidad, lo que ha subido la vida, salario mínimo y vivienda"),
     ("A fondo", "fondo/", "Inversión del Estado, embalses, electricidad, alimentos, zonas tensionadas, viviendas sin residentes y población"),
     *(("A fondo: " + t["titulo"], f"fondo/{t['slug']}.html", t["mide"]) for t in TEMAS),
@@ -160,6 +162,12 @@ def indice_erratas(root):
     return [{"t": e["titulo"], "g": "Errata", "u": f"{erratas.PAGINA}#{e['id']}", "d": f"Corregida el {erratas.fecha_es(e['corregido'])}"} for e in erratas.cargar(root)]
 
 
+def indice_votaciones(root):
+    cierre = leer(root.joinpath(*votaciones.RUTA_XV))
+    return [{"t": f"Votaciones del Pleno: {g['nombre']}", "g": "Votaciones", "u": f"{votaciones.PAGINA}#xv-{g['grupo'].lower()}", "d": "Cierre de la XV legislatura"}
+            for g in (cierre.get("votaciones_del_pleno") or {}).get("grupos", [])]
+
+
 def construir(root):
     leg = root / "data" / "legislatura"
     base = leer(leg / "linea-base.json")
@@ -170,6 +178,7 @@ def construir(root):
            *indice_municipios(lista if isinstance(lista, list) else [], leer(leg / "municipios-base.json")),
            *indice_parametros(root),
            *indice_erratas(root),
+           *indice_votaciones(root),
            *({"t": t, "g": "Página", "u": u, "d": d} for t, u, d in paginas)]
     return sorted(out, key=lambda e: (e["g"], e["t"], e["u"]))
 

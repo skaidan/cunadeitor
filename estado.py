@@ -36,6 +36,7 @@ BLOQUES = {
     "bolsillo": {"hogares": "Inflación por tipo de hogar", "comunidades": "Inflación por comunidad", "vida": "Lo que ha subido la vida",
                  "sueldo": "Salario mínimo frente a precios", "vivienda": "Vivienda (cotejo con la calculadora)"},
     "afondo": {t["tema"]: t["titulo"] for t in TEMAS},
+    "votaciones": {"xv": "Votaciones: cierre de la XV", "xvi": "Votaciones de la XVI"},
 }
 SEMANALES = {"afondo"}  # se piden cada semana: «no se ha ejecutado hoy» sería una falsa alarma; se avisa si pasan más de ESPERA_AVISO días
 ESPERADO_BASE = ("Se pide con el historial del MCP, que empieza después del 29-N: sin historial anterior no se puede saber cómo estaba "

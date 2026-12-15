@@ -730,7 +730,8 @@ def render_xvi(hoy, dia):
         v = hoy["votaciones_xvi"]
         lista = "".join(f"<li>{escape(x['fecha'] or '')} · {escape(x['asunto'] or '')}: {escape(x['resultado'] or '')}</li>" for x in v["votaciones"][:MAX_LISTA])
         out += ("<h3>Votaciones del Pleno</h3>" + (f"<p>Encontradas: {v['encontradas']}{recorte(len(v['votaciones']), v['encontradas'])}</p><ul>{lista}</ul>"
-                if v["encontradas"] else "<p>La legislatura XVI aún no tiene votaciones.</p>"))
+                if v["encontradas"] else "<p>La legislatura XVI aún no tiene votaciones.</p>")
+                + '<p><a href="../votaciones.html">Votaciones por grupo</a></p>')
     return out
 
 

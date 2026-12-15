@@ -10,6 +10,7 @@ from html import escape
 
 import municipios
 from afondo import DIAS as DIAS_AFONDO, TEMAS
+from votaciones import AJUSTADA as AJUSTADA_VOT, RE_PERIODO, RUTA_XV, fecha_corta
 from feed import DIAS as DIAS_FEED
 from bolsillo import DESDE as DESDE_BOLSILLO, HIPOTECA, IMPORTE, PISO_M2, ingredientes, periodo_es, ultimos_indicadores
 from legislatura import BASE_DIA, BASE_LIMITE, CORRELACION_MINIMA, UMBRAL_ESTACIONAL, leer
@@ -187,8 +188,22 @@ def seccion_afondo():
             f"El texto de esa licencia se guarda con los datos, en el campo <code>textos.licencia</code> de <code>data/legislatura/fondo-base/electricidad.json</code>.</li></ul>")
 
 
+def seccion_votaciones(cierre=None):
+    periodo = (f"{' a '.join(fecha_corta(d) for d in RE_PERIODO.fullmatch(cierre['periodo']).groups())}" if cierre and cierre.get('periodo') else "aún sin fijar")
+    return (f"<h2 id=\"votaciones\">9. Votaciones del Pleno</h2>"
+            f"<p>La página de <a href=\"votaciones.html\">votaciones por grupo</a> usa <code>buscar_votaciones</code> y <code>congreso_de_los_diputados</code> del MCP (datos de Escaño Abierto a partir de los datos abiertos del Congreso). "
+            f"Solo cuenta; no valora ni atribuye intenciones.</p><ul>"
+            f"<li><strong>Cómo se lee el voto de un grupo.</strong> Es «sí», «no» o «abstención» cuando al menos el 80 % de sus diputados que votaron lo hicieron igual; «dividido» indica que no llegaron a ese acuerdo. "
+            f"Es la regla de la fuente, no nuestra.</li>"
+            f"<li><strong>Derrota.</strong> Una votación en que el grupo votó sí y salió rechazada, o votó no y salió aprobada. Se muestran las dos cifras por separado. Quedan fuera las abstenciones, los votos divididos y el Grupo Mixto, que no tiene derrotas ni porcentaje del lado del resultado porque reúne a partidos distintos.</li>"
+            f"<li><strong>Votación ajustada.</strong> La que se decide por {AJUSTADA_VOT} votos o menos de diferencia entre síes y noes.</li>"
+            f"<li><strong>Coincidencia entre grupos.</strong> Porcentaje de votaciones en que dos grupos votaron lo mismo, solo cuando ambos votaron sí, no o abstención.</li>"
+            f"<li><strong>Cierre de la XV.</strong> Periodo con datos de la fuente: {periodo} (las Cortes se disolvieron el 6-10-2026). El resumen por grupo es el de la fuente, tal cual; las derrotas y las ajustadas perdidas son recuentos nuestros con los filtros de <code>buscar_votaciones</code>, calculados una vez al cerrarse la legislatura y fijados en <code>data/legislatura/votaciones-xv.json</code>.</li>"
+            f"<li><strong>XVI.</strong> Se guarda un fichero por día de Pleno en <code>data/votaciones/</code> y el balance se calcula con ellos. Mientras la XVI no tenga votaciones, la página lo dice y no se guarda nada. «Con el Gobierno» queda pendiente hasta que haya un Gobierno investido.</li></ul>")
+
+
 def seccion_accesibilidad():
-    return ("<h2 id=\"accesibilidad\">9. Accesibilidad</h2>"
+    return ("<h2 id=\"accesibilidad\">10. Accesibilidad</h2>"
             "<p>Lo que se ha comprobado:</p><ul>"
             "<li>Que ninguna página se sale de la pantalla a 375 píxeles de ancho: el 15-12-2026 se midieron en Edge las 280 páginas generadas con los datos del 14-12-2026 "
             "y ninguna se sale. Es una medición hecha a mano con el navegador, no un test automático. Las tablas anchas se desplazan dentro de su caja.</li>"
@@ -206,7 +221,7 @@ def seccion_accesibilidad():
 
 
 def seccion_fuentes():
-    return (f"<h2 id=\"fuentes\">10. Fuentes y licencia</h2>"
+    return (f"<h2 id=\"fuentes\">11. Fuentes y licencia</h2>"
             f"<p>Los datos vienen de <a href=\"https://comovaespana.es/\">¿Cómo va España?</a> a través de su MCP "
             f"(<a href=\"https://comovaespana.es/mcp\">comovaespana.es/mcp</a>), que a su vez cita cada fuente oficial (INE, Eurostat, Banco de España, "
             f"BOE, Congreso y otras). Se reutilizan con la licencia <strong>CC BY 4.0</strong>: se puede copiar y reutilizar citando la fuente. "
@@ -214,14 +229,14 @@ def seccion_fuentes():
             f"El código es público: <a href=\"{REPO}\">{REPO}</a>. Si encuentras un error, abre una incidencia allí. Los errores que se llegaron a publicar y ya están corregidos están en la <a href=\"erratas.html\">fe de erratas</a>.</p>")
 
 
-def render(base, sin_base, ing=None):
+def render(base, sin_base, ing=None, cierre_votaciones=None):
     indice = "".join(f"<li><a href=\"#{a}\">{t}</a></li>" for a, t in (
         ("linea-base", "Qué es la línea base"), ("valoracion", "Cómo se valora"), ("verificacion", "Verificación de declaraciones, titulares y promesas"),
         ("ia", "Qué hace una IA y qué no"), ("datos-guardados", "Qué guardamos y las revisiones"), ("limitaciones", "Limitaciones conocidas"),
-        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
+        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
     body = ("<h1>Metodología</h1><p>Cómo se calculan las cifras de esta web y qué parte hace una IA.</p>"
             f"<ol>{indice}</ol>" + seccion_base(base, sin_base) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
-            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_accesibilidad() + seccion_fuentes())
+            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_accesibilidad() + seccion_fuentes())
     return PAGE.format(body=body, repo=escape(REPO))
 
 
@@ -229,7 +244,7 @@ def main(root=pathlib.Path(".")):
     leg = root / "data" / "legislatura"
     out = root / "site" / "metodologia.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(render(leer(leg / "linea-base.json"), leer(leg / "sin-linea-base.json"), ingredientes(ultimos_indicadores(root))), encoding="utf-8")
+    out.write_text(render(leer(leg / "linea-base.json"), leer(leg / "sin-linea-base.json"), ingredientes(ultimos_indicadores(root)), leer(root.joinpath(*RUTA_XV))), encoding="utf-8")
     print(f"ok: {out}")
 
 
