@@ -38,6 +38,13 @@ class Metodologia(unittest.TestCase):
             self.assertIn(texto, html)
         self.assertNotIn("indicadores tienen línea base", html)  # sin linea-base.json se omite la frase
 
+    def test_titulares_lista_los_temas_y_las_palabras_que_se_buscan(self):
+        import titulares
+        h = M.seccion_verificacion()
+        for p in titulares.CONSULTAS:
+            self.assertIn(p, h)
+        self.assertIn("se leen como mucho 25 noticias por petición (menos si la respuesta es demasiado grande)", h)
+
     def test_con_linea_base_dice_cuantos_y_el_rango(self):
         with tempfile.TemporaryDirectory() as t:
             root = pathlib.Path(t)

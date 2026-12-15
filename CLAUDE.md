@@ -6,7 +6,7 @@ Informes y verificación de declaraciones con el MCP de https://comovaespana.es/
 - Despliegue: GitHub Actions + Pages ([.github/workflows/diario.yml](.github/workflows/diario.yml)); la web está en https://skaidan.github.io/cunadeitor/, así que los enlaces internos deben ser relativos. Actions hace commit de `data/` cada día: haz `git pull --rebase` antes de trabajar.
 - Llamar al MCP desde Python: `from cunadeitor import call_tool, read_resource; call_tool("tool", {...})`.
 - Promesas: `python3 promesas.py` (genera `site/promesas/`). Memoria: `python3 memoria.py` (revisiones, previsiones y encuestas; genera `site/memoria/`).
-- Titulares: `python3 titulares.py` (recogida diaria; `--pendientes`, `--extraer`, `--verificar`; genera `site/titulares/`).
+- Titulares: `python3 titulares.py` (recogida diaria por tema y por palabra; `--pendientes`, `--extraer`, `--verificar`; genera `site/titulares/`).
 - BOE y parámetros oficiales: `python3 oficial.py` (incremental e idempotente; guarda `data/boe/AAAA-MM-DD.json` desde el 30-11-2026 y los parámetros solo si cambian; genera `site/boe.html` y `site/parametros.html`; un fallo no pone el job en rojo y se ve en `estado.html`).
 - Metodología: `python3 metodologia.py` (sin red; genera `site/metodologia.html` con las constantes de los scripts; ejecutar antes de `estado.py`).
 - Fuente Atom: `python3 feed.py` (sin red; genera `site/feed.xml` con lo que hay en `data/`, últimos 30 días: novedades, récords, titulares, revisiones, BOE, parámetros y cambios de Gobierno).

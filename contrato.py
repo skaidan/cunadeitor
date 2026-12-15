@@ -298,6 +298,9 @@ CONTRATO = [
     E("titulares", "titulares_de_prensa", {"tema": "actualidad", "limite": 3, "titulares_por_noticia": 2},
       formas("noticias[].noticia:str", "noticias[].tema:str", "noticias[].titulares[].medio:str", "noticias[].titulares[].titular:str",
              "noticias[].titulares[].orientacion:num", "noticias[].titulares[].url:str", "noticias[].titulares[].hora:str?")),
+    E("titulares", "titulares_de_prensa", {"consulta": "vivienda", "limite": 1, "titulares_por_noticia": 1},
+      formas("noticias[].noticia:str", "noticias[].tema:str", "noticias[].titulares[].medio:str", "noticias[].titulares[].titular:str",
+             "noticias[].titulares[].orientacion:num", "noticias[].titulares[].url:str", "noticias[].titulares[].hora:str?")),
     # estado.py
     E("estado", "sobre_los_datos", {}, formas("datos_actualizados:str", *RECOGIDA, "control_de_calidad.recogida.que_es:str", "control_de_calidad.indicadores_que_no_estan_al_dia!",
                                               "control_de_calidad.datos_retenidos_ahora!")),

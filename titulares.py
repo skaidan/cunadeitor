@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Titulares con cifras: recogida diaria, extracción (la hace una sesión de Claude), verificación y página.
 
-  python3 titulares.py              recoge titulares_de_prensa, guarda los candidatos con cifras y regenera la página
+  python3 titulares.py              recoge titulares_de_prensa por tema y por palabra (CONSULTAS), guarda los candidatos con cifras y regenera la página
   python3 titulares.py --pendientes lista los candidatos sin extracción (lo que lee la sesión)
   python3 titulares.py --extraer F  fusiona en data/titulares/extraccion/ un mapa id -> {cifras, motivo} (sin pisar ids ya extraídos)
   python3 titulares.py --verificar  pasa por comprobar_cifras las extracciones sin verificar (fijado por id)
@@ -21,6 +21,10 @@ from legislatura import anotar, fijar, guardar, leer, motivo
 import pagina
 
 TEMAS = ("economia", "politica", "sociedad", "actualidad")
+# Palabras sueltas: el servidor une las palabras de una búsqueda y «paro registrado» devolvió un terremoto «registrado»; «por ciento» sí funciona.
+# «%» da «respuesta demasiado extensa». Se buscan además de los temas porque el servidor clasifica casi todo como «actualidad» y solo se leen 25 noticias por petición.
+CONSULTAS = ("millones", "euros", "por ciento", "sube", "subida", "baja", "récord", "precio", "alquiler", "vivienda", "pensiones", "salario", "empleo", "paro",
+             "IPC", "inflación", "PIB", "deuda", "déficit", "hipoteca", "luz", "impuestos", "coste")
 MAX_CIFRAS = 20  # por llamada a comprobar_cifras
 MAX_PENDIENTES = 60  # por ejecución de la sesión, para no agotar la cuota
 CITA = "Titulares recogidos de cada medio, con su enlace, vía ¿Cómo va España? (https://comovaespana.es/noticias/)."
@@ -55,13 +59,16 @@ def puntuacion_cifras(titular):
     return 2 if RE_UNIDAD.search(t) else 1
 
 
-def aplanar(r, fecha):
+def aplanar(r, fecha, consulta=None):
+    """Titulares de una respuesta; con `consulta` (búsqueda por palabra), cada uno lleva la palabra que lo encontró."""
     out = []
     for n in r["noticias"]:
         for t in n["titulares"]:
-            out.append({"id": id_titular(t["medio"], t["titular"], t.get("url")), "medio": t["medio"], "orientacion": t.get("orientacion"),
-                        "titular": t["titular"], "url": t.get("url"), "hora": t.get("hora"), "noticia": n["noticia"],
-                        "tema": n.get("tema"), "fecha": fecha})
+            d = {"id": id_titular(t["medio"], t["titular"], t.get("url")), "medio": t["medio"], "orientacion": t.get("orientacion"),
+                 "titular": t["titular"], "url": t.get("url"), "hora": t.get("hora"), "noticia": n["noticia"], "tema": n.get("tema"), "fecha": fecha}
+            if consulta:
+                d["consulta"] = consulta
+            out.append(d)
     return out
 
 
@@ -290,12 +297,12 @@ def pedir_medios():
     return {k: r[k] for k in ("estudio", "como_citar", "fuente")}
 
 
-def pedir_tema(tema, limite=25, por_noticia=30, minimo=10):
-    """titulares_de_prensa de un tema; si la respuesta es «demasiado extensa» se reintenta con la mitad del límite (hasta `minimo`)
-    y después con un solo titular por noticia. Devuelve (respuesta, límite usado); el error se propaga si ya no se puede reducir."""
+def pedir(args, limite=25, por_noticia=30, minimo=10):
+    """titulares_de_prensa con `args` ({"tema": t} o {"consulta": palabra}); si la respuesta es «demasiado extensa» se reintenta con la mitad del límite
+    (hasta `minimo`) y después con un solo titular por noticia. Devuelve (respuesta, límite usado); el error se propaga si ya no se puede reducir."""
     while True:
         try:
-            return call_tool("titulares_de_prensa", {"tema": tema, "limite": limite, "titulares_por_noticia": por_noticia}), limite
+            return call_tool("titulares_de_prensa", {**args, "limite": limite, "titulares_por_noticia": por_noticia}), limite
         except Exception as e:
             if "demasiado extensa" not in str(e):
                 raise
@@ -307,26 +314,34 @@ def pedir_tema(tema, limite=25, por_noticia=30, minimo=10):
                 raise
 
 
+def pedir_tema(tema, limite=25, por_noticia=30, minimo=10):
+    return pedir({"tema": tema}, limite, por_noticia, minimo)
+
+
 def recoger(root, fecha):
-    """Devuelve (nuevos candidatos, {tema: motivo de los que han fallado})."""
+    """Devuelve (nuevos candidatos, {tema o «consulta palabra»: motivo de los que han fallado}). Primero los temas y después la búsqueda por
+    palabra (CONSULTAS), en serie y en la misma lista: un titular que sale por tema y por palabra conserva su origen de tema (sin clave `consulta`)."""
     vistos = {c["id"] for c in cargar_candidatos(root)}
-    todos, fallos = [], {}
-    for tema in TEMAS:  # en serie
+    todos, fallos, por_tema = [], {}, 0
+    peticiones = [(t, {"tema": t}, None) for t in TEMAS] + [(f"consulta {p}", {"consulta": p}, p) for p in CONSULTAS]
+    for nombre, args, palabra in peticiones:  # en serie
         try:
-            r, limite = pedir_tema(tema)
+            r, limite = pedir(args)
             if limite != 25:
-                print(f"aviso {tema}: respuesta demasiado extensa, recogido con limite={limite}", file=sys.stderr)
-            todos += aplanar(r, fecha)
+                print(f"aviso {nombre}: respuesta demasiado extensa, recogido con limite={limite}", file=sys.stderr)
+            todos += aplanar(r, fecha, palabra)
         except Exception as e:
-            fallos[tema] = motivo(e)
-            print("fallo", tema, fallos[tema], file=sys.stderr)
+            fallos[nombre] = motivo(e)
+            print("fallo", nombre, fallos[nombre], file=sys.stderr)
+        if palabra is None:
+            por_tema = len(todos)
     nuevos = candidatos_nuevos(todos, vistos)
     if nuevos:
         path = root / "data" / "titulares" / "candidatos" / f"{fecha}.json"
         guardar(path, leer(path) + nuevos if path.exists() else nuevos)
     # la referencia del CIS se fija una vez, tal como la da la tool; si falla se reintenta, sin poner el job en rojo
     fijar(root / "data" / "titulares" / "medios.json", pedir_medios, {})
-    print(f"ok {fecha}: {len(todos)} titulares, {len(nuevos)} candidatos nuevos con cifras, {len(fallos)} fallos")
+    print(f"ok {fecha}: {len(todos)} titulares ({por_tema} por tema, {len(todos) - por_tema} por palabra), {len(nuevos)} candidatos nuevos con cifras, {len(fallos)} fallos")
     return nuevos, fallos
 
 
@@ -355,7 +370,9 @@ def main(argv, root=pathlib.Path(".")):
     _, fallos = recoger(root, datetime.date.today().isoformat())
     anotar(root, "titulares", {"recogida": fallos})
     generar(root)
-    return 1 if fallos else 0
+    # con 27 peticiones, una sola palabra que falle no pone el job en rojo (se ve en estado.html); un tema, o todas las palabras, sí
+    palabras = [f for f in fallos if f.startswith("consulta ")]
+    return 1 if len(palabras) < len(fallos) or len(palabras) == len(CONSULTAS) else 0
 
 
 if __name__ == "__main__":

@@ -71,9 +71,9 @@ class Datos(unittest.TestCase):
         r = {"noticias": [{"noticia": "N", "tema": "x", "titulares": [{"medio": "A", "titular": "Sube un 5 %", "url": "u1"}]}]}
         with mock.patch("titulares.call_tool", return_value=r) as m, mock.patch("builtins.print"):
             nuevos, fallos = T.recoger(self.root, "2026-12-10")
-            self.assertEqual((len(nuevos), fallos), (1, {}))  # 4 temas devuelven lo mismo: un solo candidato
+            self.assertEqual((len(nuevos), fallos), (1, {}))  # los temas y las palabras devuelven lo mismo: un solo candidato
             pedidas = [c.args for c in m.call_args_list if c.args[0] == "titulares_de_prensa"]
-            self.assertEqual(len(pedidas), 4)
+            self.assertEqual(len(pedidas), len(T.TEMAS) + len(T.CONSULTAS))
             self.assertEqual(T.recoger(self.root, "2026-12-11")[0], [])
             self.assertEqual(T.recoger(self.root, "2026-12-10")[0], [])
         self.assertEqual(len(T.cargar_candidatos(self.root)), 1)
@@ -88,15 +88,15 @@ class Datos(unittest.TestCase):
             if nombre != "titulares_de_prensa":
                 return {"estudio": "e", "como_citar": "c", "fuente": "f"}
             llamadas.append(dict(args))
-            if args["tema"] == "actualidad" and args["limite"] > 12:
+            if args.get("tema") == "actualidad" and args["limite"] > 12:
                 raise err
             return ok
         with mock.patch("titulares.call_tool", side_effect=falso), mock.patch("builtins.print"), mock.patch("sys.stderr"):
             nuevos, fallos = T.recoger(self.root, "2026-12-10")
         self.assertEqual(fallos, {})
-        act = [a for a in llamadas if a["tema"] == "actualidad"]
+        act = [a for a in llamadas if a.get("tema") == "actualidad"]
         self.assertEqual([a["limite"] for a in act], [25, 12])
-        self.assertEqual({a["limite"] for a in llamadas if a["tema"] != "actualidad"}, {25})  # los demás temas, sin tocar
+        self.assertEqual({a["limite"] for a in llamadas if a.get("tema") != "actualidad"}, {25})  # los demás temas y las palabras, sin tocar
         # siempre «demasiado extensa»: baja el límite al mínimo, luego un titular por noticia, y al final falla
         with mock.patch("titulares.call_tool", side_effect=err) as m:
             with self.assertRaises(RuntimeError):
@@ -108,17 +108,109 @@ class Datos(unittest.TestCase):
                 T.pedir_tema("actualidad")
         self.assertEqual(m.call_count, 1)
 
+    def test_aplanar_con_consulta_añade_la_palabra_y_sin_ella_no(self):
+        r = {"noticias": [{"noticia": "N", "tema": "x", "titulares": [{"medio": "A", "titular": "Sube un 5 %", "url": "u1"}]}]}
+        self.assertNotIn("consulta", T.aplanar(r, HOY)[0])
+        self.assertEqual(T.aplanar(r, HOY, "paro")[0]["consulta"], "paro")
+        self.assertEqual({k: v for k, v in T.aplanar(r, HOY, "paro")[0].items() if k != "consulta"}, T.aplanar(r, HOY)[0])
+
+    def test_recoger_pide_cada_tema_y_cada_palabra(self):
+        r = {"noticias": []}
+        with mock.patch("titulares.call_tool", return_value=r) as m, mock.patch("builtins.print"):
+            T.recoger(self.root, HOY)
+        pedidas = [c.args[1] for c in m.call_args_list if c.args[0] == "titulares_de_prensa"]
+        self.assertEqual([a.get("tema") for a in pedidas[:len(T.TEMAS)]], list(T.TEMAS))
+        self.assertEqual([a["consulta"] for a in pedidas[len(T.TEMAS):]], list(T.CONSULTAS))
+        self.assertTrue(all("tema" not in a for a in pedidas[len(T.TEMAS):]))
+        self.assertIn("por ciento", T.CONSULTAS)
+        self.assertNotIn("%", T.CONSULTAS)
+
+    def test_titular_repetido_entre_tema_y_palabra_se_guarda_una_vez_con_origen_de_tema(self):
+        def noticias(*titulares):
+            return {"noticias": [{"noticia": "N", "tema": "x", "titulares": [{"medio": "A", "titular": t, "url": "u" + t[-1]} for t in titulares]}]}
+
+        def falso(nombre, args):
+            if nombre != "titulares_de_prensa":
+                return {"estudio": "e", "como_citar": "c", "fuente": "f"}
+            if "tema" in args:
+                return noticias("Sube un 5 % el paro 1") if args["tema"] == "economia" else {"noticias": []}
+            return noticias("Sube un 5 % el paro 1", "Baja un 3 % el precio 2") if args["consulta"] == "paro" else {"noticias": []}
+        with mock.patch("titulares.call_tool", side_effect=falso), mock.patch("builtins.print"):
+            nuevos, fallos = T.recoger(self.root, HOY)
+        self.assertEqual(fallos, {})
+        por_titular = {c["titular"]: c for c in nuevos}
+        self.assertEqual(len(nuevos), 2)
+        self.assertNotIn("consulta", por_titular["Sube un 5 % el paro 1"])
+        self.assertEqual(por_titular["Baja un 3 % el precio 2"]["consulta"], "paro")
+        self.assertEqual(len(T.cargar_candidatos(self.root)), 2)
+
+    def test_fallo_de_una_palabra_queda_anotado_y_no_impide_guardar_lo_demas(self):
+        ok = {"noticias": [{"noticia": "N", "tema": "x", "titulares": [{"medio": "A", "titular": "Sube un 5 %", "url": "u1"}]}]}
+
+        def falso(nombre, args):
+            if nombre != "titulares_de_prensa":
+                return {"estudio": "e", "como_citar": "c", "fuente": "f"}
+            if args.get("consulta") == "paro":
+                raise RuntimeError("caído")
+            return ok
+        with mock.patch("titulares.call_tool", side_effect=falso), mock.patch("builtins.print") as imprime:
+            nuevos, fallos = T.recoger(self.root, HOY)
+        self.assertEqual(list(fallos), ["consulta paro"])
+        self.assertEqual(len(nuevos), 1)
+        self.assertTrue(any(c.args[:2] == ("fallo", "consulta paro") and c.kwargs.get("file") is not None for c in imprime.call_args_list))
+
+    def test_demasiado_extensa_en_una_palabra_reintenta_con_menos_limite(self):
+        err = RuntimeError('titulares_de_prensa: {"error":"La respuesta es demasiado extensa."}')
+        llamadas = []
+
+        def falso(nombre, args):
+            if nombre != "titulares_de_prensa":
+                return {"estudio": "e", "como_citar": "c", "fuente": "f"}
+            llamadas.append(dict(args))
+            if args.get("consulta") == "euros" and args["limite"] > 12:
+                raise err
+            return {"noticias": []}
+        with mock.patch("titulares.call_tool", side_effect=falso), mock.patch("builtins.print") as imprime:
+            _, fallos = T.recoger(self.root, HOY)
+        self.assertEqual(fallos, {})
+        self.assertEqual([a["limite"] for a in llamadas if a.get("consulta") == "euros"], [25, 12])
+        self.assertTrue(any("aviso consulta euros" in str(c.args[0]) for c in imprime.call_args_list))
+
     def test_recoger_fallo_da_codigo_1(self):
         with mock.patch("titulares.call_tool", side_effect=RuntimeError("caído")), mock.patch("builtins.print"), mock.patch("sys.stderr"):
             self.assertEqual(T.main([], self.root), 1)
         self.assertTrue((self.root / "site" / "titulares" / "index.html").exists())
         e = json.loads((self.root / "data" / "estado.json").read_text())["scripts"]["titulares"]["recogida"]
-        self.assertEqual((e["n_fallos"], sorted(e["fallos"])), (4, sorted(T.TEMAS)))
+        todos = {*T.TEMAS, *(f"consulta {p}" for p in T.CONSULTAS)}
+        self.assertEqual(e["n_fallos"], len(todos))
+        self.assertTrue(set(e["fallos"]) <= todos and len(e["fallos"]) == 20)  # estado.json guarda los 20 primeros motivos
         with mock.patch("titulares.call_tool", return_value={"noticias": []}), mock.patch("builtins.print"):
             self.assertEqual(T.main([], self.root), 0)
             self.assertEqual(T.main(["--pendientes"], self.root), 0)
         e = json.loads((self.root / "data" / "estado.json").read_text())["scripts"]["titulares"]["recogida"]
         self.assertEqual((e["n_fallos"], e["ultima_sin_fallos"] is not None), (0, True))
+
+    def codigo_con_fallos(self, falla):
+        """Código de salida de main cuando fallan las peticiones para las que falla(args) es cierto."""
+        def falso(nombre, args):
+            if nombre != "titulares_de_prensa":
+                return {"estudio": "e", "como_citar": "c", "fuente": "f"}
+            if falla(args):
+                raise RuntimeError("caído")
+            return {"noticias": []}
+        with mock.patch("titulares.call_tool", side_effect=falso), mock.patch("builtins.print"), mock.patch("sys.stderr"):
+            return T.main([], self.root)
+
+    def test_codigo_de_salida_segun_que_peticiones_fallan(self):
+        self.assertEqual(self.codigo_con_fallos(lambda a: a.get("tema") == "economia"), 1)  # falla un tema
+        self.assertEqual(self.codigo_con_fallos(lambda a: "consulta" in a), 1)  # fallan todas las palabras
+        self.assertEqual(self.codigo_con_fallos(lambda a: a.get("consulta") == "paro"), 0)  # falla una palabra
+        self.assertEqual(self.codigo_con_fallos(lambda a: False), 0)
+        e = json.loads((self.root / "data" / "estado.json").read_text())["scripts"]["titulares"]["recogida"]
+        self.assertEqual(e["n_fallos"], 0)
+        self.codigo_con_fallos(lambda a: a.get("consulta") == "paro")
+        e = json.loads((self.root / "data" / "estado.json").read_text())["scripts"]["titulares"]["recogida"]
+        self.assertEqual((e["n_fallos"], list(e["fallos"])), (1, ["consulta paro"]))  # el fallo se anota aunque el código sea 0
 
     def test_fusion_no_pisa(self):
         e, nuevos = T.fusionar({"a": {"cifras": [], "motivo": "x"}}, {"a": {"cifras": [cifra()]}, "b": {"cifras": [], "motivo": "y"}})

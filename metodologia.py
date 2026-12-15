@@ -14,7 +14,7 @@ from feed import DIAS as DIAS_FEED
 from bolsillo import DESDE as DESDE_BOLSILLO, HIPOTECA, IMPORTE, PISO_M2, ingredientes, periodo_es, ultimos_indicadores
 from legislatura import BASE_DIA, BASE_LIMITE, CORRELACION_MINIMA, UMBRAL_ESTACIONAL, leer
 from oficial import BOE_DESDE, DIAS_RECIENTES, LIMITE as LIMITE_BOE, fecha_es
-from titulares import MAX_CIFRAS_TITULAR
+from titulares import CONSULTAS as CONSULTAS_TITULARES, MAX_CIFRAS_TITULAR, TEMAS as TEMAS_TITULARES
 from verificar import TOLERANCIA
 import pagina
 
@@ -93,7 +93,9 @@ def seccion_verificacion():
             f"{pct(TOLERANCIA['exacta'])} si se dijo exacta y del {pct(TOLERANCIA['aproximada'])} si se dijo aproximada, en las cifras de nivel). "
             f"Las votaciones se comprueban contra las votaciones del Congreso y las leyes se leen en el BOE. El veredicto es sobre una cifra o un hecho, "
             f"no sobre si la persona miente. Las opiniones y las predicciones no se comprueban.</li>"
-            f"<li><strong>Titulares.</strong> Cada día se recogen titulares de prensa; un filtro deja los que llevan cifras (no fechas, horas ni marcadores). "
+            f"<li><strong>Titulares.</strong> Cada día se recogen titulares de prensa por tema ({', '.join(TEMAS_TITULARES)}) y, además, buscando estas palabras sueltas: "
+            f"{', '.join(escape(p) for p in CONSULTAS_TITULARES)}. Se buscan palabras y no temas porque el servidor clasifica casi todo como «actualidad» y se leen como mucho "
+            f"25 noticias por petición (menos si la respuesta es demasiado grande). Un titular que sale por tema y por palabra cuenta una vez. Un filtro deja los que llevan cifras (no fechas, horas ni marcadores). "
             f"De cada titular se extraen como máximo {MAX_CIFRAS_TITULAR} cifras y se comprueban igual que las declaraciones, con la fecha de la recogida. "
             f"Solo es comprobable una cifra sobre España, una comunidad, una provincia o un municipio que corresponda a un indicador oficial; no lo son los "
             f"resultados deportivos, las cifras de una empresa o un suceso, las encuestas, las previsiones ni las opiniones.</li>"
