@@ -250,29 +250,29 @@
   }
  ],
  "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
- "datos_actualizados": "2026-12-14T14:57:17.000Z",
+ "datos_actualizados": "2026-12-15T05:04:41Z",
  "enlace": "https://comovaespana.es",
  "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
  "lo_ultimo": {
-  "titular": "Producción de la construcción, variación anual: −17,2 % en octubre de 2026 (provisional)",
+  "titular": "Concursos de acreedores presentados: 17.085 concursos en el tercer trimestre de 2026",
   "metodo": "plantillas",
   "version_editorial": 3,
-  "generado": "2026-12-14T23:34:59.061Z",
+  "generado": "2026-12-15T05:26:29.845Z",
   "puntos": [
    {
-    "texto": "Producción de la construcción, variación anual: −17,2 % en octubre de 2026 (provisional). El dato anterior (septiembre de 2026, provisional) era del −13,3 %. Cuánto ha cambiado en un año la actividad de las empresas de construcción, edificios y obra civil, en volumen (sin el efecto de los precios).",
-    "indicador": "produccion-construccion",
-    "periodo": "2026-10",
-    "texto_periodo": "octubre de 2026",
+    "texto": "Concursos de acreedores presentados: 17.085 concursos en el tercer trimestre de 2026. El dato anterior (segundo trimestre de 2026) era de 19.024 concursos. Concursos presentados cada trimestre en los juzgados por empresas y personas que no pueden pagar sus deudas.",
+    "indicador": "concursos-acreedores",
+    "periodo": "2026-Q3",
+    "texto_periodo": "tercer trimestre de 2026",
     "fuente": {
-     "name": "INE, Índice de Producción de la Construcción",
-     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=79681"
+     "name": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales",
+     "url": "https://www.poderjudicial.es/cgpj/es/Temas/Estadistica-Judicial/Estudios-e-Informes/Efecto-de-la-Crisis-en-los-organos-judiciales/"
     },
-    "estado": "provisional",
+    "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-14T08:01:08.000Z",
-    "recogido": "2026-12-14T08:00:40.747Z",
-    "valido_hasta": "2026-12-15T08:01:08.000Z"
+    "observado_en_web": "2026-12-15T05:02:13.000Z",
+    "recogido": "2026-12-15T04:24:57.761Z",
+    "valido_hasta": "2026-12-16T05:02:13.000Z"
    },
    {
     "texto": "La subida salarial pactada en convenio fue del 3,08 % en 2026 (avance). Se ha corregido el valor del mismo periodo: antes figuraba 3,06 %. El avance recoge los convenios registrados hasta el último mes disponible, antes de las revisiones por garantía salarial. No abarca todos los salarios.",
@@ -290,19 +290,19 @@
     "valido_hasta": "2026-12-17T18:54:34.576Z"
    },
    {
-    "texto": "La gasolina 95 costaba de media 1,445 €/litro el 14 de diciembre de 2026. Se ha corregido el valor del mismo periodo: antes figuraba 1,447 €/litro. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
+    "texto": "La gasolina 95 costaba de media 1,442 €/litro el 15 de diciembre de 2026. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
     "indicador": "gasolina-95-estaciones",
-    "periodo": "2026-12-14",
-    "texto_periodo": "14 de diciembre de 2026",
+    "periodo": "2026-12-15",
+    "texto_periodo": "15 de diciembre de 2026",
     "fuente": {
      "name": "Ministerio para la Transición Ecológica, precios de carburantes en las estaciones de servicio (media calculada por ¿Cómo va España?)",
      "url": "https://geoportalgasolineras.es/"
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-14T14:57:26.132Z",
-    "recogido": "2026-12-14T14:57:17.000Z",
-    "valido_hasta": "2026-12-17T00:00:00.000Z"
+    "observado_en_web": "2026-12-15T05:02:13.000Z",
+    "recogido": "2026-12-15T04:54:27.000Z",
+    "valido_hasta": "2026-12-18T00:00:00.000Z"
    },
    {
     "texto": "Los embalses estaban al 57,1 % de su capacidad el 8 de diciembre de 2026. Es una medición semanal de las reservas de los embalses españoles.",
@@ -316,23 +316,23 @@
     "estado": null,
     "publicado_fuente": null,
     "observado_en_web": "2026-12-10T16:36:03.000Z",
-    "recogido": "2026-12-14T04:25:36.429Z",
+    "recogido": "2026-12-15T04:24:57.761Z",
     "valido_hasta": "2026-12-17T16:36:03.000Z"
    },
    {
-    "texto": "El precio mayorista de la electricidad fue de 214,96 €/MWh el 14 de diciembre de 2026. El 14 de diciembre de 2025, el dato era de 78,57 €/MWh. Es la media diaria del mercado diario peninsular, zona española de OMIE. No es el precio de la factura doméstica, que incluye otros componentes.",
+    "texto": "El precio mayorista de la electricidad fue de 207,69 €/MWh el 15 de diciembre de 2026. El 15 de diciembre de 2025, el dato era de 92,47 €/MWh. Es la media diaria del mercado diario peninsular, zona española de OMIE. No es el precio de la factura doméstica, que incluye otros componentes.",
     "indicador": "precio-electricidad",
-    "periodo": "2026-12-14",
-    "texto_periodo": "14 de diciembre de 2026",
+    "periodo": "2026-12-15",
+    "texto_periodo": "15 de diciembre de 2026",
     "fuente": {
      "name": "OMIE, operador del mercado ibérico de electricidad",
      "url": "https://www.omie.es/es/market-results/daily/daily-market/daily-hourly-price"
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-14T04:59:09.000Z",
-    "recogido": "2026-12-14T04:25:36.429Z",
-    "valido_hasta": "2026-12-17T00:00:00.000Z"
+    "observado_en_web": "2026-12-15T05:02:13.000Z",
+    "recogido": "2026-12-15T04:24:57.761Z",
+    "valido_hasta": "2026-12-18T00:00:00.000Z"
    },
    {
     "texto": "El euríbor a 12 meses se situó en el 3,298 % el 11 de diciembre de 2026. El 11 de diciembre de 2025, el dato era del 2,298 %. Es una observación diaria, no la media mensual que se emplea como referencia en muchas hipotecas.",
@@ -346,7 +346,7 @@
     "estado": null,
     "publicado_fuente": null,
     "observado_en_web": "2026-12-14T14:57:21.000Z",
-    "recogido": "2026-12-14T14:30:35.855Z",
+    "recogido": "2026-12-15T04:24:57.761Z",
     "valido_hasta": "2026-12-17T00:00:00.000Z"
    }
   ],

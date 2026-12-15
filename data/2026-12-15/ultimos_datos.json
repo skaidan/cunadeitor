@@ -4,6 +4,128 @@
   "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
   "publicaciones": [
    {
+    "que_se_publico": "AENA",
+    "periodo": "noviembre de 2026",
+    "llego_a_la_web": "2026-12-15, 6:02 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "pasajeros-aeropuertos",
+      "nombre": "Pasajeros de los aeropuertos",
+      "ultimo_dato": "22.974 miles de pasajeros (noviembre de 2026, provisional)",
+      "en_un_anio": "Sube 1,9 % en un año",
+      "contexto_historico": "Es el dato más alto en un mes de noviembre de toda la serie, que empieza en 2013.",
+      "fuente": "AENA, informes mensuales de tráfico",
+      "enlace": "https://comovaespana.es/indicador/pasajeros-aeropuertos/"
+     },
+     {
+      "id": "operaciones-aeropuertos",
+      "nombre": "Vuelos en los aeropuertos",
+      "ultimo_dato": "197,9 miles de operaciones (noviembre de 2026, provisional)",
+      "en_un_anio": "Baja 0,1 % en un año",
+      "fuente": "AENA, informes mensuales de tráfico",
+      "enlace": "https://comovaespana.es/indicador/operaciones-aeropuertos/"
+     },
+     {
+      "id": "mercancias-aeropuertos",
+      "nombre": "Mercancías de los aeropuertos",
+      "ultimo_dato": "111.708 toneladas (noviembre de 2026, provisional)",
+      "en_un_anio": "Baja 16,0 % en un año",
+      "fuente": "AENA, informes mensuales de tráfico",
+      "enlace": "https://comovaespana.es/indicador/mercancias-aeropuertos/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "CORES",
+    "periodo": "octubre de 2026",
+    "llego_a_la_web": "2026-12-15, 6:02 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "consumo-gasolina",
+      "nombre": "Consumo de gasolina",
+      "ultimo_dato": "636.528 toneladas (octubre de 2026)",
+      "en_un_anio": "Sube 3,9 % en un año",
+      "contexto_historico": "Es el dato más alto en un mes de octubre desde 2003, cuando fue de 673.771 toneladas.",
+      "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)",
+      "enlace": "https://comovaespana.es/indicador/consumo-gasolina/"
+     },
+     {
+      "id": "consumo-gasoleo-a",
+      "nombre": "Consumo de gasóleo de automoción",
+      "ultimo_dato": "1.825.997 toneladas (octubre de 2026)",
+      "en_un_anio": "Baja 4,9 % en un año",
+      "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)",
+      "enlace": "https://comovaespana.es/indicador/consumo-gasoleo-a/"
+     },
+     {
+      "id": "consumo-gas-natural",
+      "nombre": "Consumo de gas natural",
+      "ultimo_dato": "26.276 GWh (octubre de 2026)",
+      "en_un_anio": "Baja 9,5 % en un año",
+      "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)",
+      "enlace": "https://comovaespana.es/indicador/consumo-gas-natural/"
+     },
+     {
+      "id": "consumo-gas-generacion",
+      "nombre": "Gas natural para generar electricidad",
+      "ultimo_dato": "10.781 GWh (octubre de 2026)",
+      "en_un_anio": "Baja 5,5 % en un año",
+      "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)",
+      "enlace": "https://comovaespana.es/indicador/consumo-gas-generacion/"
+     }
+    ],
+    "otros_indicadores": [
+     "importaciones-gas",
+     "importaciones-crudo"
+    ]
+   },
+   {
+    "que_se_publico": "Consejo General del Poder Judicial",
+    "periodo": "tercer trimestre de 2026",
+    "llego_a_la_web": "2026-12-15, 6:02 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "concursos-acreedores",
+      "nombre": "Concursos de acreedores presentados",
+      "ultimo_dato": "17.085 concursos (tercer trimestre de 2026)",
+      "en_un_anio": "Baja 0,8 % en un año",
+      "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales",
+      "enlace": "https://comovaespana.es/indicador/concursos-acreedores/"
+     },
+     {
+      "id": "concursos-empresas",
+      "nombre": "Concursos de empresas",
+      "ultimo_dato": "1.176 concursos (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 3,7 % en un año",
+      "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales",
+      "enlace": "https://comovaespana.es/indicador/concursos-empresas/"
+     },
+     {
+      "id": "monitorios",
+      "nombre": "Reclamaciones de deudas (monitorios)",
+      "ultimo_dato": "153.518 procedimientos (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 73,3 % en un año",
+      "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales",
+      "enlace": "https://comovaespana.es/indicador/monitorios/"
+     },
+     {
+      "id": "demandas-despido",
+      "nombre": "Demandas por despido",
+      "ultimo_dato": "45.291 demandas (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 11,1 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el primer trimestre de 2007.",
+      "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales",
+      "enlace": "https://comovaespana.es/indicador/demandas-despido/"
+     }
+    ],
+    "otros_indicadores": [
+     "desahucios",
+     "desahucios-alquiler",
+     "desahucios-hipoteca",
+     "ocupacion-ilegal-juicios"
+    ]
+   },
+   {
     "que_se_publico": "Producción de la construcción",
     "periodo": "octubre de 2026",
     "llego_a_la_web": "2026-12-14, 9:00 (hora peninsular)",
@@ -15,31 +137,6 @@
       "en_un_anio": "Baja 52,5 puntos en un año",
       "fuente": "INE, Índice de Producción de la Construcción",
       "enlace": "https://comovaespana.es/indicador/produccion-construccion/"
-     }
-    ]
-   },
-   {
-    "que_se_publico": "Eurostat",
-    "periodo": "2025",
-    "llego_a_la_web": "2026-12-14, 5:59 (hora peninsular)",
-    "indicadores": [
-     {
-      "id": "red-alta-velocidad",
-      "nombre": "Red de alta velocidad",
-      "ultimo_dato": "3.192 km (2025)",
-      "en_un_anio": "Sin cambios en un año",
-      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en 2008. En 2024 se registró la misma cifra.",
-      "fuente": "Eurostat",
-      "enlace": "https://comovaespana.es/indicador/red-alta-velocidad/"
-     },
-     {
-      "id": "red-ferroviaria",
-      "nombre": "Red ferroviaria",
-      "ultimo_dato": "16.306 km (2025)",
-      "en_un_anio": "Sube 0,3 % en un año",
-      "contexto_historico": "Es el dato más alto desde 2022, cuando fue de 16.421 km.",
-      "fuente": "Eurostat",
-      "enlace": "https://comovaespana.es/indicador/red-ferroviaria/"
      }
     ]
    }
@@ -110,7 +207,7 @@
   }
  ],
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-14T14:57:17.000Z",
+ "datos_actualizados": "2026-12-15T05:04:41Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."
