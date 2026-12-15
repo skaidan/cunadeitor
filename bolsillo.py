@@ -35,6 +35,12 @@ SECCIONES_HOGAR = [("segun_la_renta", "Según la renta"), ("segun_la_edad_de_qui
                    ("segun_el_tipo_de_hogar", "Según el tipo de hogar"), ("segun_la_vivienda", "Según la vivienda")]
 N_HOGARES = {"segun_la_renta": 5, "segun_la_edad_de_quien_mas_aporta": 4, "segun_el_tipo_de_hogar": 8, "segun_la_vivienda": 4}  # 21 hogares más el total
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+# Indicadores de los que depende la página (los usa el calendario para decir qué páginas cambiarán): los ingredientes de la vivienda y el salario mínimo se leen
+# por id de los indicadores guardados; la inflación por hogar y comunidad y los cálculos de «lo que ha subido la vida» y «sueldo frente a precios» los hace el MCP
+# con el IPC del INE, sin id, así que dependen de los indicadores `ipc-`.
+IDS_VIVIENDA = ("euribor-12m", "precio-vivienda-m2", "salario-medio")
+ID_SMI = "salario-minimo"
+PREFIJOS_IPC = ("ipc-",)
 TRIMESTRES = {"1": "primer", "2": "segundo", "3": "tercer", "4": "cuarto"}
 
 PAGE = pagina.Plantilla(pagina.plantilla('', 'Bolsillo', 'El bolsillo', '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0), con el IPC y la Encuesta de Presupuestos Familiares del INE. <a href="metodologia.html#bolsillo">Metodología</a> · <a href="erratas.html">Erratas</a></p>',
@@ -121,7 +127,7 @@ def anos_de_sueldo(m2, precio_m2, sueldo):
 def ingredientes(ind):
     """(euribor, precio, sueldo) de un dict de indicadores (línea base o último dato): cada uno {valor, periodo}; None si falta alguno."""
     try:
-        e, p, s = (ind[k] for k in ("euribor-12m", "precio-vivienda-m2", "salario-medio"))
+        e, p, s = (ind[k] for k in IDS_VIVIENDA)
         out = {"euribor": {"valor": e["valor"], "periodo": e["periodo"]}, "precio": {"valor": p["valor"], "periodo": p["periodo"]},
                "sueldo": {"valor": s["valor"], "periodo": s["periodo"]}}
     except (KeyError, TypeError):
@@ -149,11 +155,16 @@ def calcular_vivienda(base_ind, ahora_ind):
 
 def smi_en(ind, anyo, mes):
     """Salario mínimo mensual (14 pagas) del mes dado, según la serie guardada; None si la serie no llega."""
-    serie = ((ind or {}).get("salario-minimo") or {}).get("serie") or []
+    serie = ((ind or {}).get(ID_SMI) or {}).get("serie") or []
     return next((v for p, v in serie if p == f"{anyo}-{mes:02d}"), None)
 
 
 # --- peticiones al MCP ------------------------------------------------------------------------------------------------
+
+def alimenta(id_):
+    """True si el indicador alimenta la página del bolsillo: ingredientes de la vivienda, salario mínimo o IPC."""
+    return id_ in IDS_VIVIENDA or id_ == ID_SMI or id_.startswith(PREFIJOS_IPC)
+
 
 def hogar(x):
     exigir(isinstance(x, dict), "un hogar no es un objeto")

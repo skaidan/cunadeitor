@@ -229,6 +229,7 @@ class Paginas(unittest.TestCase):
                 mods["titulares"].main([], cls.root)
                 mods["afondo"].main(cls.root)
                 mods["bolsillo"].main(cls.root)
+                importlib.import_module("calendario").main(cls.root)
                 mods["votaciones"].main(cls.root)
                 mods["oficial"].main(cls.root)
                 mods["estado"].main(cls.root)

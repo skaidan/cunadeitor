@@ -419,7 +419,7 @@ class Paginas(unittest.TestCase):
         self.assertTrue({"fondo/"} | {f"fondo/{t['slug']}.html" for t in A.TEMAS} <= urls)
         self.assertEqual(len([u for u in urls if u.startswith("fondo/")]), 9)
         self.assertIn('id="afondo"', M.seccion_afondo())
-        self.assertIn("11. Fuentes y licencia", M.seccion_fuentes())
+        self.assertIn("12. Fuentes y licencia", M.seccion_fuentes())
 
     def test_estado_semanal_solo_avisa_pasados_ocho_dias(self):
         def marca(hoy, ult):

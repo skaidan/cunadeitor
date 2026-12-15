@@ -32,6 +32,7 @@ PAGINAS = [  # (título, URL, contexto)
     ("Memoria", "memoria/", "Revisiones, previsiones y encuestas"),
     ("Titulares", "titulares/", "Cifras de titulares verificadas"),
     ("Resumen semanal", "semanal/", "Qué cambió cada semana"),
+    ("Calendario de publicaciones", "calendario.html", "Qué publican los organismos oficiales esta semana y qué páginas cambiarán"),
     ("BOE diario", "boe.html", "Disposiciones generales publicadas"),
     ("Parámetros oficiales", "parametros.html", "Salario mínimo, IPREM, pensiones, impuestos y más"),
     ("Votaciones del Pleno", "votaciones.html", "Balance por grupo: derrotas, votaciones ajustadas y coincidencia"),

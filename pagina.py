@@ -3,10 +3,11 @@
 Cada plantilla se construye con `plantilla(...)` (cadena para `.format` con `{body}`) y se envuelve en `Plantilla`, cuyo `.format` devuelve la página
 ya preparada: cada <table> dentro de un <div class="tabla"> (que desplaza en horizontal en vez de ensanchar la página) y con `scope` en los <th>.
 """
+import datetime
 import re
 
 SECCIONES = [("Inicio", ""), ("Legislatura", "legislatura/"), ("Verificaciones", "verificaciones/"), ("Promesas", "promesas/"), ("Memoria", "memoria/"),
-             ("Titulares", "titulares/"), ("Semanal", "semanal/"), ("Bolsillo", "bolsillo.html"), ("Votaciones", "votaciones.html"), ("A fondo", "fondo/"), ("Buscar", "buscar.html"),
+             ("Titulares", "titulares/"), ("Semanal", "semanal/"), ("Calendario", "calendario.html"), ("Bolsillo", "bolsillo.html"), ("Votaciones", "votaciones.html"), ("A fondo", "fondo/"), ("Buscar", "buscar.html"),
              ("BOE", "boe.html"), ("Parámetros", "parametros.html"), ("Estado", "estado.html"), ("Informes anteriores", "informes/"), ("Metodología", "metodologia.html")]
 
 # (descripción, texto o línea, fondo, mínimo): el test calcula el ratio de contraste de cada par
@@ -80,6 +81,12 @@ RE_PROTEGIDO = re.compile(r"(<script\b.*?</script>|<style\b.*?</style>|<!--.*?--
 def _tablas(html):
     html = RE_TABLA.sub(lambda m: m.group(0) if m.group(1) else f'<div class="tabla">{m.group(2)}</div>', html)
     return RE_TABLA.sub(lambda m: (m.group(1) or "") + RE_FILA.sub(_scope_fila, m.group(2)), html)
+
+
+def semana_de(dia):
+    """(lunes, domingo) de la semana ISO del día: la única definición de «esta semana» (calendario y portada)."""
+    lunes = dia - datetime.timedelta(days=dia.weekday())
+    return lunes, lunes + datetime.timedelta(days=6)
 
 
 def preparar(html):

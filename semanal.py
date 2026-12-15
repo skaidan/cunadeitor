@@ -69,7 +69,8 @@ def render_semana(root, c, claves):
                         f"<td>{escape(x.get('periodo') or '')}</td><td>{escape(x.get('organismo') or '')}</td></tr>" for x in pubs)
         cuerpo += ('<h2 id="proxima">Qué se publica la semana siguiente</h2>'
                    + (f"<table><tr><th>Fecha</th><th>Hora</th><th>Qué</th><th>Periodo</th><th>Organismo</th></tr>{filas}</table>"
-                      if pubs else "<p>No hay publicaciones previstas en el calendario.</p>"))
+                      if pubs else "<p>No hay publicaciones previstas en el calendario.</p>")
+                   + '<p><a href="../calendario.html">Calendario completo y páginas que cambiarán</a></p>')
     return PAGE.format(title=f"Resumen de la semana {rango_semana(c['lunes'])}", body=cuerpo)
 
 

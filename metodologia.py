@@ -202,8 +202,19 @@ def seccion_votaciones(cierre=None):
             f"<li><strong>XVI.</strong> Se guarda un fichero por día de Pleno en <code>data/votaciones/</code> y el balance se calcula con ellos. Mientras la XVI no tenga votaciones, la página lo dice y no se guarda nada. «Con el Gobierno» queda pendiente hasta que haya un Gobierno investido.</li></ul>")
 
 
+def seccion_calendario():
+    return ("<h2 id=\"calendario\">10. Calendario</h2>"
+            "<p>La página de <a href=\"calendario.html\">calendario</a> usa la última copia de <code>proximas_publicaciones</code> del MCP, que guardamos cada día y que cubre los 14 días siguientes. "
+            "Sin red: no pide nada. Agrupa por semana ISO (lunes a domingo) desde hoy; lo de días pasados no sale, y si la última copia no es de hoy la página lo dice.</p><ul>"
+            "<li><strong>Páginas que cambiarán.</strong> Se ligan por el id de cada indicador de la publicación, sin suponer nada más: el área del informe de la legislatura si el indicador tiene línea base, "
+            "el balance por territorio si está en <code>territorios-balance-base.json</code> y el bolsillo si lo alimenta (los ingredientes de vivienda, el salario mínimo y los indicadores <code>ipc-</code>, "
+            "porque la inflación por hogar y los cálculos de «lo que ha subido la vida» y «sueldo frente a precios» los hace el MCP con el IPC). Un indicador que no está en ninguna página nuestra sale con «—». "
+            "«A fondo» no se enlaza: sus temas se piden cada semana y no hay una relación por indicador.</li>"
+            "<li><strong>Retrasos.</strong> Un dato puede retrasarse: la página cambia cuando la web de origen lo recoge y se vuelve a generar, no a la hora de la publicación.</li></ul>")
+
+
 def seccion_accesibilidad():
-    return ("<h2 id=\"accesibilidad\">10. Accesibilidad</h2>"
+    return ("<h2 id=\"accesibilidad\">11. Accesibilidad</h2>"
             "<p>Lo que se ha comprobado:</p><ul>"
             "<li>Que ninguna página se sale de la pantalla a 375 píxeles de ancho: el 15-12-2026 se midieron en Edge las 280 páginas generadas con los datos del 14-12-2026 "
             "y ninguna se sale. Es una medición hecha a mano con el navegador, no un test automático. Las tablas anchas se desplazan dentro de su caja.</li>"
@@ -221,7 +232,7 @@ def seccion_accesibilidad():
 
 
 def seccion_fuentes():
-    return (f"<h2 id=\"fuentes\">11. Fuentes y licencia</h2>"
+    return (f"<h2 id=\"fuentes\">12. Fuentes y licencia</h2>"
             f"<p>Los datos vienen de <a href=\"https://comovaespana.es/\">¿Cómo va España?</a> a través de su MCP "
             f"(<a href=\"https://comovaespana.es/mcp\">comovaespana.es/mcp</a>), que a su vez cita cada fuente oficial (INE, Eurostat, Banco de España, "
             f"BOE, Congreso y otras). Se reutilizan con la licencia <strong>CC BY 4.0</strong>: se puede copiar y reutilizar citando la fuente. "
@@ -233,10 +244,10 @@ def render(base, sin_base, ing=None, cierre_votaciones=None):
     indice = "".join(f"<li><a href=\"#{a}\">{t}</a></li>" for a, t in (
         ("linea-base", "Qué es la línea base"), ("valoracion", "Cómo se valora"), ("verificacion", "Verificación de declaraciones, titulares y promesas"),
         ("ia", "Qué hace una IA y qué no"), ("datos-guardados", "Qué guardamos y las revisiones"), ("limitaciones", "Limitaciones conocidas"),
-        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
+        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("calendario", "Calendario"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
     body = ("<h1>Metodología</h1><p>Cómo se calculan las cifras de esta web y qué parte hace una IA.</p>"
             f"<ol>{indice}</ol>" + seccion_base(base, sin_base) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
-            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_accesibilidad() + seccion_fuentes())
+            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_calendario() + seccion_accesibilidad() + seccion_fuentes())
     return PAGE.format(body=body, repo=escape(REPO))
 
 

@@ -54,6 +54,18 @@ def link(text, url):
     return f'<a href="{escape(url)}">{escape(text)}</a>' if url else escape(text)
 
 
+def bloque_semana(proximas, hoy, p=""):
+    """«Esta semana se publica»: lo que queda desde `hoy` (el día de la ejecución, un date) hasta el domingo, una línea cada una, con enlace al calendario. Sin publicaciones guardadas, nada."""
+    pubs = (proximas or {}).get("publicaciones")
+    if not pubs:
+        return ""
+    domingo = pagina.semana_de(hoy)[1]
+    quedan = sorted((x for x in pubs if hoy.isoformat() <= x["fecha"] <= domingo.isoformat()), key=lambda x: (x["fecha"], x.get("hora") or ""))
+    lineas = "".join(f"<li>{escape('-'.join(reversed(x['fecha'].split('-'))))} {escape(x.get('hora') or '')} · {escape(x['que_se_publica'])} ({escape(x['organismo'])})</li>" for x in quedan)
+    return (f'<h2>Esta semana se publica</h2><ul>{lineas}</ul>' if quedan else '<h2>Esta semana se publica</h2><p>No quedan publicaciones previstas esta semana.</p>') \
+        + f'<p><a href="{p}calendario.html">Calendario completo y páginas que cambiarán</a></p>'
+
+
 def render(day, data, p=""):
     # p: prefijo para llegar a la raíz del sitio desde la página ("" en la portada, "../" en informes/)
     resumen, ultimos, proximas = (data[t] for t in SNAPSHOT_TOOLS)
@@ -73,6 +85,7 @@ def render(day, data, p=""):
 <h2>Cifras principales</h2>
 <table><tr><th>Indicador</th><th>Último dato</th><th>En un año</th><th>Fuente</th></tr>{rows}</table>
 <h2>Publicado en los últimos días</h2><ul>{publicado}</ul>
+{bloque_semana(proximas, datetime.date.fromisoformat(day), p)}
 <h2>Próximas publicaciones</h2><ul>{agenda}</ul>
 <p>Seguimiento oficial: <a href="{p}boe.html">BOE diario</a> · <a href="{p}parametros.html">Parámetros oficiales</a></p>"""
     pie = f'<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="{p}feed.xml">Suscríbete (RSS/Atom)</a> · <a href="{p}erratas.html">Erratas</a></p>'
