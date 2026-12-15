@@ -260,6 +260,20 @@
     "n_fallos": 0,
     "fallos": {}
    }
+  },
+  "votaciones": {
+   "xv": {
+    "ultima_ejecucion": "2026-12-15",
+    "ultima_sin_fallos": "2026-12-15",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "xvi": {
+    "ultima_ejecucion": "2026-12-15",
+    "ultima_sin_fallos": "2026-12-15",
+    "n_fallos": 0,
+    "fallos": {}
+   }
   }
  },
  "mcp": {
