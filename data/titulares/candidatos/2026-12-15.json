@@ -1,0 +1,24 @@
+[
+ {
+  "id": "20a64505e1a6",
+  "medio": "Onda Cero",
+  "orientacion": 6.16,
+  "titular": "Qué se sabe del cibertataque a Redsys en pleno Black Friday: los datos de hasta 500.000 tarjetas habrían sido robados",
+  "url": "https://www.ondacero.es/noticias/economia/que-sabe-cibertataque-redsys-pleno-black-friday-datos-500000-tarjetas-habrian-sido-robados_202612146b2058289b69b52b4e408595.html",
+  "hora": "14 de diciembre a las 21:57",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-15"
+ },
+ {
+  "id": "f5fb99089af5",
+  "medio": "Diario de Sevilla",
+  "orientacion": null,
+  "titular": "Redsys reconoce un ciberataque que expuso los datos de 500.000 tarjetas",
+  "url": "https://www.elconciso.es/finanzas/redsys-reconoce-ciberataque-expuso-datos_0_2008739657.html",
+  "hora": "15 de diciembre a las 00:19",
+  "noticia": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+  "tema": "Actualidad",
+  "fecha": "2026-12-15"
+ }
+]
