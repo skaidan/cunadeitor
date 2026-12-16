@@ -1,0 +1,489 @@
+{
+ "ultimos_dias": 7,
+ "lo_nuevo_en_la_web": {
+  "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
+  "publicaciones": [
+   {
+    "que_se_publico": "Consejo General del Poder Judicial",
+    "periodo": "tercer trimestre de 2026",
+    "llego_a_la_web": "2026-12-15, 20:57 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "concursos-personas",
+      "nombre": "Concursos de personas sin actividad empresarial",
+      "ultimo_dato": "15.251 concursos (tercer trimestre de 2026)",
+      "en_un_anio": "Baja 1,5 % en un año",
+      "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales",
+      "enlace": "https://comovaespana.es/indicador/concursos-personas/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "Deuda pública",
+    "periodo": "tercer trimestre de 2026",
+    "llego_a_la_web": "2026-12-15, 10:15 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "deuda-publica-euros",
+      "nombre": "Deuda pública en euros",
+      "ultimo_dato": "1.767,2 miles de millones € (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 3,4 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 1994.",
+      "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo",
+      "enlace": "https://comovaespana.es/indicador/deuda-publica-euros/"
+     },
+     {
+      "id": "deuda-pib",
+      "nombre": "Deuda pública",
+      "ultimo_dato": "100,3 % del PIB (tercer trimestre de 2026)",
+      "en_un_anio": "Baja 2,7 puntos en un año",
+      "contexto_historico": "Es el dato más bajo desde el cuarto trimestre de 2019, cuando fue de 97,7 % del PIB.",
+      "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo",
+      "enlace": "https://comovaespana.es/indicador/deuda-pib/"
+     },
+     {
+      "id": "deuda-estado-euros",
+      "nombre": "Deuda del Estado y sus organismos",
+      "ultimo_dato": "1.629,3 miles de millones € (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 3,7 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 1994.",
+      "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo",
+      "enlace": "https://comovaespana.es/indicador/deuda-estado-euros/"
+     },
+     {
+      "id": "deuda-estado-pib",
+      "nombre": "Deuda del Estado y sus organismos (% del PIB)",
+      "ultimo_dato": "92,5 % del PIB (tercer trimestre de 2026)",
+      "en_un_anio": "Baja 2,2 puntos en un año",
+      "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo",
+      "enlace": "https://comovaespana.es/indicador/deuda-estado-pib/"
+     }
+    ],
+    "otros_indicadores": [
+     "deuda-comunidades-euros",
+     "deuda-comunidades-pib",
+     "deuda-ayuntamientos-euros",
+     "deuda-ayuntamientos-pib",
+     "deuda-seguridad-social-euros",
+     "deuda-seguridad-social-pib",
+     "deuda-publica-exterior",
+     "deuda-publica-por-habitante"
+    ]
+   },
+   {
+    "que_se_publico": "IPC",
+    "periodo": "noviembre de 2026",
+    "llego_a_la_web": "2026-12-15, 9:16 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "ipc-general",
+      "nombre": "Inflación (IPC)",
+      "ultimo_dato": "4,0 % (noviembre de 2026)",
+      "unidad": "%",
+      "que_mide": "Cuánto han subido los precios respecto al mismo mes del año anterior.",
+      "fuente": "INE, Índice de Precios de Consumo",
+      "enlace": "https://comovaespana.es/indicador/ipc-general/"
+     },
+     {
+      "id": "ipc-subyacente",
+      "nombre": "Inflación subyacente",
+      "ultimo_dato": "2,6 % (noviembre de 2026)",
+      "unidad": "%",
+      "que_mide": "Subida anual de los precios sin contar los alimentos frescos ni la energía, que son los que más oscilan.",
+      "fuente": "INE, Índice de Precios de Consumo",
+      "enlace": "https://comovaespana.es/indicador/ipc-subyacente/"
+     },
+     {
+      "id": "ipc-energia",
+      "nombre": "Precios de la energía",
+      "ultimo_dato": "16,5 % (noviembre de 2026)",
+      "unidad": "%",
+      "que_mide": "Variación anual del precio de los productos energéticos: electricidad, gas, carburantes y otros combustibles.",
+      "fuente": "INE, Índice de Precios de Consumo",
+      "enlace": "https://comovaespana.es/indicador/ipc-energia/"
+     },
+     {
+      "id": "ipc-servicios",
+      "nombre": "Precios de los servicios",
+      "ultimo_dato": "3,6 % (noviembre de 2026)",
+      "unidad": "%",
+      "que_mide": "Variación anual del precio de los servicios: alquileres, hostelería, transporte, seguros, telecomunicaciones y otros.",
+      "fuente": "INE, Índice de Precios de Consumo",
+      "enlace": "https://comovaespana.es/indicador/ipc-servicios/"
+     }
+    ],
+    "otros_indicadores": [
+     "ipc-grupo-alimentos",
+     "ipc-grupo-alcohol-tabaco",
+     "ipc-grupo-vestido",
+     "ipc-grupo-vivienda",
+     "ipc-grupo-hogar",
+     "ipc-grupo-sanidad",
+     "ipc-grupo-transporte",
+     "ipc-grupo-comunicaciones",
+     "ipc-grupo-ocio",
+     "ipc-grupo-ensenanza",
+     "ipc-grupo-restaurantes",
+     "ipc-grupo-seguros"
+    ]
+   },
+   {
+    "que_se_publico": "AENA",
+    "periodo": "noviembre de 2026",
+    "llego_a_la_web": "2026-12-15, 6:02 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "pasajeros-aeropuertos",
+      "nombre": "Pasajeros de los aeropuertos",
+      "ultimo_dato": "22.974 miles de pasajeros (noviembre de 2026, provisional)",
+      "en_un_anio": "Sube 1,9 % en un año",
+      "contexto_historico": "Es el dato más alto en un mes de noviembre de toda la serie, que empieza en 2013.",
+      "fuente": "AENA, informes mensuales de tráfico",
+      "enlace": "https://comovaespana.es/indicador/pasajeros-aeropuertos/"
+     },
+     {
+      "id": "operaciones-aeropuertos",
+      "nombre": "Vuelos en los aeropuertos",
+      "ultimo_dato": "197,9 miles de operaciones (noviembre de 2026, provisional)",
+      "en_un_anio": "Baja 0,1 % en un año",
+      "fuente": "AENA, informes mensuales de tráfico",
+      "enlace": "https://comovaespana.es/indicador/operaciones-aeropuertos/"
+     },
+     {
+      "id": "mercancias-aeropuertos",
+      "nombre": "Mercancías de los aeropuertos",
+      "ultimo_dato": "111.708 toneladas (noviembre de 2026, provisional)",
+      "en_un_anio": "Baja 16,0 % en un año",
+      "fuente": "AENA, informes mensuales de tráfico",
+      "enlace": "https://comovaespana.es/indicador/mercancias-aeropuertos/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "CORES",
+    "periodo": "octubre de 2026",
+    "llego_a_la_web": "2026-12-15, 6:02 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "consumo-gasolina",
+      "nombre": "Consumo de gasolina",
+      "ultimo_dato": "636.528 toneladas (octubre de 2026)",
+      "en_un_anio": "Sube 3,9 % en un año",
+      "contexto_historico": "Es el dato más alto en un mes de octubre desde 2003, cuando fue de 673.771 toneladas.",
+      "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)",
+      "enlace": "https://comovaespana.es/indicador/consumo-gasolina/"
+     },
+     {
+      "id": "consumo-gasoleo-a",
+      "nombre": "Consumo de gasóleo de automoción",
+      "ultimo_dato": "1.825.997 toneladas (octubre de 2026)",
+      "en_un_anio": "Baja 4,9 % en un año",
+      "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)",
+      "enlace": "https://comovaespana.es/indicador/consumo-gasoleo-a/"
+     },
+     {
+      "id": "consumo-gas-natural",
+      "nombre": "Consumo de gas natural",
+      "ultimo_dato": "26.276 GWh (octubre de 2026)",
+      "en_un_anio": "Baja 9,5 % en un año",
+      "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)",
+      "enlace": "https://comovaespana.es/indicador/consumo-gas-natural/"
+     },
+     {
+      "id": "consumo-gas-generacion",
+      "nombre": "Gas natural para generar electricidad",
+      "ultimo_dato": "10.781 GWh (octubre de 2026)",
+      "en_un_anio": "Baja 5,5 % en un año",
+      "fuente": "CORES (Corporación de Reservas Estratégicas de Productos Petrolíferos)",
+      "enlace": "https://comovaespana.es/indicador/consumo-gas-generacion/"
+     }
+    ],
+    "otros_indicadores": [
+     "importaciones-gas",
+     "importaciones-crudo"
+    ]
+   },
+   {
+    "que_se_publico": "Consejo General del Poder Judicial",
+    "periodo": "tercer trimestre de 2026",
+    "llego_a_la_web": "2026-12-15, 6:02 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "concursos-acreedores",
+      "nombre": "Concursos de acreedores presentados",
+      "ultimo_dato": "17.085 concursos (tercer trimestre de 2026)",
+      "en_un_anio": "Baja 0,8 % en un año",
+      "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales",
+      "enlace": "https://comovaespana.es/indicador/concursos-acreedores/"
+     },
+     {
+      "id": "concursos-empresas",
+      "nombre": "Concursos de empresas",
+      "ultimo_dato": "1.176 concursos (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 3,7 % en un año",
+      "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales",
+      "enlace": "https://comovaespana.es/indicador/concursos-empresas/"
+     },
+     {
+      "id": "monitorios",
+      "nombre": "Reclamaciones de deudas (monitorios)",
+      "ultimo_dato": "153.518 procedimientos (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 73,3 % en un año",
+      "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales",
+      "enlace": "https://comovaespana.es/indicador/monitorios/"
+     },
+     {
+      "id": "demandas-despido",
+      "nombre": "Demandas por despido",
+      "ultimo_dato": "45.291 demandas (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 11,1 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el primer trimestre de 2007.",
+      "fuente": "Consejo General del Poder Judicial, Efecto de la crisis en los órganos judiciales",
+      "enlace": "https://comovaespana.es/indicador/demandas-despido/"
+     }
+    ],
+    "otros_indicadores": [
+     "desahucios",
+     "desahucios-alquiler",
+     "desahucios-hipoteca",
+     "ocupacion-ilegal-juicios"
+    ]
+   }
+  ]
+ },
+ "publicaciones": [
+  {
+   "fecha": "2026-12-15",
+   "hora": "10:15",
+   "que_se_publico": "Deuda pública",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "deuda-publica-euros",
+     "nombre": "Deuda pública en euros",
+     "ultimo_dato": "1.767,2 miles de millones € (tercer trimestre de 2026)",
+     "en_un_anio": "Sube 3,4 % en un año",
+     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 1994.",
+     "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo",
+     "enlace": "https://comovaespana.es/indicador/deuda-publica-euros/"
+    }
+   ],
+   "noticia": {
+    "titulo": "La deuda pública sube a 1.767,2 miles de millones €, máximo de toda la serie (desde 1994) (tercer trimestre de 2026)",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-15-deuda-publica-euros-tercer-trimestre-de-2026/",
+    "publicada": "2026-12-15T09:15:38Z",
+    "en_ingles": {
+     "enlace": "https://comovaespana.es/en/data-news/2026-12-15-deuda-publica-euros-tercer-trimestre-de-2026/"
+    },
+    "otras_lenguas": {
+     "ca": {
+      "enlace": "https://comovaespana.es/ca/noticies-de-dades/2026-12-15-deuda-publica-euros-tercer-trimestre-de-2026/"
+     },
+     "gl": {
+      "enlace": "https://comovaespana.es/gl/noticias-de-datos/2026-12-15-deuda-publica-euros-tercer-trimestre-de-2026/"
+     },
+     "eu": {
+      "enlace": "https://comovaespana.es/eu/datu-berriak/2026-12-15-deuda-publica-euros-tercer-trimestre-de-2026/"
+     }
+    }
+   },
+   "para_tu_pieza": {
+    "cifra": "1.767,2 miles de millones €",
+    "periodo": "tercer trimestre de 2026",
+    "cambios": [
+     "Frente a segundo trimestre de 2026: un 0,2 % más (1.762,9 miles de millones €)",
+     "Frente a tercer trimestre de 2025: un 3,4 % más (1.709,4 miles de millones €)"
+    ],
+    "record": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 1994.",
+    "cita": "Deuda pública en euros: 1.767,2 miles de millones € (tercer trimestre de 2026). Fuente: Banco de España, deuda según el Protocolo de Déficit Excesivo, vía ¿Cómo va España? (https://comovaespana.es/indicador/deuda-publica-euros/).",
+    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/deuda-publica-euros/\" title=\"Deuda pública en euros. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
+    "imagen": "https://comovaespana.es/grafica/deuda-publica-euros.png",
+    "csv": "https://comovaespana.es/datos/deuda-publica-euros.csv",
+    "siguiente": "Siguiente dato (cuarto trimestre de 2026): 31 de marzo de 2027, a las 10:15"
+   },
+   "otros_indicadores": [
+    "deuda-pib",
+    "deuda-estado-euros",
+    "deuda-estado-pib",
+    "deuda-comunidades-euros",
+    "deuda-comunidades-pib",
+    "deuda-ayuntamientos-euros",
+    "deuda-ayuntamientos-pib",
+    "deuda-seguridad-social-euros",
+    "deuda-seguridad-social-pib",
+    "deuda-publica-exterior",
+    "deuda-publica-por-habitante"
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "09:00",
+   "que_se_publico": "IPC armonizado (IPCA)",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ipca-general",
+     "nombre": "Inflación armonizada (IPCA)",
+     "ultimo_dato": "4,1 % (noviembre de 2026)",
+     "en_un_anio": "Sube 0,9 puntos en un año",
+     "fuente": "INE, Índice de Precios de Consumo Armonizado",
+     "enlace": "https://comovaespana.es/indicador/ipca-general/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "09:00",
+   "que_se_publico": "IPC",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ipc-general",
+     "nombre": "Inflación (IPC)",
+     "ultimo_dato": "4,0 % (noviembre de 2026)",
+     "unidad": "%",
+     "que_mide": "Cuánto han subido los precios respecto al mismo mes del año anterior.",
+     "fuente": "INE, Índice de Precios de Consumo",
+     "enlace": "https://comovaespana.es/indicador/ipc-general/"
+    }
+   ],
+   "noticia": {
+    "titulo": "La inflación baja al 4,0 % en noviembre de 2026",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-15-ipc-general-noviembre-de-2026/",
+    "publicada": "2026-12-15T08:16:52Z",
+    "en_ingles": {
+     "enlace": "https://comovaespana.es/en/data-news/2026-12-15-ipc-general-noviembre-de-2026/"
+    },
+    "otras_lenguas": {
+     "ca": {
+      "enlace": "https://comovaespana.es/ca/noticies-de-dades/2026-12-15-ipc-general-noviembre-de-2026/"
+     },
+     "gl": {
+      "enlace": "https://comovaespana.es/gl/noticias-de-datos/2026-12-15-ipc-general-noviembre-de-2026/"
+     },
+     "eu": {
+      "enlace": "https://comovaespana.es/eu/datu-berriak/2026-12-15-ipc-general-noviembre-de-2026/"
+     }
+    }
+   },
+   "para_tu_pieza": {
+    "cifra": "4,0 %",
+    "periodo": "noviembre de 2026",
+    "cambios": [
+     "Frente a octubre de 2026: 0,9 puntos menos (4,9 %)",
+     "Frente a noviembre de 2025: 1,0 puntos más (3,0 %)"
+    ],
+    "comunidades": {
+     "periodo": "noviembre de 2026",
+     "mas_alta": "Castilla-La Mancha, 4,4 %",
+     "mas_baja": "Andalucía, 3,8 %"
+    },
+    "cita": "Inflación (IPC): 4,0 % (noviembre de 2026). Fuente: INE, Índice de Precios de Consumo, vía ¿Cómo va España? (https://comovaespana.es/indicador/ipc-general/).",
+    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/ipc-general/\" title=\"Inflación (IPC). ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
+    "imagen": "https://comovaespana.es/grafica/ipc-general.png",
+    "csv": "https://comovaespana.es/datos/ipc-general.csv",
+    "csv_comunidades": "https://comovaespana.es/datos/ipc-general.ccaa.csv",
+    "siguiente": "Siguiente dato (diciembre de 2026): 30 de diciembre de 2026, a las 09:00",
+    "ojo": "Es una variación en un año: lo que cambia de un mes a otro se dice en puntos, no en %."
+   },
+   "otros_indicadores": [
+    "ipc-subyacente",
+    "ipc-energia",
+    "ipc-servicios",
+    "ipc-grupo-alimentos",
+    "ipc-grupo-alcohol-tabaco",
+    "ipc-grupo-vestido",
+    "ipc-grupo-vivienda",
+    "ipc-grupo-hogar",
+    "ipc-grupo-sanidad",
+    "ipc-grupo-transporte",
+    "ipc-grupo-comunicaciones",
+    "ipc-grupo-ocio"
+   ]
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "09:00",
+   "que_se_publico": "Producción de la construcción",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "produccion-construccion",
+     "nombre": "Producción de la construcción, variación anual",
+     "ultimo_dato": "-17,2 % (octubre de 2026, provisional)",
+     "en_un_anio": "Baja 52,5 puntos en un año",
+     "fuente": "INE, Índice de Producción de la Construcción",
+     "enlace": "https://comovaespana.es/indicador/produccion-construccion/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "09:00",
+   "que_se_publico": "Sociedades mercantiles",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "sociedades-creadas",
+     "nombre": "Empresas creadas",
+     "ultimo_dato": "10.855 sociedades (octubre de 2026, provisional)",
+     "en_un_anio": "Baja 7,0 % en un año",
+     "fuente": "INE, Estadística de Sociedades Mercantiles",
+     "enlace": "https://comovaespana.es/indicador/sociedades-creadas/"
+    }
+   ],
+   "noticia": {
+    "titulo": "En octubre de 2026 se crearon 10.855 sociedades mercantiles en España",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-11-sociedades-creadas-octubre-de-2026/",
+    "publicada": "2026-12-11T08:56:15Z",
+    "en_ingles": {
+     "enlace": "https://comovaespana.es/en/data-news/2026-12-11-sociedades-creadas-octubre-de-2026/"
+    },
+    "otras_lenguas": {
+     "ca": {
+      "enlace": "https://comovaespana.es/ca/noticies-de-dades/2026-12-11-sociedades-creadas-octubre-de-2026/"
+     },
+     "gl": {
+      "enlace": "https://comovaespana.es/gl/noticias-de-datos/2026-12-11-sociedades-creadas-octubre-de-2026/"
+     },
+     "eu": {
+      "enlace": "https://comovaespana.es/eu/datu-berriak/2026-12-11-sociedades-creadas-octubre-de-2026/"
+     }
+    }
+   },
+   "para_tu_pieza": {
+    "cifra": "10.855 sociedades",
+    "periodo": "octubre de 2026",
+    "estado": "Dato provisional",
+    "cambios": [
+     "Frente a septiembre de 2026: un 18,3 % más (9.174 sociedades)",
+     "Frente a octubre de 2025: un 7,0 % menos (11.667 sociedades)"
+    ],
+    "comunidades": {
+     "periodo": "octubre de 2026",
+     "mas_alta": "Madrid, 2.455 sociedades",
+     "mas_baja": "Ceuta, 7 sociedades"
+    },
+    "cita": "Empresas creadas: 10.855 sociedades (octubre de 2026). Dato provisional. Fuente: INE, Estadística de Sociedades Mercantiles, vía ¿Cómo va España? (https://comovaespana.es/indicador/sociedades-creadas/).",
+    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/sociedades-creadas/\" title=\"Empresas creadas. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
+    "imagen": "https://comovaespana.es/grafica/sociedades-creadas.png",
+    "csv": "https://comovaespana.es/datos/sociedades-creadas.csv",
+    "csv_comunidades": "https://comovaespana.es/datos/sociedades-creadas.ccaa.csv",
+    "siguiente": "Siguiente dato (noviembre de 2026): 15 de enero de 2027, a las 09:00"
+   },
+   "otros_indicadores": [
+    "sociedades-disueltas"
+   ]
+  }
+ ],
+ "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
+ "datos_actualizados": "2026-12-15T19:57:04.697Z",
+ "hora": "Hora peninsular española.",
+ "enlace": "https://comovaespana.es/novedades/",
+ "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."
+}
