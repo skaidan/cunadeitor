@@ -1810,5 +1810,11 @@
   "correlacion": 0.749,
   "estacional": true,
   "frecuencia": "trimestral"
+ },
+ "temperatura-media-mes": {
+  "fuerza": 0.985,
+  "correlacion": 0.98,
+  "estacional": true,
+  "frecuencia": "mensual"
  }
 }

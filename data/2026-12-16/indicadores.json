@@ -64539,5 +64539,280 @@
    "comparado_con": "2024",
    "sentido": "sube"
   }
+ },
+ "temperatura-media-mes": {
+  "periodo": "2026-10",
+  "valor": 16.1,
+  "texto": "16,1 °C (octubre de 2026)",
+  "serie": [
+   [
+    "2023-01",
+    5.9
+   ],
+   [
+    "2023-02",
+    6.7
+   ],
+   [
+    "2023-03",
+    11.6
+   ],
+   [
+    "2023-04",
+    14.9
+   ],
+   [
+    "2023-05",
+    16.1
+   ],
+   [
+    "2023-06",
+    21.1
+   ],
+   [
+    "2023-07",
+    24.3
+   ],
+   [
+    "2023-08",
+    24.8
+   ],
+   [
+    "2023-09",
+    20.2
+   ],
+   [
+    "2023-10",
+    17.2
+   ],
+   [
+    "2023-11",
+    11.5
+   ],
+   [
+    "2023-12",
+    7.5
+   ],
+   [
+    "2024-01",
+    8.4
+   ],
+   [
+    "2024-02",
+    9.6
+   ],
+   [
+    "2024-03",
+    10.4
+   ],
+   [
+    "2024-04",
+    13.2
+   ],
+   [
+    "2024-05",
+    15.7
+   ],
+   [
+    "2024-06",
+    19.9
+   ],
+   [
+    "2024-07",
+    24.4
+   ],
+   [
+    "2024-08",
+    25
+   ],
+   [
+    "2024-09",
+    18.6
+   ],
+   [
+    "2024-10",
+    15.5
+   ],
+   [
+    "2024-11",
+    12.3
+   ],
+   [
+    "2024-12",
+    7.4
+   ],
+   [
+    "2025-01",
+    7.4
+   ],
+   [
+    "2025-02",
+    8.6
+   ],
+   [
+    "2025-03",
+    8.9
+   ],
+   [
+    "2025-04",
+    13
+   ],
+   [
+    "2025-05",
+    16.1
+   ],
+   [
+    "2025-06",
+    23.7
+   ],
+   [
+    "2025-07",
+    23.8
+   ],
+   [
+    "2025-08",
+    25
+   ],
+   [
+    "2025-09",
+    19.7
+   ],
+   [
+    "2025-10",
+    16.7
+   ],
+   [
+    "2025-11",
+    9.8
+   ],
+   [
+    "2025-12",
+    7.2
+   ],
+   [
+    "2026-01",
+    6
+   ],
+   [
+    "2026-02",
+    9.5
+   ],
+   [
+    "2026-03",
+    9.9
+   ],
+   [
+    "2026-04",
+    15.1
+   ],
+   [
+    "2026-05",
+    17
+   ],
+   [
+    "2026-06",
+    23.3
+   ],
+   [
+    "2026-07",
+    25.7
+   ],
+   [
+    "2026-08",
+    24.4
+   ],
+   [
+    "2026-09",
+    22.5
+   ],
+   [
+    "2026-10",
+    16.1
+   ]
+  ],
+  "nombre": "Temperatura media del mes",
+  "variacion_anual": {
+   "texto": "Baja 0,6 °C en un año",
+   "comparado_con": "oct 2025",
+   "sentido": "baja"
+  }
+ },
+ "temperatura-media-anual": {
+  "periodo": "2025",
+  "valor": 15,
+  "texto": "15,0 °C (2025)",
+  "serie": [
+   [
+    "2023",
+    15.2
+   ],
+   [
+    "2024",
+    15
+   ],
+   [
+    "2025",
+    15
+   ]
+  ],
+  "nombre": "Temperatura media del año",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 14,2 °C.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 14.2,
+    "texto": "14,2 °C (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sin cambios en un año",
+   "comparado_con": "2024",
+   "sentido": "igual"
+  }
+ },
+ "temperatura-anomalia": {
+  "periodo": "2025",
+  "valor": 1.1,
+  "texto": "1,1 °C (2025)",
+  "serie": [
+   [
+    "2023",
+    1.3
+   ],
+   [
+    "2024",
+    1.1
+   ],
+   [
+    "2025",
+    1.1
+   ]
+  ],
+  "nombre": "Temperatura del año frente a lo normal (anomalía)",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 0,5 °C.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 0.5,
+    "texto": "0,5 °C (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sin cambios en un año",
+   "comparado_con": "2024",
+   "sentido": "igual"
+  }
  }
 }
