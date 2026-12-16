@@ -251,14 +251,14 @@
   }
  ],
  "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
- "datos_actualizados": "2026-12-16T08:01:34.981Z",
+ "datos_actualizados": "2026-12-16T14:31:55.000Z",
  "enlace": "https://comovaespana.es",
  "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
  "lo_ultimo": {
   "titular": "Compraventas de vivienda: 52.172 viviendas en octubre de 2026 (provisional)",
   "metodo": "plantillas",
   "version_editorial": 3,
-  "generado": "2026-12-16T09:47:03.396Z",
+  "generado": "2026-12-16T14:47:34.815Z",
   "puntos": [
    {
     "texto": "Compraventas de vivienda: 52.172 viviendas en octubre de 2026 (provisional). El dato anterior (septiembre de 2026, provisional) era de 54.548 viviendas. Viviendas que cambian de dueño por compraventa cada mes, nuevas y de segunda mano.",
@@ -321,7 +321,7 @@
     "valido_hasta": "2026-12-17T18:54:34.576Z"
    },
    {
-    "texto": "La gasolina 95 costaba de media 1,439 €/litro el 16 de diciembre de 2026. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
+    "texto": "La gasolina 95 costaba de media 1,437 €/litro el 16 de diciembre de 2026. Se ha corregido el valor del mismo periodo: antes figuraba 1,439 €/litro. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
     "indicador": "gasolina-95-estaciones",
     "periodo": "2026-12-16",
     "texto_periodo": "16 de diciembre de 2026",
@@ -331,8 +331,8 @@
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-16T05:03:29.000Z",
-    "recogido": "2026-12-16T04:54:57.000Z",
+    "observado_en_web": "2026-12-16T14:32:33.874Z",
+    "recogido": "2026-12-16T14:31:55.000Z",
     "valido_hasta": "2026-12-19T00:00:00.000Z"
    },
    {
