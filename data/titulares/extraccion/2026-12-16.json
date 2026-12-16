@@ -1,0 +1,439 @@
+{
+ "3b04533fdc69": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "76bef36edec3": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "5c94e4ffe7e2": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "2f9dd3ae993f": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "092a7e931d01": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "e25bba84e811": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "316403ce37cc": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "0433bc25ecb7": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "305ddef3d7ac": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "d5d93b4beef0": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "6a78c0ce01a7": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "700ec5ddfdef": {
+  "cifras": [],
+  "motivo": "revalorización decidida por el Gobierno, no indicador"
+ },
+ "942b91449ca0": {
+  "cifras": [
+   {
+    "cita": "un IPC del 4% en noviembre",
+    "dato": "IPC tasa anual",
+    "valor": 4,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "48ccccf43c89": {
+  "cifras": [
+   {
+    "cita": "La inflación alcanza el 4%",
+    "dato": "IPC tasa anual",
+    "valor": 4,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "9f1557017f7c": {
+  "cifras": [
+   {
+    "cita": "la inflación se moderó al 4% en noviembre",
+    "dato": "IPC tasa anual",
+    "valor": 4,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "bc7a795ca84a": {
+  "cifras": [
+   {
+    "cita": "modera la inflación al 4% en noviembre",
+    "dato": "IPC tasa anual",
+    "valor": 4,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "69ee71971400": {
+  "cifras": [
+   {
+    "cita": "modera la inflación al 4% en noviembre",
+    "dato": "IPC tasa anual",
+    "valor": 4,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "9e2e69193d1d": {
+  "cifras": [
+   {
+    "cita": "hasta el 4%",
+    "dato": "IPC tasa anual",
+    "valor": 4,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "9b8bf780e383": {
+  "cifras": [
+   {
+    "cita": "hasta el 4%",
+    "dato": "IPC tasa anual",
+    "valor": 4,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "75edf82100ec": {
+  "cifras": [
+   {
+    "cita": "hasta el 4%",
+    "dato": "IPC tasa anual",
+    "valor": 4,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "c7067ecc8c7a": {
+  "cifras": [],
+  "motivo": "previsión"
+ },
+ "f4932e9499cb": {
+  "cifras": [],
+  "motivo": "previsión"
+ },
+ "35244db146a8": {
+  "cifras": [
+   {
+    "cita": "La deuda pública baja al 100,3% del PIB",
+    "dato": "deuda pública sobre PIB",
+    "valor": 100.3,
+    "unidad": "% del PIB",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   },
+   {
+    "cita": "1,767 billones de euros",
+    "dato": "deuda pública",
+    "valor": 1.767,
+    "unidad": "billones de euros",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "4a31b67b76bf": {
+  "cifras": [
+   {
+    "cita": "1,767 billones de euros",
+    "dato": "deuda pública",
+    "valor": 1.767,
+    "unidad": "billones de euros",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "176dd606440c": {
+  "cifras": [
+   {
+    "cita": "La deuda de Galicia baja al 13,3% del PIB",
+    "dato": "deuda pública sobre PIB",
+    "valor": 13.3,
+    "unidad": "% del PIB",
+    "tipo": "nivel",
+    "matiz": "exacta",
+    "lugar": "Galicia",
+    "tipo_lugar": "comunidad"
+   }
+  ]
+ },
+ "d28f08dc6414": {
+  "cifras": [],
+  "motivo": "variación trimestral en euros, no indicador"
+ },
+ "b0db305f218d": {
+  "cifras": [
+   {
+    "cita": "Los precios suben el 4,2% en Castilla y León en noviembre",
+    "dato": "IPC tasa anual",
+    "valor": 4.2,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta",
+    "lugar": "Castilla y León",
+    "tipo_lugar": "comunidad"
+   }
+  ]
+ },
+ "a3ca5e82fc4f": {
+  "cifras": [
+   {
+    "cita": "Los precios suben el 4,2% en Castilla y León en noviembre",
+    "dato": "IPC tasa anual",
+    "valor": 4.2,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta",
+    "lugar": "Castilla y León",
+    "tipo_lugar": "comunidad"
+   }
+  ]
+ },
+ "de448d4c0922": {
+  "cifras": [
+   {
+    "cita": "La cesta de la compra sube un 2,1% anual",
+    "dato": "IPC alimentos",
+    "valor": 2.1,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube",
+    "desde": "hace un año",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "5195ae1cf43b": {
+  "cifras": [
+   {
+    "cita": "sube un 2,1 % en un año",
+    "dato": "IPC alimentos",
+    "valor": 2.1,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube",
+    "desde": "hace un año",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "5717a0715fdb": {
+  "cifras": [
+   {
+    "cita": "el precio de los alimentos ha subido un 3,8 %",
+    "dato": "IPC alimentos",
+    "valor": 3.8,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube",
+    "matiz": "exacta",
+    "lugar": "Baleares",
+    "tipo_lugar": "comunidad"
+   }
+  ]
+ },
+ "e7b0a8eba9f4": {
+  "cifras": [
+   {
+    "cita": "El IPC baja al 4,4% en noviembre en Castilla la Mancha",
+    "dato": "IPC tasa anual",
+    "valor": 4.4,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta",
+    "lugar": "Castilla-La Mancha",
+    "tipo_lugar": "comunidad"
+   }
+  ]
+ },
+ "180ca95deffd": {
+  "cifras": [
+   {
+    "cita": "El IPC baja al 4,4% en noviembre en Castilla la Mancha",
+    "dato": "IPC tasa anual",
+    "valor": 4.4,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta",
+    "lugar": "Castilla-La Mancha",
+    "tipo_lugar": "comunidad"
+   }
+  ]
+ },
+ "ea6c7d8f3b87": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "9cf56bc92633": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "3eb360b8cc0c": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "99727812b19f": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "2436aedb4bf2": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "8af4392dd432": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "43546f702b46": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "43592cbf99c0": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "c7c5a0084b8e": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "3450b06071a8": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "3fd19abefa08": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "07e6e9504f22": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "5841a3107d6f": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "f622ec0c525d": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "8912db65d0f0": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "773e5d5665cb": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "5c25f4537ad6": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "799c89bb19a3": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "1c8cf63afb9b": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "e0eaaa03956c": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "94e06868219b": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "0d524367ad4e": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "51eda80f160f": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "4c89514837de": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "b70cfb72b464": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "68a42552456c": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "e7195405b4e0": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "3f85b0bd56b8": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "ccb5d3b3f88e": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "20abd070adf0": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "158374eeb9c2": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "bffbeda47f22": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "f5689e44726b": {
+  "cifras": [],
+  "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "16b47ba8913b": {
+  "cifras": [],
+  "motivo": "suceso"
+ }
+}
