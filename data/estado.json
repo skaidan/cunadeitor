@@ -2,29 +2,29 @@
  "scripts": {
   "oficial": {
    "boe": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "parametros_base": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "parametros": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "legislatura": {
    "linea_base": {
-    "ultima_ejecucion": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
     "ultima_sin_fallos": null,
-    "n_fallos": 153,
+    "n_fallos": 159,
     "fallos": {
      "discapacidad-tasa-actividad": "El historial de «Tasa de actividad de las personas con discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
      "discapacidad-tasa-empleo": "El historial de «Tasa de empleo de las personas con discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
@@ -49,164 +49,164 @@
     }
    },
    "actual": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "territorios_base": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "territorios_hoy": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "estacionales": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "ids_territoriales": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "ue_base": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "ue_hoy": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "desgloses_base": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "desgloses_hoy": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "municipios_lista": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "municipios_base": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "municipios_hoy": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "balance_base": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "balance_hoy": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "politica_xv": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "politica_hoy": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "contexto": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "memoria": {
    "series_base": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "encuestas": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "previsiones": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "titulares": {
    "recogida": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "bolsillo": {
    "hogares": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "comunidades": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "vida": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "sueldo": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "vivienda": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    }
@@ -263,29 +263,29 @@
   },
   "votaciones": {
    "xv": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    },
    "xvi": {
-    "ultima_ejecucion": "2026-12-16",
-    "ultima_sin_fallos": "2026-12-16",
+    "ultima_ejecucion": "2026-12-17",
+    "ultima_sin_fallos": "2026-12-17",
     "n_fallos": 0,
     "fallos": {}
    }
   }
  },
  "mcp": {
-  "consultado_el": "2026-12-16",
-  "datos_actualizados": "2026-12-15T19:57:04.697Z",
+  "consultado_el": "2026-12-17",
+  "datos_actualizados": "2026-12-17T08:03:12.578Z",
   "recogida": {
    "ultima_descarga_completa": {
-    "el": "16 de diciembre a las 00:19",
+    "el": "17 de diciembre a las 06:09",
     "al_dia": true
    },
    "titulares_recogidos": {
-    "el": "16 de diciembre a las 02:03",
+    "el": "17 de diciembre a las 09:23",
     "al_dia": true
    },
    "que_es": "Cada hora se comprueba que la recogida no se ha parado: los titulares, cada hora (aviso a las 3 horas), y la descarga de todos los datos, cada noche (aviso a las 30 horas)."
