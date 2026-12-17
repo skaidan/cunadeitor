@@ -1,5 +1,14 @@
 {
  "ultimos_dias": 7,
+ "informe_de_ultima_hora": {
+  "titulo": "El BCE sube sus tipos de interés 25 puntos básicos y sitúa el de depósito en el 2,75 %",
+  "organismo": "Banco Central Europeo",
+  "publicado": "2026-12-17T13:16:05Z",
+  "entradilla": "El Banco Central Europeo ha anunciado su decisión de política monetaria de diciembre, en la que sube sus tres tipos de interés oficiales. La nota incluye también las nuevas previsiones de inflación y crecimiento para la zona del euro.",
+  "enlace": "https://comovaespana.es/informes/2026-12-17-el-bce-sube-sus-tipos-de-interes-25-puntos-basicos-y-situa-el-de/",
+  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-17-el-bce-sube-sus-tipos-de-interes-25-puntos-basicos-y-situa-el-de\"` da el texto entero, sus gráficas y las series oficiales de contexto.",
+  "nota": "Resumen propio del informe de su organismo; sus conclusiones no son estadísticas oficiales de la web."
+ },
  "lo_nuevo_en_la_web": {
   "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
   "publicaciones": [
@@ -527,7 +536,7 @@
   }
  ],
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-17T08:03:12.578Z",
+ "datos_actualizados": "2026-12-17T12:06:48Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."

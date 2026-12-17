@@ -1,5 +1,338 @@
 {
  "que_es": "¿Cómo va España? reúne los datos oficiales de España (INE, Eurostat, Banco de España, BCE, Seguridad Social, BOE, Congreso, CIS...) sin opinión: cada cifra lleva su fuente y su fecha.",
+ "informe_de_ultima_hora": {
+  "titulo": "El BCE sube sus tipos de interés 25 puntos básicos y sitúa el de depósito en el 2,75 %",
+  "organismo": "Banco Central Europeo",
+  "publicado": "2026-12-17T13:16:05Z",
+  "entradilla": "El Banco Central Europeo ha anunciado su decisión de política monetaria de diciembre, en la que sube sus tres tipos de interés oficiales. La nota incluye también las nuevas previsiones de inflación y crecimiento para la zona del euro.",
+  "tipo": "articulo",
+  "generado_con_ia": true,
+  "contexto_indicadores_oficiales": [
+   {
+    "id": "tipo-bce",
+    "nombre": "Tipo de interés del BCE",
+    "unidad": "%",
+    "decimales": 2,
+    "frecuencia": "diaria",
+    "fuente": "Banco Central Europeo",
+    "fuente_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
+    "enlace": "/indicador/tipo-bce/",
+    "nota": "Serie de contexto actualizada con la fuente. Puede incluir datos posteriores a la publicación del informe. Sus magnitudes y periodos deben leerse por separado de las cifras y previsiones del informe.",
+    "ultimo": {
+     "periodo": "2026-12-17",
+     "valor": 2.5,
+     "estado": "definitivo",
+     "periodo_texto": "17 de diciembre de 2026"
+    },
+    "puntos": [
+     {
+      "periodo": "2026-10-19",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-20",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-21",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-22",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-23",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-24",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-25",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-26",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-27",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-28",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-29",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-30",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-10-31",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-01",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-02",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-03",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-04",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-05",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-06",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-07",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-08",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-09",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-10",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-11",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-12",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-13",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-14",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-15",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-16",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-17",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-18",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-19",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-20",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-21",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-22",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-23",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-24",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-25",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-26",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-27",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-28",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-29",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-11-30",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-01",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-02",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-03",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-04",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-05",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-06",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-07",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-08",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-09",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-10",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-11",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-12",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-13",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-14",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-15",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-16",
+      "valor": 2.5,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2026-12-17",
+      "valor": 2.5,
+      "estado": "definitivo"
+     }
+    ]
+   }
+  ],
+  "enlace": "https://comovaespana.es/informes/2026-12-17-el-bce-sube-sus-tipos-de-interes-25-puntos-basicos-y-situa-el-de/",
+  "informe_original": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-17-el-bce-sube-sus-tipos-de-interes-25-puntos-basicos-y-situa-el-de\"` da el texto entero, las gráficas y comparaciones disponibles, las series oficiales de contexto y sus fuentes.",
+  "nota": "Resumen propio a partir del informe de su fuente; sus conclusiones no son estadísticas oficiales de la web. Texto generado con inteligencia artificial y comprobado contra el informe."
+ },
  "cifras_principales": [
   {
    "id": "tasa-paro",
@@ -251,14 +584,14 @@
   }
  ],
  "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
- "datos_actualizados": "2026-12-17T08:03:12.578Z",
+ "datos_actualizados": "2026-12-17T12:06:48Z",
  "enlace": "https://comovaespana.es",
  "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
  "lo_ultimo": {
   "titular": "Ventas de la industria, variación anual: 6,4 % en octubre de 2026 (provisional)",
   "metodo": "plantillas",
   "version_editorial": 3,
-  "generado": "2026-12-17T09:46:29.460Z",
+  "generado": "2026-12-17T13:57:15.538Z",
   "puntos": [
    {
     "texto": "Ventas de la industria, variación anual: 6,4 % en octubre de 2026 (provisional). El dato anterior (septiembre de 2026, provisional) era del 11,7 %. Cuánto ha cambiado en un año lo que facturan las empresas industriales, a precios corrientes (sube también si solo suben los precios).",

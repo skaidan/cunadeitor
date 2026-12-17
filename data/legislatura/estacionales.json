@@ -1816,5 +1816,107 @@
   "correlacion": 0.98,
   "estacional": true,
   "frecuencia": "mensual"
+ },
+ "dgoj-importe": {
+  "fuerza": 0.777,
+  "correlacion": 0.47,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "dgoj-margen": {
+  "fuerza": 0.429,
+  "correlacion": 0.231,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "dgoj-activas": {
+  "fuerza": 0.497,
+  "correlacion": -0.045,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "dgoj-nuevas": {
+  "fuerza": 0.281,
+  "correlacion": -0.145,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "dgoj-depositos": {
+  "fuerza": 0.76,
+  "correlacion": 0.515,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "dgoj-retiradas": {
+  "fuerza": 0.593,
+  "correlacion": 0.1,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "dgoj-marketing": {
+  "fuerza": 0.65,
+  "correlacion": 0.504,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "fogasa-expedientes": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fogasa-trabajadores": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fogasa-salarios": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fogasa-indemnizaciones": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fogasa-importe": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "oepm-patentes": {
+  "fuerza": 0.717,
+  "correlacion": 0.803,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "oepm-modelos-utilidad": {
+  "fuerza": 0.861,
+  "correlacion": 0.763,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "oepm-marcas": {
+  "fuerza": 0.852,
+  "correlacion": 0.864,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "oepm-nombres-comerciales": {
+  "fuerza": 0.86,
+  "correlacion": 0.96,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "aepd-notificaciones": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
  }
 }
