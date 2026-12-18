@@ -102237,5 +102237,171 @@
    "comparado_con": "T3 2025",
    "sentido": "sube"
   }
+ },
+ "coste-salarial-hora-sector-tic": {
+  "periodo": "2024",
+  "valor": 22.5,
+  "texto": "22,50 €/hora (2024)",
+  "serie": [
+   [
+    "2023",
+    21.9
+   ],
+   [
+    "2024",
+    22.5
+   ]
+  ],
+  "nombre": "Coste salarial por hora en el sector TIC",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008",
+   "serie_desde_texto": "2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,7 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "coste-salarial-mes-sector-tic": {
+  "periodo": "2024",
+  "valor": 3153.1,
+  "texto": "3.153,10 €/mes (2024)",
+  "serie": [
+   [
+    "2023",
+    3047.7
+   ],
+   [
+    "2024",
+    3153.1
+   ]
+  ],
+  "nombre": "Coste salarial por trabajador y mes en el sector TIC",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008",
+   "serie_desde_texto": "2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,5 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "produccion-bienes-tic": {
+  "periodo": "2024",
+  "valor": 3962.3,
+  "texto": "3.962,3 millones de euros (2024)",
+  "serie": [
+   [
+    "2023",
+    4049
+   ],
+   [
+    "2024",
+    3962.3
+   ]
+  ],
+  "nombre": "Producción de bienes TIC",
+  "variacion_anual": {
+   "texto": "Baja 2,1 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "exportaciones-bienes-tic": {
+  "periodo": "2024",
+  "valor": 7657.9,
+  "texto": "7.657,9 millones de euros (2024)",
+  "serie": [
+   [
+    "2023",
+    7147.8
+   ],
+   [
+    "2024",
+    7657.9
+   ]
+  ],
+  "nombre": "Exportaciones de bienes TIC",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2017.",
+   "corto": "Máximo de toda la serie (desde 2017)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2017",
+   "serie_desde_texto": "2017",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 7,1 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "importaciones-bienes-tic": {
+  "periodo": "2024",
+  "valor": 23753.6,
+  "texto": "23.753,6 millones de euros (2024)",
+  "serie": [
+   [
+    "2023",
+    22757.3
+   ],
+   [
+    "2024",
+    23753.6
+   ]
+  ],
+  "nombre": "Importaciones de bienes TIC",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2017.",
+   "corto": "Máximo de toda la serie (desde 2017)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2017",
+   "serie_desde_texto": "2017",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,4 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "saldo-comercial-bienes-tic": {
+  "periodo": "2024",
+  "valor": -16095.8,
+  "texto": "-16.095,8 millones de euros (2024)",
+  "serie": [
+   [
+    "2023",
+    -15609.5
+   ],
+   [
+    "2024",
+    -16095.8
+   ]
+  ],
+  "nombre": "Saldo comercial de bienes TIC",
+  "variacion_anual": {
+   "texto": "Baja 3,1 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
  }
 }

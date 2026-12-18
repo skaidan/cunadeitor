@@ -1,17 +1,40 @@
 {
  "ultimos_dias": 7,
  "informe_de_ultima_hora": {
-  "titulo": "El BCE sube sus tipos de interés 25 puntos básicos y sitúa el de depósito en el 2,75 %",
-  "organismo": "Banco Central Europeo",
-  "publicado": "2026-12-17T13:16:05Z",
-  "entradilla": "El Banco Central Europeo ha anunciado su decisión de política monetaria de diciembre, en la que sube sus tres tipos de interés oficiales. La nota incluye también las nuevas previsiones de inflación y crecimiento para la zona del euro.",
-  "enlace": "https://comovaespana.es/informes/2026-12-17-el-bce-sube-sus-tipos-de-interes-25-puntos-basicos-y-situa-el-de/",
-  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-17-el-bce-sube-sus-tipos-de-interes-25-puntos-basicos-y-situa-el-de\"` da el texto entero, sus gráficas y las series oficiales de contexto.",
+  "titulo": "El Banco de España recoge caídas de facturación y empleo en las empresas a final de 2026, pero más inversión",
+  "organismo": "Banco de España",
+  "publicado": "2026-12-18T11:12:54Z",
+  "entradilla": "El Banco de España ha publicado su Encuesta sobre la Actividad Empresarial del cuarto trimestre de 2026. Recoge lo que declaran las empresas sobre sus ventas, su empleo, su inversión, sus precios y los factores que limitan su actividad.",
+  "enlace": "https://comovaespana.es/informes/2026-12-18-el-banco-de-espana-recoge-caidas-de-facturacion-y-empleo-en-las/",
+  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-18-el-banco-de-espana-recoge-caidas-de-facturacion-y-empleo-en-las\"` da el texto entero, sus gráficas y las series oficiales de contexto.",
   "nota": "Resumen propio del informe de su organismo; sus conclusiones no son estadísticas oficiales de la web."
  },
  "lo_nuevo_en_la_web": {
   "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
   "publicaciones": [
+   {
+    "que_se_publico": "Cuenta satélite del turismo",
+    "periodo": "2025",
+    "llego_a_la_web": "2026-12-18, 11:00 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "turismo-pib-pct",
+      "nombre": "Peso del turismo en la economía",
+      "ultimo_dato": "13,6 % del PIB (2025, avance)",
+      "en_un_anio": "Sube 0,1 puntos en un año",
+      "fuente": "INE, Cuenta Satélite del Turismo de España",
+      "enlace": "https://comovaespana.es/indicador/turismo-pib-pct/"
+     },
+     {
+      "id": "empleo-turistico",
+      "nombre": "Empleo del turismo",
+      "ultimo_dato": "2.970,9 miles de personas (2025, avance)",
+      "en_un_anio": "Sube 1,0 % en un año",
+      "fuente": "INE, Cuenta Satélite del Turismo de España",
+      "enlace": "https://comovaespana.es/indicador/empleo-turistico/"
+     }
+    ]
+   },
    {
     "que_se_publico": "Emisiones de valores",
     "periodo": "noviembre de 2026",
@@ -287,16 +310,16 @@
     {
      "id": "turismo-pib-pct",
      "nombre": "Peso del turismo en la economía",
-     "ultimo_dato": "12,6 % del PIB (2024, avance)",
-     "en_un_anio": "Sube 0,2 puntos en un año",
+     "ultimo_dato": "13,6 % del PIB (2025, avance)",
+     "en_un_anio": "Sube 0,1 puntos en un año",
      "fuente": "INE, Cuenta Satélite del Turismo de España",
      "enlace": "https://comovaespana.es/indicador/turismo-pib-pct/"
     },
     {
      "id": "empleo-turistico",
      "nombre": "Empleo del turismo",
-     "ultimo_dato": "2.776,7 miles de personas (2024, avance)",
-     "en_un_anio": "Sube 3,3 % en un año",
+     "ultimo_dato": "2.970,9 miles de personas (2025, avance)",
+     "en_un_anio": "Sube 1,0 % en un año",
      "fuente": "INE, Cuenta Satélite del Turismo de España",
      "enlace": "https://comovaespana.es/indicador/empleo-turistico/"
     }
@@ -744,7 +767,7 @@
  ],
  "nota": "Hubo 17 publicaciones: se muestran las 15 más recientes.",
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-18T09:15:49.699Z",
+ "datos_actualizados": "2026-12-18T10:00:54.325Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."

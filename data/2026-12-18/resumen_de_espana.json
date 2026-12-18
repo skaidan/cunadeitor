@@ -1,246 +1,336 @@
 {
  "que_es": "¿Cómo va España? reúne los datos oficiales de España (INE, Eurostat, Banco de España, BCE, Seguridad Social, BOE, Congreso, CIS...) sin opinión: cada cifra lleva su fuente y su fecha.",
  "informe_de_ultima_hora": {
-  "titulo": "El BCE sube sus tipos de interés 25 puntos básicos y sitúa el de depósito en el 2,75 %",
-  "organismo": "Banco Central Europeo",
-  "publicado": "2026-12-17T13:16:05Z",
-  "entradilla": "El Banco Central Europeo ha anunciado su decisión de política monetaria de diciembre, en la que sube sus tres tipos de interés oficiales. La nota incluye también las nuevas previsiones de inflación y crecimiento para la zona del euro.",
+  "titulo": "El Banco de España recoge caídas de facturación y empleo en las empresas a final de 2026, pero más inversión",
+  "organismo": "Banco de España",
+  "publicado": "2026-12-18T11:12:54Z",
+  "entradilla": "El Banco de España ha publicado su Encuesta sobre la Actividad Empresarial del cuarto trimestre de 2026. Recoge lo que declaran las empresas sobre sus ventas, su empleo, su inversión, sus precios y los factores que limitan su actividad.",
   "tipo": "articulo",
   "generado_con_ia": true,
   "contexto_indicadores_oficiales": [
    {
-    "id": "tipo-bce",
-    "nombre": "Tipo de interés del BCE",
+    "id": "cifra-negocios-empresas",
+    "nombre": "Ventas de las empresas, variación anual",
     "unidad": "%",
-    "decimales": 2,
-    "frecuencia": "diaria",
-    "fuente": "Banco Central Europeo",
-    "fuente_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-    "enlace": "/indicador/tipo-bce/",
-    "nota": "Serie de contexto actualizada con la fuente. Puede incluir datos posteriores a la publicación del informe. Sus magnitudes y periodos deben leerse por separado de las cifras y previsiones del informe. La gráfica abarca los últimos 5 años con el día anterior y el día de cada cambio; la ficha del indicador tiene todos.",
+    "decimales": 1,
+    "frecuencia": "mensual",
+    "fuente": "INE, Índice de Cifra de Negocios Empresarial",
+    "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=61784",
+    "enlace": "/indicador/cifra-negocios-empresas/",
+    "nota": "Serie de contexto actualizada con la fuente. Puede incluir datos posteriores a la publicación del informe. Sus magnitudes y periodos deben leerse por separado de las cifras y previsiones del informe.",
     "ultimo": {
-     "periodo": "2026-12-18",
-     "valor": 2.5,
-     "estado": "definitivo",
-     "periodo_texto": "18 de diciembre de 2026"
+     "periodo": "2026-10",
+     "valor": 12.1,
+     "estado": "provisional",
+     "periodo_texto": "octubre de 2026"
     },
     "puntos": [
      {
-      "periodo": "2021-12-19",
-      "valor": -0.5,
-      "estado": "definitivo"
+      "periodo": "2021-11",
+      "valor": 29.6,
+      "estado": "provisional"
      },
      {
-      "periodo": "2022-07-26",
-      "valor": -0.5,
-      "estado": "definitivo"
+      "periodo": "2021-12",
+      "valor": 27.5,
+      "estado": "provisional"
      },
      {
-      "periodo": "2022-07-27",
-      "valor": 0,
-      "estado": "definitivo"
+      "periodo": "2022-01",
+      "valor": 30.9,
+      "estado": "provisional"
      },
      {
-      "periodo": "2022-09-13",
-      "valor": 0,
-      "estado": "definitivo"
+      "periodo": "2022-02",
+      "valor": 30.6,
+      "estado": "provisional"
      },
      {
-      "periodo": "2022-09-14",
-      "valor": 0.75,
-      "estado": "definitivo"
+      "periodo": "2022-03",
+      "valor": 22.5,
+      "estado": "provisional"
      },
      {
-      "periodo": "2022-11-01",
-      "valor": 0.75,
-      "estado": "definitivo"
+      "periodo": "2022-04",
+      "valor": 34,
+      "estado": "provisional"
      },
      {
-      "periodo": "2022-11-02",
-      "valor": 1.5,
-      "estado": "definitivo"
+      "periodo": "2022-05",
+      "valor": 30.4,
+      "estado": "provisional"
      },
      {
-      "periodo": "2022-12-20",
-      "valor": 1.5,
-      "estado": "definitivo"
+      "periodo": "2022-06",
+      "valor": 28.3,
+      "estado": "provisional"
      },
      {
-      "periodo": "2022-12-21",
-      "valor": 2,
-      "estado": "definitivo"
+      "periodo": "2022-07",
+      "valor": 23.7,
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-02-07",
-      "valor": 2,
-      "estado": "definitivo"
+      "periodo": "2022-08",
+      "valor": 24.1,
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-02-08",
-      "valor": 2.5,
-      "estado": "definitivo"
+      "periodo": "2022-09",
+      "valor": 23.1,
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-03-21",
-      "valor": 2.5,
-      "estado": "definitivo"
+      "periodo": "2022-10",
+      "valor": 16.3,
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-03-22",
+      "periodo": "2022-11",
+      "valor": 12.3,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-12",
+      "valor": 11,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-01",
+      "valor": 6.4,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-02",
+      "valor": 4.4,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-03",
+      "valor": 6.5,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-04",
+      "valor": -3.3,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-05",
+      "valor": -3.6,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-06",
+      "valor": -5.4,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-07",
+      "valor": -3.4,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-08",
+      "valor": -7.1,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-09",
+      "valor": -7.9,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-10",
+      "valor": -4.9,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-11",
+      "valor": -3.5,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-12",
+      "valor": -3,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-01",
+      "valor": -2.8,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-02",
+      "valor": -0.1,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-03",
+      "valor": -3.6,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-04",
+      "valor": -0.1,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-05",
+      "valor": 1.3,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-06",
+      "valor": 1.2,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-07",
+      "valor": 1,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-08",
+      "valor": -0.1,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-09",
+      "valor": 2.3,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-10",
+      "valor": 0.5,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-11",
+      "valor": 1,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-12",
+      "valor": 2.9,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-01",
+      "valor": 5.4,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-02",
+      "valor": 3.7,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-03",
+      "valor": 4.9,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-04",
       "valor": 3,
-      "estado": "definitivo"
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-05-09",
-      "valor": 3,
-      "estado": "definitivo"
+      "periodo": "2025-05",
+      "valor": 2.4,
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-05-10",
-      "valor": 3.25,
-      "estado": "definitivo"
+      "periodo": "2025-06",
+      "valor": 5,
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-06-20",
-      "valor": 3.25,
-      "estado": "definitivo"
+      "periodo": "2025-07",
+      "valor": 4.3,
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-06-21",
+      "periodo": "2025-08",
+      "valor": 4.4,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-09",
       "valor": 3.5,
-      "estado": "definitivo"
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-08-01",
-      "valor": 3.5,
-      "estado": "definitivo"
+      "periodo": "2025-10",
+      "valor": 3.3,
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-08-02",
-      "valor": 3.75,
-      "estado": "definitivo"
+      "periodo": "2025-11",
+      "valor": 3.2,
+      "estado": "provisional"
      },
      {
-      "periodo": "2023-09-19",
-      "valor": 3.75,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2023-09-20",
-      "valor": 4,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2024-06-11",
-      "valor": 4,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2024-06-12",
-      "valor": 3.75,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2024-09-17",
-      "valor": 3.75,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2024-09-18",
-      "valor": 3.5,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2024-10-22",
-      "valor": 3.5,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2024-10-23",
-      "valor": 3.25,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2024-12-17",
-      "valor": 3.25,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2024-12-18",
-      "valor": 3,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2025-02-04",
-      "valor": 3,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2025-02-05",
-      "valor": 2.75,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2025-03-11",
-      "valor": 2.75,
-      "estado": "definitivo"
-     },
-     {
-      "periodo": "2025-03-12",
+      "periodo": "2025-12",
       "valor": 2.5,
-      "estado": "definitivo"
+      "estado": "provisional"
      },
      {
-      "periodo": "2025-04-22",
-      "valor": 2.5,
-      "estado": "definitivo"
+      "periodo": "2026-01",
+      "valor": 0.2,
+      "estado": "provisional"
      },
      {
-      "periodo": "2025-04-23",
-      "valor": 2.25,
-      "estado": "definitivo"
+      "periodo": "2026-02",
+      "valor": 0.1,
+      "estado": "provisional"
      },
      {
-      "periodo": "2025-06-10",
-      "valor": 2.25,
-      "estado": "definitivo"
+      "periodo": "2026-03",
+      "valor": 6.3,
+      "estado": "provisional"
      },
      {
-      "periodo": "2025-06-11",
-      "valor": 2,
-      "estado": "definitivo"
+      "periodo": "2026-04",
+      "valor": 8.1,
+      "estado": "provisional"
      },
      {
-      "periodo": "2026-06-16",
-      "valor": 2,
-      "estado": "definitivo"
+      "periodo": "2026-05",
+      "valor": 7.5,
+      "estado": "provisional"
      },
      {
-      "periodo": "2026-06-17",
-      "valor": 2.25,
-      "estado": "definitivo"
+      "periodo": "2026-06",
+      "valor": 5.9,
+      "estado": "provisional"
      },
      {
-      "periodo": "2026-09-15",
-      "valor": 2.25,
-      "estado": "definitivo"
+      "periodo": "2026-07",
+      "valor": 5.2,
+      "estado": "provisional"
      },
      {
-      "periodo": "2026-09-16",
-      "valor": 2.5,
-      "estado": "definitivo"
+      "periodo": "2026-08",
+      "valor": 8.2,
+      "estado": "provisional"
      },
      {
-      "periodo": "2026-12-18",
-      "valor": 2.5,
-      "estado": "definitivo"
+      "periodo": "2026-09",
+      "valor": 10.6,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-10",
+      "valor": 12.1,
+      "estado": "provisional"
      }
     ]
    }
   ],
-  "enlace": "https://comovaespana.es/informes/2026-12-17-el-bce-sube-sus-tipos-de-interes-25-puntos-basicos-y-situa-el-de/",
-  "informe_original": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-17-el-bce-sube-sus-tipos-de-interes-25-puntos-basicos-y-situa-el-de\"` da el texto entero, las gráficas y comparaciones disponibles, las series oficiales de contexto y sus fuentes.",
+  "enlace": "https://comovaespana.es/informes/2026-12-18-el-banco-de-espana-recoge-caidas-de-facturacion-y-empleo-en-las/",
+  "informe_original": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-118.pdf",
+  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-18-el-banco-de-espana-recoge-caidas-de-facturacion-y-empleo-en-las\"` da el texto entero, las gráficas y comparaciones disponibles, las series oficiales de contexto y sus fuentes.",
   "nota": "Resumen propio a partir del informe de su fuente; sus conclusiones no son estadísticas oficiales de la web. Texto generado con inteligencia artificial y comprobado contra el informe."
  },
  "cifras_principales": [
@@ -494,29 +584,29 @@
   }
  ],
  "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
- "datos_actualizados": "2026-12-18T09:15:49.699Z",
+ "datos_actualizados": "2026-12-18T10:00:54.325Z",
  "enlace": "https://comovaespana.es",
  "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
  "lo_ultimo": {
-  "titular": "Valor en bolsa de las empresas españolas: 1.228,5 miles de millones € en noviembre de 2026",
+  "titular": "Empleo del turismo: 2.970,9 miles de personas en 2025 (avance)",
   "metodo": "plantillas",
   "version_editorial": 3,
-  "generado": "2026-12-18T09:53:07.499Z",
+  "generado": "2026-12-18T13:32:45.998Z",
   "puntos": [
    {
-    "texto": "Valor en bolsa de las empresas españolas: 1.228,5 miles de millones € en noviembre de 2026. El dato anterior (octubre de 2026) era de 1.171,6 miles de millones €. Valor de mercado de todas las acciones cotizadas emitidas por empresas y bancos residentes en España, a fin de mes.",
-    "indicador": "capitalizacion-bolsa",
-    "periodo": "2026-11",
-    "texto_periodo": "noviembre de 2026",
+    "texto": "Empleo del turismo: 2.970,9 miles de personas en 2025 (avance). El dato anterior (2024, provisional) era de 2.942,4 miles de personas. Personas que trabajan en las ramas de actividad características del turismo: hostelería, transporte de viajeros, agencias de viajes, alquiler de vehículos y actividades culturales y recreativas.",
+    "indicador": "empleo-turistico",
+    "periodo": "2025",
+    "texto_periodo": "2025",
     "fuente": {
-     "name": "Banco de España, Boletín Estadístico (cuadro 21.1)",
-     "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be2101.csv"
+     "name": "INE, Cuenta Satélite del Turismo de España",
+     "url": "https://www.ine.es/jaxi/Tabla.htm?tpx=72970"
     },
-    "estado": null,
+    "estado": "avance",
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-18T09:16:04.000Z",
-    "recogido": "2026-12-18T09:15:48.665Z",
-    "valido_hasta": "2026-12-19T09:16:04.000Z"
+    "observado_en_web": "2026-12-18T10:01:15.000Z",
+    "recogido": "2026-12-18T10:00:54.325Z",
+    "valido_hasta": "2026-12-19T10:01:15.000Z"
    },
    {
     "texto": "La inflación fue del 4,0 % en noviembre de 2026. Se ha corregido el valor del mismo periodo: antes figuraba 4,1 %. En noviembre de 2025, el dato era del 3,0 %. El IPC mide la variación de los precios respecto al mismo mes del año anterior. Una tasa positiva menor no significa que los precios hayan bajado.",
