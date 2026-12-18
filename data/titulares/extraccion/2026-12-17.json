@@ -1,0 +1,261 @@
+{
+ "2954bad0f9f9": {
+  "cifras": [
+   {
+    "cita": "subida de las pensiones contributivas en un 3,5%",
+    "dato": "subida de las pensiones contributivas",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube"
+   }
+  ]
+ },
+ "be64b7c7a73e": {
+  "cifras": [
+   {
+    "cita": "subida de las pensiones contributivas en un 3,5%",
+    "dato": "subida de las pensiones contributivas",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube"
+   }
+  ]
+ },
+ "14e7864424ec": {
+  "cifras": [],
+  "motivo": "condena judicial"
+ },
+ "ecc7b7b31098": {
+  "cifras": [],
+  "motivo": "inversión de un proyecto concreto"
+ },
+ "08a5c2438a5c": {
+  "cifras": [],
+  "motivo": "inversión de una diputación"
+ },
+ "c3436a4b28cb": {
+  "cifras": [],
+  "motivo": "inversión de una diputación"
+ },
+ "3dd0b164d7f6": {
+  "cifras": [],
+  "motivo": "presupuesto de una diputación"
+ },
+ "f89c43a80289": {
+  "cifras": [],
+  "motivo": "presupuesto de una diputación"
+ },
+ "84afe3d64629": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "3ef2188001a8": {
+  "cifras": [],
+  "motivo": "reclamación a un club"
+ },
+ "5db51c0d8d33": {
+  "cifras": [
+   {
+    "cita": "Los divorcios y las separaciones suben un 5,3% en el tercer trimestre de 2026",
+    "dato": "divorcios y separaciones",
+    "valor": 5.3,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube"
+   }
+  ]
+ },
+ "489ea7fd86c7": {
+  "cifras": [
+   {
+    "cita": "la subida del 3,5 % para las pensiones en 2027",
+    "dato": "subida de las pensiones contributivas",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube"
+   }
+  ]
+ },
+ "0454c1447fcc": {
+  "cifras": [
+   {
+    "cita": "la subida del 3,5 % para las pensiones en 2027",
+    "dato": "subida de las pensiones contributivas",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube"
+   }
+  ]
+ },
+ "bd5237ba55f7": {
+  "cifras": [],
+  "motivo": "PIB de Argentina, no es España"
+ },
+ "f4ae2ab1b709": {
+  "cifras": [],
+  "motivo": "PIB de Argentina, no es España"
+ },
+ "d51203581d92": {
+  "cifras": [
+   {
+    "cita": "El coste laboral ... se incrementa un 3,5% en el tercer trimestre",
+    "dato": "coste laboral",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube"
+   }
+  ]
+ },
+ "6ce276ebc9aa": {
+  "cifras": [
+   {
+    "cita": "El coste laboral alcanza ya los 3.219 euros por trabajador",
+    "dato": "coste laboral por trabajador",
+    "valor": 3219,
+    "unidad": "euros",
+    "tipo": "nivel"
+   },
+   {
+    "cita": "incrementarse un 3,5% en el tercer trimestre",
+    "dato": "coste laboral",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube"
+   }
+  ]
+ },
+ "22cacb4b8909": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "ec0073c811d5": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "d174fda41484": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "d53fc0182e83": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "75078ee888c1": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "a2a26d5f6429": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "5846c426411b": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "bd9d5352acb0": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "184bffd4505b": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "3d9dd8306050": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "b067d5b5addc": {
+  "cifras": [],
+  "motivo": "ayuda de la UE a Ucrania"
+ },
+ "39aa5fb6538b": {
+  "cifras": [],
+  "motivo": "ayuda de la UE a Ucrania"
+ },
+ "5c55733a005f": {
+  "cifras": [],
+  "motivo": "robo"
+ },
+ "a04e2944fdd2": {
+  "cifras": [],
+  "motivo": "robo"
+ },
+ "46b66c8c5b56": {
+  "cifras": [],
+  "motivo": "operación empresarial"
+ },
+ "625a2063cd8a": {
+  "cifras": [],
+  "motivo": "operación empresarial"
+ },
+ "5779bf1bbcff": {
+  "cifras": [],
+  "motivo": "acuerdo de una empresa"
+ },
+ "befc05e0fe35": {
+  "cifras": [],
+  "motivo": "acuerdo de una empresa"
+ },
+ "74973cc377fd": {
+  "cifras": [],
+  "motivo": "tipo del BCE, sin indicador comprobable"
+ },
+ "58283f6e4546": {
+  "cifras": [],
+  "motivo": "tipo del BCE, sin indicador comprobable"
+ },
+ "349d671a5a7a": {
+  "cifras": [],
+  "motivo": "tipo del BCE, sin indicador comprobable"
+ },
+ "3b4a89e2747a": {
+  "cifras": [],
+  "motivo": "importe de una ayuda"
+ },
+ "ab5a4c72c5b8": {
+  "cifras": [],
+  "motivo": "importe de una ayuda"
+ },
+ "0b9272d64036": {
+  "cifras": [],
+  "motivo": "suceso ferroviario"
+ },
+ "daa6c7a67d17": {
+  "cifras": [],
+  "motivo": "suceso ferroviario"
+ },
+ "f5991c07e859": {
+  "cifras": [],
+  "motivo": "suceso ferroviario"
+ },
+ "6f3b8ed2dca4": {
+  "cifras": [],
+  "motivo": "aforo de un acto"
+ },
+ "f24c9059ea41": {
+  "cifras": [],
+  "motivo": "visitantes de un museo"
+ },
+ "bd8676a3d209": {
+  "cifras": [],
+  "motivo": "visitantes de un museo"
+ },
+ "7738f80f71c5": {
+  "cifras": [],
+  "motivo": "plan municipal"
+ },
+ "342b34a8bb70": {
+  "cifras": [],
+  "motivo": "decisión en Cisjordania"
+ },
+ "8b18ac931389": {
+  "cifras": [],
+  "motivo": "decisión en Cisjordania"
+ }
+}

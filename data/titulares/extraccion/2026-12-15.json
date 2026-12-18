@@ -42,5 +42,243 @@
  "6dcd231b17d7": {
   "cifras": [],
   "motivo": "cifra de empresa, suceso, gasto público puntual, deporte o sin indicador oficial"
+ },
+ "c544c6081455": {
+  "cifras": [],
+  "motivo": "suceso judicial"
+ },
+ "e7bad98f32ea": {
+  "cifras": [],
+  "motivo": "estimación de ahorro"
+ },
+ "fbe15d640fa5": {
+  "cifras": [],
+  "motivo": "inversión concreta"
+ },
+ "8f7051e88111": {
+  "cifras": [],
+  "motivo": "cifras de una empresa"
+ },
+ "c8e95cfe3897": {
+  "cifras": [],
+  "motivo": "presupuesto autonómico concreto"
+ },
+ "cd87b9f3ec21": {
+  "cifras": [],
+  "motivo": "inversión concreta"
+ },
+ "ea948d6f12fa": {
+  "cifras": [],
+  "motivo": "fondos de la UE"
+ },
+ "d820e5dde4ea": {
+  "cifras": [],
+  "motivo": "inversión concreta"
+ },
+ "d8572180d33c": {
+  "cifras": [],
+  "motivo": "visitantes de un museo"
+ },
+ "d775d15372c1": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "9d383d9042fa": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "9c8640ef4b41": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "f67bfc137f03": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "83a956d0cf52": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "a7c0ab0de2d1": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "ab0ef71dd8aa": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "b7faec296d80": {
+  "cifras": [],
+  "motivo": "caso judicial"
+ },
+ "fccef2bae521": {
+  "cifras": [],
+  "motivo": "caso judicial"
+ },
+ "29fcaf7c1c19": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "cead8fa7c6e9": {
+  "cifras": [],
+  "motivo": "ayuda concreta"
+ },
+ "682b131609c5": {
+  "cifras": [],
+  "motivo": "ayuda concreta"
+ },
+ "55476f6f80c1": {
+  "cifras": [],
+  "motivo": "coste de un servicio"
+ },
+ "296ad60e890b": {
+  "cifras": [],
+  "motivo": "coste de un servicio"
+ },
+ "2f5de206d942": {
+  "cifras": [],
+  "motivo": "denuncia de partido, no indicador oficial"
+ },
+ "bdb75cd9e318": {
+  "cifras": [],
+  "motivo": "denuncia de partido, no indicador oficial"
+ },
+ "5ea8deddc995": {
+  "cifras": [
+   {
+    "cita": "Los desahucios bajan el 34% en el tercer trimestre",
+    "dato": "desahucios",
+    "valor": 34,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "baja"
+   }
+  ]
+ },
+ "d4de7f402744": {
+  "cifras": [
+   {
+    "cita": "récord histórico en el precio del alquiler: se dispara un 100%",
+    "dato": "precio del alquiler",
+    "valor": 100,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube",
+    "lugar": "Dos Hermanas",
+    "tipo_lugar": "municipio"
+   }
+  ]
+ },
+ "efacb2a88641": {
+  "cifras": [],
+  "motivo": "sector del aceite, retirada de producto"
+ },
+ "588691c9d298": {
+  "cifras": [
+   {
+    "cita": "un 77,8% menos de desahucios este verano",
+    "dato": "desahucios",
+    "valor": 77.8,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "baja",
+    "lugar": "Canarias",
+    "tipo_lugar": "comunidad"
+   }
+  ]
+ },
+ "6fb0b721f2b3": {
+  "cifras": [
+   {
+    "cita": "un 77,8% menos de desahucios este verano",
+    "dato": "desahucios",
+    "valor": 77.8,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "baja",
+    "lugar": "Canarias",
+    "tipo_lugar": "comunidad"
+   }
+  ]
+ },
+ "20a64505e1a6": {
+  "cifras": [],
+  "motivo": "ciberataque"
+ },
+ "f5fb99089af5": {
+  "cifras": [],
+  "motivo": "ciberataque"
+ },
+ "04b33eaff117": {
+  "cifras": [],
+  "motivo": "ciberataque"
+ },
+ "80f7f793e031": {
+  "cifras": [],
+  "motivo": "opinión política"
+ },
+ "57fdbc7235e1": {
+  "cifras": [],
+  "motivo": "ayudas sin cifra"
+ },
+ "6b9eae8e4e5a": {
+  "cifras": [],
+  "motivo": "suceso en Serbia"
+ },
+ "bd734471e6d8": {
+  "cifras": [],
+  "motivo": "suceso en Serbia"
+ },
+ "dfdafcd3abd1": {
+  "cifras": [],
+  "motivo": "promoción concreta"
+ },
+ "c379cc26f2ff": {
+  "cifras": [],
+  "motivo": "promoción concreta"
+ },
+ "8d056058c8e5": {
+  "cifras": [],
+  "motivo": "proyecto concreto"
+ },
+ "653f7d88a944": {
+  "cifras": [],
+  "motivo": "proyecto concreto"
+ },
+ "d7975f7bad95": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "7c6fe827e517": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "0d6078fdfbc0": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "f7c7c61bca16": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "54793eb07edb": {
+  "cifras": [],
+  "motivo": "convocatoria de plazas"
+ },
+ "7f17477db2c8": {
+  "cifras": [],
+  "motivo": "convocatoria de plazas"
+ },
+ "7561c4e11a93": {
+  "cifras": [],
+  "motivo": "suceso"
+ },
+ "421c3fa1a789": {
+  "cifras": [],
+  "motivo": "suceso policial"
+ },
+ "1fab42d7673b": {
+  "cifras": [],
+  "motivo": "suceso policial"
  }
 }
