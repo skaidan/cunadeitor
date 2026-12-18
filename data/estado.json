@@ -2,29 +2,29 @@
  "scripts": {
   "oficial": {
    "boe": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "parametros_base": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "parametros": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "legislatura": {
    "linea_base": {
-    "ultima_ejecucion": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
     "ultima_sin_fallos": null,
-    "n_fallos": 196,
+    "n_fallos": 474,
     "fallos": {
      "discapacidad-tasa-actividad": "El historial de «Tasa de actividad de las personas con discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
      "discapacidad-tasa-empleo": "El historial de «Tasa de empleo de las personas con discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
@@ -32,181 +32,181 @@
      "sin-discapacidad-tasa-paro": "El historial de «Tasa de paro de las personas sin discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
      "discapacidad-salario-medio": "El historial de «Salario medio anual de las personas con discapacidad» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
      "discapacidad-salario-ratio": "El historial de «Salario de las personas con discapacidad frente a las que no la tienen» empieza el 2026-12-09: no se puede saber cómo estaba antes.",
-     "fondos-recuperacion-territorio": "El historial de «Fondos de recuperación resueltos en el territorio» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
-     "fondos-recuperacion-por-habitante": "El historial de «Fondos de recuperación por habitante» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
-     "fondos-recuperacion-beneficiarios": "El historial de «Beneficiarios de los fondos de recuperación» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
-     "fondos-recuperacion-obligaciones": "El historial de «Fondos de recuperación con el pago reconocido por el Estado» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
-     "puntualidad-ave-larga-distancia": "El historial de «Puntualidad del AVE y la Larga Distancia» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
-     "puntualidad-media-distancia": "El historial de «Puntualidad de la Media Distancia» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
-     "puntualidad-cercanias": "El historial de «Puntualidad de Cercanías» empieza el 2026-12-11: no se puede saber cómo estaba antes.",
-     "operaciones-aeropuertos": "El historial de «Vuelos en los aeropuertos» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
-     "mercancias-aeropuertos": "El historial de «Mercancías de los aeropuertos» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
-     "mercancias-carretera": "El historial de «Mercancías transportadas por carretera» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
-     "licitacion-publica": "El historial de «Licitación de obra pública» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
-     "usuarios-internet": "El historial de «Personas que usan internet» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
-     "poblacion-estudios-superiores": "El historial de «Personas con estudios superiores» empieza el 2026-12-12: no se puede saber cómo estaba antes.",
-     "alumnos-no-universitarios": "El historial de «Alumnos de infantil a FP» empieza el 2026-12-12: no se puede saber cómo estaba antes."
+     "afiliados-extranjeros": "El historial de «Afiliados extranjeros a la Seguridad Social» empieza el 2026-12-17: no se puede saber cómo estaba antes.",
+     "afiliados-mujeres": "El historial de «Mujeres afiliadas a la Seguridad Social» empieza el 2026-12-17: no se puede saber cómo estaba antes.",
+     "afiliados-empleados-hogar": "El historial de «Empleados de hogar afiliados a la Seguridad Social» empieza el 2026-12-17: no se puede saber cómo estaba antes.",
+     "afiliados-agrario": "El historial de «Asalariados del campo afiliados a la Seguridad Social» empieza el 2026-12-17: no se puede saber cómo estaba antes.",
+     "afiliados-temporales": "El historial de «Afiliados con contrato temporal» empieza el 2026-12-17: no se puede saber cómo estaba antes.",
+     "afiliados-temporales-pct": "El historial de «Afiliados con contrato temporal (% del Régimen General)» empieza el 2026-12-17: no se puede saber cómo estaba antes.",
+     "cuidadores-no-profesionales": "El historial de «Cuidadores familiares de dependientes que cotizan a la Seguridad Social» empieza el 2026-12-17: no se puede saber cómo estaba antes.",
+     "afiliados-agricultura": "El historial de «Afiliados en la agricultura, la ganadería y la pesca» empieza el 2026-12-18: no se puede saber cómo estaba antes.",
+     "afiliados-industria": "El historial de «Afiliados en la industria» empieza el 2026-12-18: no se puede saber cómo estaba antes.",
+     "afiliados-construccion": "El historial de «Afiliados en la construcción» empieza el 2026-12-18: no se puede saber cómo estaba antes.",
+     "afiliados-servicios": "El historial de «Afiliados en los servicios» empieza el 2026-12-18: no se puede saber cómo estaba antes.",
+     "afiliados-asalariados": "El historial de «Afiliados asalariados» empieza el 2026-12-18: no se puede saber cómo estaba antes.",
+     "afiliados-ss-desestacionalizado": "El historial de «Afiliados a la Seguridad Social desestacionalizados» empieza el 2026-12-18: no se puede saber cómo estaba antes.",
+     "afiliados-empleo-publico": "El historial de «Afiliados en el empleo público» empieza el 2026-12-18: no se puede saber cómo estaba antes."
     }
    },
    "actual": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "territorios_base": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "territorios_hoy": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "estacionales": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "ids_territoriales": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "ue_base": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "ue_hoy": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "desgloses_base": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "desgloses_hoy": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "municipios_lista": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "municipios_base": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "municipios_hoy": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "balance_base": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "balance_hoy": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "politica_xv": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "politica_hoy": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "contexto": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "memoria": {
    "series_base": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "encuestas": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "previsiones": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "titulares": {
    "recogida": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "bolsillo": {
    "hogares": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "comunidades": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "vida": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "sueldo": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "vivienda": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    }
@@ -263,29 +263,29 @@
   },
   "votaciones": {
    "xv": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    },
    "xvi": {
-    "ultima_ejecucion": "2026-12-17",
-    "ultima_sin_fallos": "2026-12-17",
+    "ultima_ejecucion": "2026-12-18",
+    "ultima_sin_fallos": "2026-12-18",
     "n_fallos": 0,
     "fallos": {}
    }
   }
  },
  "mcp": {
-  "consultado_el": "2026-12-17",
-  "datos_actualizados": "2026-12-17T08:03:12.578Z",
+  "consultado_el": "2026-12-18",
+  "datos_actualizados": "2026-12-18T10:00:54.325Z",
   "recogida": {
    "ultima_descarga_completa": {
-    "el": "17 de diciembre a las 06:09",
+    "el": "18 de diciembre a las 08:25",
     "al_dia": true
    },
    "titulares_recogidos": {
-    "el": "17 de diciembre a las 09:23",
+    "el": "18 de diciembre a las 09:23",
     "al_dia": true
    },
    "que_es": "Cada hora se comprueba que la recogida no se ha parado: los titulares, cada hora (aviso a las 3 horas), y la descarga de todos los datos, cada noche (aviso a las 30 horas)."

@@ -1,0 +1,214 @@
+{
+ "grupos": [
+  {
+   "grupo": "Salario y alquiler",
+   "id": "salario-y-alquiler",
+   "parametros": [
+    {
+     "id": "irav",
+     "nombre": "IRAV (índice de referencia para la actualización anual del alquiler de vivienda)",
+     "valor": 2.32,
+     "unidad": "%",
+     "texto": "2,32 % (dato de noviembre de 2026)",
+     "norma": "Índice de Referencia para la Actualización de Arrendamientos de Vivienda (INE)",
+     "enlace": "https://comovaespana.es/parametros/#irav"
+    },
+    {
+     "id": "salario-minimo",
+     "nombre": "Salario mínimo interprofesional",
+     "valor": 1221,
+     "unidad": "€ al mes (14 pagas)",
+     "texto": "1.221 € al mes (14 pagas) (en vigor desde el 1 de enero de 2026)",
+     "norma": "Real Decreto 126/2026, de 18 de febrero",
+     "enlace": "https://comovaespana.es/parametros/#salario-minimo"
+    }
+   ]
+  },
+  {
+   "grupo": "Rentas y prestaciones",
+   "id": "rentas-y-prestaciones",
+   "parametros": [
+    {
+     "id": "iprem-mensual",
+     "nombre": "IPREM mensual",
+     "valor": 600,
+     "unidad": "€ al mes",
+     "texto": "600 € al mes (en vigor desde el 1 de enero de 2023)",
+     "norma": "Ley 31/2022, de Presupuestos Generales del Estado para 2023, disposición adicional nonagésima (prorrogada)",
+     "enlace": "https://comovaespana.es/parametros/#iprem-mensual"
+    },
+    {
+     "id": "ingreso-minimo-vital",
+     "nombre": "Ingreso mínimo vital de una persona sola",
+     "valor": 733.6,
+     "unidad": "€ al mes",
+     "texto": "733,60 € al mes (en vigor desde el 1 de enero de 2026)",
+     "norma": "Real Decreto-ley 3/2026, de 3 de febrero (artículo 2.5)",
+     "enlace": "https://comovaespana.es/parametros/#ingreso-minimo-vital"
+    }
+   ]
+  },
+  {
+   "grupo": "Pensiones",
+   "id": "pensiones",
+   "parametros": [
+    {
+     "id": "pension-maxima",
+     "nombre": "Pensión máxima",
+     "valor": 3359.6,
+     "unidad": "€ al mes (14 pagas)",
+     "texto": "3.359,60 € al mes (14 pagas) (en vigor desde el 1 de enero de 2026)",
+     "norma": "Real Decreto-ley 3/2026, de 3 de febrero",
+     "enlace": "https://comovaespana.es/parametros/#pension-maxima"
+    },
+    {
+     "id": "pension-no-contributiva",
+     "nombre": "Pensión no contributiva",
+     "valor": 8803.2,
+     "unidad": "€ al año",
+     "texto": "8.803,20 € al año (en vigor desde el 1 de enero de 2026)",
+     "norma": "Real Decreto-ley 3/2026, de 3 de febrero",
+     "enlace": "https://comovaespana.es/parametros/#pension-no-contributiva"
+    },
+    {
+     "id": "revalorizacion-pensiones",
+     "nombre": "Subida de las pensiones contributivas",
+     "valor": 2.7,
+     "unidad": "%",
+     "texto": "2,7 % (en vigor desde el 1 de enero de 2026)",
+     "norma": "Real Decreto-ley 3/2026, de 3 de febrero",
+     "enlace": "https://comovaespana.es/parametros/#revalorizacion-pensiones"
+    }
+   ]
+  },
+  {
+   "grupo": "Cotización",
+   "id": "cotizacion",
+   "parametros": [
+    {
+     "id": "base-maxima-cotizacion",
+     "nombre": "Base máxima de cotización",
+     "valor": 5101.2,
+     "unidad": "€ al mes",
+     "texto": "5.101,20 € al mes (en vigor desde el 1 de enero de 2026)",
+     "norma": "Orden PJC/297/2026, de 30 de marzo",
+     "enlace": "https://comovaespana.es/parametros/#base-maxima-cotizacion"
+    }
+   ]
+  },
+  {
+   "grupo": "Intereses",
+   "id": "intereses",
+   "parametros": [
+    {
+     "id": "interes-demora-comercial",
+     "nombre": "Interés de demora en operaciones comerciales",
+     "valor": 10.4,
+     "unidad": "%",
+     "texto": "10,4 % (para el segundo semestre de 2026)",
+     "norma": "Resolución de la Secretaría General del Tesoro y Financiación Internacional",
+     "enlace": "https://comovaespana.es/parametros/#interes-demora-comercial"
+    },
+    {
+     "id": "interes-demora-tributario",
+     "nombre": "Interés de demora tributario",
+     "valor": 4.0625,
+     "unidad": "%",
+     "texto": "4,0625 % (en vigor desde el 1 de enero de 2023)",
+     "norma": "Ley 31/2022, de Presupuestos Generales del Estado para 2023, disposición adicional (prorrogada)",
+     "enlace": "https://comovaespana.es/parametros/#interes-demora-tributario"
+    },
+    {
+     "id": "interes-legal",
+     "nombre": "Interés legal del dinero",
+     "valor": 3.25,
+     "unidad": "%",
+     "texto": "3,25 % (en vigor desde el 1 de enero de 2023)",
+     "norma": "Ley 31/2022, de Presupuestos Generales del Estado para 2023, disposición adicional (prorrogada)",
+     "enlace": "https://comovaespana.es/parametros/#interes-legal"
+    }
+   ]
+  },
+  {
+   "grupo": "Hipotecas",
+   "id": "hipotecas",
+   "parametros": [
+    {
+     "id": "euribor-12m",
+     "nombre": "Euríbor a un año (tipo oficial de referencia)",
+     "valor": 3.314,
+     "unidad": "%",
+     "texto": "3,314 % (dato de noviembre de 2026)",
+     "norma": "Resolución del Banco de España (tipos de interés oficiales de referencia del mercado hipotecario)",
+     "enlace": "https://comovaespana.es/parametros/#euribor-12m"
+    },
+    {
+     "id": "irph",
+     "nombre": "IRPH de las entidades de crédito",
+     "valor": 3.373,
+     "unidad": "%",
+     "texto": "3,373 % (dato de noviembre de 2026)",
+     "norma": "Resolución del Banco de España (tipos de interés oficiales de referencia del mercado hipotecario)",
+     "enlace": "https://comovaespana.es/parametros/#irph"
+    },
+    {
+     "id": "irs-5",
+     "nombre": "IRS a cinco años",
+     "valor": 3.332,
+     "unidad": "%",
+     "texto": "3,332 % (dato de noviembre de 2026)",
+     "norma": "Resolución del Banco de España (tipos de interés oficiales de referencia del mercado hipotecario)",
+     "enlace": "https://comovaespana.es/parametros/#irs-5"
+    },
+    {
+     "id": "zona-euro",
+     "nombre": "Tipo medio de los préstamos a la vivienda de la zona euro",
+     "valor": 3.72,
+     "unidad": "%",
+     "texto": "3,72 % (dato de noviembre de 2026)",
+     "norma": "Resolución del Banco de España (tipos de interés oficiales de referencia del mercado hipotecario)",
+     "enlace": "https://comovaespana.es/parametros/#zona-euro"
+    }
+   ]
+  },
+  {
+   "grupo": "Impuestos",
+   "id": "impuestos",
+   "parametros": [
+    {
+     "id": "iva-general",
+     "nombre": "IVA general",
+     "valor": 21,
+     "unidad": "%",
+     "texto": "21 % (en vigor desde el 1 de septiembre de 2012)",
+     "norma": "Ley 37/1992, del Impuesto sobre el Valor Añadido, artículos 90 y 91",
+     "enlace": "https://comovaespana.es/parametros/#iva-general"
+    }
+   ]
+  },
+  {
+   "grupo": "Energía",
+   "id": "energia",
+   "parametros": [
+    {
+     "id": "butano",
+     "nombre": "Precio máximo del butano, antes de impuestos",
+     "valor": 127.7838,
+     "unidad": "céntimos por kilo",
+     "texto": "127,7838 céntimos por kilo (en vigor desde el 17 de noviembre de 2026)",
+     "norma": "Resolución de 12 de noviembre de 2026, de la Dirección General de Política Energética y Minas",
+     "enlace": "https://comovaespana.es/parametros/#butano"
+    },
+    {
+     "id": "tur-gas",
+     "nombre": "Tarifa de último recurso del gas (TUR.1)",
+     "valor": 5.25259,
+     "unidad": "céntimos por kWh",
+     "texto": "5,25259 céntimos por kWh (en vigor desde el 1 de octubre de 2026)",
+     "norma": "Resolución de 30 de septiembre de 2026, de la Dirección General de Política Energética y Minas",
+     "enlace": "https://comovaespana.es/parametros/#tur-gas"
+    }
+   ]
+  }
+ ]
+}
