@@ -123338,5 +123338,2868 @@
    "comparado_con": "T3 2025",
    "sentido": "sube"
   }
+ },
+ "pib-territorios": {
+  "periodo": "2025",
+  "valor": 1690012,
+  "texto": "1.690.012 millones de euros (2025)",
+  "serie": [
+   [
+    "2023",
+    1496277
+   ],
+   [
+    "2024",
+    1598588
+   ],
+   [
+    "2025",
+    1690012
+   ]
+  ],
+  "nombre": "PIB por territorio",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2000.",
+   "corto": "Máximo de toda la serie (desde 2000)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,7 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "pib-crecimiento-territorios": {
+  "periodo": "2025",
+  "valor": 2.592037,
+  "texto": "2,6 % (2025)",
+  "serie": [
+   [
+    "2023",
+    2.359901
+   ],
+   [
+    "2024",
+    3.671981
+   ],
+   [
+    "2025",
+    2.592037
+   ]
+  ],
+  "nombre": "PIB regional, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "renta-disponible-hogares-habitante": {
+  "periodo": "2025",
+  "valor": 21012,
+  "texto": "21.012 € (2025)",
+  "serie": [
+   [
+    "2023",
+    19004
+   ],
+   [
+    "2024",
+    20286
+   ],
+   [
+    "2025",
+    21012
+   ]
+  ],
+  "nombre": "Renta disponible de los hogares por habitante",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2000.",
+   "corto": "Máximo de toda la serie (desde 2000)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,6 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "inversion-territorios": {
+  "periodo": "2025",
+  "valor": 354333,
+  "texto": "354.333 millones de euros (2025)",
+  "serie": [
+   [
+    "2023",
+    304825
+   ],
+   [
+    "2024",
+    327672
+   ],
+   [
+    "2025",
+    354333
+   ]
+  ],
+  "nombre": "Inversión por territorio",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2000.",
+   "corto": "Máximo de toda la serie (desde 2000)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,1 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "remuneracion-asalariados-territorios": {
+  "periodo": "2025",
+  "valor": 817261,
+  "texto": "817.261 millones de euros (2025)",
+  "serie": [
+   [
+    "2023",
+    711380
+   ],
+   [
+    "2024",
+    762301
+   ],
+   [
+    "2025",
+    817261
+   ]
+  ],
+  "nombre": "Remuneración de los asalariados por territorio",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2000.",
+   "corto": "Máximo de toda la serie (desde 2000)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 7,2 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "ocupados-contabilidad-regional": {
+  "periodo": "2025",
+  "valor": 22702,
+  "texto": "22.702,0 miles de personas (2025)",
+  "serie": [
+   [
+    "2023",
+    21477.4
+   ],
+   [
+    "2024",
+    22123.8
+   ],
+   [
+    "2025",
+    22702
+   ]
+  ],
+  "nombre": "Empleo según la Contabilidad Regional",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2000.",
+   "corto": "Máximo de toda la serie (desde 2000)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,6 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "horas-trabajadas-territorios": {
+  "periodo": "2025",
+  "valor": 37063.0689,
+  "texto": "37.063 millones de horas (2025)",
+  "serie": [
+   [
+    "2023",
+    35357.0345
+   ],
+   [
+    "2024",
+    36336.2183
+   ],
+   [
+    "2025",
+    37063.0689
+   ]
+  ],
+  "nombre": "Horas trabajadas al año por territorio",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2000.",
+   "corto": "Máximo de toda la serie (desde 2000)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,0 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "peso-pib-agricultura": {
+  "periodo": "2025",
+  "valor": 2.756608,
+  "texto": "2,8 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    2.639485
+   ],
+   [
+    "2024",
+    2.664039
+   ],
+   [
+    "2025",
+    2.756608
+   ]
+  ],
+  "nombre": "Peso de la agricultura en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando también fue de 2,8 % del PIB.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 2.768249,
+    "texto": "2,8 % del PIB (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,1 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "peso-pib-industria": {
+  "periodo": "2025",
+  "valor": 13.988658,
+  "texto": "14,0 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    14.679033
+   ],
+   [
+    "2024",
+    14.232623
+   ],
+   [
+    "2025",
+    13.988658
+   ]
+  ],
+  "nombre": "Peso de la industria en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2000.",
+   "corto": "Mínimo de toda la serie (desde 2000)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,2 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "peso-pib-industria-manufacturera": {
+  "periodo": "2025",
+  "valor": 10.578446,
+  "texto": "10,6 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    10.951448
+   ],
+   [
+    "2024",
+    10.800907
+   ],
+   [
+    "2025",
+    10.578446
+   ]
+  ],
+  "nombre": "Peso de la industria manufacturera en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2000.",
+   "corto": "Mínimo de toda la serie (desde 2000)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,2 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "peso-pib-construccion": {
+  "periodo": "2025",
+  "valor": 5.360435,
+  "texto": "5,4 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    5.223298
+   ],
+   [
+    "2024",
+    5.106506
+   ],
+   [
+    "2025",
+    5.360435
+   ]
+  ],
+  "nombre": "Peso de la construcción en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2022, cuando también fue de 5,3 % del PIB.",
+   "corto": "Máximo desde 2022",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2022",
+    "periodo_texto": "2022",
+    "valor": 5.310485,
+    "texto": "5,3 % del PIB (2022)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,3 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "peso-pib-comercio-transporte-hosteleria": {
+  "periodo": "2025",
+  "valor": 22.000199,
+  "texto": "22,0 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    21.646326
+   ],
+   [
+    "2024",
+    21.928727
+   ],
+   [
+    "2025",
+    22.000199
+   ]
+  ],
+  "nombre": "Peso del comercio, el transporte y la hostelería en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2000. En 2018 se registró la misma cifra.",
+   "corto": "Máximo de toda la serie (desde 2000) · compartido con 2018",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,1 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "peso-pib-informacion-comunicaciones": {
+  "periodo": "2025",
+  "valor": 3.836659,
+  "texto": "3,8 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    3.728521
+   ],
+   [
+    "2024",
+    3.763884
+   ],
+   [
+    "2025",
+    3.836659
+   ]
+  ],
+  "nombre": "Peso de la información y las comunicaciones en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2009, cuando también fue de 3,8 % del PIB.",
+   "corto": "Máximo desde 2009",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2009",
+    "periodo_texto": "2009",
+    "valor": 3.838619,
+    "texto": "3,8 % del PIB (2009)"
+   },
+   "anos": 16,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,1 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "peso-pib-financieras": {
+  "periodo": "2025",
+  "valor": 4.563518,
+  "texto": "4,6 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    4.910521
+   ],
+   [
+    "2024",
+    5.091806
+   ],
+   [
+    "2025",
+    4.563518
+   ]
+  ],
+  "nombre": "Peso de las finanzas y los seguros en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2022, cuando fue de 3,8 % del PIB.",
+   "corto": "Mínimo desde 2022",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2022",
+    "periodo_texto": "2022",
+    "valor": 3.848348,
+    "texto": "3,8 % del PIB (2022)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,5 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "peso-pib-inmobiliarias": {
+  "periodo": "2025",
+  "valor": 10.133478,
+  "texto": "10,1 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    10.695413
+   ],
+   [
+    "2024",
+    10.443654
+   ],
+   [
+    "2025",
+    10.133478
+   ]
+  ],
+  "nombre": "Peso de las actividades inmobiliarias en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2010, cuando también fue de 10,2 % del PIB.",
+   "corto": "Mínimo desde 2010",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2010",
+    "periodo_texto": "2010",
+    "valor": 10.154343,
+    "texto": "10,2 % del PIB (2010)"
+   },
+   "anos": 15,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,3 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "peso-pib-profesionales": {
+  "periodo": "2025",
+  "valor": 8.933901,
+  "texto": "8,9 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    8.357343
+   ],
+   [
+    "2024",
+    8.619294
+   ],
+   [
+    "2025",
+    8.933901
+   ]
+  ],
+  "nombre": "Peso de las actividades profesionales y administrativas en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2000.",
+   "corto": "Máximo de toda la serie (desde 2000)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,3 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "peso-pib-administracion-publica": {
+  "periodo": "2025",
+  "valor": 15.551724,
+  "texto": "15,6 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    15.658331
+   ],
+   [
+    "2024",
+    15.627854
+   ],
+   [
+    "2025",
+    15.551724
+   ]
+  ],
+  "nombre": "Peso de la administración pública, la educación y la sanidad en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2008, cuando fue de 15,5 % del PIB.",
+   "corto": "Mínimo desde 2008",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2008",
+    "periodo_texto": "2008",
+    "valor": 15.457664,
+    "texto": "15,5 % del PIB (2008)"
+   },
+   "anos": 17,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,1 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "peso-pib-actividades-artisticas": {
+  "periodo": "2025",
+  "valor": 3.506188,
+  "texto": "3,5 % del PIB (2025)",
+  "serie": [
+   [
+    "2023",
+    3.705998
+   ],
+   [
+    "2024",
+    3.648282
+   ],
+   [
+    "2025",
+    3.506188
+   ]
+  ],
+  "nombre": "Peso del ocio, la cultura y otros servicios en el PIB",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2000.",
+   "corto": "Mínimo de toda la serie (desde 2000)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2000",
+   "serie_desde_texto": "2000",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,1 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "vab-agricultura": {
+  "periodo": "2026-Q3",
+  "valor": 7.0605,
+  "texto": "7,1 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    -5.0926,
+    -0.8
+   ],
+   [
+    "2023-Q2",
+    1.8931,
+    0
+   ],
+   [
+    "2023-Q3",
+    10.5038,
+    0.2
+   ],
+   [
+    "2023-Q4",
+    12.829,
+    0.8
+   ],
+   [
+    "2024-Q1",
+    14.8368,
+    -0.7
+   ],
+   [
+    "2024-Q2",
+    16.0631,
+    -1.3
+   ],
+   [
+    "2024-Q3",
+    16.1066,
+    -1.9
+   ],
+   [
+    "2024-Q4",
+    13.2551,
+    -0.3
+   ],
+   [
+    "2025-Q1",
+    13.9607,
+    3
+   ],
+   [
+    "2025-Q2",
+    11.9515,
+    3.4
+   ],
+   [
+    "2025-Q3",
+    12.0546,
+    4.4
+   ],
+   [
+    "2025-Q4",
+    9.71,
+    4.1
+   ],
+   [
+    "2026-Q1",
+    5.2733,
+    0.7
+   ],
+   [
+    "2026-Q2",
+    6.1475,
+    0.1
+   ],
+   [
+    "2026-Q3",
+    7.0605,
+    0.4
+   ]
+  ],
+  "nombre": "Valor añadido de la agricultura, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-industria": {
+  "periodo": "2026-Q3",
+  "valor": 2.1495,
+  "texto": "2,1 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    -1.1978,
+    -0.2
+   ],
+   [
+    "2023-Q2",
+    -3.8726,
+    -1
+   ],
+   [
+    "2023-Q3",
+    -3.0133,
+    -1.9
+   ],
+   [
+    "2023-Q4",
+    -0.0989,
+    -1.1
+   ],
+   [
+    "2024-Q1",
+    4.4657,
+    0.4
+   ],
+   [
+    "2024-Q2",
+    6.521,
+    1.3
+   ],
+   [
+    "2024-Q3",
+    6.773,
+    1.9
+   ],
+   [
+    "2024-Q4",
+    4.7332,
+    1.2
+   ],
+   [
+    "2025-Q1",
+    2.4497,
+    2.7
+   ],
+   [
+    "2025-Q2",
+    0.6292,
+    0.8
+   ],
+   [
+    "2025-Q3",
+    -0.2457,
+    0.9
+   ],
+   [
+    "2025-Q4",
+    -0.2013,
+    0.3
+   ],
+   [
+    "2026-Q1",
+    0.6242,
+    -1.3
+   ],
+   [
+    "2026-Q2",
+    1.4873,
+    1.8
+   ],
+   [
+    "2026-Q3",
+    2.1495,
+    1.5
+   ]
+  ],
+  "nombre": "Valor añadido de la industria, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-industria-manufacturera": {
+  "periodo": "2026-Q3",
+  "valor": 1.6981,
+  "texto": "1,7 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    1.2722,
+    0.7
+   ],
+   [
+    "2023-Q2",
+    -0.9557,
+    -0.4
+   ],
+   [
+    "2023-Q3",
+    -0.1135,
+    -2
+   ],
+   [
+    "2023-Q4",
+    1.5194,
+    -2.8
+   ],
+   [
+    "2024-Q1",
+    3.0344,
+    -0.9
+   ],
+   [
+    "2024-Q2",
+    4.1391,
+    0.3
+   ],
+   [
+    "2024-Q3",
+    3.8055,
+    0.9
+   ],
+   [
+    "2024-Q4",
+    3.7186,
+    1.4
+   ],
+   [
+    "2025-Q1",
+    2.9902,
+    3.3
+   ],
+   [
+    "2025-Q2",
+    2.369,
+    0.8
+   ],
+   [
+    "2025-Q3",
+    2.1184,
+    1.1
+   ],
+   [
+    "2025-Q4",
+    1.2206,
+    0.4
+   ],
+   [
+    "2026-Q1",
+    1.7631,
+    -1.9
+   ],
+   [
+    "2026-Q2",
+    1.8138,
+    2.1
+   ],
+   [
+    "2026-Q3",
+    1.6981,
+    1.1
+   ]
+  ],
+  "nombre": "Valor añadido de la industria manufacturera, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-construccion": {
+  "periodo": "2026-Q3",
+  "valor": 1.9794,
+  "texto": "2,0 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    2.2852,
+    1.4
+   ],
+   [
+    "2023-Q2",
+    0.7637,
+    1.3
+   ],
+   [
+    "2023-Q3",
+    -1.6433,
+    2.1
+   ],
+   [
+    "2023-Q4",
+    -2.5584,
+    1.7
+   ],
+   [
+    "2024-Q1",
+    -1.6042,
+    -0.8
+   ],
+   [
+    "2024-Q2",
+    -2.5033,
+    -0.4
+   ],
+   [
+    "2024-Q3",
+    -1.319,
+    -0.4
+   ],
+   [
+    "2024-Q4",
+    2.0225,
+    -0.7
+   ],
+   [
+    "2025-Q1",
+    2.8116,
+    0.3
+   ],
+   [
+    "2025-Q2",
+    6.057,
+    0.7
+   ],
+   [
+    "2025-Q3",
+    7.6512,
+    1.3
+   ],
+   [
+    "2025-Q4",
+    7.416,
+    1.6
+   ],
+   [
+    "2026-Q1",
+    5.3922,
+    0.2
+   ],
+   [
+    "2026-Q2",
+    3.8145,
+    1.1
+   ],
+   [
+    "2026-Q3",
+    1.9794,
+    0.4
+   ]
+  ],
+  "nombre": "Valor añadido de la construcción, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-servicios": {
+  "periodo": "2026-Q3",
+  "valor": 2.8986,
+  "texto": "2,9 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    5.2424
+   ],
+   [
+    "2023-Q2",
+    3.3802
+   ],
+   [
+    "2023-Q3",
+    3.1177
+   ],
+   [
+    "2023-Q4",
+    2.7164
+   ],
+   [
+    "2024-Q1",
+    2.9956
+   ],
+   [
+    "2024-Q2",
+    3.7393
+   ],
+   [
+    "2024-Q3",
+    3.2198
+   ],
+   [
+    "2024-Q4",
+    3.1464
+   ],
+   [
+    "2025-Q1",
+    2.5307
+   ],
+   [
+    "2025-Q2",
+    2.3769
+   ],
+   [
+    "2025-Q3",
+    2.4133
+   ],
+   [
+    "2025-Q4",
+    2.6373
+   ],
+   [
+    "2026-Q1",
+    2.9116
+   ],
+   [
+    "2026-Q2",
+    2.8531
+   ],
+   [
+    "2026-Q3",
+    2.8986
+   ]
+  ],
+  "nombre": "Valor añadido de los servicios, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-comercio-transporte-hosteleria": {
+  "periodo": "2026-Q3",
+  "valor": 2.9754,
+  "texto": "3,0 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    8.1758,
+    1.7
+   ],
+   [
+    "2023-Q2",
+    3.3417,
+    -0.8
+   ],
+   [
+    "2023-Q3",
+    3.9587,
+    -0.2
+   ],
+   [
+    "2023-Q4",
+    4.0372,
+    0.3
+   ],
+   [
+    "2024-Q1",
+    1.2311,
+    0.2
+   ],
+   [
+    "2024-Q2",
+    2.5473,
+    0.3
+   ],
+   [
+    "2024-Q3",
+    1.6328,
+    0.1
+   ],
+   [
+    "2024-Q4",
+    1.7537,
+    0.8
+   ],
+   [
+    "2025-Q1",
+    1.7031,
+    1.1
+   ],
+   [
+    "2025-Q2",
+    2.1043,
+    1.9
+   ],
+   [
+    "2025-Q3",
+    3.3226,
+    1.8
+   ],
+   [
+    "2025-Q4",
+    3.1262,
+    1.6
+   ],
+   [
+    "2026-Q1",
+    3.4953,
+    1.4
+   ],
+   [
+    "2026-Q2",
+    3.5932,
+    1.4
+   ],
+   [
+    "2026-Q3",
+    2.9754,
+    1.5
+   ]
+  ],
+  "nombre": "Valor añadido del comercio, el transporte y la hostelería, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-informacion-comunicaciones": {
+  "periodo": "2026-Q3",
+  "valor": 4.5376,
+  "texto": "4,5 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    8.5915,
+    6.8
+   ],
+   [
+    "2023-Q2",
+    8.0219,
+    7.2
+   ],
+   [
+    "2023-Q3",
+    7.6785,
+    5.3
+   ],
+   [
+    "2023-Q4",
+    4.7412,
+    5.9
+   ],
+   [
+    "2024-Q1",
+    7.639,
+    3.7
+   ],
+   [
+    "2024-Q2",
+    6.9615,
+    2.8
+   ],
+   [
+    "2024-Q3",
+    6.6968,
+    3.2
+   ],
+   [
+    "2024-Q4",
+    5.8856,
+    3.7
+   ],
+   [
+    "2025-Q1",
+    5.1886,
+    4.5
+   ],
+   [
+    "2025-Q2",
+    5.0098,
+    4.8
+   ],
+   [
+    "2025-Q3",
+    4.8091,
+    4.7
+   ],
+   [
+    "2025-Q4",
+    4.5582,
+    4.6
+   ],
+   [
+    "2026-Q1",
+    4.5009,
+    2.9
+   ],
+   [
+    "2026-Q2",
+    4.7226,
+    3.4
+   ],
+   [
+    "2026-Q3",
+    4.5376,
+    5
+   ]
+  ],
+  "nombre": "Valor añadido de la información y las comunicaciones, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-financieras": {
+  "periodo": "2026-Q3",
+  "valor": 2.0172,
+  "texto": "2,0 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    -2.3897,
+    -2.4
+   ],
+   [
+    "2023-Q2",
+    -3.2097,
+    -2.5
+   ],
+   [
+    "2023-Q3",
+    3.9912,
+    -1.4
+   ],
+   [
+    "2023-Q4",
+    -4.2073,
+    -2.8
+   ],
+   [
+    "2024-Q1",
+    4.7888,
+    0.9
+   ],
+   [
+    "2024-Q2",
+    5.7534,
+    0.9
+   ],
+   [
+    "2024-Q3",
+    0.5752,
+    0.4
+   ],
+   [
+    "2024-Q4",
+    6.779,
+    1.2
+   ],
+   [
+    "2025-Q1",
+    3.6621,
+    -0.1
+   ],
+   [
+    "2025-Q2",
+    2.6893,
+    -0.2
+   ],
+   [
+    "2025-Q3",
+    -0.6349,
+    -0.1
+   ],
+   [
+    "2025-Q4",
+    6.4891,
+    0.4
+   ],
+   [
+    "2026-Q1",
+    5.233,
+    0.3
+   ],
+   [
+    "2026-Q2",
+    -0.1059,
+    0.4
+   ],
+   [
+    "2026-Q3",
+    2.0172,
+    0.9
+   ]
+  ],
+  "nombre": "Valor añadido de las finanzas y los seguros, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-inmobiliarias": {
+  "periodo": "2026-Q3",
+  "valor": 0.8492,
+  "texto": "0,8 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    3.6192,
+    2.9
+   ],
+   [
+    "2023-Q2",
+    5.6463,
+    2.3
+   ],
+   [
+    "2023-Q3",
+    4.4305,
+    2.1
+   ],
+   [
+    "2023-Q4",
+    2.4336,
+    1.8
+   ],
+   [
+    "2024-Q1",
+    1.5948,
+    1.9
+   ],
+   [
+    "2024-Q2",
+    0.5028,
+    2.1
+   ],
+   [
+    "2024-Q3",
+    1.062,
+    1.9
+   ],
+   [
+    "2024-Q4",
+    0.3185,
+    1.6
+   ],
+   [
+    "2025-Q1",
+    -0.2285,
+    0.4
+   ],
+   [
+    "2025-Q2",
+    0.5595,
+    0.6
+   ],
+   [
+    "2025-Q3",
+    0.3433,
+    0.6
+   ],
+   [
+    "2025-Q4",
+    0.3668,
+    1
+   ],
+   [
+    "2026-Q1",
+    0.8234,
+    1.2
+   ],
+   [
+    "2026-Q2",
+    0.7184,
+    0.9
+   ],
+   [
+    "2026-Q3",
+    0.8492,
+    1.2
+   ]
+  ],
+  "nombre": "Valor añadido de las actividades inmobiliarias, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-profesionales": {
+  "periodo": "2026-Q3",
+  "valor": 6.558,
+  "texto": "6,6 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    4.5517,
+    2.6
+   ],
+   [
+    "2023-Q2",
+    3.0671,
+    1.7
+   ],
+   [
+    "2023-Q3",
+    0.592,
+    1.6
+   ],
+   [
+    "2023-Q4",
+    2.8079,
+    1.8
+   ],
+   [
+    "2024-Q1",
+    6.4252,
+    1.9
+   ],
+   [
+    "2024-Q2",
+    8.3191,
+    2.3
+   ],
+   [
+    "2024-Q3",
+    9.0312,
+    1.6
+   ],
+   [
+    "2024-Q4",
+    9.3279,
+    1.4
+   ],
+   [
+    "2025-Q1",
+    8.0067,
+    1.4
+   ],
+   [
+    "2025-Q2",
+    7.4062,
+    1.4
+   ],
+   [
+    "2025-Q3",
+    7.0869,
+    1.7
+   ],
+   [
+    "2025-Q4",
+    6.195,
+    1.7
+   ],
+   [
+    "2026-Q1",
+    6.5891,
+    1.6
+   ],
+   [
+    "2026-Q2",
+    6.6919,
+    1.8
+   ],
+   [
+    "2026-Q3",
+    6.558,
+    1.8
+   ]
+  ],
+  "nombre": "Valor añadido de las actividades profesionales y administrativas, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-administracion-publica": {
+  "periodo": "2026-Q3",
+  "valor": 2.2211,
+  "texto": "2,2 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    2.8437,
+    1
+   ],
+   [
+    "2023-Q2",
+    2.6137,
+    0.7
+   ],
+   [
+    "2023-Q3",
+    2.708,
+    0.4
+   ],
+   [
+    "2023-Q4",
+    1.7344,
+    0.5
+   ],
+   [
+    "2024-Q1",
+    3.4069,
+    1.7
+   ],
+   [
+    "2024-Q2",
+    4.183,
+    2.2
+   ],
+   [
+    "2024-Q3",
+    4.2128,
+    2.2
+   ],
+   [
+    "2024-Q4",
+    3.1039,
+    2.4
+   ],
+   [
+    "2025-Q1",
+    2.3493,
+    1.3
+   ],
+   [
+    "2025-Q2",
+    1.2154,
+    1.2
+   ],
+   [
+    "2025-Q3",
+    1.0718,
+    1.3
+   ],
+   [
+    "2025-Q4",
+    0.5715,
+    1.2
+   ],
+   [
+    "2026-Q1",
+    1.0092,
+    1.2
+   ],
+   [
+    "2026-Q2",
+    2.0566,
+    1.3
+   ],
+   [
+    "2026-Q3",
+    2.2211,
+    1.4
+   ]
+  ],
+  "nombre": "Valor añadido de la administración pública, la educación y la sanidad, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "vab-actividades-artisticas": {
+  "periodo": "2026-Q3",
+  "valor": 1.0652,
+  "texto": "1,1 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    9.994,
+    7.6
+   ],
+   [
+    "2023-Q2",
+    3.3656,
+    3.2
+   ],
+   [
+    "2023-Q3",
+    -2.5882,
+    1.4
+   ],
+   [
+    "2023-Q4",
+    5.2778,
+    2.5
+   ],
+   [
+    "2024-Q1",
+    1.6113,
+    1.4
+   ],
+   [
+    "2024-Q2",
+    2.3084,
+    1.4
+   ],
+   [
+    "2024-Q3",
+    -0.4798,
+    1.8
+   ],
+   [
+    "2024-Q4",
+    -0.6512,
+    0.8
+   ],
+   [
+    "2025-Q1",
+    -0.7723,
+    0.6
+   ],
+   [
+    "2025-Q2",
+    -0.8065,
+    0.7
+   ],
+   [
+    "2025-Q3",
+    -0.5881,
+    -0.2
+   ],
+   [
+    "2025-Q4",
+    -0.7063,
+    0.5
+   ],
+   [
+    "2026-Q1",
+    -0.1469,
+    0.7
+   ],
+   [
+    "2026-Q2",
+    -0.0113,
+    0.9
+   ],
+   [
+    "2026-Q3",
+    1.0652,
+    1.3
+   ]
+  ],
+  "nombre": "Valor añadido del ocio, la cultura y otros servicios, variación anual",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde el segundo trimestre de 2024, cuando fue de 2,3 %.",
+   "corto": "Máximo desde el segundo trimestre de 2024",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2024-Q2",
+    "periodo_texto": "segundo trimestre de 2024",
+    "meses": "abril a junio de 2024",
+    "valor": 2.3084,
+    "texto": "2,3 % (segundo trimestre de 2024)"
+   },
+   "anos": 2.3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-nacional": {
+  "periodo": "2026-Q3",
+  "valor": 1.8659,
+  "texto": "1,9 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    2.5114,
+    1.5
+   ],
+   [
+    "2023-Q2",
+    3.0148,
+    1.2
+   ],
+   [
+    "2023-Q3",
+    3.2657,
+    1.2
+   ],
+   [
+    "2023-Q4",
+    3.6743,
+    1.1
+   ],
+   [
+    "2024-Q1",
+    3.5502,
+    1
+   ],
+   [
+    "2024-Q2",
+    2.8409,
+    0.9
+   ],
+   [
+    "2024-Q3",
+    2.7811,
+    0.8
+   ],
+   [
+    "2024-Q4",
+    2.8769,
+    0.7
+   ],
+   [
+    "2025-Q1",
+    2.6616,
+    0.5
+   ],
+   [
+    "2025-Q2",
+    2.9832,
+    0.4
+   ],
+   [
+    "2025-Q3",
+    2.5474,
+    0.5
+   ],
+   [
+    "2025-Q4",
+    2.2693,
+    0.6
+   ],
+   [
+    "2026-Q1",
+    2.2867,
+    0.5
+   ],
+   [
+    "2026-Q2",
+    2.2454,
+    0.5
+   ],
+   [
+    "2026-Q3",
+    1.8659,
+    0.4
+   ]
+  ],
+  "nombre": "Empleo según la Contabilidad Nacional, variación anual",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde el primer trimestre de 2021, cuando fue de -2,4 %.",
+   "corto": "Mínimo desde el primer trimestre de 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021-Q1",
+    "periodo_texto": "primer trimestre de 2021",
+    "meses": "enero a marzo de 2021",
+    "valor": -2.4376,
+    "texto": "-2,4 % (primer trimestre de 2021)"
+   },
+   "anos": 5.5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-agricultura": {
+  "periodo": "2026-Q3",
+  "valor": -1.741,
+  "texto": "-1,7 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    -6.5995,
+    -1.8
+   ],
+   [
+    "2023-Q2",
+    -2.651,
+    -1.5
+   ],
+   [
+    "2023-Q3",
+    -3.2368,
+    -0.3
+   ],
+   [
+    "2023-Q4",
+    2.2363,
+    -0.7
+   ],
+   [
+    "2024-Q1",
+    -0.6494,
+    -2.4
+   ],
+   [
+    "2024-Q2",
+    -0.7964,
+    -3.6
+   ],
+   [
+    "2024-Q3",
+    0.5467,
+    -4.6
+   ],
+   [
+    "2024-Q4",
+    -7.0047,
+    -4.3
+   ],
+   [
+    "2025-Q1",
+    -0.9805,
+    -4.4
+   ],
+   [
+    "2025-Q2",
+    -0.4273,
+    -4.8
+   ],
+   [
+    "2025-Q3",
+    1.8641,
+    -5.9
+   ],
+   [
+    "2025-Q4",
+    6.1999,
+    -5.6
+   ],
+   [
+    "2026-Q1",
+    4.0533,
+    -2.8
+   ],
+   [
+    "2026-Q2",
+    2.3407,
+    -2.9
+   ],
+   [
+    "2026-Q3",
+    -1.741,
+    -0.2
+   ]
+  ],
+  "nombre": "Empleo en la agricultura, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-industria": {
+  "periodo": "2026-Q3",
+  "valor": -0.9199,
+  "texto": "-0,9 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    4.0261,
+    0.4
+   ],
+   [
+    "2023-Q2",
+    0.4776,
+    -0.1
+   ],
+   [
+    "2023-Q3",
+    1.3624,
+    -0.2
+   ],
+   [
+    "2023-Q4",
+    1.7264,
+    -0.1
+   ],
+   [
+    "2024-Q1",
+    -0.0164,
+    0.1
+   ],
+   [
+    "2024-Q2",
+    3.4319,
+    0.6
+   ],
+   [
+    "2024-Q3",
+    1.2249,
+    0.4
+   ],
+   [
+    "2024-Q4",
+    1.693,
+    0
+   ],
+   [
+    "2025-Q1",
+    2.7585,
+    -0.7
+   ],
+   [
+    "2025-Q2",
+    3.447,
+    -0.7
+   ],
+   [
+    "2025-Q3",
+    5.5021,
+    -0.2
+   ],
+   [
+    "2025-Q4",
+    3.9714,
+    -0.2
+   ],
+   [
+    "2026-Q1",
+    4.9255,
+    -0.3
+   ],
+   [
+    "2026-Q2",
+    2.8723,
+    -0.8
+   ],
+   [
+    "2026-Q3",
+    -0.9199,
+    -1.4
+   ]
+  ],
+  "nombre": "Empleo en la industria, variación anual",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde el primer trimestre de 2021, cuando fue de -5,6 %.",
+   "corto": "Mínimo desde el primer trimestre de 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021-Q1",
+    "periodo_texto": "primer trimestre de 2021",
+    "meses": "enero a marzo de 2021",
+    "valor": -5.6377,
+    "texto": "-5,6 % (primer trimestre de 2021)"
+   },
+   "anos": 5.5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-industria-manufacturera": {
+  "periodo": "2026-Q3",
+  "valor": -0.8488,
+  "texto": "-0,8 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    4.2332,
+    0.5
+   ],
+   [
+    "2023-Q2",
+    0.6345,
+    -0.1
+   ],
+   [
+    "2023-Q3",
+    1.2542,
+    -0.3
+   ],
+   [
+    "2023-Q4",
+    0.9084,
+    -0.3
+   ],
+   [
+    "2024-Q1",
+    0.0417,
+    -0.1
+   ],
+   [
+    "2024-Q2",
+    3.0538,
+    0.4
+   ],
+   [
+    "2024-Q3",
+    0.9835,
+    0.1
+   ],
+   [
+    "2024-Q4",
+    2.3295,
+    -0.3
+   ],
+   [
+    "2025-Q1",
+    2.2543,
+    -1.1
+   ],
+   [
+    "2025-Q2",
+    3.3925,
+    -0.9
+   ],
+   [
+    "2025-Q3",
+    4.4515,
+    -0.4
+   ],
+   [
+    "2025-Q4",
+    3.5235,
+    -0.2
+   ],
+   [
+    "2026-Q1",
+    4.871,
+    -0.4
+   ],
+   [
+    "2026-Q2",
+    2.7204,
+    -1.1
+   ],
+   [
+    "2026-Q3",
+    -0.8488,
+    -1.6
+   ]
+  ],
+  "nombre": "Empleo en la industria manufacturera, variación anual",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde el primer trimestre de 2021, cuando fue de -6,3 %.",
+   "corto": "Mínimo desde el primer trimestre de 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021-Q1",
+    "periodo_texto": "primer trimestre de 2021",
+    "meses": "enero a marzo de 2021",
+    "valor": -6.3043,
+    "texto": "-6,3 % (primer trimestre de 2021)"
+   },
+   "anos": 5.5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-construccion": {
+  "periodo": "2026-Q3",
+  "valor": 2.6309,
+  "texto": "2,6 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    2.6583,
+    1.4
+   ],
+   [
+    "2023-Q2",
+    5.4854,
+    0.7
+   ],
+   [
+    "2023-Q3",
+    4.779,
+    0.9
+   ],
+   [
+    "2023-Q4",
+    8.0738,
+    1.5
+   ],
+   [
+    "2024-Q1",
+    4.2589,
+    0.8
+   ],
+   [
+    "2024-Q2",
+    2.8541,
+    0.5
+   ],
+   [
+    "2024-Q3",
+    1.703,
+    0.1
+   ],
+   [
+    "2024-Q4",
+    0.477,
+    0.2
+   ],
+   [
+    "2025-Q1",
+    2.7843,
+    0.3
+   ],
+   [
+    "2025-Q2",
+    2.7944,
+    0.9
+   ],
+   [
+    "2025-Q3",
+    5.3349,
+    1.5
+   ],
+   [
+    "2025-Q4",
+    5.7608,
+    1
+   ],
+   [
+    "2026-Q1",
+    7.211,
+    1.3
+   ],
+   [
+    "2026-Q2",
+    7.1374,
+    0.7
+   ],
+   [
+    "2026-Q3",
+    2.6309,
+    0.4
+   ]
+  ],
+  "nombre": "Empleo en la construcción, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-servicios": {
+  "periodo": "2026-Q3",
+  "valor": 2.3632,
+  "texto": "2,4 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    2.7453
+   ],
+   [
+    "2023-Q2",
+    3.4537
+   ],
+   [
+    "2023-Q3",
+    3.7289
+   ],
+   [
+    "2023-Q4",
+    3.6432
+   ],
+   [
+    "2024-Q1",
+    4.2105
+   ],
+   [
+    "2024-Q2",
+    2.9245
+   ],
+   [
+    "2024-Q3",
+    3.2036
+   ],
+   [
+    "2024-Q4",
+    3.7271
+   ],
+   [
+    "2025-Q1",
+    2.7992
+   ],
+   [
+    "2025-Q2",
+    3.0864
+   ],
+   [
+    "2025-Q3",
+    1.914
+   ],
+   [
+    "2025-Q4",
+    1.5554
+   ],
+   [
+    "2026-Q1",
+    1.3983
+   ],
+   [
+    "2026-Q2",
+    1.7135
+   ],
+   [
+    "2026-Q3",
+    2.3632
+   ]
+  ],
+  "nombre": "Empleo en los servicios, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-comercio-transporte-hosteleria": {
+  "periodo": "2026-Q3",
+  "valor": 2.7967,
+  "texto": "2,8 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    4.9059,
+    2
+   ],
+   [
+    "2023-Q2",
+    5.1636,
+    1.6
+   ],
+   [
+    "2023-Q3",
+    6.6469,
+    1.7
+   ],
+   [
+    "2023-Q4",
+    3.026,
+    1.1
+   ],
+   [
+    "2024-Q1",
+    5.6523,
+    1.2
+   ],
+   [
+    "2024-Q2",
+    3.2111,
+    0.7
+   ],
+   [
+    "2024-Q3",
+    3.0106,
+    1
+   ],
+   [
+    "2024-Q4",
+    5.3432,
+    1
+   ],
+   [
+    "2025-Q1",
+    2.1571,
+    0.3
+   ],
+   [
+    "2025-Q2",
+    4.0264,
+    0.5
+   ],
+   [
+    "2025-Q3",
+    1.7421,
+    0.5
+   ],
+   [
+    "2025-Q4",
+    1.5369,
+    0.7
+   ],
+   [
+    "2026-Q1",
+    1.3218,
+    0.7
+   ],
+   [
+    "2026-Q2",
+    1.1009,
+    0.9
+   ],
+   [
+    "2026-Q3",
+    2.7967,
+    0.6
+   ]
+  ],
+  "nombre": "Empleo en el comercio, el transporte y la hostelería, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-informacion-comunicaciones": {
+  "periodo": "2026-Q3",
+  "valor": 1.834,
+  "texto": "1,8 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    5.2001,
+    5.6
+   ],
+   [
+    "2023-Q2",
+    8.0327,
+    5.3
+   ],
+   [
+    "2023-Q3",
+    4.951,
+    4.1
+   ],
+   [
+    "2023-Q4",
+    9.421,
+    3.6
+   ],
+   [
+    "2024-Q1",
+    9.8082,
+    3.7
+   ],
+   [
+    "2024-Q2",
+    4.836,
+    2.7
+   ],
+   [
+    "2024-Q3",
+    6.9278,
+    1.5
+   ],
+   [
+    "2024-Q4",
+    5.7886,
+    1.6
+   ],
+   [
+    "2025-Q1",
+    2.6271,
+    1.1
+   ],
+   [
+    "2025-Q2",
+    5.1607,
+    0.4
+   ],
+   [
+    "2025-Q3",
+    -0.9018,
+    0.1
+   ],
+   [
+    "2025-Q4",
+    -0.6356,
+    0.2
+   ],
+   [
+    "2026-Q1",
+    -2.629,
+    -0.7
+   ],
+   [
+    "2026-Q2",
+    -2.7964,
+    -0.8
+   ],
+   [
+    "2026-Q3",
+    1.834,
+    -0.3
+   ]
+  ],
+  "nombre": "Empleo en la información y las comunicaciones, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-financieras": {
+  "periodo": "2026-Q3",
+  "valor": 6.7669,
+  "texto": "6,8 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    2.6034,
+    0.6
+   ],
+   [
+    "2023-Q2",
+    2.581,
+    1.5
+   ],
+   [
+    "2023-Q3",
+    4.181,
+    1.7
+   ],
+   [
+    "2023-Q4",
+    2.5568,
+    2
+   ],
+   [
+    "2024-Q1",
+    3.214,
+    2
+   ],
+   [
+    "2024-Q2",
+    2.3763,
+    1.2
+   ],
+   [
+    "2024-Q3",
+    0.3299,
+    1
+   ],
+   [
+    "2024-Q4",
+    2.3546,
+    0.9
+   ],
+   [
+    "2025-Q1",
+    0.0819,
+    0.9
+   ],
+   [
+    "2025-Q2",
+    -0.1638,
+    0.5
+   ],
+   [
+    "2025-Q3",
+    2.0274,
+    0.4
+   ],
+   [
+    "2025-Q4",
+    2.3004,
+    0.4
+   ],
+   [
+    "2026-Q1",
+    5.2129,
+    0.3
+   ],
+   [
+    "2026-Q2",
+    7.9048,
+    1.4
+   ],
+   [
+    "2026-Q3",
+    6.7669,
+    1.3
+   ]
+  ],
+  "nombre": "Empleo en las finanzas y los seguros, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-inmobiliarias": {
+  "periodo": "2026-Q3",
+  "valor": -3.0468,
+  "texto": "-3,0 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    4.4597,
+    2.4
+   ],
+   [
+    "2023-Q2",
+    9.3282,
+    1.7
+   ],
+   [
+    "2023-Q3",
+    4.6875,
+    1.8
+   ],
+   [
+    "2023-Q4",
+    -1.5754,
+    1
+   ],
+   [
+    "2024-Q1",
+    -0.0821,
+    -1.1
+   ],
+   [
+    "2024-Q2",
+    -5.5577,
+    -0.3
+   ],
+   [
+    "2024-Q3",
+    -1.6104,
+    0.2
+   ],
+   [
+    "2024-Q4",
+    10.4442,
+    1.8
+   ],
+   [
+    "2025-Q1",
+    12.7773,
+    4.4
+   ],
+   [
+    "2025-Q2",
+    13.4273,
+    3.6
+   ],
+   [
+    "2025-Q3",
+    10.0599,
+    3.9
+   ],
+   [
+    "2025-Q4",
+    -5.1812,
+    2.2
+   ],
+   [
+    "2026-Q1",
+    0.51,
+    0.3
+   ],
+   [
+    "2026-Q2",
+    0.2923,
+    1.2
+   ],
+   [
+    "2026-Q3",
+    -3.0468,
+    0.3
+   ]
+  ],
+  "nombre": "Empleo en las actividades inmobiliarias, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-profesionales": {
+  "periodo": "2026-Q3",
+  "valor": 2.8243,
+  "texto": "2,8 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    -0.0037,
+    2.5
+   ],
+   [
+    "2023-Q2",
+    2.7038,
+    2.1
+   ],
+   [
+    "2023-Q3",
+    1.784,
+    1.7
+   ],
+   [
+    "2023-Q4",
+    5.537,
+    1.8
+   ],
+   [
+    "2024-Q1",
+    5.1624,
+    1.6
+   ],
+   [
+    "2024-Q2",
+    2.5615,
+    1.3
+   ],
+   [
+    "2024-Q3",
+    3.6832,
+    1
+   ],
+   [
+    "2024-Q4",
+    1.8911,
+    0.1
+   ],
+   [
+    "2025-Q1",
+    4.4185,
+    0.8
+   ],
+   [
+    "2025-Q2",
+    4.8389,
+    0.9
+   ],
+   [
+    "2025-Q3",
+    5.2599,
+    0.8
+   ],
+   [
+    "2025-Q4",
+    5.425,
+    1.3
+   ],
+   [
+    "2026-Q1",
+    3.955,
+    0.8
+   ],
+   [
+    "2026-Q2",
+    4.1854,
+    0.8
+   ],
+   [
+    "2026-Q3",
+    2.8243,
+    1
+   ]
+  ],
+  "nombre": "Empleo en las actividades profesionales y administrativas, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-administracion-publica": {
+  "periodo": "2026-Q3",
+  "valor": 2.3158,
+  "texto": "2,3 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    1.3814,
+    1.3
+   ],
+   [
+    "2023-Q2",
+    0.9851,
+    1.1
+   ],
+   [
+    "2023-Q3",
+    1.245,
+    1.3
+   ],
+   [
+    "2023-Q4",
+    2.1683,
+    1.1
+   ],
+   [
+    "2024-Q1",
+    2.74,
+    1.4
+   ],
+   [
+    "2024-Q2",
+    4.0668,
+    1.8
+   ],
+   [
+    "2024-Q3",
+    4.5956,
+    1.8
+   ],
+   [
+    "2024-Q4",
+    3.227,
+    1.7
+   ],
+   [
+    "2025-Q1",
+    3.0892,
+    1.5
+   ],
+   [
+    "2025-Q2",
+    0.911,
+    1.1
+   ],
+   [
+    "2025-Q3",
+    -0.1103,
+    1.1
+   ],
+   [
+    "2025-Q4",
+    0.3172,
+    1.2
+   ],
+   [
+    "2026-Q1",
+    0.2477,
+    0.9
+   ],
+   [
+    "2026-Q2",
+    1.7956,
+    1
+   ],
+   [
+    "2026-Q3",
+    2.3158,
+    1.1
+   ]
+  ],
+  "nombre": "Empleo en la administración pública, la educación y la sanidad, variación anual",
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
+ },
+ "empleo-contabilidad-actividades-artisticas": {
+  "periodo": "2026-Q3",
+  "valor": 0.2041,
+  "texto": "0,2 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    2.4497,
+    1.6
+   ],
+   [
+    "2023-Q2",
+    3.3073,
+    1.4
+   ],
+   [
+    "2023-Q3",
+    2.9422,
+    1
+   ],
+   [
+    "2023-Q4",
+    5.8039,
+    2
+   ],
+   [
+    "2024-Q1",
+    0.3399,
+    1
+   ],
+   [
+    "2024-Q2",
+    -0.0116,
+    1.3
+   ],
+   [
+    "2024-Q3",
+    -0.843,
+    1.7
+   ],
+   [
+    "2024-Q4",
+    0.9388,
+    1
+   ],
+   [
+    "2025-Q1",
+    0.8995,
+    1.5
+   ],
+   [
+    "2025-Q2",
+    1.3191,
+    1.6
+   ],
+   [
+    "2025-Q3",
+    2.7252,
+    1.8
+   ],
+   [
+    "2025-Q4",
+    0.4874,
+    1.2
+   ],
+   [
+    "2026-Q1",
+    1.5977,
+    1.3
+   ],
+   [
+    "2026-Q2",
+    0.3269,
+    1.2
+   ],
+   [
+    "2026-Q3",
+    0.2041,
+    0.7
+   ]
+  ],
+  "nombre": "Empleo en el ocio, la cultura y otros servicios, variación anual",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde el tercer trimestre de 2024, cuando fue de -0,8 %.",
+   "corto": "Mínimo desde el tercer trimestre de 2024",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2024-Q3",
+    "periodo_texto": "tercer trimestre de 2024",
+    "meses": "julio a septiembre de 2024",
+    "valor": -0.843,
+    "texto": "-0,8 % (tercer trimestre de 2024)"
+   },
+   "anos": 2,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Este indicador ya es una variación anual: el propio valor dice cuánto sube o baja en un año."
+  },
+  "ya_variacion_anual": true
  }
 }

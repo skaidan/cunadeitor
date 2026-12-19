@@ -884,5 +884,28 @@
   "tema": "Actualidad",
   "fecha": "2026-12-19",
   "consulta": "coste"
+ },
+ {
+  "id": "ea351a950c8d",
+  "medio": "El Mundo",
+  "orientacion": 6.6,
+  "titular": "La juez reclama al 'ex número dos' de María Chivite en el PSOE sus declaraciones de renta por una obra de 163.000 euros en su piso",
+  "url": "https://www.elmundo.es/espana/2026/12/18/6b25121a21efa0422e8b4585.html",
+  "hora": "18 de diciembre a las 12:55",
+  "noticia": "La juez reclama al 'ex número dos' de María Chivite en el PSOE sus declaraciones de renta por una obra de 163.000 euros en su piso",
+  "tema": "Actualidad",
+  "fecha": "2026-12-19",
+  "consulta": "euros"
+ },
+ {
+  "id": "410d47a4ea75",
+  "medio": "20 Minutos",
+  "orientacion": 4.83,
+  "titular": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
+  "url": "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html",
+  "hora": "19 de diciembre a las 11:38",
+  "noticia": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
+  "tema": "Sociedad",
+  "fecha": "2026-12-19"
  }
 ]
