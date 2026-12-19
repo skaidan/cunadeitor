@@ -2902,5 +2902,641 @@
   "correlacion": -0.452,
   "estacional": false,
   "frecuencia": "trimestral"
+ },
+ "afiliados-agrario-inactivos": {
+  "fuerza": 0.989,
+  "correlacion": 0.983,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-agricultura": {
+  "fuerza": 0.969,
+  "correlacion": 0.988,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-industria": {
+  "fuerza": 0.993,
+  "correlacion": 0.993,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-construccion": {
+  "fuerza": 0.856,
+  "correlacion": 0.75,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-comercio": {
+  "fuerza": 0.998,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-transporte": {
+  "fuerza": 0.949,
+  "correlacion": 0.922,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-hosteleria": {
+  "fuerza": 0.997,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-informacion-comunicaciones": {
+  "fuerza": 0.795,
+  "correlacion": 0.725,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-financieras": {
+  "fuerza": 0.99,
+  "correlacion": 0.983,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-inmobiliarias": {
+  "fuerza": 0.917,
+  "correlacion": 0.962,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-profesionales": {
+  "fuerza": 0.968,
+  "correlacion": 0.988,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-administrativas": {
+  "fuerza": 0.997,
+  "correlacion": 0.998,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-administracion-publica": {
+  "fuerza": 0.899,
+  "correlacion": 0.802,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-educacion": {
+  "fuerza": 0.949,
+  "correlacion": 0.967,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-sanidad-servicios-sociales": {
+  "fuerza": 0.992,
+  "correlacion": 0.995,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-actividades-artisticas": {
+  "fuerza": 0.995,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-temporales-pct-otros-servicios": {
+  "fuerza": 0.94,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuidadoras-no-profesionales-mujeres-pct": {
+  "fuerza": 0.302,
+  "correlacion": -0.255,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "afiliados-industrias-extractivas": {
+  "fuerza": 0.88,
+  "correlacion": 0.916,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-industria-manufacturera": {
+  "fuerza": 0.985,
+  "correlacion": 0.981,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-energia": {
+  "fuerza": 0.32,
+  "correlacion": 0.761,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "afiliados-agua-residuos": {
+  "fuerza": 0.993,
+  "correlacion": 0.997,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-comercio": {
+  "fuerza": 0.697,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-transporte": {
+  "fuerza": 0.677,
+  "correlacion": 0.58,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-hosteleria": {
+  "fuerza": 0.999,
+  "correlacion": 0.998,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-informacion-comunicaciones": {
+  "fuerza": 0.912,
+  "correlacion": 0.976,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-financieras": {
+  "fuerza": 0.935,
+  "correlacion": 0.964,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-inmobiliarias": {
+  "fuerza": 0.324,
+  "correlacion": 0.861,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "afiliados-profesionales": {
+  "fuerza": 0.952,
+  "correlacion": 0.934,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-administrativas": {
+  "fuerza": 0.952,
+  "correlacion": 0.995,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-administracion-publica": {
+  "fuerza": 0.785,
+  "correlacion": 0.87,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-educacion": {
+  "fuerza": 0.994,
+  "correlacion": 0.992,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-sanidad-servicios-sociales": {
+  "fuerza": 0.994,
+  "correlacion": 0.994,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-actividades-artisticas": {
+  "fuerza": 0.985,
+  "correlacion": 0.99,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-otros-servicios": {
+  "fuerza": 0.312,
+  "correlacion": 0.992,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "afiliados-empleo-publico-administracion": {
+  "fuerza": 0.777,
+  "correlacion": 0.861,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-empleo-publico-educacion": {
+  "fuerza": 0.957,
+  "correlacion": 0.934,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-empleo-publico-sanidad": {
+  "fuerza": 0.994,
+  "correlacion": 0.993,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-empleo-publico-servicios-sociales": {
+  "fuerza": 0.994,
+  "correlacion": 0.995,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-agricultura": {
+  "fuerza": 0.886,
+  "correlacion": 0.941,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-industria": {
+  "fuerza": 0.907,
+  "correlacion": 0.947,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-construccion": {
+  "fuerza": 0.483,
+  "correlacion": 0.989,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-comercio": {
+  "fuerza": 0.511,
+  "correlacion": 0.982,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-transporte": {
+  "fuerza": 0.975,
+  "correlacion": 0.994,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-hosteleria": {
+  "fuerza": 0.998,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-informacion-comunicaciones": {
+  "fuerza": 0.713,
+  "correlacion": 0.667,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-financieras": {
+  "fuerza": 0.662,
+  "correlacion": 0.33,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-inmobiliarias": {
+  "fuerza": 0.31,
+  "correlacion": 0.66,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-profesionales": {
+  "fuerza": 0.783,
+  "correlacion": 0.765,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-administrativas": {
+  "fuerza": 0.862,
+  "correlacion": 0.994,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-administracion-publica": {
+  "fuerza": 0.514,
+  "correlacion": 0.43,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-educacion": {
+  "fuerza": 0.992,
+  "correlacion": 0.985,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-sanidad-servicios-sociales": {
+  "fuerza": 0.887,
+  "correlacion": 0.976,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-actividades-artisticas": {
+  "fuerza": 0.958,
+  "correlacion": 0.991,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-otros-servicios": {
+  "fuerza": 0.297,
+  "correlacion": 0.982,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "cuentas-cotizacion-hogares": {
+  "fuerza": 0.946,
+  "correlacion": 0.935,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-industria": {
+  "fuerza": 0.862,
+  "correlacion": 0.906,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-construccion": {
+  "fuerza": 0.494,
+  "correlacion": 0.952,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-comercio": {
+  "fuerza": 0.663,
+  "correlacion": 0.935,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-transporte": {
+  "fuerza": 0.167,
+  "correlacion": 0.208,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-hosteleria": {
+  "fuerza": 0.992,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-informacion-comunicaciones": {
+  "fuerza": 0.747,
+  "correlacion": 0.685,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-profesionales": {
+  "fuerza": 0.861,
+  "correlacion": 0.844,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-administrativas": {
+  "fuerza": 0.917,
+  "correlacion": 0.995,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-educacion": {
+  "fuerza": 1.0,
+  "correlacion": 1.0,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-sanidad-servicios-sociales": {
+  "fuerza": 0.947,
+  "correlacion": 0.975,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-actividades-artisticas": {
+  "fuerza": 0.985,
+  "correlacion": 0.994,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-extranjeros-otros-servicios": {
+  "fuerza": 0.293,
+  "correlacion": 0.995,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "dias-cotizados-it-pct": {
+  "fuerza": 0.95,
+  "correlacion": 0.882,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "dias-cotizados-erte-pct": {
+  "fuerza": 0.557,
+  "correlacion": 0.429,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "dias-cotizados-otras-prestaciones-pct": {
+  "fuerza": 0.805,
+  "correlacion": 0.75,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "dias-cotizados-temporales-pct": {
+  "fuerza": 0.996,
+  "correlacion": 0.995,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "dias-cotizados-fijos-discontinuos-pct": {
+  "fuerza": 0.996,
+  "correlacion": 0.997,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "dias-cotizados-tiempo-parcial-pct": {
+  "fuerza": 0.999,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-erte-etop": {
+  "fuerza": 0.576,
+  "correlacion": 0.176,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "afiliados-erte-fuerza-mayor": {
+  "fuerza": 0.379,
+  "correlacion": 0.145,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "afiliados-erte-mecanismo-red": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "afiliados-erte-reduccion-jornada": {
+  "fuerza": 0.463,
+  "correlacion": 0.316,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-indefinidos-completo": {
+  "fuerza": 0.982,
+  "correlacion": 0.971,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-indefinidos-parcial": {
+  "fuerza": 0.976,
+  "correlacion": 0.977,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-temporales-completo": {
+  "fuerza": 0.972,
+  "correlacion": 0.953,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-temporales-parcial": {
+  "fuerza": 0.983,
+  "correlacion": 0.978,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-ingenieros-licenciados": {
+  "fuerza": 0.976,
+  "correlacion": 0.962,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-ingenieros-tecnicos": {
+  "fuerza": 0.935,
+  "correlacion": 0.953,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-jefes-administrativos-taller": {
+  "fuerza": 0.918,
+  "correlacion": 0.968,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-administrativos-auxiliares": {
+  "fuerza": 0.986,
+  "correlacion": 0.972,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-oficiales-peones": {
+  "fuerza": 0.955,
+  "correlacion": 0.928,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-agricultura": {
+  "fuerza": 0.974,
+  "correlacion": 0.968,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-industrias-extractivas": {
+  "fuerza": 0.882,
+  "correlacion": 0.747,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-industria-manufacturera": {
+  "fuerza": 0.971,
+  "correlacion": 0.949,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-energia": {
+  "fuerza": 0.614,
+  "correlacion": 0.923,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-agua-residuos": {
+  "fuerza": 0.975,
+  "correlacion": 0.965,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-construccion": {
+  "fuerza": 0.88,
+  "correlacion": 0.762,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-comercio": {
+  "fuerza": 0.971,
+  "correlacion": 0.987,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-transporte": {
+  "fuerza": 0.916,
+  "correlacion": 0.826,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-hosteleria": {
+  "fuerza": 0.993,
+  "correlacion": 0.99,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-financieras": {
+  "fuerza": 0.943,
+  "correlacion": 0.933,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-inmobiliarias": {
+  "fuerza": 0.748,
+  "correlacion": 0.94,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-profesionales": {
+  "fuerza": 0.966,
+  "correlacion": 0.935,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-administrativas": {
+  "fuerza": 0.911,
+  "correlacion": 0.873,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-administracion-publica": {
+  "fuerza": 0.79,
+  "correlacion": 0.905,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-educacion": {
+  "fuerza": 0.991,
+  "correlacion": 0.997,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-sanidad-servicios-sociales": {
+  "fuerza": 0.879,
+  "correlacion": 0.821,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-actividades-artisticas": {
+  "fuerza": 0.973,
+  "correlacion": 0.967,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-extranjeros": {
+  "fuerza": 0.939,
+  "correlacion": 0.911,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "base-cotizacion-media-autonomos-extranjeros": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
  }
 }

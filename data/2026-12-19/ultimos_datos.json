@@ -1,0 +1,528 @@
+{
+ "ultimos_dias": 7,
+ "informe_de_ultima_hora": {
+  "titulo": "El Banco de España recoge caídas de facturación y empleo en las empresas a final de 2026, pero más inversión",
+  "organismo": "Banco de España",
+  "publicado": "2026-12-18T11:12:54Z",
+  "entradilla": "El Banco de España ha publicado su Encuesta sobre la Actividad Empresarial del cuarto trimestre de 2026. Recoge lo que declaran las empresas sobre sus ventas, su empleo, su inversión, sus precios y los factores que limitan su actividad.",
+  "enlace": "https://comovaespana.es/informes/2026-12-18-el-banco-de-espana-recoge-caidas-de-facturacion-y-empleo-en-las/",
+  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-18-el-banco-de-espana-recoge-caidas-de-facturacion-y-empleo-en-las\"` da el texto entero, sus gráficas y las series oficiales de contexto.",
+  "nota": "Resumen propio del informe de su organismo; sus conclusiones no son estadísticas oficiales de la web."
+ },
+ "lo_nuevo_en_la_web": {
+  "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
+  "publicaciones": [
+   {
+    "que_se_publico": "Ministerio de Transportes",
+    "periodo": "septiembre de 2026",
+    "llego_a_la_web": "2026-12-19, 6:29 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "visados-obra-nueva",
+      "nombre": "Viviendas nuevas visadas",
+      "ultimo_dato": "13.246 viviendas (septiembre de 2026)",
+      "en_un_anio": "Sube 31,4 % en un año",
+      "contexto_historico": "Es el dato más alto en un mes de septiembre desde 2008, cuando fue de 16.169 viviendas.",
+      "fuente": "Ministerio de Transportes, visados de dirección de obra (los últimos meses, de su Boletín Estadístico; la serie larga, vía Banco de España)",
+      "enlace": "https://comovaespana.es/indicador/visados-obra-nueva/"
+     },
+     {
+      "id": "viviendas-terminadas",
+      "nombre": "Viviendas terminadas",
+      "ultimo_dato": "7.781 viviendas (septiembre de 2026)",
+      "en_un_anio": "Sube 13,4 % en un año",
+      "fuente": "Ministerio de Transportes, certificados de fin de obra de los Colegios de Arquitectos Técnicos (Boletín Estadístico)",
+      "enlace": "https://comovaespana.es/indicador/viviendas-terminadas/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "AEPD",
+    "periodo": "noviembre de 2026",
+    "llego_a_la_web": "2026-12-19, 6:29 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "aepd-notificaciones",
+      "nombre": "Notificaciones de brechas de datos personales a la AEPD",
+      "ultimo_dato": "1.771 notificaciones (noviembre de 2026)",
+      "en_un_anio": "Sube 719,9 % en un año",
+      "fuente": "AEPD, notificaciones de brechas de datos personales",
+      "enlace": "https://comovaespana.es/indicador/aepd-notificaciones/"
+     }
+    ]
+   }
+  ]
+ },
+ "publicaciones": [
+  {
+   "fecha": "2026-12-18",
+   "hora": "11:00",
+   "que_se_publico": "Cuenta satélite del turismo",
+   "periodo": "2025",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "turismo-pib-pct",
+     "nombre": "Peso del turismo en la economía",
+     "ultimo_dato": "13,6 % del PIB (2025, avance)",
+     "en_un_anio": "Sube 0,1 puntos en un año",
+     "fuente": "INE, Cuenta Satélite del Turismo de España",
+     "enlace": "https://comovaespana.es/indicador/turismo-pib-pct/"
+    },
+    {
+     "id": "empleo-turistico",
+     "nombre": "Empleo del turismo",
+     "ultimo_dato": "2.970,9 miles de personas (2025, avance)",
+     "en_un_anio": "Sube 1,0 % en un año",
+     "fuente": "INE, Cuenta Satélite del Turismo de España",
+     "enlace": "https://comovaespana.es/indicador/empleo-turistico/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "10:15",
+   "que_se_publico": "Emisiones de valores",
+   "periodo": "noviembre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "capitalizacion-bolsa",
+     "nombre": "Valor en bolsa de las empresas españolas",
+     "ultimo_dato": "1.228,5 miles de millones € (noviembre de 2026)",
+     "en_un_anio": "Sube 17,7 % en un año",
+     "fuente": "Banco de España, Boletín Estadístico (cuadro 21.1)",
+     "enlace": "https://comovaespana.es/indicador/capitalizacion-bolsa/"
+    },
+    {
+     "id": "renta-fija-saldo-vivo",
+     "nombre": "Deuda en bonos, letras y pagarés en circulación",
+     "ultimo_dato": "2.371,7 miles de millones € (noviembre de 2026)",
+     "en_un_anio": "Sube 4,7 % en un año",
+     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en diciembre de 1989.",
+     "fuente": "Banco de España, Boletín Estadístico (cuadro 21.6)",
+     "enlace": "https://comovaespana.es/indicador/renta-fija-saldo-vivo/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "09:00",
+   "que_se_publico": "Índice de Garantía de Competitividad",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "indice-garantia-competitividad",
+     "nombre": "Índice de Garantía de Competitividad",
+     "ultimo_dato": "0,76 % (octubre de 2026)",
+     "en_un_anio": "Sube 1,48 puntos en un año",
+     "contexto_historico": "Es el dato más alto desde septiembre de 2023, cuando fue de 2,15 %.",
+     "fuente": "INE, Índice de Garantía de la Competitividad",
+     "enlace": "https://comovaespana.es/indicador/indice-garantia-competitividad/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "09:00",
+   "que_se_publico": "Ventas de las empresas",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "cifra-negocios-empresas",
+     "nombre": "Ventas de las empresas, variación anual",
+     "ultimo_dato": "12,1 % (octubre de 2026, provisional)",
+     "en_un_anio": "Sube 8,8 puntos en un año",
+     "contexto_historico": "Es el dato más alto desde noviembre de 2022, cuando fue de 12,3 %.",
+     "fuente": "INE, Índice de Cifra de Negocios Empresarial",
+     "enlace": "https://comovaespana.es/indicador/cifra-negocios-empresas/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "09:00",
+   "que_se_publico": "Hipotecas",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "hipotecas-vivienda",
+     "nombre": "Hipotecas sobre viviendas",
+     "ultimo_dato": "41.626 hipotecas (octubre de 2026, provisional)",
+     "en_un_anio": "Baja 19,6 % en un año",
+     "fuente": "INE, Estadística de Hipotecas",
+     "enlace": "https://comovaespana.es/indicador/hipotecas-vivienda/"
+    }
+   ],
+   "noticia": {
+    "titulo": "En octubre de 2026 se firmaron 41.626 hipotecas sobre viviendas",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-18-hipotecas-vivienda-octubre-de-2026/",
+    "publicada": "2026-12-18T08:01:21Z",
+    "en_ingles": {
+     "enlace": "https://comovaespana.es/en/data-news/2026-12-18-hipotecas-vivienda-octubre-de-2026/"
+    },
+    "otras_lenguas": {
+     "ca": {
+      "enlace": "https://comovaespana.es/ca/noticies-de-dades/2026-12-18-hipotecas-vivienda-octubre-de-2026/"
+     },
+     "gl": {
+      "enlace": "https://comovaespana.es/gl/noticias-de-datos/2026-12-18-hipotecas-vivienda-octubre-de-2026/"
+     },
+     "eu": {
+      "enlace": "https://comovaespana.es/eu/datu-berriak/2026-12-18-hipotecas-vivienda-octubre-de-2026/"
+     }
+    }
+   },
+   "para_tu_pieza": {
+    "cifra": "41.626 hipotecas",
+    "periodo": "octubre de 2026",
+    "estado": "Dato provisional",
+    "cambios": [
+     "Frente a septiembre de 2026: un 10,4 % menos (46.469 hipotecas)",
+     "Frente a octubre de 2025: un 19,6 % menos (51.801 hipotecas)"
+    ],
+    "comunidades": {
+     "periodo": "octubre de 2026",
+     "mas_alta": "Andalucía, 8.434 hipotecas",
+     "mas_baja": "Melilla, 29 hipotecas"
+    },
+    "cita": "Hipotecas sobre viviendas: 41.626 hipotecas (octubre de 2026). Dato provisional. Fuente: INE, Estadística de Hipotecas, vía ¿Cómo va España? (https://comovaespana.es/indicador/hipotecas-vivienda/).",
+    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/hipotecas-vivienda/\" title=\"Hipotecas sobre viviendas. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
+    "imagen": "https://comovaespana.es/grafica/hipotecas-vivienda.png",
+    "csv": "https://comovaespana.es/datos/hipotecas-vivienda.csv",
+    "csv_comunidades": "https://comovaespana.es/datos/hipotecas-vivienda.ccaa.csv",
+    "siguiente": "Siguiente dato (noviembre de 2026): 25 de enero de 2027, a las 09:00"
+   },
+   "otros_indicadores": [
+    "importe-medio-hipoteca",
+    "hipotecas-tipo-fijo"
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "10:15",
+   "que_se_publico": "Fondos de inversión",
+   "periodo": "noviembre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "fondos-inversion-patrimonio",
+     "nombre": "Patrimonio de los fondos de inversión",
+     "ultimo_dato": "491,5 miles de millones € (noviembre de 2026)",
+     "en_un_anio": "Sube 7,7 % en un año",
+     "fuente": "Banco de España, fondos de inversión (Boletín Estadístico, cuadro 9.10; datos de la CNMV)",
+     "enlace": "https://comovaespana.es/indicador/fondos-inversion-patrimonio/"
+    },
+    {
+     "id": "fondos-inversion-suscripciones-netas",
+     "nombre": "Dinero que entra en los fondos de inversión",
+     "ultimo_dato": "1.182 millones € (noviembre de 2026)",
+     "en_un_anio": "Baja 58,8 % en un año",
+     "fuente": "Banco de España, fondos de inversión (Boletín Estadístico, cuadro 9.10; datos de la CNMV)",
+     "enlace": "https://comovaespana.es/indicador/fondos-inversion-suscripciones-netas/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "09:00",
+   "que_se_publico": "Ventas de las empresas de servicios",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "cifra-negocios-servicios",
+     "nombre": "Ventas de las empresas de servicios",
+     "ultimo_dato": "6,6 % (octubre de 2026, provisional)",
+     "en_un_anio": "Sube 2,1 puntos en un año",
+     "fuente": "INE, Indicadores de Actividad del Sector Servicios",
+     "enlace": "https://comovaespana.es/indicador/cifra-negocios-servicios/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "09:00",
+   "que_se_publico": "Ventas de la industria",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "cifra-negocios-industria",
+     "nombre": "Ventas de la industria, variación anual",
+     "ultimo_dato": "6,4 % (octubre de 2026, provisional)",
+     "en_un_anio": "Sube 4,7 puntos en un año",
+     "fuente": "INE, Índices de Cifras de Negocios en la Industria",
+     "enlace": "https://comovaespana.es/indicador/cifra-negocios-industria/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "09:00",
+   "que_se_publico": "Coste laboral y salarios del trimestre",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "coste-salarial-trabajador",
+     "nombre": "Coste salarial por trabajador al mes",
+     "ultimo_dato": "2.345,02 €/mes (tercer trimestre de 2026)",
+     "en_un_anio": "Sube 3,4 % en un año",
+     "contexto_historico": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2000.",
+     "fuente": "INE, Encuesta Trimestral de Coste Laboral",
+     "enlace": "https://comovaespana.es/indicador/coste-salarial-trabajador/"
+    }
+   ],
+   "noticia": {
+    "titulo": "El coste salarial por trabajador sube un 3,4 % en un año, hasta 2.345,02 €/mes en el tercer trimestre de 2026",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-17-coste-salarial-trabajador-tercer-trimestre-de-2026/",
+    "publicada": "2026-12-17T08:03:09Z",
+    "en_ingles": {
+     "enlace": "https://comovaespana.es/en/data-news/2026-12-17-coste-salarial-trabajador-tercer-trimestre-de-2026/"
+    },
+    "otras_lenguas": {
+     "ca": {
+      "enlace": "https://comovaespana.es/ca/noticies-de-dades/2026-12-17-coste-salarial-trabajador-tercer-trimestre-de-2026/"
+     },
+     "gl": {
+      "enlace": "https://comovaespana.es/gl/noticias-de-datos/2026-12-17-coste-salarial-trabajador-tercer-trimestre-de-2026/"
+     },
+     "eu": {
+      "enlace": "https://comovaespana.es/eu/datu-berriak/2026-12-17-coste-salarial-trabajador-tercer-trimestre-de-2026/"
+     }
+    }
+   },
+   "para_tu_pieza": {
+    "cifra": "2.345,02 €/mes",
+    "periodo": "tercer trimestre de 2026",
+    "cambios": [
+     "Frente a segundo trimestre de 2026: un 6,7 % menos (2.512,68 €/mes)",
+     "Frente a tercer trimestre de 2025: un 3,4 % más (2.268,00 €/mes)"
+    ],
+    "record": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2000.",
+    "comunidades": {
+     "periodo": "tercer trimestre de 2026",
+     "mas_alta": "Madrid, 2.818,44 €/mes",
+     "mas_baja": "Extremadura, 1.946,08 €/mes"
+    },
+    "cita": "Coste salarial por trabajador al mes: 2.345,02 €/mes (tercer trimestre de 2026). Fuente: INE, Encuesta Trimestral de Coste Laboral, vía ¿Cómo va España? (https://comovaespana.es/indicador/coste-salarial-trabajador/).",
+    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/coste-salarial-trabajador/\" title=\"Coste salarial por trabajador al mes. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
+    "imagen": "https://comovaespana.es/grafica/coste-salarial-trabajador.png",
+    "csv": "https://comovaespana.es/datos/coste-salarial-trabajador.csv",
+    "csv_comunidades": "https://comovaespana.es/datos/coste-salarial-trabajador.ccaa.csv",
+    "siguiente": "Siguiente dato (cuarto trimestre de 2026): 16 de marzo de 2027, a las 09:00"
+   },
+   "otros_indicadores": [
+    "coste-laboral-trabajador",
+    "horas-efectivas-mes",
+    "vacantes"
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "11:00",
+   "que_se_publico": "PIB por comunidades y provincias",
+   "periodo": "2025",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "pib-per-capita-territorios",
+     "nombre": "PIB por habitante por territorio",
+     "ultimo_dato": "34.237 € (2025, avance)",
+     "en_un_anio": "Sube 4,7 % en un año",
+     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en 2000.",
+     "fuente": "INE, Contabilidad Regional de España",
+     "enlace": "https://comovaespana.es/indicador/pib-per-capita-territorios/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "09:00",
+   "que_se_publico": "Compraventas de viviendas",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "compraventas-vivienda",
+     "nombre": "Compraventas de vivienda",
+     "ultimo_dato": "52.172 viviendas (octubre de 2026, provisional)",
+     "en_un_anio": "Baja 22,4 % en un año",
+     "fuente": "INE, Estadística de Transmisiones de Derechos de la Propiedad",
+     "enlace": "https://comovaespana.es/indicador/compraventas-vivienda/"
+    }
+   ],
+   "noticia": {
+    "titulo": "52.172 compraventas de vivienda en octubre de 2026",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-16-compraventas-vivienda-octubre-de-2026/",
+    "publicada": "2026-12-16T08:01:58Z",
+    "en_ingles": {
+     "enlace": "https://comovaespana.es/en/data-news/2026-12-16-compraventas-vivienda-octubre-de-2026/"
+    },
+    "otras_lenguas": {
+     "ca": {
+      "enlace": "https://comovaespana.es/ca/noticies-de-dades/2026-12-16-compraventas-vivienda-octubre-de-2026/"
+     },
+     "gl": {
+      "enlace": "https://comovaespana.es/gl/noticias-de-datos/2026-12-16-compraventas-vivienda-octubre-de-2026/"
+     },
+     "eu": {
+      "enlace": "https://comovaespana.es/eu/datu-berriak/2026-12-16-compraventas-vivienda-octubre-de-2026/"
+     }
+    }
+   },
+   "para_tu_pieza": {
+    "cifra": "52.172 viviendas",
+    "periodo": "octubre de 2026",
+    "estado": "Dato provisional",
+    "cambios": [
+     "Frente a septiembre de 2026: un 4,4 % menos (54.548 viviendas)",
+     "Frente a octubre de 2025: un 22,4 % menos (67.222 viviendas)"
+    ],
+    "comunidades": {
+     "periodo": "octubre de 2026",
+     "mas_alta": "Andalucía, 10.755 viviendas",
+     "mas_baja": "Melilla, 52 viviendas"
+    },
+    "cita": "Compraventas de vivienda: 52.172 viviendas (octubre de 2026). Dato provisional. Fuente: INE, Estadística de Transmisiones de Derechos de la Propiedad, vía ¿Cómo va España? (https://comovaespana.es/indicador/compraventas-vivienda/).",
+    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/compraventas-vivienda/\" title=\"Compraventas de vivienda. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
+    "imagen": "https://comovaespana.es/grafica/compraventas-vivienda.png",
+    "csv": "https://comovaespana.es/datos/compraventas-vivienda.csv",
+    "csv_comunidades": "https://comovaespana.es/datos/compraventas-vivienda.ccaa.csv",
+    "siguiente": "Siguiente dato (noviembre de 2026): 18 de enero de 2027, a las 09:00"
+   },
+   "otros_indicadores": [
+    "compraventas-vivienda-nueva",
+    "compraventas-vivienda-usada",
+    "herencias-viviendas",
+    "donaciones-viviendas"
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "10:15",
+   "que_se_publico": "Deuda pública",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "deuda-publica-euros",
+     "nombre": "Deuda pública en euros",
+     "ultimo_dato": "1.767,2 miles de millones € (tercer trimestre de 2026)",
+     "en_un_anio": "Sube 3,4 % en un año",
+     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 1994.",
+     "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo",
+     "enlace": "https://comovaespana.es/indicador/deuda-publica-euros/"
+    }
+   ],
+   "noticia": {
+    "titulo": "La deuda pública sube a 1.767,2 miles de millones €, máximo de toda la serie (desde 1994) (tercer trimestre de 2026)",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-15-deuda-publica-euros-tercer-trimestre-de-2026/",
+    "publicada": "2026-12-15T09:15:38Z",
+    "en_ingles": {
+     "enlace": "https://comovaespana.es/en/data-news/2026-12-15-deuda-publica-euros-tercer-trimestre-de-2026/"
+    },
+    "otras_lenguas": {
+     "ca": {
+      "enlace": "https://comovaespana.es/ca/noticies-de-dades/2026-12-15-deuda-publica-euros-tercer-trimestre-de-2026/"
+     },
+     "gl": {
+      "enlace": "https://comovaespana.es/gl/noticias-de-datos/2026-12-15-deuda-publica-euros-tercer-trimestre-de-2026/"
+     },
+     "eu": {
+      "enlace": "https://comovaespana.es/eu/datu-berriak/2026-12-15-deuda-publica-euros-tercer-trimestre-de-2026/"
+     }
+    }
+   },
+   "para_tu_pieza": {
+    "cifra": "1.767,2 miles de millones €",
+    "periodo": "tercer trimestre de 2026",
+    "cambios": [
+     "Frente a segundo trimestre de 2026: un 0,2 % más (1.762,9 miles de millones €)",
+     "Frente a tercer trimestre de 2025: un 3,4 % más (1.709,4 miles de millones €)"
+    ],
+    "record": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 1994.",
+    "cita": "Deuda pública en euros: 1.767,2 miles de millones € (tercer trimestre de 2026). Fuente: Banco de España, deuda según el Protocolo de Déficit Excesivo, vía ¿Cómo va España? (https://comovaespana.es/indicador/deuda-publica-euros/).",
+    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/deuda-publica-euros/\" title=\"Deuda pública en euros. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
+    "imagen": "https://comovaespana.es/grafica/deuda-publica-euros.png",
+    "csv": "https://comovaespana.es/datos/deuda-publica-euros.csv",
+    "siguiente": "Siguiente dato (cuarto trimestre de 2026): 31 de marzo de 2027, a las 10:15"
+   },
+   "otros_indicadores": [
+    "deuda-pib",
+    "deuda-estado-euros",
+    "deuda-estado-pib",
+    "deuda-comunidades-euros",
+    "deuda-comunidades-pib",
+    "deuda-ayuntamientos-euros",
+    "deuda-ayuntamientos-pib",
+    "deuda-seguridad-social-euros",
+    "deuda-seguridad-social-pib",
+    "deuda-publica-exterior",
+    "deuda-publica-por-habitante"
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "09:00",
+   "que_se_publico": "Índice para actualizar los alquileres (IRAV)",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "irav",
+     "nombre": "Índice para actualizar los alquileres (IRAV)",
+     "ultimo_dato": "2,32 % (noviembre de 2026)",
+     "en_un_anio": "Sube 0,03 puntos en un año",
+     "fuente": "INE, Índice de Referencia de Arrendamientos de Vivienda",
+     "enlace": "https://comovaespana.es/indicador/irav/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "09:00",
+   "que_se_publico": "Precios de los servicios a empresas",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "precios-servicios-empresas",
+     "nombre": "Precios de los servicios a empresas, variación anual",
+     "ultimo_dato": "3,3 % (tercer trimestre de 2026, provisional)",
+     "en_un_anio": "Sube 0,9 puntos en un año",
+     "contexto_historico": "Es el dato más alto desde el cuarto trimestre de 2023, cuando fue de 3,6 %.",
+     "fuente": "INE, Índices de Precios del Sector Servicios",
+     "enlace": "https://comovaespana.es/indicador/precios-servicios-empresas/"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "09:00",
+   "que_se_publico": "IPC armonizado (IPCA)",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ipca-general",
+     "nombre": "Inflación armonizada (IPCA)",
+     "ultimo_dato": "4,1 % (noviembre de 2026)",
+     "en_un_anio": "Sube 0,9 puntos en un año",
+     "fuente": "INE, Índice de Precios de Consumo Armonizado",
+     "enlace": "https://comovaespana.es/indicador/ipca-general/"
+    }
+   ]
+  }
+ ],
+ "nota": "Hubo 17 publicaciones: se muestran las 15 más recientes.",
+ "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
+ "datos_actualizados": "2026-12-19T05:27:53Z",
+ "hora": "Hora peninsular española.",
+ "enlace": "https://comovaespana.es/novedades/",
+ "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."
+}
