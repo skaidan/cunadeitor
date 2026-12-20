@@ -1,0 +1,323 @@
+{
+ "194294d7e4e7": {
+  "cifras": [],
+  "motivo": "cifra de una empresa"
+ },
+ "503f04c34e43": {
+  "cifras": [],
+  "motivo": "cifra de una empresa"
+ },
+ "efd1e8511c0c": {
+  "cifras": [],
+  "motivo": "sentencia judicial"
+ },
+ "8b204b305d31": {
+  "cifras": [],
+  "motivo": "sentencia judicial"
+ },
+ "0b2577f96762": {
+  "cifras": [],
+  "motivo": "sentencia judicial"
+ },
+ "848007322108": {
+  "cifras": [],
+  "motivo": "sentencia judicial"
+ },
+ "3c28a2ddb338": {
+  "cifras": [],
+  "motivo": "sentencia judicial"
+ },
+ "6ed60823e5a6": {
+  "cifras": [],
+  "motivo": "cifra de una empresa"
+ },
+ "a4057e5ab2dc": {
+  "cifras": [],
+  "motivo": "multa a una empresa"
+ },
+ "406be01c9464": {
+  "cifras": [],
+  "motivo": "cifra de un suceso"
+ },
+ "bfad3e310e34": {
+  "cifras": [],
+  "motivo": "cifra de un suceso"
+ },
+ "d54bbb710654": {
+  "cifras": [],
+  "motivo": "cifra de un suceso"
+ },
+ "e38aa70fecb5": {
+  "cifras": [],
+  "motivo": "cifra de un suceso"
+ },
+ "bdd4d4416e5a": {
+  "cifras": [],
+  "motivo": "coste de una obra"
+ },
+ "d615d5351b63": {
+  "cifras": [],
+  "motivo": "ayudas puntuales"
+ },
+ "50cfbb9d442f": {
+  "cifras": [],
+  "motivo": "ayudas puntuales"
+ },
+ "c4f0bac17707": {
+  "cifras": [],
+  "motivo": "inversión puntual"
+ },
+ "ff4f66acdb25": {
+  "cifras": [],
+  "motivo": "inversión puntual"
+ },
+ "8c669bf02d45": {
+  "cifras": [],
+  "motivo": "cifra de un suceso"
+ },
+ "f90b57827349": {
+  "cifras": [],
+  "motivo": "cifra de un suceso"
+ },
+ "93dc16780316": {
+  "cifras": [],
+  "motivo": "cifra de una entidad"
+ },
+ "aee3b217b4f5": {
+  "cifras": [],
+  "motivo": "cifra de una entidad"
+ },
+ "ec7697dba39b": {
+  "cifras": [],
+  "motivo": "previsión de tráfico"
+ },
+ "4433b21486a5": {
+  "cifras": [],
+  "motivo": "ayuda municipal"
+ },
+ "a23054e0aecc": {
+  "cifras": [],
+  "motivo": "ayuda municipal"
+ },
+ "6539eacf1964": {
+  "cifras": [],
+  "motivo": "ayuda municipal"
+ },
+ "a39788c5e865": {
+  "cifras": [],
+  "motivo": "no es un dato oficial"
+ },
+ "24e67fc3d155": {
+  "cifras": [],
+  "motivo": "cifra de un suceso"
+ },
+ "40e46c430b88": {
+  "cifras": [],
+  "motivo": "cifra de un suceso"
+ },
+ "c1114eefd343": {
+  "cifras": [],
+  "motivo": "cifra de un suceso"
+ },
+ "39cf5744025f": {
+  "cifras": [],
+  "motivo": "cifra de un suceso"
+ },
+ "68091f8defcd": {
+  "cifras": [
+   {
+    "cita": "Las hipotecas caen casi un 20% en octubre",
+    "dato": "hipotecas sobre viviendas",
+    "valor": 20,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "baja",
+    "matiz": "aproximada"
+   }
+  ]
+ },
+ "29f952aac39d": {
+  "cifras": [],
+  "motivo": "cotización bursátil"
+ },
+ "de9fd4d9955a": {
+  "cifras": [],
+  "motivo": "cotización bursátil"
+ },
+ "a71a49269097": {
+  "cifras": [],
+  "motivo": "presupuesto municipal"
+ },
+ "ea351a950c8d": {
+  "cifras": [],
+  "motivo": "cifra de un caso judicial"
+ },
+ "1ba46ef9b454": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "ba0257798836": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "2b1a8943f4a4": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "8c0769fef06d": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "90889c41793f": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "223b1ba72a76": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "ad1875a73442": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "b40962f40621": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "fe0038baa619": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "b39ebbe6f865": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "342b7cb2aefc": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "ac5869d66180": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "4a3c0d3523fc": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "2be96889057b": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "e6aa34faa47b": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "b27b43db5020": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "163a13f7b046": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "127e1763bc21": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "d6199f66e760": {
+  "cifras": [],
+  "motivo": "cifra de documentos"
+ },
+ "aa0fa727aaab": {
+  "cifras": [],
+  "motivo": "sin cifras"
+ },
+ "18051d62ccd7": {
+  "cifras": [],
+  "motivo": "sin cifras"
+ },
+ "c8efaf66d92d": {
+  "cifras": [],
+  "motivo": "meteorología"
+ },
+ "20a3ca01ba79": {
+  "cifras": [],
+  "motivo": "meteorología"
+ },
+ "0a0de143fd10": {
+  "cifras": [],
+  "motivo": "meteorología"
+ },
+ "90d8ffa1083f": {
+  "cifras": [],
+  "motivo": "cifra de un caso judicial"
+ },
+ "77e400e53de3": {
+  "cifras": [],
+  "motivo": "cifra de un caso judicial"
+ },
+ "643bff1ab7aa": {
+  "cifras": [],
+  "motivo": "cifra de un caso judicial"
+ },
+ "663ddebb4ef3": {
+  "cifras": [],
+  "motivo": "sin cifras"
+ },
+ "c9a3b97eb83c": {
+  "cifras": [],
+  "motivo": "cifra de una empresa"
+ },
+ "74b3e2818060": {
+  "cifras": [],
+  "motivo": "cifra de una empresa"
+ },
+ "063610bef20f": {
+  "cifras": [],
+  "motivo": "suceso en el extranjero"
+ },
+ "06ed8095ff76": {
+  "cifras": [],
+  "motivo": "suceso en el extranjero"
+ },
+ "e2bd52bf0a51": {
+  "cifras": [],
+  "motivo": "suceso en el extranjero"
+ },
+ "19badf04cf4b": {
+  "cifras": [],
+  "motivo": "cifra de un evento"
+ },
+ "21481d870dc8": {
+  "cifras": [],
+  "motivo": "cifra de un evento"
+ },
+ "ff1277f27cdf": {
+  "cifras": [],
+  "motivo": "viviendas puntuales"
+ },
+ "dbe4f4d8ea98": {
+  "cifras": [],
+  "motivo": "viviendas puntuales"
+ },
+ "d7f820d43346": {
+  "cifras": [],
+  "motivo": "previsión y presupuesto municipal"
+ },
+ "5d133fccafd8": {
+  "cifras": [],
+  "motivo": "suceso en el extranjero"
+ },
+ "546f6c87dc66": {
+  "cifras": [],
+  "motivo": "suceso en el extranjero"
+ },
+ "dda30fe2f1d7": {
+  "cifras": [],
+  "motivo": "suceso en el extranjero"
+ },
+ "410d47a4ea75": {
+  "cifras": [],
+  "motivo": "meteorología"
+ }
+}
