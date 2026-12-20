@@ -194,5 +194,98 @@
   "tema": "Actualidad",
   "fecha": "2026-12-20",
   "consulta": "récord"
+ },
+ {
+  "id": "12bdbbf06055",
+  "medio": "Información",
+  "orientacion": 5.25,
+  "titular": "La Generalitat destina 37,5 millones a los 34 centros de mayores de la Comunidad",
+  "url": "https://www.informacion.es/alicante/2026/12/18/generalitat-destina-37-millones-centros-de-mayores-alicante-137641078.html",
+  "hora": "18 de diciembre a las 14:14",
+  "noticia": "La Generalitat destina 37,5 millones a los 34 centros de mayores de la Comunidad",
+  "tema": "Actualidad",
+  "fecha": "2026-12-20",
+  "consulta": "millones"
+ },
+ {
+  "id": "c0ef7f032276",
+  "medio": "El Diario Vasco",
+  "orientacion": 5.92,
+  "titular": "El Ayuntamiento de Irun aprueba un presupuesto de más de 106 millones de euros",
+  "url": "https://www.diariovasco.com/bidasoa/irun/ayuntamiento-irun-aprueba-presupuesto-20261218115619-nt.html",
+  "hora": "18 de diciembre a las 15:34",
+  "noticia": "Casi un millón de euros para climatizar aulas: la Universidad de Alicante aprueba sus presupuestos para 2027",
+  "tema": "Actualidad",
+  "fecha": "2026-12-20",
+  "consulta": "millones"
+ },
+ {
+  "id": "9a51ffcd9fbd",
+  "medio": "La Razón",
+  "orientacion": 7.25,
+  "titular": "Detenido por estafar a un vecino de Manacor con un falso contrato de alquiler por el que pagó 1.650 euros",
+  "url": "https://www.larazon.es/sociedad/detenido-estafar-vecino-manacor-falso-contrato-alquiler-que-pago-1650-euros_202612206b27a137187d0d4959bbedc7.html",
+  "hora": "20 de diciembre a las 10:34",
+  "noticia": "Detenido por estafar a un vecino de Manacor con un falso contrato de alquiler por el que pagó 1.650 euros",
+  "tema": "Actualidad",
+  "fecha": "2026-12-20",
+  "consulta": "euros"
+ },
+ {
+  "id": "386cfcba3767",
+  "medio": "OKdiario",
+  "orientacion": 7.64,
+  "titular": "Detenido tras timar 1.650 euros a un vecino de Manacor con el falso alquiler de un piso y unas llaves que no abrían",
+  "url": "https://okdiario.com/baleares/detenido-timar-1-650-euros-vecino-manacor-falso-alquiler-piso-unas-llaves-que-no-abrian-21437498",
+  "hora": "20 de diciembre a las 10:09",
+  "noticia": "Detenido por estafar a un vecino de Manacor con un falso contrato de alquiler por el que pagó 1.650 euros",
+  "tema": "Actualidad",
+  "fecha": "2026-12-20",
+  "consulta": "euros"
+ },
+ {
+  "id": "6bd72fb80c38",
+  "medio": "El Comercio",
+  "orientacion": 5.15,
+  "titular": "Grave incendio en El Musel: 255 coches calcinados y 70 dañados debido al temporal",
+  "url": "https://www.elcomercio.es/asturias/grave-incendio-musel-gijon-temporal-coches-electricos-chinos-20261220082836-nt.html",
+  "hora": "20 de diciembre a las 10:59",
+  "noticia": "Grave incendio en El Musel: 255 coches calcinados y 70 dañados debido al temporal",
+  "tema": "Sociedad",
+  "fecha": "2026-12-20"
+ },
+ {
+  "id": "f4159b34d636",
+  "medio": "COPE",
+  "orientacion": 7.78,
+  "titular": "Un grave incendio en El Musel calcina 275 coches eléctricos por el fuerte oleaje del temporal y provoca daños en otros 70 vehículos",
+  "url": "https://www.cope.es/emisoras/asturias/asturias-provincia/noticias/grave-incendio-musel-calcina-250-coches-electricos-fuerte-oleaje-temporal-20261220_3497343.html",
+  "hora": "20 de diciembre a las 11:07",
+  "noticia": "Grave incendio en El Musel: 255 coches calcinados y 70 dañados debido al temporal",
+  "tema": "Sociedad",
+  "fecha": "2026-12-20"
+ },
+ {
+  "id": "bd1145dc21b7",
+  "medio": "laSexta",
+  "orientacion": 3.77,
+  "titular": "Se recupera la circulación normal en la alta velocidad Madrid-Andalucía más de 12 horas después tras la caída de un árbol",
+  "url": "https://www.lasexta.com/noticias/sociedad/recupera-circulacion-normal-alta-velocidad-madridandalucia-mas-12-horas-despues-caida-arbol_202612206b27a1fba7447d0a78c68710.html",
+  "hora": "20 de diciembre a las 10:38",
+  "noticia": "Circulación normalizada en la alta velocidad Madrid-Andalucía tras retirar un árbol caído",
+  "tema": "Actualidad",
+  "fecha": "2026-12-20"
+ },
+ {
+  "id": "bdc3625ec5f9",
+  "medio": "Diario de León",
+  "orientacion": null,
+  "titular": "Aemet activa el aviso amarillo por nieve en León: baja la cota y más de 20 centímetros en la montaña",
+  "url": "https://www.diariodeleon.es/leon/261220/2106657/aemet-activa-el-aviso-amarillo-por-nieve-en-leon-baja-la-cota-y-mas-de-20-centimetros-en-la-montana.html",
+  "hora": "20 de diciembre a las 10:18",
+  "noticia": "La previsión de Aemet para este domingo en la Comunitat activa un aviso naranja y dos amarillos",
+  "tema": "Actualidad",
+  "fecha": "2026-12-20",
+  "consulta": "baja"
  }
 ]

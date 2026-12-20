@@ -6184,5 +6184,947 @@
   "correlacion": 0.972,
   "estacional": true,
   "frecuencia": "trimestral"
+ },
+ "afiliados-hombres": {
+  "fuerza": 0.989,
+  "correlacion": 0.997,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-30-44": {
+  "fuerza": 0.977,
+  "correlacion": 0.994,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "afiliados-45-54": {
+  "fuerza": 0.991,
+  "correlacion": 0.994,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "tae-hipotecas-nuevas": {
+  "fuerza": 0.443,
+  "correlacion": 0.697,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "tae-credito-consumo": {
+  "fuerza": 0.909,
+  "correlacion": 0.941,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "tipo-tarjetas-credito": {
+  "fuerza": 0.518,
+  "correlacion": 0.166,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "tipo-credito-otros-fines": {
+  "fuerza": 0.767,
+  "correlacion": 0.766,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "tipo-hipotecas-vivas": {
+  "fuerza": 0.117,
+  "correlacion": 0.648,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "tipo-consumo-vivo": {
+  "fuerza": 0.61,
+  "correlacion": 0.829,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "tipo-credito-empresas-vivo": {
+  "fuerza": 0.105,
+  "correlacion": 0.478,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "tipo-depositos-vista": {
+  "fuerza": 0.075,
+  "correlacion": -0.582,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "tipo-depositos-empresas": {
+  "fuerza": 0.398,
+  "correlacion": 0.52,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "tae-credito-empresas-pequeno": {
+  "fuerza": 0.79,
+  "correlacion": 0.885,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "tae-credito-empresas-grande": {
+  "fuerza": 0.298,
+  "correlacion": 0.025,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "credito-nuevo-vivienda": {
+  "fuerza": 0.863,
+  "correlacion": 0.927,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "credito-nuevo-consumo": {
+  "fuerza": 0.799,
+  "correlacion": 0.743,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "credito-nuevo-tarjetas": {
+  "fuerza": 0.626,
+  "correlacion": 0.697,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "credito-nuevo-otros-fines": {
+  "fuerza": 0.907,
+  "correlacion": 0.944,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "credito-nuevo-empresas": {
+  "fuerza": 0.888,
+  "correlacion": 0.942,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "rentabilidad-recursos-propios": {
+  "fuerza": 0.826,
+  "correlacion": 0.696,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "coste-financiacion-empresas": {
+  "fuerza": 0.753,
+  "correlacion": 0.646,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "margen-explotacion-empresas": {
+  "fuerza": 0.62,
+  "correlacion": 0.107,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "rentabilidad-empresas-energia": {
+  "fuerza": 0.71,
+  "correlacion": 0.507,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "rentabilidad-empresas-industria": {
+  "fuerza": 0.009,
+  "correlacion": -0.986,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "rentabilidad-empresas-servicios": {
+  "fuerza": 0.929,
+  "correlacion": 0.907,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "rentabilidad-empresas-comercio-hosteleria": {
+  "fuerza": 0.717,
+  "correlacion": 0.6,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "rentabilidad-empresas-transporte": {
+  "fuerza": 0.988,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "rentabilidad-empresas-informacion-comunicaciones": {
+  "fuerza": 0.023,
+  "correlacion": -0.49,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "rentabilidad-empresas-grandes": {
+  "fuerza": 0.835,
+  "correlacion": 0.712,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "rentabilidad-empresas-medianas": {
+  "fuerza": 0.706,
+  "correlacion": 0.479,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-comunidades-fondos-estado": {
+  "fuerza": 0.163,
+  "correlacion": -0.164,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-comunidades-bonos": {
+  "fuerza": 0.882,
+  "correlacion": 0.903,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "deuda-comunidades-bancos": {
+  "fuerza": 0.888,
+  "correlacion": 0.979,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "deuda-comunidades-extranjero": {
+  "fuerza": 0.135,
+  "correlacion": -0.053,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "avales-estado": {
+  "fuerza": 0.501,
+  "correlacion": 0.431,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "avales-comunidades": {
+  "fuerza": 0.642,
+  "correlacion": 0.518,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "avales-ayuntamientos": {
+  "fuerza": 0.995,
+  "correlacion": 0.994,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "deuda-ayuntamientos-capitales": {
+  "fuerza": 0.157,
+  "correlacion": -0.065,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-ayuntamientos-grandes-ciudades": {
+  "fuerza": 0.186,
+  "correlacion": -0.284,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-ayuntamientos-diputaciones": {
+  "fuerza": 0.987,
+  "correlacion": 0.988,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "deuda-ayuntamientos-diputaciones-forales": {
+  "fuerza": 0.902,
+  "correlacion": 0.966,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "deuda-ayuntamientos-fondos-estado": {
+  "fuerza": 0.249,
+  "correlacion": -0.773,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-publica-corto-plazo": {
+  "fuerza": 0.011,
+  "correlacion": -0.821,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-entre-administraciones": {
+  "fuerza": 0.797,
+  "correlacion": 0.565,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "balanza-bienes-servicios": {
+  "fuerza": 0.216,
+  "correlacion": 0.615,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "balanza-ingresos-bienes-servicios": {
+  "fuerza": 0.384,
+  "correlacion": -0.202,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "balanza-pagos-bienes-servicios": {
+  "fuerza": 0.247,
+  "correlacion": -0.441,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "balanza-ingresos-turismo": {
+  "fuerza": 0.659,
+  "correlacion": 0.653,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "balanza-pagos-turismo": {
+  "fuerza": 0.577,
+  "correlacion": 0.476,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "balanza-rentas": {
+  "fuerza": 0.168,
+  "correlacion": -0.433,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "balanza-cuenta-capital": {
+  "fuerza": 0.098,
+  "correlacion": -0.775,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "balanza-cuenta-financiera": {
+  "fuerza": 0.15,
+  "correlacion": -0.208,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "balanza-flujos-ue": {
+  "fuerza": 0.261,
+  "correlacion": -0.322,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "balanza-ingresos-ue": {
+  "fuerza": 0.067,
+  "correlacion": -0.774,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "balanza-pagos-ue": {
+  "fuerza": 0.526,
+  "correlacion": 0.458,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "inversion-directa-espanola-exterior": {
+  "fuerza": 0.258,
+  "correlacion": -0.481,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "inversion-cartera-extranjera": {
+  "fuerza": 0.104,
+  "correlacion": -0.87,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "inversion-cartera-exterior": {
+  "fuerza": 0.124,
+  "correlacion": -0.709,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "balanza-bienes": {
+  "fuerza": 0.336,
+  "correlacion": 0.746,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "balanza-servicios": {
+  "fuerza": 0.057,
+  "correlacion": -0.991,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "balanza-turismo": {
+  "fuerza": 0.466,
+  "correlacion": 0.014,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "balanza-servicios-no-turisticos": {
+  "fuerza": 0.058,
+  "correlacion": -0.925,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "balanza-ingresos-servicios-no-turisticos": {
+  "fuerza": 0.311,
+  "correlacion": 0.463,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "balanza-renta-primaria": {
+  "fuerza": 0.03,
+  "correlacion": 0.952,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "balanza-renta-secundaria": {
+  "fuerza": 0.117,
+  "correlacion": -0.824,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "balanza-rentas-inversion-pagos": {
+  "fuerza": 0.021,
+  "correlacion": -0.33,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "balanza-rentas-inversion-ingresos": {
+  "fuerza": 0.099,
+  "correlacion": -0.082,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "balanza-fondos-ue-capital": {
+  "fuerza": 0.021,
+  "correlacion": -0.827,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "posicion-inversion-internacional": {
+  "fuerza": 0.172,
+  "correlacion": -0.861,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-externa-bruta": {
+  "fuerza": 0.285,
+  "correlacion": -0.421,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-externa-neta-pib": {
+  "fuerza": 0.052,
+  "correlacion": -0.962,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "pasivos-exterior-pib": {
+  "fuerza": 0.375,
+  "correlacion": -0.18,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-externa-aapp": {
+  "fuerza": 0.206,
+  "correlacion": -0.898,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-externa-banco-espana": {
+  "fuerza": 0.505,
+  "correlacion": -0.087,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "deuda-externa-bancos": {
+  "fuerza": 0.794,
+  "correlacion": 0.858,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "deuda-externa-otros-sectores": {
+  "fuerza": 0.165,
+  "correlacion": 0.649,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "inversion-directa-extranjera-acumulada": {
+  "fuerza": 0.651,
+  "correlacion": 0.448,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "inversion-directa-espanola-acumulada": {
+  "fuerza": 0.286,
+  "correlacion": -0.5,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "reservas-internacionales": {
+  "fuerza": 0.582,
+  "correlacion": -0.03,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "hogares-todos-ocupados": {
+  "fuerza": 0.92,
+  "correlacion": 0.863,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "hogares-mitad-parados": {
+  "fuerza": 0.964,
+  "correlacion": 0.932,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-16-24": {
+  "fuerza": 0.975,
+  "correlacion": 0.942,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "parados-16-24": {
+  "fuerza": 0.907,
+  "correlacion": 0.87,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-25-34": {
+  "fuerza": 0.542,
+  "correlacion": 0.367,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "parados-25-34": {
+  "fuerza": 0.694,
+  "correlacion": 0.347,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-35-44": {
+  "fuerza": 0.815,
+  "correlacion": 0.957,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "parados-35-44": {
+  "fuerza": 0.955,
+  "correlacion": 0.976,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-45-54": {
+  "fuerza": 0.856,
+  "correlacion": 0.979,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "parados-45-54": {
+  "fuerza": 0.927,
+  "correlacion": 0.94,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-55-64": {
+  "fuerza": 0.755,
+  "correlacion": 0.762,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "parados-55-64": {
+  "fuerza": 0.891,
+  "correlacion": 0.712,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-65-mas": {
+  "fuerza": 0.298,
+  "correlacion": 0.037,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-espanoles": {
+  "fuerza": 0.958,
+  "correlacion": 0.955,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-extranjeros": {
+  "fuerza": 0.767,
+  "correlacion": 0.764,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-extranjeros-ue": {
+  "fuerza": 0.212,
+  "correlacion": 0.213,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-extranjeros-no-ue": {
+  "fuerza": 0.667,
+  "correlacion": 0.917,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-formacion-hasta-primaria": {
+  "fuerza": 0.27,
+  "correlacion": 0.654,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "parados-formacion-hasta-primaria": {
+  "fuerza": 0.724,
+  "correlacion": 0.344,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-formacion-secundaria-primera": {
+  "fuerza": 0.745,
+  "correlacion": 0.449,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "parados-formacion-secundaria-primera": {
+  "fuerza": 0.971,
+  "correlacion": 0.998,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-formacion-bachillerato": {
+  "fuerza": 0.793,
+  "correlacion": 0.463,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "parados-formacion-bachillerato": {
+  "fuerza": 0.83,
+  "correlacion": 0.619,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-formacion-fp": {
+  "fuerza": 0.921,
+  "correlacion": 0.993,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "parados-formacion-fp": {
+  "fuerza": 0.589,
+  "correlacion": 0.332,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "ocupados-formacion-superior": {
+  "fuerza": 0.43,
+  "correlacion": 0.361,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "parados-formacion-superior": {
+  "fuerza": 0.814,
+  "correlacion": 0.729,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "asalariados-publico-central": {
+  "fuerza": 0.198,
+  "correlacion": 0.777,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "asalariados-publico-autonomica": {
+  "fuerza": 0.757,
+  "correlacion": 0.684,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "asalariados-publico-local": {
+  "fuerza": 0.846,
+  "correlacion": 0.969,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "asalariados-publico-empresas-publicas": {
+  "fuerza": 0.485,
+  "correlacion": 0.601,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "holgura-laboral": {
+  "fuerza": 0.571,
+  "correlacion": 0.502,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "holgura-laboral-mujeres": {
+  "fuerza": 0.659,
+  "correlacion": 0.54,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "holgura-laboral-hombres": {
+  "fuerza": 0.684,
+  "correlacion": 0.472,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "holgura-laboral-jovenes": {
+  "fuerza": 0.249,
+  "correlacion": -0.377,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "disponibles-no-buscan-empleo": {
+  "fuerza": 0.818,
+  "correlacion": 0.661,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "consumidores-economia-familiar-pasada": {
+  "fuerza": 0.175,
+  "correlacion": -0.033,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "consumidores-economia-familiar-futura": {
+  "fuerza": 0.096,
+  "correlacion": -0.677,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "consumidores-economia-pais-futura": {
+  "fuerza": 0.177,
+  "correlacion": -0.353,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "consumidores-precios-futuros": {
+  "fuerza": 0.239,
+  "correlacion": -0.254,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "consumidores-paro-futuro": {
+  "fuerza": 0.248,
+  "correlacion": -0.31,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "consumidores-compras-importantes": {
+  "fuerza": 0.216,
+  "correlacion": -0.305,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "consumidores-ahorro-futuro": {
+  "fuerza": 0.128,
+  "correlacion": 0.136,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "bonos-esg-saldo": {
+  "fuerza": 0.311,
+  "correlacion": 0.164,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "bonos-verdes-saldo": {
+  "fuerza": 0.313,
+  "correlacion": 0.169,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "bonos-sociales-saldo": {
+  "fuerza": 0.241,
+  "correlacion": -0.461,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "bonos-sostenibles-saldo": {
+  "fuerza": 0.316,
+  "correlacion": 0.832,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "capitalizacion-bolsa-energia": {
+  "fuerza": 0.214,
+  "correlacion": -0.212,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "capitalizacion-bolsa-industria-construccion": {
+  "fuerza": 0.189,
+  "correlacion": -0.666,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "capitalizacion-bolsa-bienes-consumo": {
+  "fuerza": 0.285,
+  "correlacion": -0.626,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "capitalizacion-bolsa-servicios-consumo": {
+  "fuerza": 0.343,
+  "correlacion": -0.092,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "capitalizacion-bolsa-tecnologia": {
+  "fuerza": 0.276,
+  "correlacion": -0.207,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "capitalizacion-bolsa-financiero-inmobiliario": {
+  "fuerza": 0.099,
+  "correlacion": 0.237,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "capitalizacion-bolsa-extranjeras": {
+  "fuerza": 0.353,
+  "correlacion": 0.441,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "contratacion-bolsa": {
+  "fuerza": 0.766,
+  "correlacion": 0.843,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "numero-entidades-credito": {
+  "fuerza": 0.308,
+  "correlacion": -0.105,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "numero-entidades-deposito": {
+  "fuerza": 0.214,
+  "correlacion": -0.46,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "numero-bancos-espanoles": {
+  "fuerza": 0.539,
+  "correlacion": 0.417,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "numero-sucursales-bancos-extranjeros": {
+  "fuerza": 0.39,
+  "correlacion": -0.044,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "fondos-renta-fija-patrimonio": {
+  "fuerza": 0.214,
+  "correlacion": 0.196,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fondos-renta-variable-patrimonio": {
+  "fuerza": 0.253,
+  "correlacion": -0.275,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fondos-monetarios-patrimonio": {
+  "fuerza": 0.356,
+  "correlacion": 0.236,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fondos-inversion-rentabilidad": {
+  "fuerza": 0.18,
+  "correlacion": -0.338,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fondos-renta-fija-rentabilidad": {
+  "fuerza": 0.199,
+  "correlacion": -0.347,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "fondos-renta-variable-rentabilidad": {
+  "fuerza": 0.137,
+  "correlacion": -0.519,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "tasaciones-total": {
+  "fuerza": 0.922,
+  "correlacion": 0.987,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "tasaciones-pisos": {
+  "fuerza": 0.959,
+  "correlacion": 0.988,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "tasaciones-unifamiliares": {
+  "fuerza": 0.916,
+  "correlacion": 0.987,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "tasaciones-oficinas": {
+  "fuerza": 0.488,
+  "correlacion": -0.443,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "tasaciones-locales": {
+  "fuerza": 0.936,
+  "correlacion": 0.886,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "tasaciones-naves": {
+  "fuerza": 0.635,
+  "correlacion": 0.738,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "tasaciones-terrenos": {
+  "fuerza": 0.754,
+  "correlacion": 0.791,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "valor-tasacion-m2-pisos": {
+  "fuerza": 0.384,
+  "correlacion": 0.166,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "valor-tasacion-m2-unifamiliares": {
+  "fuerza": 0.574,
+  "correlacion": 0.603,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "valor-tasacion-m2-oficinas": {
+  "fuerza": 0.28,
+  "correlacion": -0.675,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "valor-tasacion-m2-locales": {
+  "fuerza": 0.195,
+  "correlacion": 0.443,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "valor-tasacion-m2-naves": {
+  "fuerza": 0.276,
+  "correlacion": -0.493,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "valor-tasacion-m2-suelo-urbano": {
+  "fuerza": 0.674,
+  "correlacion": 0.703,
+  "estacional": true,
+  "frecuencia": "trimestral"
  }
 }

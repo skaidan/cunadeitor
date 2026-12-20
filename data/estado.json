@@ -24,7 +24,7 @@
    "linea_base": {
     "ultima_ejecucion": "2026-12-20",
     "ultima_sin_fallos": null,
-    "n_fallos": 1641,
+    "n_fallos": 2017,
     "fallos": {
      "precio-material-cemento": "El historial de «Precio de los materiales de obra: cemento» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
      "precio-material-acero": "El historial de «Precio de los materiales de obra: acero» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
