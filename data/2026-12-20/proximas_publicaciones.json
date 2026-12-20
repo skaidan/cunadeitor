@@ -1,0 +1,427 @@
+{
+ "desde_hoy_hasta": "14 días",
+ "publicaciones": [
+  {
+   "fecha": "2026-12-21",
+   "hora": "09:00",
+   "que_se_publica": "Producción de los servicios",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "produccion-servicios",
+     "nombre": "Producción de los servicios, variación anual"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=produccion-de-los-servicios"
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "10:15",
+   "que_se_publica": "Competitividad de España",
+   "periodo": "noviembre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "competitividad-precios-zona-euro",
+     "nombre": "Índice de competitividad con la zona euro (precios de consumo)"
+    },
+    {
+     "id": "competitividad-precios-desarrollados",
+     "nombre": "Índice de competitividad con los países desarrollados (precios de consumo)"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=competitividad-de-espana"
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "09:00",
+   "que_se_publica": "Hoteles (viajeros, noches, ocupación y precio)",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "pernoctaciones-hoteleras",
+     "nombre": "Noches en hoteles"
+    },
+    {
+     "id": "viajeros-hoteles-residentes",
+     "nombre": "Viajeros en hoteles: residentes en España"
+    },
+    {
+     "id": "pernoctaciones-hoteleras-residentes",
+     "nombre": "Noches en hoteles: residentes en España"
+    },
+    {
+     "id": "viajeros-hoteles-extranjeros",
+     "nombre": "Viajeros en hoteles: residentes en el extranjero"
+    },
+    {
+     "id": "pernoctaciones-hoteleras-extranjeros",
+     "nombre": "Noches en hoteles: residentes en el extranjero"
+    },
+    {
+     "id": "hoteles-abiertos",
+     "nombre": "Hoteles abiertos"
+    },
+    {
+     "id": "plazas-hoteleras",
+     "nombre": "Plazas hoteleras"
+    },
+    {
+     "id": "ocupacion-hotelera-plazas",
+     "nombre": "Ocupación hotelera por plazas"
+    },
+    {
+     "id": "ocupacion-hotelera-fin-semana",
+     "nombre": "Ocupación hotelera en fin de semana"
+    },
+    {
+     "id": "personal-hoteles",
+     "nombre": "Empleados en hoteles"
+    },
+    {
+     "id": "pernoctaciones-hoteles-cinco-estrellas",
+     "nombre": "Noches en hoteles de cinco estrellas"
+    },
+    {
+     "id": "pernoctaciones-hoteles-cuatro-estrellas",
+     "nombre": "Noches en hoteles de cuatro estrellas"
+    }
+   ],
+   "indicadores_en_total": 36,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Hoteles (viajeros, noches, ocupación y precio)\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=hoteles-viajeros-noches-ocupacion-y-precio"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publica": "Defunciones",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "defunciones",
+     "nombre": "Defunciones"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=defunciones"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publica": "Nacimientos",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "nacimientos",
+     "nombre": "Nacimientos"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=nacimientos"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publica": "PIB",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "pib-variacion-anual",
+     "nombre": "Crecimiento del PIB"
+    },
+    {
+     "id": "pib-euros",
+     "nombre": "PIB en euros (últimos cuatro trimestres)"
+    },
+    {
+     "id": "pib-consumo-hogares",
+     "nombre": "Consumo de los hogares, variación anual"
+    },
+    {
+     "id": "pib-consumo-publico",
+     "nombre": "Consumo público, variación anual"
+    },
+    {
+     "id": "pib-inversion",
+     "nombre": "Inversión, variación anual"
+    },
+    {
+     "id": "pib-exportaciones",
+     "nombre": "Exportaciones, variación anual"
+    },
+    {
+     "id": "pib-importaciones",
+     "nombre": "Importaciones, variación anual"
+    },
+    {
+     "id": "vab-agricultura",
+     "nombre": "Valor añadido de la agricultura, variación anual"
+    },
+    {
+     "id": "vab-industria",
+     "nombre": "Valor añadido de la industria, variación anual"
+    },
+    {
+     "id": "vab-industria-manufacturera",
+     "nombre": "Valor añadido de la industria manufacturera, variación anual"
+    },
+    {
+     "id": "vab-construccion",
+     "nombre": "Valor añadido de la construcción, variación anual"
+    },
+    {
+     "id": "vab-servicios",
+     "nombre": "Valor añadido de los servicios, variación anual"
+    }
+   ],
+   "indicadores_en_total": 105,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"PIB\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=pib"
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "10:15",
+   "que_se_publica": "Morosidad del crédito",
+   "periodo": "octubre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "morosidad-credito",
+     "nombre": "Morosidad del crédito"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=morosidad-del-credito"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "09:00",
+   "que_se_publica": "Ahorro de los hogares y cuentas de las empresas",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ahorro-hogares",
+     "nombre": "Ahorro de los hogares"
+    },
+    {
+     "id": "inversion-empresas",
+     "nombre": "Inversión de las empresas"
+    },
+    {
+     "id": "margen-empresas",
+     "nombre": "Margen de las empresas"
+    },
+    {
+     "id": "renta-disponible-hogares-variacion",
+     "nombre": "Renta disponible de los hogares, variación anual"
+    },
+    {
+     "id": "ahorro-bruto-hogares-variacion",
+     "nombre": "Ahorro bruto de los hogares, variación anual"
+    },
+    {
+     "id": "renta-nacional-variacion",
+     "nombre": "Renta nacional bruta, variación anual"
+    },
+    {
+     "id": "renta-disponible-nacional-variacion",
+     "nombre": "Renta disponible nacional, variación anual"
+    },
+    {
+     "id": "ahorro-nacional-variacion",
+     "nombre": "Ahorro bruto del país, variación anual"
+    },
+    {
+     "id": "valor-anadido-empresas-variacion",
+     "nombre": "Valor añadido de las empresas no financieras, variación anual"
+    },
+    {
+     "id": "excedente-empresas-variacion",
+     "nombre": "Excedente de las empresas no financieras, variación anual"
+    },
+    {
+     "id": "capacidad-financiacion-espana",
+     "nombre": "Capacidad o necesidad de financiación de España"
+    },
+    {
+     "id": "deficit-trimestral-pib",
+     "nombre": "Saldo público de cada trimestre"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=ahorro-de-los-hogares-y-cuentas-de-las-empresas"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "09:00",
+   "que_se_publica": "Comercio minorista",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "comercio-minorista",
+     "nombre": "Ventas del comercio minorista"
+    },
+    {
+     "id": "ventas-comercio-alimentacion",
+     "nombre": "Ventas de las tiendas de alimentación"
+    },
+    {
+     "id": "ventas-comercio-no-alimentacion",
+     "nombre": "Ventas de las tiendas que no son de alimentación"
+    },
+    {
+     "id": "ventas-comercio-equipo-personal",
+     "nombre": "Ventas de las tiendas de ropa y calzado"
+    },
+    {
+     "id": "ventas-comercio-equipo-hogar",
+     "nombre": "Ventas de las tiendas de equipamiento del hogar"
+    },
+    {
+     "id": "ventas-comercio-salud",
+     "nombre": "Ventas de farmacias y perfumerías"
+    },
+    {
+     "id": "ventas-comercio-estaciones-servicio",
+     "nombre": "Ventas de las gasolineras"
+    },
+    {
+     "id": "ventas-comercio-internet",
+     "nombre": "Ventas del comercio por Internet y por correo"
+    },
+    {
+     "id": "ventas-comercio-grandes-superficies",
+     "nombre": "Ventas de las grandes superficies"
+    },
+    {
+     "id": "ventas-comercio-grandes-cadenas",
+     "nombre": "Ventas de las grandes cadenas de tiendas"
+    },
+    {
+     "id": "ventas-comercio-pequenas-cadenas",
+     "nombre": "Ventas de las pequeñas cadenas de tiendas"
+    },
+    {
+     "id": "ventas-comercio-unilocalizadas",
+     "nombre": "Ventas de las tiendas de un solo local"
+    }
+   ],
+   "indicadores_en_total": 13,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Comercio minorista\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=comercio-minorista"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "09:00",
+   "que_se_publica": "IPC armonizado (IPCA)",
+   "periodo": "diciembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ipca-general",
+     "nombre": "Inflación armonizada (IPCA)"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=ipc-armonizado-ipca"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "09:00",
+   "que_se_publica": "IPC, dato adelantado",
+   "periodo": "diciembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ipc-general",
+     "nombre": "Inflación (IPC)"
+    },
+    {
+     "id": "ipc-subyacente",
+     "nombre": "Inflación subyacente"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=ipc-dato-adelantado"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "10:15",
+   "que_se_publica": "Balanza de pagos",
+   "periodo": "octubre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "balanza-cuenta-corriente",
+     "nombre": "Saldo de la balanza por cuenta corriente (últimos 12 meses)"
+    },
+    {
+     "id": "inversion-extranjera-directa",
+     "nombre": "Inversión extranjera directa en España (últimos 12 meses)"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=balanza-de-pagos"
+  }
+ ],
+ "avisos": "Cualquiera puede pedir que se le avise cuando salga una publicación (por correo, en el navegador, por RSS o en su calendario) en https://comovaespana.es/avisos/; el enlace `avisame` de cada una lleva directo a la suya. Allí también se puede seguir un tema entero (empleo, vivienda, sanidad…) o cualquier dato suelto, tenga o no fecha en el calendario (`seguir_este_dato` en `consultar_indicador`), y elegir si llega al momento, en un resumen diario o con el boletín de los lunes.",
+ "hora": "Hora peninsular española.",
+ "calendarios_oficiales": [
+  {
+   "organismo": "Instituto Nacional de Estadística",
+   "url": "https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+  },
+  {
+   "organismo": "Banco de España",
+   "url": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html"
+  },
+  {
+   "organismo": "Servicio Público de Empleo Estatal, datos de avance",
+   "url": "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html"
+  },
+  {
+   "organismo": "Seguridad Social, estadísticas de afiliación",
+   "url": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8"
+  }
+ ],
+ "enlace": "https://comovaespana.es/calendario/",
+ "en_ingles": {
+  "enlace": "https://comovaespana.es/en/calendar/"
+ },
+ "otras_lenguas": {
+  "ca": {
+   "enlace": "https://comovaespana.es/ca/calendari/"
+  },
+  "gl": {
+   "enlace": "https://comovaespana.es/gl/calendario/"
+  },
+  "eu": {
+   "enlace": "https://comovaespana.es/eu/egutegia/"
+  }
+ },
+ "como_citar": "Calendario de publicaciones de los organismos oficiales, vía ¿Cómo va España? (https://comovaespana.es/calendario/)."
+}
