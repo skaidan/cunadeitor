@@ -1,5 +1,976 @@
 {
  "que_es": "¿Cómo va España? reúne los datos oficiales de España (INE, Eurostat, Banco de España, BCE, Seguridad Social, BOE, Congreso, CIS...) sin opinión: cada cifra lleva su fuente y su fecha.",
+ "informe_de_ultima_hora": {
+  "titulo": "La CNMC calcula que la alta velocidad perdió un 2 % de viajeros en el tercer trimestre de 2026",
+  "organismo": "CNMC",
+  "publicado": "2026-12-21T10:31:06Z",
+  "entradilla": "La CNMC ha publicado sus datos del tercer trimestre de 2026 sobre el transporte por ferrocarril. Recoge cuántos viajeros usaron la alta velocidad, cuánto costaron los billetes en cada corredor y cómo evolucionó el transporte de mercancías.",
+  "tipo": "articulo",
+  "generado_con_ia": true,
+  "contexto_indicadores_oficiales": [
+   {
+    "id": "viajeros-alta-velocidad",
+    "nombre": "Viajeros de alta velocidad",
+    "unidad": "miles de viajeros",
+    "decimales": 0,
+    "frecuencia": "mensual",
+    "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
+    "fuente_url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176906&menu=ultiDatos&idp=1254735576820",
+    "enlace": "/indicador/viajeros-alta-velocidad/",
+    "nota": "Serie de contexto actualizada con la fuente. Puede incluir datos posteriores a la publicación del informe. Sus magnitudes y periodos deben leerse por separado de las cifras y previsiones del informe.",
+    "ultimo": {
+     "periodo": "2026-10",
+     "valor": 3651,
+     "estado": "provisional",
+     "periodo_texto": "octubre de 2026"
+    },
+    "puntos": [
+     {
+      "periodo": "2021-11",
+      "valor": 1497,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2021-12",
+      "valor": 1456,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-01",
+      "valor": 1199,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-02",
+      "valor": 1407,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-03",
+      "valor": 1860,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-04",
+      "valor": 1977,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-05",
+      "valor": 2094,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-06",
+      "valor": 2165,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-07",
+      "valor": 2181,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-08",
+      "valor": 2033,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-09",
+      "valor": 2120,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-10",
+      "valor": 2196,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-11",
+      "valor": 2112,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-12",
+      "valor": 2218,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-01",
+      "valor": 2047,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-02",
+      "valor": 2034,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-03",
+      "valor": 2505,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-04",
+      "valor": 2589,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-05",
+      "valor": 2812,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-06",
+      "valor": 2908,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-07",
+      "valor": 2953,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-08",
+      "valor": 2670,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-09",
+      "valor": 2781,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-10",
+      "valor": 2948,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-11",
+      "valor": 2730,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-12",
+      "valor": 2806,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-01",
+      "valor": 2589,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-02",
+      "valor": 2771,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-03",
+      "valor": 3100,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-04",
+      "valor": 3172,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-05",
+      "valor": 3384,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-06",
+      "valor": 3545,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-07",
+      "valor": 3646,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-08",
+      "valor": 3357,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-09",
+      "valor": 3463,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-10",
+      "valor": 3561,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-11",
+      "valor": 3067,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-12",
+      "valor": 3364,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-01",
+      "valor": 3121,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-02",
+      "valor": 3190,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-03",
+      "valor": 3717,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-04",
+      "valor": 3729,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-05",
+      "valor": 3885,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-06",
+      "valor": 4051,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-07",
+      "valor": 4131,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-08",
+      "valor": 3661,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-09",
+      "valor": 3754,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-10",
+      "valor": 3719,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-11",
+      "valor": 3405,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-12",
+      "valor": 3422,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-01",
+      "valor": 2672,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-02",
+      "valor": 2166,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-03",
+      "valor": 3058,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-04",
+      "valor": 3168,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-05",
+      "valor": 3609,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-06",
+      "valor": 3655,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-07",
+      "valor": 3852,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-08",
+      "valor": 3683,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-09",
+      "valor": 3744,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-10",
+      "valor": 3651,
+      "estado": "provisional"
+     }
+    ]
+   },
+   {
+    "id": "mercancias-tren",
+    "nombre": "Mercancías en tren",
+    "unidad": "toneladas",
+    "decimales": 0,
+    "frecuencia": "trimestral",
+    "fuente": "INE, Estadística sobre Transporte Ferroviario",
+    "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=24315",
+    "enlace": "/indicador/mercancias-tren/",
+    "nota": "Serie de contexto actualizada con la fuente. Puede incluir datos posteriores a la publicación del informe. Sus magnitudes y periodos deben leerse por separado de las cifras y previsiones del informe.",
+    "ultimo": {
+     "periodo": "2026-Q3",
+     "valor": 5487111,
+     "estado": "provisional",
+     "periodo_texto": "tercer trimestre de 2026"
+    },
+    "puntos": [
+     {
+      "periodo": "2011-Q4",
+      "valor": 4428363,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2012-Q1",
+      "valor": 4818494,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2012-Q2",
+      "valor": 5131322,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2012-Q3",
+      "valor": 4774525,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2012-Q4",
+      "valor": 4819113,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2013-Q1",
+      "valor": 5458688,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2013-Q2",
+      "valor": 5469145,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2013-Q3",
+      "valor": 5599895,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2013-Q4",
+      "valor": 5856082,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2014-Q1",
+      "valor": 6396961,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2014-Q2",
+      "valor": 6580270,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2014-Q3",
+      "valor": 7038307,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2014-Q4",
+      "valor": 7201097,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2015-Q1",
+      "valor": 6618989,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2015-Q2",
+      "valor": 6769539,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2015-Q3",
+      "valor": 6812648,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2015-Q4",
+      "valor": 6496662,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2016-Q1",
+      "valor": 6144515,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2016-Q2",
+      "valor": 5911262,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2016-Q3",
+      "valor": 6067084,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2016-Q4",
+      "valor": 6190256,
+      "estado": "definitivo"
+     },
+     {
+      "periodo": "2017-Q1",
+      "valor": 7072534,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2017-Q2",
+      "valor": 6488347,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2017-Q3",
+      "valor": 6652421,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2017-Q4",
+      "valor": 6768927,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2018-Q1",
+      "valor": 6489902,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2018-Q2",
+      "valor": 6381988,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2018-Q3",
+      "valor": 6512426,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2018-Q4",
+      "valor": 6264362,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2019-Q1",
+      "valor": 6697246,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2019-Q2",
+      "valor": 6348728,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2019-Q3",
+      "valor": 6137886,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2019-Q4",
+      "valor": 5390754,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2020-Q1",
+      "valor": 5608332,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2020-Q2",
+      "valor": 4466571,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2020-Q3",
+      "valor": 5217065,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2020-Q4",
+      "valor": 5521484,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2021-Q1",
+      "valor": 5653421,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2021-Q2",
+      "valor": 5859605,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2021-Q3",
+      "valor": 5681337,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2021-Q4",
+      "valor": 5502430,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-Q1",
+      "valor": 5759531,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-Q2",
+      "valor": 5958151,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-Q3",
+      "valor": 5463726,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-Q4",
+      "valor": 5129125,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-Q1",
+      "valor": 5609357,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-Q2",
+      "valor": 6727360,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-Q3",
+      "valor": 5198062,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-Q4",
+      "valor": 5168225,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-Q1",
+      "valor": 5402323,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-Q2",
+      "valor": 5800665,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-Q3",
+      "valor": 5212783,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-Q4",
+      "valor": 5111194,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-Q1",
+      "valor": 5549933,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-Q2",
+      "valor": 5761728,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-Q3",
+      "valor": 5598330,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-Q4",
+      "valor": 5948880,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-Q1",
+      "valor": 4916069,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-Q2",
+      "valor": 5637568,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-Q3",
+      "valor": 5487111,
+      "estado": "provisional"
+     }
+    ]
+   },
+   {
+    "id": "viajeros-cercanias",
+    "nombre": "Viajeros de Cercanías",
+    "unidad": "miles de viajeros",
+    "decimales": 0,
+    "frecuencia": "mensual",
+    "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
+    "fuente_url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176906&menu=ultiDatos&idp=1254735576820",
+    "enlace": "/indicador/viajeros-cercanias/",
+    "nota": "Serie de contexto actualizada con la fuente. Puede incluir datos posteriores a la publicación del informe. Sus magnitudes y periodos deben leerse por separado de las cifras y previsiones del informe.",
+    "ultimo": {
+     "periodo": "2026-10",
+     "valor": 52111,
+     "estado": "provisional",
+     "periodo_texto": "octubre de 2026"
+    },
+    "puntos": [
+     {
+      "periodo": "2021-11",
+      "valor": 39172,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2021-12",
+      "valor": 35522,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-01",
+      "valor": 31301,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-02",
+      "valor": 35973,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-03",
+      "valor": 43168,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-04",
+      "valor": 38482,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-05",
+      "valor": 43034,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-06",
+      "valor": 40096,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-07",
+      "valor": 36611,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-08",
+      "valor": 30049,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-09",
+      "valor": 46134,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-10",
+      "valor": 48626,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-11",
+      "valor": 48215,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2022-12",
+      "valor": 45405,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-01",
+      "valor": 44326,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-02",
+      "valor": 44115,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-03",
+      "valor": 55339,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-04",
+      "valor": 45830,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-05",
+      "valor": 49643,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-06",
+      "valor": 48120,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-07",
+      "valor": 45785,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-08",
+      "valor": 40082,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-09",
+      "valor": 48351,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-10",
+      "valor": 53707,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-11",
+      "valor": 50853,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2023-12",
+      "valor": 47217,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-01",
+      "valor": 47135,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-02",
+      "valor": 50201,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-03",
+      "valor": 49975,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-04",
+      "valor": 55402,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-05",
+      "valor": 49591,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-06",
+      "valor": 48033,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-07",
+      "valor": 47240,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-08",
+      "valor": 38366,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-09",
+      "valor": 48375,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-10",
+      "valor": 55927,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-11",
+      "valor": 52195,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2024-12",
+      "valor": 49164,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-01",
+      "valor": 48539,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-02",
+      "valor": 50431,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-03",
+      "valor": 53369,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-04",
+      "valor": 48848,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-05",
+      "valor": 53895,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-06",
+      "valor": 52922,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-07",
+      "valor": 44934,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-08",
+      "valor": 36675,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-09",
+      "valor": 49594,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-10",
+      "valor": 56677,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-11",
+      "valor": 51699,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2025-12",
+      "valor": 47661,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-01",
+      "valor": 43194,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-02",
+      "valor": 43651,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-03",
+      "valor": 51486,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-04",
+      "valor": 47757,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-05",
+      "valor": 51023,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-06",
+      "valor": 49234,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-07",
+      "valor": 43789,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-08",
+      "valor": 34859,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-09",
+      "valor": 49744,
+      "estado": "provisional"
+     },
+     {
+      "periodo": "2026-10",
+      "valor": 52111,
+      "estado": "provisional"
+     }
+    ]
+   }
+  ],
+  "enlace": "https://comovaespana.es/informes/2026-12-21-la-cnmc-calcula-que-la-alta-velocidad-perdio-un-2-de-viajeros-en-el/",
+  "informe_original": "https://www.cnmc.es/sites/default/files/Certificado_ENS_CNMC_2026.pdf",
+  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-21-la-cnmc-calcula-que-la-alta-velocidad-perdio-un-2-de-viajeros-en-el\"` da el texto entero, las gráficas y comparaciones disponibles, las series oficiales de contexto y sus fuentes.",
+  "nota": "Resumen propio a partir del informe de su fuente; sus conclusiones no son estadísticas oficiales de la web. Texto generado con inteligencia artificial y comprobado contra el informe."
+ },
  "cifras_principales": [
   {
    "id": "tasa-paro",
@@ -251,14 +1222,14 @@
   }
  ],
  "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
- "datos_actualizados": "2026-12-21T09:17:18.024Z",
+ "datos_actualizados": "2026-12-21T14:35:25.000Z",
  "enlace": "https://comovaespana.es",
  "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
  "lo_ultimo": {
   "titular": "Índice de competitividad con los países desarrollados (precios de consumo): 106,4 índice (1T 1999 = 100) en noviembre de 2026",
   "metodo": "plantillas",
   "version_editorial": 3,
-  "generado": "2026-12-21T09:34:28.540Z",
+  "generado": "2026-12-21T14:39:21.557Z",
   "puntos": [
    {
     "texto": "Índice de competitividad con los países desarrollados (precios de consumo): 106,4 índice (1T 1999 = 100) en noviembre de 2026. El dato anterior (octubre de 2026) era de 106,4 índice (1T 1999 = 100). Índice del Banco de España que compara los precios de consumo de España con los de los países desarrollados, teniendo en cuenta también el tipo de cambio del euro.",
@@ -321,19 +1292,19 @@
     "valido_hasta": "2026-12-25T08:01:21.000Z"
    },
    {
-    "texto": "La gasolina 95 costaba de media 1,445 €/litro el 14 de diciembre de 2026. Es el precio de venta al público con impuestos observado el lunes, según el boletín semanal de la Comisión Europea.",
-    "indicador": "gasolina-95",
-    "periodo": "2026-12-14",
-    "texto_periodo": "14 de diciembre de 2026",
+    "texto": "La gasolina 95 costaba de media 1,422 €/litro el 21 de diciembre de 2026. Se ha corregido el valor del mismo periodo: antes figuraba 1,433 €/litro. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
+    "indicador": "gasolina-95-estaciones",
+    "periodo": "2026-12-21",
+    "texto_periodo": "21 de diciembre de 2026",
     "fuente": {
-     "name": "Comisión Europea, Weekly Oil Bulletin",
-     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en"
+     "name": "Ministerio para la Transición Ecológica, precios de carburantes en las estaciones de servicio (media calculada por ¿Cómo va España?)",
+     "url": "https://geoportalgasolineras.es/"
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-17T04:59:05.000Z",
-    "recogido": "2026-12-21T04:33:43.704Z",
-    "valido_hasta": "2026-12-24T04:59:05.000Z"
+    "observado_en_web": "2026-12-21T14:37:22.347Z",
+    "recogido": "2026-12-21T14:35:25.000Z",
+    "valido_hasta": "2026-12-24T00:00:00.000Z"
    },
    {
     "texto": "Los embalses estaban al 56,8 % de su capacidad el 15 de diciembre de 2026. Es una medición semanal de las reservas de los embalses españoles.",
