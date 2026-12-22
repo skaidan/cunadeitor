@@ -10,6 +10,7 @@ from html import escape
 
 import municipios
 from afondo import DIAS as DIAS_AFONDO, TEMAS
+from presupuestos import RUTA_BASE as RUTA_PRESUPUESTOS, fecha_es as fecha_corta_presupuestos
 from votaciones import AJUSTADA as AJUSTADA_VOT, RE_PERIODO, RUTA_XV, fecha_corta
 from feed import DIAS as DIAS_FEED
 from bolsillo import DESDE as DESDE_BOLSILLO, HIPOTECA, IMPORTE, PISO_M2, ingredientes, periodo_es, ultimos_indicadores
@@ -206,8 +207,20 @@ def seccion_votaciones(cierre=None):
             f"<li><strong>XVI.</strong> Se guarda un fichero por día de Pleno en <code>data/votaciones/</code> y el balance se calcula con ellos. Mientras la XVI no tenga votaciones, la página lo dice y no se guarda nada. «Con el Gobierno» queda pendiente hasta que haya un Gobierno investido.</li></ul>")
 
 
+def seccion_presupuestos(base=None):
+    dia = fecha_corta_presupuestos(base["recogido"]) if base and base.get("recogido") else "aún sin fijar"
+    return ("<h2 id=\"presupuestos\">10. Presupuestos</h2>"
+            "<p>La página de <a href=\"presupuestos.html\">presupuestos</a> usa <code>presupuestos_del_estado</code> del MCP (Secretaría de Estado de Presupuestos y Gastos, Ministerio de Hacienda), por políticas de gasto y por ministerios. "
+            "Solo importes: no valora ni opina.</p><ul>"
+            f"<li><strong>La base.</strong> No se puede pedir «como estaba el 29-N»: la base es el primer día que se recogió, el {escape(dia)}, y se fija una vez en <code>data/legislatura/presupuestos-base.json</code>. "
+            "Cada día se guarda una copia en <code>data/presupuestos/</code> solo si cambia algo que se muestra (ejercicio, situación, totales, políticas, ministerios u otros ejercicios), no por enlaces o textos de ayuda.</li>"
+            "<li><strong>Aprobados y prorrogados.</strong> Los presupuestos aprobados incluyen la Seguridad Social y los prorrogados no, así que entre ejercicios solo se compara el total sin la Seguridad Social, "
+            "nunca el total, y por políticas o ministerios solo si los dos incluyen, o los dos no incluyen, la Seguridad Social. Si no, la página muestra solo lo actual y lo explica.</li>"
+            "<li><strong>Feed y semanal.</strong> Solo un cambio de ejercicio o de situación (por ejemplo, unos presupuestos nuevos aprobados) genera una entrada; un cambio de importe, no.</li></ul>")
+
+
 def seccion_calendario():
-    return ("<h2 id=\"calendario\">10. Calendario</h2>"
+    return ("<h2 id=\"calendario\">11. Calendario</h2>"
             "<p>La página de <a href=\"calendario.html\">calendario</a> usa la última copia de <code>proximas_publicaciones</code> del MCP, que guardamos cada día y que cubre los 14 días siguientes. "
             "Sin red: no pide nada. Agrupa por semana ISO (lunes a domingo) desde hoy; lo de días pasados no sale, y si la última copia no es de hoy la página lo dice.</p><ul>"
             "<li><strong>Páginas que cambiarán.</strong> Se ligan por el id de cada indicador de la publicación, sin suponer nada más: el área del informe de la legislatura si el indicador tiene línea base, "
@@ -222,7 +235,7 @@ def seccion_calendario():
 
 
 def seccion_accesibilidad():
-    return ("<h2 id=\"accesibilidad\">11. Accesibilidad</h2>"
+    return ("<h2 id=\"accesibilidad\">12. Accesibilidad</h2>"
             "<p>Lo que se ha comprobado:</p><ul>"
             "<li>Que ninguna página se sale de la pantalla a 375 píxeles de ancho: el 15-12-2026 se midieron en Edge las 280 páginas generadas con los datos del 14-12-2026 "
             "y ninguna se sale. Es una medición hecha a mano con el navegador, no un test automático. Las tablas anchas se desplazan dentro de su caja.</li>"
@@ -240,7 +253,7 @@ def seccion_accesibilidad():
 
 
 def seccion_fuentes():
-    return (f"<h2 id=\"fuentes\">12. Fuentes y licencia</h2>"
+    return (f"<h2 id=\"fuentes\">13. Fuentes y licencia</h2>"
             f"<p>Los datos vienen de <a href=\"https://comovaespana.es/\">¿Cómo va España?</a> a través de su MCP "
             f"(<a href=\"https://comovaespana.es/mcp\">comovaespana.es/mcp</a>), que a su vez cita cada fuente oficial (INE, Eurostat, Banco de España, "
             f"BOE, Congreso y otras). Se reutilizan con la licencia <strong>CC BY 4.0</strong>: se puede copiar y reutilizar citando la fuente. "
@@ -248,14 +261,14 @@ def seccion_fuentes():
             f"El código es público: <a href=\"{REPO}\">{REPO}</a>. Si encuentras un error, abre una incidencia allí. Los errores que se llegaron a publicar y ya están corregidos están en la <a href=\"erratas.html\">fe de erratas</a>.</p>")
 
 
-def render(base, sin_base, ing=None, cierre_votaciones=None, sin_def=None):
+def render(base, sin_base, ing=None, cierre_votaciones=None, sin_def=None, base_presupuestos=None):
     indice = "".join(f"<li><a href=\"#{a}\">{t}</a></li>" for a, t in (
         ("linea-base", "Qué es la línea base"), ("valoracion", "Cómo se valora"), ("verificacion", "Verificación de declaraciones, titulares y promesas"),
         ("ia", "Qué hace una IA y qué no"), ("datos-guardados", "Qué guardamos y las revisiones"), ("limitaciones", "Limitaciones conocidas"),
-        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("calendario", "Calendario"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
+        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("presupuestos", "Presupuestos"), ("calendario", "Calendario"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
     body = ("<h1>Metodología</h1><p>Cómo se calculan las cifras de esta web y qué parte hace una IA.</p>"
             f"<ol>{indice}</ol>" + seccion_base(base, sin_base, sin_def) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
-            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_calendario() + seccion_accesibilidad() + seccion_fuentes())
+            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_presupuestos(base_presupuestos) + seccion_calendario() + seccion_accesibilidad() + seccion_fuentes())
     return PAGE.format(body=body, repo=escape(REPO))
 
 
@@ -263,7 +276,7 @@ def main(root=pathlib.Path(".")):
     leg = root / "data" / "legislatura"
     out = root / "site" / "metodologia.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(render(leer(leg / "linea-base.json"), leer(leg / "sin-linea-base.json"), ingredientes(ultimos_indicadores(root)), leer(root.joinpath(*RUTA_XV)), leer(leg / "sin-base.json")), encoding="utf-8")
+    out.write_text(render(leer(leg / "linea-base.json"), leer(leg / "sin-linea-base.json"), ingredientes(ultimos_indicadores(root)), leer(root.joinpath(*RUTA_XV)), leer(leg / "sin-base.json"), leer(root.joinpath(*RUTA_PRESUPUESTOS))), encoding="utf-8")
     print(f"ok: {out}")
 
 

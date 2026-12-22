@@ -13,6 +13,7 @@ import pathlib
 import municipios as M
 import erratas
 from afondo import TEMAS
+import presupuestos
 import votaciones
 from legislatura import leer, nombres_territorios, pagina_territorio, slug
 from oficial import copias_parametros
@@ -35,6 +36,7 @@ PAGINAS = [  # (título, URL, contexto)
     ("Calendario de publicaciones", "calendario.html", "Qué publican los organismos oficiales esta semana y qué páginas cambiarán"),
     ("BOE diario", "boe.html", "Disposiciones generales publicadas"),
     ("Parámetros oficiales", "parametros.html", "Salario mínimo, IPREM, pensiones, impuestos y más"),
+    ("Presupuestos del Estado", "presupuestos.html", "Situación, gasto por políticas y por ministerios"),
     ("Votaciones del Pleno", "votaciones.html", "Balance por grupo: derrotas, votaciones ajustadas y coincidencia"),
     ("El bolsillo", "bolsillo.html", "Inflación por tipo de hogar y comunidad, lo que ha subido la vida, salario mínimo y vivienda"),
     ("A fondo", "fondo/", "Inversión del Estado, embalses, electricidad, alimentos, zonas tensionadas, viviendas sin residentes y población"),
@@ -169,6 +171,18 @@ def indice_votaciones(root):
             for g in (cierre.get("votaciones_del_pleno") or {}).get("grupos", [])]
 
 
+def indice_presupuestos(root):
+    ps = presupuestos.ultima_copia(root)
+    if not ps:
+        return []
+    out = []
+    for a in ps[1].get("por_politicas_de_gasto") or []:
+        out.append({"t": f"Presupuestos: {a['nombre']}", "g": "Presupuestos", "u": f"{presupuestos.PAGINA}#area-{a['codigo']}", "d": f"Área de gasto, ejercicio {ps[1]['ano']}"})
+        out += [{"t": f"Presupuestos: {p['nombre']}", "g": "Presupuestos", "u": f"{presupuestos.PAGINA}#politica-{p['codigo']}", "d": f"Política de gasto, ejercicio {ps[1]['ano']}"}
+                for p in a.get("politicas") or []]
+    return out
+
+
 def construir(root):
     leg = root / "data" / "legislatura"
     base = leer(leg / "linea-base.json")
@@ -180,6 +194,7 @@ def construir(root):
            *indice_parametros(root),
            *indice_erratas(root),
            *indice_votaciones(root),
+           *indice_presupuestos(root),
            *({"t": t, "g": "Página", "u": u, "d": d} for t, u, d in paginas)]
     return sorted(out, key=lambda e: (e["g"], e["t"], e["u"]))
 

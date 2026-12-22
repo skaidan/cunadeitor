@@ -157,6 +157,14 @@ class Ejecutar(unittest.TestCase):
         self.assertEqual(e[0], "roto")
         self.assertEqual(sum(1 for m, _ in rpc.llamadas if m == "tools/call"), 1)
 
+    def test_opcional_con_lista_intermedia_ausente_es_valido(self):
+        C.comprobar_ruta({"a": [{"x": 1}]}, "a[].b[].c:num?")  # falta «b»: nada que exigir
+        C.comprobar_ruta({"a": [{"b": [{"c": 2}]}]}, "a[].b[].c:num?")
+        with self.assertRaises(C.Roto):
+            C.comprobar_ruta({"a": [{"b": [{"c": "x"}]}]}, "a[].b[].c:num?")  # si está, debe tener el tipo
+        with self.assertRaises(C.Roto):
+            C.comprobar_ruta({"a": [{"x": 1}]}, "a[].b[].c:num")  # sin «?», falta la clave
+
     def test_dependencia_entre_entradas(self):
         dep = C.E("s", "h", lambda ctx: {"x": ctx["primera"]["a"]}, C.formas("a:num"))
         filas, _, _ = correr(servidor(TOOLS, {"h": BIEN}), [entrada(id="primera"), dep])

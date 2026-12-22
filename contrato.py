@@ -25,6 +25,7 @@ import bolsillo
 import cunadeitor
 import desgloses
 import oficial
+import presupuestos
 
 REINTENTOS = 2
 REINTENTABLES = (408, 429)  # como un 5xx: el servidor no ha podido atender, no es que el contrato esté roto
@@ -83,7 +84,7 @@ def comprobar_ruta(r, spec):
             if not isinstance(n, dict):
                 raise Roto(f"«{camino}»: se esperaba un objeto y llegó {tipo_de(n)}")
             if nombre not in n or (n[nombre] is None and not (ultimo and presente)):
-                if ultimo and opcional and not itera:
+                if opcional and (not ultimo or not itera):  # «a[].b.c?»: si falta la lista o el objeto intermedio, no hay nada que exigir
                     continue
                 raise Roto(f"falta la clave «{camino}»" if nombre not in n else f"«{camino}» es null")
             v = n[nombre]
@@ -278,6 +279,9 @@ CONTRATO = [
     E("votaciones", "buscar_votaciones", {"desde": BASE_DIA, "limite": 50},
       formas("legislatura:str", "encontradas:int", "votaciones:list", "votaciones[].id:str", "votaciones[].fecha:str", "votaciones[].resultado:str",
              "votaciones[].diferencia_entre_si_y_no:int", "votaciones[].voto_de_cada_grupo:dict", "votaciones[].votos"), id="xvi"),
+    # presupuestos.py (las claves salen de presupuestos.claves, las mismas que exige presupuestos.validar)
+    E("presupuestos", "presupuestos_del_estado", {}, formas(*presupuestos.claves(presupuestos.LISTA_POLITICAS))),
+    E("presupuestos", "presupuestos_del_estado", {"ver": "ministerios"}, formas(*presupuestos.claves(presupuestos.LISTA_MINISTERIOS)), id="ministerios"),
     # informes.py
     E("informes", "informes_de_organismos", {"dias": 120},
       formas("proximos:list", "proximos[].fecha:str", "proximos[].organismo:str", "proximos[].informe:str", "proximos[].fecha_texto:str?", "proximos[].hora:str?",

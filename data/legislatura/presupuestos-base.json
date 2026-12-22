@@ -1,0 +1,549 @@
+{
+ "recogido": "2026-12-22",
+ "ano": 2026,
+ "situacion": "Prorrogado: sigue en vigor el de 2023, salvo los créditos de actuaciones que terminaban ese año.",
+ "total": 277088224070,
+ "total_texto": "277.088 millones de euros",
+ "que_incluye": "Presupuesto consolidado de gastos, capítulos 1 a 8 (sin amortización de deuda): Estado, organismos autónomos y resto de entidades con presupuesto limitativo. La documentación de la prórroga no incluye el presupuesto de la Seguridad Social (sección 60).",
+ "incluye_la_seguridad_social": false,
+ "total_sin_seguridad_social": 277088224070,
+ "total_sin_seguridad_social_texto": "277.088 millones de euros",
+ "otros_anos": [
+  {
+   "ano": 2021,
+   "situacion": "aprobado",
+   "total_sin_seguridad_social_texto": "283.846 millones de euros",
+   "incluye_la_seguridad_social": true
+  },
+  {
+   "ano": 2022,
+   "situacion": "aprobado",
+   "total_sin_seguridad_social_texto": "278.092 millones de euros",
+   "incluye_la_seguridad_social": true
+  },
+  {
+   "ano": 2023,
+   "situacion": "aprobado",
+   "total_sin_seguridad_social_texto": "282.253 millones de euros",
+   "incluye_la_seguridad_social": true
+  },
+  {
+   "ano": 2024,
+   "situacion": "prorrogado",
+   "total_sin_seguridad_social_texto": "277.088 millones de euros",
+   "incluye_la_seguridad_social": false
+  },
+  {
+   "ano": 2025,
+   "situacion": "prorrogado",
+   "total_sin_seguridad_social_texto": "277.088 millones de euros",
+   "incluye_la_seguridad_social": false
+  }
+ ],
+ "por_politicas_de_gasto": [
+  {
+   "codigo": "9",
+   "nombre": "Actuaciones de carácter general",
+   "importe": 126092523710,
+   "importe_texto": "126.093 millones de euros",
+   "parte_del_total_pct": 45.51,
+   "politicas": [
+    {
+     "codigo": "94",
+     "nombre": "Transferencias a otras administraciones públicas",
+     "importe": 66273569960,
+     "importe_texto": "66.274 millones de euros",
+     "parte_del_total_pct": 23.92
+    },
+    {
+     "codigo": "95",
+     "nombre": "Deuda pública",
+     "importe": 31275104090,
+     "importe_texto": "31.275 millones de euros",
+     "parte_del_total_pct": 11.29
+    },
+    {
+     "codigo": "92",
+     "nombre": "Servicios de carácter general",
+     "importe": 25938966770,
+     "importe_texto": "25.939 millones de euros",
+     "parte_del_total_pct": 9.36
+    },
+    {
+     "codigo": "93",
+     "nombre": "Administración financiera y tributaria",
+     "importe": 1749883260,
+     "importe_texto": "1.750 millones de euros",
+     "parte_del_total_pct": 0.63
+    },
+    {
+     "codigo": "91",
+     "nombre": "Órganos constitucionales, Gobierno y otros",
+     "importe": 854999630,
+     "importe_texto": "855 millones de euros",
+     "parte_del_total_pct": 0.31
+    }
+   ]
+  },
+  {
+   "codigo": "4",
+   "nombre": "Actuaciones de carácter económico",
+   "importe": 56573645550,
+   "importe_texto": "56.574 millones de euros",
+   "parte_del_total_pct": 20.42,
+   "politicas": [
+    {
+     "codigo": "46",
+     "nombre": "Investigación, desarrollo, innovación y digitalización",
+     "importe": 17813298620,
+     "importe_texto": "17.813 millones de euros",
+     "parte_del_total_pct": 6.43
+    },
+    {
+     "codigo": "45",
+     "nombre": "Infraestructuras y ecosistemas resilientes",
+     "importe": 12577798450,
+     "importe_texto": "12.578 millones de euros",
+     "parte_del_total_pct": 4.54
+    },
+    {
+     "codigo": "42",
+     "nombre": "Industria y energía",
+     "importe": 9795967850,
+     "importe_texto": "9.796 millones de euros",
+     "parte_del_total_pct": 3.54
+    },
+    {
+     "codigo": "41",
+     "nombre": "Agricultura, pesca y alimentación",
+     "importe": 8411982650,
+     "importe_texto": "8.412 millones de euros",
+     "parte_del_total_pct": 3.04
+    },
+    {
+     "codigo": "44",
+     "nombre": "Subvenciones al transporte",
+     "importe": 3446330100,
+     "importe_texto": "3.446 millones de euros",
+     "parte_del_total_pct": 1.24
+    },
+    {
+     "codigo": "43",
+     "nombre": "Comercio, turismo y pymes",
+     "importe": 3094984120,
+     "importe_texto": "3.095 millones de euros",
+     "parte_del_total_pct": 1.12
+    },
+    {
+     "codigo": "49",
+     "nombre": "Otras actuaciones de carácter económico",
+     "importe": 1433283760,
+     "importe_texto": "1.433 millones de euros",
+     "parte_del_total_pct": 0.52
+    }
+   ]
+  },
+  {
+   "codigo": "2",
+   "nombre": "Protección y promoción social",
+   "importe": 56381339060,
+   "importe_texto": "56.381 millones de euros",
+   "parte_del_total_pct": 20.35,
+   "politicas": [
+    {
+     "codigo": "25",
+     "nombre": "Desempleo",
+     "importe": 21278019880,
+     "importe_texto": "21.278 millones de euros",
+     "parte_del_total_pct": 7.68
+    },
+    {
+     "codigo": "21",
+     "nombre": "Pensiones",
+     "importe": 20508609600,
+     "importe_texto": "20.509 millones de euros",
+     "parte_del_total_pct": 7.4
+    },
+    {
+     "codigo": "24",
+     "nombre": "Fomento del empleo",
+     "importe": 7515792150,
+     "importe_texto": "7.516 millones de euros",
+     "parte_del_total_pct": 2.71
+    },
+    {
+     "codigo": "26",
+     "nombre": "Acceso a la vivienda y fomento de la edificación",
+     "importe": 3483468430,
+     "importe_texto": "3.483 millones de euros",
+     "parte_del_total_pct": 1.26
+    },
+    {
+     "codigo": "23",
+     "nombre": "Servicios sociales y promoción social",
+     "importe": 1944466400,
+     "importe_texto": "1.944 millones de euros",
+     "parte_del_total_pct": 0.7
+    },
+    {
+     "codigo": "22",
+     "nombre": "Otras prestaciones económicas",
+     "importe": 1261850390,
+     "importe_texto": "1.262 millones de euros",
+     "parte_del_total_pct": 0.46
+    },
+    {
+     "codigo": "29",
+     "nombre": "Gestión y administración de la Inclusión, de la Seguridad Social y de la Migración",
+     "importe": 270229470,
+     "importe_texto": "270 millones de euros",
+     "parte_del_total_pct": 0.1
+    },
+    {
+     "codigo": "28",
+     "nombre": "Gestión y administración de Trabajo y Economía Social",
+     "importe": 118902740,
+     "importe_texto": "119 millones de euros",
+     "parte_del_total_pct": 0.04
+    }
+   ]
+  },
+  {
+   "codigo": "1",
+   "nombre": "Servicios públicos básicos",
+   "importe": 27371907760,
+   "importe_texto": "27.372 millones de euros",
+   "parte_del_total_pct": 9.88,
+   "politicas": [
+    {
+     "codigo": "12",
+     "nombre": "Defensa",
+     "importe": 12316829070,
+     "importe_texto": "12.317 millones de euros",
+     "parte_del_total_pct": 4.45
+    },
+    {
+     "codigo": "13",
+     "nombre": "Seguridad ciudadana e instituciones penitenciarias",
+     "importe": 10673007380,
+     "importe_texto": "10.673 millones de euros",
+     "parte_del_total_pct": 3.85
+    },
+    {
+     "codigo": "11",
+     "nombre": "Justicia",
+     "importe": 2231361010,
+     "importe_texto": "2.231 millones de euros",
+     "parte_del_total_pct": 0.81
+    },
+    {
+     "codigo": "14",
+     "nombre": "Política exterior y de cooperación para el desarrollo",
+     "importe": 2150710300,
+     "importe_texto": "2.151 millones de euros",
+     "parte_del_total_pct": 0.78
+    }
+   ]
+  },
+  {
+   "codigo": "3",
+   "nombre": "Bienes públicos de carácter preferente",
+   "importe": 10668807990,
+   "importe_texto": "10.669 millones de euros",
+   "parte_del_total_pct": 3.85,
+   "politicas": [
+    {
+     "codigo": "32",
+     "nombre": "Educación",
+     "importe": 5334609050,
+     "importe_texto": "5.335 millones de euros",
+     "parte_del_total_pct": 1.93
+    },
+    {
+     "codigo": "31",
+     "nombre": "Sanidad",
+     "importe": 3681814880,
+     "importe_texto": "3.682 millones de euros",
+     "parte_del_total_pct": 1.33
+    },
+    {
+     "codigo": "33",
+     "nombre": "Cultura",
+     "importe": 1652384060,
+     "importe_texto": "1.652 millones de euros",
+     "parte_del_total_pct": 0.6
+    }
+   ]
+  }
+ ],
+ "por_ministerios_y_secciones": [
+  {
+   "codigo": "38",
+   "nombre": "Sistemas de Financiación de Entes Territoriales",
+   "importe": 45087970530,
+   "importe_texto": "45.088 millones de euros",
+   "parte_del_total_pct": 16.27
+  },
+  {
+   "codigo": "06",
+   "nombre": "Deuda Pública",
+   "importe": 31275104090,
+   "importe_texto": "31.275 millones de euros",
+   "parte_del_total_pct": 11.29
+  },
+  {
+   "codigo": "19",
+   "nombre": "Ministerio de Trabajo y Economía Social",
+   "importe": 28791079630,
+   "importe_texto": "28.791 millones de euros",
+   "parte_del_total_pct": 10.39
+  },
+  {
+   "codigo": "07",
+   "nombre": "Clases Pasivas",
+   "importe": 20499542560,
+   "importe_texto": "20.500 millones de euros",
+   "parte_del_total_pct": 7.4
+  },
+  {
+   "codigo": "15",
+   "nombre": "Ministerio de Hacienda",
+   "importe": 19333928830,
+   "importe_texto": "19.334 millones de euros",
+   "parte_del_total_pct": 6.98
+  },
+  {
+   "codigo": "34",
+   "nombre": "Relaciones Financieras con la Unión Europea",
+   "importe": 18042850000,
+   "importe_texto": "18.043 millones de euros",
+   "parte_del_total_pct": 6.51
+  },
+  {
+   "codigo": "14",
+   "nombre": "Ministerio de Defensa",
+   "importe": 14058429440,
+   "importe_texto": "14.058 millones de euros",
+   "parte_del_total_pct": 5.07
+  },
+  {
+   "codigo": "17",
+   "nombre": "Ministerio de Transportes y Movilidad Sostenible",
+   "importe": 11457509600,
+   "importe_texto": "11.458 millones de euros",
+   "parte_del_total_pct": 4.13
+  },
+  {
+   "codigo": "16",
+   "nombre": "Ministerio del Interior",
+   "importe": 11116154620,
+   "importe_texto": "11.116 millones de euros",
+   "parte_del_total_pct": 4.01
+  },
+  {
+   "codigo": "23",
+   "nombre": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+   "importe": 8826847400,
+   "importe_texto": "8.827 millones de euros",
+   "parte_del_total_pct": 3.19
+  },
+  {
+   "codigo": "20",
+   "nombre": "Ministerio de Industria y Turismo",
+   "importe": 8501121840,
+   "importe_texto": "8.501 millones de euros",
+   "parte_del_total_pct": 3.07
+  },
+  {
+   "codigo": "21",
+   "nombre": "Ministerio de Agricultura, Pesca y Alimentación",
+   "importe": 8411982650,
+   "importe_texto": "8.412 millones de euros",
+   "parte_del_total_pct": 3.04
+  },
+  {
+   "codigo": "28",
+   "nombre": "Ministerio de Ciencia, Innovación y Universidades",
+   "importe": 8196862070,
+   "importe_texto": "8.197 millones de euros",
+   "parte_del_total_pct": 2.96
+  },
+  {
+   "codigo": "33",
+   "nombre": "Ministerio para la Transformación Digital y de la Función Pública",
+   "importe": 7512876890,
+   "importe_texto": "7.513 millones de euros",
+   "parte_del_total_pct": 2.71
+  },
+  {
+   "codigo": "18",
+   "nombre": "Ministerio de Educación, Formación Profesional y Deportes",
+   "importe": 6775384840,
+   "importe_texto": "6.775 millones de euros",
+   "parte_del_total_pct": 2.45
+  },
+  {
+   "codigo": "27",
+   "nombre": "Ministerio de Economía, Comercio y Empresa",
+   "importe": 6176718390,
+   "importe_texto": "6.177 millones de euros",
+   "parte_del_total_pct": 2.23
+  },
+  {
+   "codigo": "35",
+   "nombre": "Fondo de Contingencia",
+   "importe": 3964420000,
+   "importe_texto": "3.964 millones de euros",
+   "parte_del_total_pct": 1.43
+  },
+  {
+   "codigo": "25",
+   "nombre": "Ministerio de Vivienda y Agenda Urbana",
+   "importe": 3483468430,
+   "importe_texto": "3.483 millones de euros",
+   "parte_del_total_pct": 1.26
+  },
+  {
+   "codigo": "13",
+   "nombre": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+   "importe": 2733873440,
+   "importe_texto": "2.734 millones de euros",
+   "parte_del_total_pct": 0.99
+  },
+  {
+   "codigo": "37",
+   "nombre": "Otras Relaciones Financieras con Entes Territoriales",
+   "importe": 2291136270,
+   "importe_texto": "2.291 millones de euros",
+   "parte_del_total_pct": 0.83
+  },
+  {
+   "codigo": "09",
+   "nombre": "Aportaciones al Mutualismo Administrativo",
+   "importe": 2281136600,
+   "importe_texto": "2.281 millones de euros",
+   "parte_del_total_pct": 0.82
+  },
+  {
+   "codigo": "12",
+   "nombre": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+   "importe": 2124269440,
+   "importe_texto": "2.124 millones de euros",
+   "parte_del_total_pct": 0.77
+  },
+  {
+   "codigo": "24",
+   "nombre": "Ministerio de Cultura",
+   "importe": 1154517090,
+   "importe_texto": "1.155 millones de euros",
+   "parte_del_total_pct": 0.42
+  },
+  {
+   "codigo": "26",
+   "nombre": "Ministerio de Sanidad",
+   "importe": 1021787140,
+   "importe_texto": "1.022 millones de euros",
+   "parte_del_total_pct": 0.37
+  },
+  {
+   "codigo": "32",
+   "nombre": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+   "importe": 886632550,
+   "importe_texto": "887 millones de euros",
+   "parte_del_total_pct": 0.32
+  },
+  {
+   "codigo": "36",
+   "nombre": "Fondos de Compensación Interterritorial",
+   "importe": 582430000,
+   "importe_texto": "582 millones de euros",
+   "parte_del_total_pct": 0.21
+  },
+  {
+   "codigo": "29",
+   "nombre": "Ministerio de Derechos Sociales, Consumo y Agenda 2030",
+   "importe": 578759350,
+   "importe_texto": "579 millones de euros",
+   "parte_del_total_pct": 0.21
+  },
+  {
+   "codigo": "30",
+   "nombre": "Ministerio de Igualdad",
+   "importe": 511535260,
+   "importe_texto": "512 millones de euros",
+   "parte_del_total_pct": 0.18
+  },
+  {
+   "codigo": "22",
+   "nombre": "Ministerio de Política Territorial y Memoria Democrática",
+   "importe": 411419980,
+   "importe_texto": "411 millones de euros",
+   "parte_del_total_pct": 0.15
+  },
+  {
+   "codigo": "10",
+   "nombre": "Contratación Centralizada",
+   "importe": 317071700,
+   "importe_texto": "317 millones de euros",
+   "parte_del_total_pct": 0.11
+  },
+  {
+   "codigo": "02",
+   "nombre": "Cortes Generales",
+   "importe": 267982170,
+   "importe_texto": "268 millones de euros",
+   "parte_del_total_pct": 0.1
+  },
+  {
+   "codigo": "31",
+   "nombre": "Ministerio de Juventud e Infancia",
+   "importe": 203111120,
+   "importe_texto": "203 millones de euros",
+   "parte_del_total_pct": 0.07
+  },
+  {
+   "codigo": "03",
+   "nombre": "Tribunal de Cuentas",
+   "importe": 78372360,
+   "importe_texto": "78,4 millones de euros",
+   "parte_del_total_pct": 0.03
+  },
+  {
+   "codigo": "08",
+   "nombre": "Consejo General del Poder Judicial",
+   "importe": 78333800,
+   "importe_texto": "78,3 millones de euros",
+   "parte_del_total_pct": 0.03
+  },
+  {
+   "codigo": "04",
+   "nombre": "Tribunal Constitucional",
+   "importe": 30486000,
+   "importe_texto": "30,5 millones de euros",
+   "parte_del_total_pct": 0.01
+  },
+  {
+   "codigo": "05",
+   "nombre": "Consejo de Estado",
+   "importe": 14686840,
+   "importe_texto": "14,7 millones de euros",
+   "parte_del_total_pct": 0.01
+  },
+  {
+   "codigo": "01",
+   "nombre": "Casa de Su Majestad el Rey",
+   "importe": 8431150,
+   "importe_texto": "8,4 millones de euros",
+   "parte_del_total_pct": 0
+  }
+ ],
+ "textos": {
+  "aviso_al_comparar_anos": "Los totales de los años aprobados incluyen la Seguridad Social y los de los prorrogados no: entre unos y otros se compara `total_sin_seguridad_social`, nunca `total`. El de 2026 (277.088 millones de euros) se compara con los 282.253 millones de euros de la ley de 2023 sin la Seguridad Social, no con su total de 485.986 millones de euros. La prórroga no arrastra los créditos de actuaciones que terminaban en 2023, sobre todo de los fondos europeos de recuperación (artículo 38 de la Ley General Presupuestaria).",
+  "fuente": {
+   "nombre": "Secretaría de Estado de Presupuestos y Gastos, Ministerio de Hacienda",
+   "url": "https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Cuerpo.htm"
+  },
+  "enlace": "https://comovaespana.es/presupuestos/2026/",
+  "como_citar": "Presupuestos Generales del Estado de 2026. Fuente: Secretaría de Estado de Presupuestos y Gastos, Ministerio de Hacienda, vía ¿Cómo va España? (https://comovaespana.es/presupuestos/2026/)."
+ }
+}

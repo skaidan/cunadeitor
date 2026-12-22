@@ -8,7 +8,7 @@ import re
 import zoneinfo
 
 SECCIONES = [("Inicio", ""), ("Legislatura", "legislatura/"), ("Verificaciones", "verificaciones/"), ("Promesas", "promesas/"), ("Memoria", "memoria/"),
-             ("Titulares", "titulares/"), ("Semanal", "semanal/"), ("Calendario", "calendario.html"), ("Bolsillo", "bolsillo.html"), ("Votaciones", "votaciones.html"), ("A fondo", "fondo/"), ("Buscar", "buscar.html"),
+             ("Titulares", "titulares/"), ("Semanal", "semanal/"), ("Calendario", "calendario.html"), ("Bolsillo", "bolsillo.html"), ("Votaciones", "votaciones.html"), ("Presupuestos", "presupuestos.html"), ("A fondo", "fondo/"), ("Buscar", "buscar.html"),
              ("BOE", "boe.html"), ("Parámetros", "parametros.html"), ("Estado", "estado.html"), ("Informes anteriores", "informes/"), ("Metodología", "metodologia.html")]
 
 # (descripción, texto o línea, fondo, mínimo): el test calcula el ratio de contraste de cada par
