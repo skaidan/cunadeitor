@@ -37,6 +37,7 @@ PAGINAS = [  # (título, URL, contexto)
     ("BOE diario", "boe.html", "Disposiciones generales publicadas"),
     ("Parámetros oficiales", "parametros.html", "Salario mínimo, IPREM, pensiones, impuestos y más"),
     ("Presupuestos del Estado", "presupuestos.html", "Situación, gasto por políticas y por ministerios"),
+    ("Contratos y subvenciones", "contratos.html", "Contratación pública de los últimos 12 meses, mayores contratos y subvenciones"),
     ("Votaciones del Pleno", "votaciones.html", "Balance por grupo: derrotas, votaciones ajustadas y coincidencia"),
     ("El bolsillo", "bolsillo.html", "Inflación por tipo de hogar y comunidad, lo que ha subido la vida, salario mínimo y vivienda"),
     ("A fondo", "fondo/", "Inversión del Estado, embalses, electricidad, alimentos, zonas tensionadas, viviendas sin residentes y población"),

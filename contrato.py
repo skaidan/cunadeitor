@@ -25,6 +25,7 @@ import bolsillo
 import cunadeitor
 import desgloses
 import oficial
+import contratos
 import presupuestos
 
 REINTENTOS = 2
@@ -281,6 +282,8 @@ CONTRATO = [
              "votaciones[].diferencia_entre_si_y_no:int", "votaciones[].voto_de_cada_grupo:dict", "votaciones[].votos"), id="xvi"),
     # presupuestos.py (las claves salen de presupuestos.claves, las mismas que exige presupuestos.validar)
     E("presupuestos", "presupuestos_del_estado", {}, formas(*presupuestos.claves(presupuestos.LISTA_POLITICAS))),
+    # contratos.py (las claves salen de contratos.CLAVES, las mismas que exige contratos.validar)
+    *[E("contratos", "contratos_y_subvenciones", contratos.LLAMADAS[v], formas(*contratos.CLAVES[v]), id=v) for v in contratos.LLAMADAS],
     E("presupuestos", "presupuestos_del_estado", {"ver": "ministerios"}, formas(*presupuestos.claves(presupuestos.LISTA_MINISTERIOS)), id="ministerios"),
     # informes.py
     E("informes", "informes_de_organismos", {"dias": 120},

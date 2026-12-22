@@ -27,7 +27,7 @@ class Metodologia(unittest.TestCase):
     def test_sin_data_genera_las_diez_secciones_con_las_constantes(self):
         with tempfile.TemporaryDirectory() as t:
             html = self.generar(pathlib.Path(t))
-        for ancla in ("linea-base", "valoracion", "verificacion", "ia", "datos-guardados", "limitaciones", "bolsillo", "afondo", "presupuestos", "calendario", "accesibilidad", "fuentes"):
+        for ancla in ("linea-base", "valoracion", "verificacion", "ia", "datos-guardados", "limitaciones", "bolsillo", "afondo", "presupuestos", "contratos", "calendario", "accesibilidad", "fuentes"):
             self.assertIn(f'id="{ancla}"', html)
             self.assertIn(f'href="#{ancla}"', html)
         for texto in (oficial.fecha_es(L.BASE_DIA), oficial.fecha_es(L.BASE_LIMITE), oficial.fecha_es(oficial.BOE_DESDE),
