@@ -350514,5 +350514,3845 @@
    "comparado_con": "2023",
    "sentido": "sube"
   }
+ },
+ "subida-sueldo-siguen-trabajando": {
+  "periodo": "2025",
+  "valor": 6.2,
+  "texto": "6,2 % (2025)",
+  "serie": [
+   [
+    "2023",
+    7.9
+   ],
+   [
+    "2024",
+    7
+   ],
+   [
+    "2025",
+    6.2
+   ]
+  ],
+  "nombre": "Subida del salario anual de quienes siguen trabajando",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2020, cuando fue de -2,1 %.",
+   "corto": "Mínimo desde 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": -2.1,
+    "texto": "-2,1 % (2020)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,8 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "subida-sueldo-siguen-trabajando-18-25": {
+  "periodo": "2025",
+  "valor": 33.2,
+  "texto": "33,2 % (2025)",
+  "serie": [
+   [
+    "2023",
+    38.2
+   ],
+   [
+    "2024",
+    34.2
+   ],
+   [
+    "2025",
+    33.2
+   ]
+  ],
+  "nombre": "Subida del salario anual de quienes siguen trabajando, de 18 a 25 años",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2020, cuando fue de 11,4 %.",
+   "corto": "Mínimo desde 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": 11.4,
+    "texto": "11,4 % (2020)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 1,0 punto en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "subida-sueldo-siguen-trabajando-26-35": {
+  "periodo": "2025",
+  "valor": 11.4,
+  "texto": "11,4 % (2025)",
+  "serie": [
+   [
+    "2023",
+    13.9
+   ],
+   [
+    "2024",
+    12.3
+   ],
+   [
+    "2025",
+    11.4
+   ]
+  ],
+  "nombre": "Subida del salario anual de quienes siguen trabajando, de 26 a 35 años",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2020, cuando fue de 0,6 %.",
+   "corto": "Mínimo desde 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": 0.6,
+    "texto": "0,6 % (2020)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,9 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "subida-sueldo-siguen-trabajando-36-45": {
+  "periodo": "2025",
+  "valor": 6.7,
+  "texto": "6,7 % (2025)",
+  "serie": [
+   [
+    "2023",
+    8.4
+   ],
+   [
+    "2024",
+    7.5
+   ],
+   [
+    "2025",
+    6.7
+   ]
+  ],
+  "nombre": "Subida del salario anual de quienes siguen trabajando, de 36 a 45 años",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2020, cuando fue de -1,8 %.",
+   "corto": "Mínimo desde 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": -1.8,
+    "texto": "-1,8 % (2020)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,8 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "subida-sueldo-siguen-trabajando-46-55": {
+  "periodo": "2025",
+  "valor": 5.2,
+  "texto": "5,2 % (2025)",
+  "serie": [
+   [
+    "2023",
+    6.6
+   ],
+   [
+    "2024",
+    6
+   ],
+   [
+    "2025",
+    5.2
+   ]
+  ],
+  "nombre": "Subida del salario anual de quienes siguen trabajando, de 46 a 55 años",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2020, cuando fue de -2,3 %.",
+   "corto": "Mínimo desde 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": -2.3,
+    "texto": "-2,3 % (2020)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,8 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "subida-sueldo-siguen-trabajando-56-65": {
+  "periodo": "2025",
+  "valor": 1.1,
+  "texto": "1,1 % (2025)",
+  "serie": [
+   [
+    "2023",
+    2.1
+   ],
+   [
+    "2024",
+    1.5
+   ],
+   [
+    "2025",
+    1.1
+   ]
+  ],
+  "nombre": "Subida del salario anual de quienes siguen trabajando, de 56 a 65 años",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 0,9 %.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 0.9,
+    "texto": "0,9 % (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,4 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "nuevos-asalariados-hacienda": {
+  "periodo": "2025",
+  "valor": 1795969,
+  "texto": "1.795.969 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    1748842
+   ],
+   [
+    "2024",
+    1754471
+   ],
+   [
+    "2025",
+    1795969
+   ]
+  ],
+  "nombre": "Personas que empiezan a cobrar un salario",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2022, cuando fue de 1.909.343 personas.",
+   "corto": "Máximo desde 2022",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2022",
+    "periodo_texto": "2022",
+    "valor": 1909343,
+    "texto": "1.909.343 personas (2022)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,4 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "nuevos-asalariados-hacienda-pct": {
+  "periodo": "2025",
+  "valor": 8.8,
+  "texto": "8,8 % (2025)",
+  "serie": [
+   [
+    "2023",
+    9
+   ],
+   [
+    "2024",
+    8.8
+   ],
+   [
+    "2025",
+    8.8
+   ]
+  ],
+  "nombre": "Asalariados que el año anterior no lo eran",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2020, cuando fue de 6,1 %.",
+   "corto": "Mínimo desde 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": 6.1,
+    "texto": "6,1 % (2020)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sin cambios en un año",
+   "comparado_con": "2024",
+   "sentido": "igual"
+  }
+ },
+ "dejan-ser-asalariados-pct": {
+  "periodo": "2025",
+  "valor": 6.6,
+  "texto": "6,6 % (2025)",
+  "serie": [
+   [
+    "2023",
+    6.8
+   ],
+   [
+    "2024",
+    6.6
+   ],
+   [
+    "2025",
+    6.6
+   ]
+  ],
+  "nombre": "Asalariados que al año siguiente ya no cobran un salario",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2014. En 2024 se registró la misma cifra.",
+   "corto": "Mínimo de toda la serie (desde 2014) · compartido con 2024",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2014",
+   "serie_desde_texto": "2014",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sin cambios en un año",
+   "comparado_con": "2024",
+   "sentido": "igual"
+  }
+ },
+ "llegan-asalariados-otra-comunidad": {
+  "periodo": "2025",
+  "valor": 248105,
+  "texto": "248.105 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    234018
+   ],
+   [
+    "2024",
+    236848
+   ],
+   [
+    "2025",
+    248105
+   ]
+  ],
+  "nombre": "Asalariados que llegan de otra comunidad",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2020, cuando fue de 256.080 personas.",
+   "corto": "Máximo desde 2020",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": 256080,
+    "texto": "256.080 personas (2020)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,8 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-cambian-comunidad-pct": {
+  "periodo": "2025",
+  "valor": 1.24,
+  "texto": "1,24 % (2025)",
+  "serie": [
+   [
+    "2023",
+    1.23
+   ],
+   [
+    "2024",
+    1.22
+   ],
+   [
+    "2025",
+    1.24
+   ]
+  ],
+  "nombre": "Asalariados que se van a otra comunidad",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2020, cuando fue de 1,38 %.",
+   "corto": "Máximo desde 2020",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": 1.38,
+    "texto": "1,38 % (2020)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,02 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-cambian-provincia-pct": {
+  "periodo": "2025",
+  "valor": 1.72,
+  "texto": "1,72 % (2025)",
+  "serie": [
+   [
+    "2023",
+    1.73
+   ],
+   [
+    "2024",
+    1.7
+   ],
+   [
+    "2025",
+    1.72
+   ]
+  ],
+  "nombre": "Asalariados que se van a otra provincia",
+  "variacion_anual": {
+   "texto": "Sube 0,02 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-declarantes": {
+  "periodo": "2024",
+  "valor": 1773658,
+  "texto": "1.773.658 empresas (2024)",
+  "serie": [
+   [
+    "2023",
+    1738294
+   ],
+   [
+    "2024",
+    1773658
+   ]
+  ],
+  "nombre": "Empresas que declaran el impuesto sobre sociedades",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,0 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct": {
+  "periodo": "2024",
+  "valor": 52.3,
+  "texto": "52,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    51.3
+   ],
+   [
+    "2024",
+    52.3
+   ]
+  ],
+  "nombre": "Empresas que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,0 punto en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades": {
+  "periodo": "2024",
+  "valor": 367307,
+  "texto": "367.307,0 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    327014.3
+   ],
+   [
+    "2024",
+    367307
+   ]
+  ],
+  "nombre": "Beneficios de las empresas que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 12,3 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "perdidas-declaradas-sociedades": {
+  "periodo": "2024",
+  "valor": 84885.6,
+  "texto": "84.885,6 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    79366.8
+   ],
+   [
+    "2024",
+    84885.6
+   ]
+  ],
+  "nombre": "Pérdidas de las empresas que pierden dinero",
+  "variacion_anual": {
+   "texto": "Sube 7,0 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "impuesto-sociedades-importe": {
+  "periodo": "2024",
+  "valor": 54481.4,
+  "texto": "54.481,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    45910
+   ],
+   [
+    "2024",
+    54481.4
+   ]
+  ],
+  "nombre": "Impuesto de sociedades que corresponde a las empresas de cada año",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 18,7 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "impuesto-sociedades-sobre-beneficio-pct": {
+  "periodo": "2024",
+  "valor": 14.6,
+  "texto": "14,6 % (2024)",
+  "serie": [
+   [
+    "2023",
+    13.8
+   ],
+   [
+    "2024",
+    14.6
+   ]
+  ],
+  "nombre": "Impuesto de sociedades por cada 100 euros de beneficio",
+  "variacion_anual": {
+   "texto": "Sube 0,8 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-agricultura": {
+  "periodo": "2024",
+  "valor": 57.2,
+  "texto": "57,2 % (2024)",
+  "serie": [
+   [
+    "2023",
+    54.1
+   ],
+   [
+    "2024",
+    57.2
+   ]
+  ],
+  "nombre": "Empresas de la agricultura, la ganadería y la pesca que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,1 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-agricultura": {
+  "periodo": "2024",
+  "valor": 4145.7,
+  "texto": "4.145,7 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    3615.8
+   ],
+   [
+    "2024",
+    4145.7
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de la agricultura, la ganadería y la pesca que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 14,7 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-energia-agua": {
+  "periodo": "2024",
+  "valor": 40.8,
+  "texto": "40,8 % (2024)",
+  "serie": [
+   [
+    "2023",
+    44.1
+   ],
+   [
+    "2024",
+    40.8
+   ]
+  ],
+  "nombre": "Empresas de la energía, el agua y las minas que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2018.",
+   "corto": "Mínimo de toda la serie (desde 2018)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 3,3 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "beneficio-declarado-sociedades-energia-agua": {
+  "periodo": "2024",
+  "valor": 17660.3,
+  "texto": "17.660,3 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    20375.2
+   ],
+   [
+    "2024",
+    17660.3
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de la energía, el agua y las minas que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 14.841,5 millones €.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 14841.5,
+    "texto": "14.841,5 millones € (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 13,3 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "sociedades-con-beneficios-pct-industria": {
+  "periodo": "2024",
+  "valor": 60.7,
+  "texto": "60,7 % (2024)",
+  "serie": [
+   [
+    "2023",
+    59.9
+   ],
+   [
+    "2024",
+    60.7
+   ]
+  ],
+  "nombre": "Empresas de la industria que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,8 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-industria": {
+  "periodo": "2024",
+  "valor": 34055.8,
+  "texto": "34.055,8 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    28908.9
+   ],
+   [
+    "2024",
+    34055.8
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de la industria que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 17,8 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-construccion-inmobiliarias": {
+  "periodo": "2024",
+  "valor": 48.9,
+  "texto": "48,9 % (2024)",
+  "serie": [
+   [
+    "2023",
+    47.3
+   ],
+   [
+    "2024",
+    48.9
+   ]
+  ],
+  "nombre": "Empresas de la construcción y las inmobiliarias que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,6 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-construccion-inmobiliarias": {
+  "periodo": "2024",
+  "valor": 40495.3,
+  "texto": "40.495,3 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    33954.5
+   ],
+   [
+    "2024",
+    40495.3
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de la construcción y las inmobiliarias que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 19,3 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-comercio-transporte": {
+  "periodo": "2024",
+  "valor": 55.3,
+  "texto": "55,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    54.5
+   ],
+   [
+    "2024",
+    55.3
+   ]
+  ],
+  "nombre": "Empresas del comercio, los talleres y el transporte que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,8 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-comercio-transporte": {
+  "periodo": "2024",
+  "valor": 60000.4,
+  "texto": "60.000,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    58788.2
+   ],
+   [
+    "2024",
+    60000.4
+   ]
+  ],
+  "nombre": "Beneficios de las empresas del comercio, los talleres y el transporte que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,1 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-informacion-comunicaciones": {
+  "periodo": "2024",
+  "valor": 47.8,
+  "texto": "47,8 % (2024)",
+  "serie": [
+   [
+    "2023",
+    47.8
+   ],
+   [
+    "2024",
+    47.8
+   ]
+  ],
+  "nombre": "Empresas de la información y las comunicaciones que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018. En 2023 se registró la misma cifra.",
+   "corto": "Máximo de toda la serie (desde 2018) · compartido con 2023",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sin cambios en un año",
+   "comparado_con": "2023",
+   "sentido": "igual"
+  }
+ },
+ "beneficio-declarado-sociedades-informacion-comunicaciones": {
+  "periodo": "2024",
+  "valor": 9687.6,
+  "texto": "9.687,6 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    7204
+   ],
+   [
+    "2024",
+    9687.6
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de la información y las comunicaciones que ganan dinero",
+  "variacion_anual": {
+   "texto": "Sube 34,5 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-finanzas": {
+  "periodo": "2024",
+  "valor": 52.6,
+  "texto": "52,6 % (2024)",
+  "serie": [
+   [
+    "2023",
+    52.2
+   ],
+   [
+    "2024",
+    52.6
+   ]
+  ],
+  "nombre": "Empresas de las finanzas y los seguros que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 56,0 %.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 56,
+    "texto": "56,0 % (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,4 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-finanzas": {
+  "periodo": "2024",
+  "valor": 106680.9,
+  "texto": "106.680,9 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    89543.7
+   ],
+   [
+    "2024",
+    106680.9
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de las finanzas y los seguros que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 19,1 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-servicios-empresas": {
+  "periodo": "2024",
+  "valor": 52.9,
+  "texto": "52,9 % (2024)",
+  "serie": [
+   [
+    "2023",
+    52
+   ],
+   [
+    "2024",
+    52.9
+   ]
+  ],
+  "nombre": "Empresas de servicios a empresas que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,9 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-servicios-empresas": {
+  "periodo": "2024",
+  "valor": 72262.4,
+  "texto": "72.262,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    66475
+   ],
+   [
+    "2024",
+    72262.4
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de servicios a empresas que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,7 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-servicios-sociales": {
+  "periodo": "2024",
+  "valor": 58.4,
+  "texto": "58,4 % (2024)",
+  "serie": [
+   [
+    "2023",
+    56.9
+   ],
+   [
+    "2024",
+    58.4
+   ]
+  ],
+  "nombre": "Empresas de la educación, la sanidad y los servicios sociales que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,5 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-servicios-sociales": {
+  "periodo": "2024",
+  "valor": 5556.4,
+  "texto": "5.556,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    4686.7
+   ],
+   [
+    "2024",
+    5556.4
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de la educación, la sanidad y los servicios sociales que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 18,6 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-servicios-personales-ocio": {
+  "periodo": "2024",
+  "valor": 48.5,
+  "texto": "48,5 % (2024)",
+  "serie": [
+   [
+    "2023",
+    47.1
+   ],
+   [
+    "2024",
+    48.5
+   ]
+  ],
+  "nombre": "Empresas de la hostelería, el ocio y los servicios personales que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,4 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-servicios-personales-ocio": {
+  "periodo": "2024",
+  "valor": 16762.4,
+  "texto": "16.762,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    13462.2
+   ],
+   [
+    "2024",
+    16762.4
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de la hostelería, el ocio y los servicios personales que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 24,5 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-sin-asalariados": {
+  "periodo": "2024",
+  "valor": 28.3,
+  "texto": "28,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    27.5
+   ],
+   [
+    "2024",
+    28.3
+   ]
+  ],
+  "nombre": "Empresas sin asalariados que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,8 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-sin-asalariados": {
+  "periodo": "2024",
+  "valor": 78225.3,
+  "texto": "78.225,3 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    70964.4
+   ],
+   [
+    "2024",
+    78225.3
+   ]
+  ],
+  "nombre": "Beneficios de las empresas sin asalariados que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 10,2 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-1-9-trabajadores": {
+  "periodo": "2024",
+  "valor": 70.1,
+  "texto": "70,1 % (2024)",
+  "serie": [
+   [
+    "2023",
+    68.8
+   ],
+   [
+    "2024",
+    70.1
+   ]
+  ],
+  "nombre": "Empresas de 1 a 9 trabajadores que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,3 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-1-9-trabajadores": {
+  "periodo": "2024",
+  "valor": 58428.4,
+  "texto": "58.428,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    50328.8
+   ],
+   [
+    "2024",
+    58428.4
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de 1 a 9 trabajadores que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 16,1 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-10-99-trabajadores": {
+  "periodo": "2024",
+  "valor": 84.4,
+  "texto": "84,4 % (2024)",
+  "serie": [
+   [
+    "2023",
+    83.6
+   ],
+   [
+    "2024",
+    84.4
+   ]
+  ],
+  "nombre": "Empresas de 10 a 99 trabajadores que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,8 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-10-99-trabajadores": {
+  "periodo": "2024",
+  "valor": 76733.3,
+  "texto": "76.733,3 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    70164.7
+   ],
+   [
+    "2024",
+    76733.3
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de 10 a 99 trabajadores que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 9,4 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-100-250-trabajadores": {
+  "periodo": "2024",
+  "valor": 82.5,
+  "texto": "82,5 % (2024)",
+  "serie": [
+   [
+    "2023",
+    81.4
+   ],
+   [
+    "2024",
+    82.5
+   ]
+  ],
+  "nombre": "Empresas de 100 a 250 trabajadores que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,1 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-100-250-trabajadores": {
+  "periodo": "2024",
+  "valor": 33045.2,
+  "texto": "33.045,2 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    27677.5
+   ],
+   [
+    "2024",
+    33045.2
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de 100 a 250 trabajadores que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 19,4 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "sociedades-con-beneficios-pct-mas-250-trabajadores": {
+  "periodo": "2024",
+  "valor": 81.6,
+  "texto": "81,6 % (2024)",
+  "serie": [
+   [
+    "2023",
+    80.8
+   ],
+   [
+    "2024",
+    81.6
+   ]
+  ],
+  "nombre": "Empresas de más de 250 trabajadores que cierran el año con beneficios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,8 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "beneficio-declarado-sociedades-mas-250-trabajadores": {
+  "periodo": "2024",
+  "valor": 120874.9,
+  "texto": "120.874,9 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    107878.9
+   ],
+   [
+    "2024",
+    120874.9
+   ]
+  ],
+  "nombre": "Beneficios de las empresas de más de 250 trabajadores que ganan dinero",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2018.",
+   "corto": "Máximo de toda la serie (desde 2018)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2018",
+   "serie_desde_texto": "2018",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 12,0 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declaraciones-renta": {
+  "periodo": "2024",
+  "valor": 24628279,
+  "texto": "24.628.279 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    23987211
+   ],
+   [
+    "2024",
+    24628279
+   ]
+  ],
+  "nombre": "Declaraciones de la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,7 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declaraciones-renta-mujeres-pct": {
+  "periodo": "2024",
+  "valor": 46.8,
+  "texto": "46,8 % (2024)",
+  "serie": [
+   [
+    "2023",
+    46.5
+   ],
+   [
+    "2024",
+    46.8
+   ]
+  ],
+  "nombre": "Declaraciones de la renta que presentan mujeres",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,3 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declaraciones-renta-con-hijos-pct": {
+  "periodo": "2024",
+  "valor": 35.2,
+  "texto": "35,2 % (2024)",
+  "serie": [
+   [
+    "2023",
+    35.9
+   ],
+   [
+    "2024",
+    35.2
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con hijos",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2009.",
+   "corto": "Mínimo de toda la serie (desde 2009)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,7 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "declaraciones-renta-conjuntas-pct": {
+  "periodo": "2024",
+  "valor": 12,
+  "texto": "12,0 % (2024)",
+  "serie": [
+   [
+    "2023",
+    12.7
+   ],
+   [
+    "2024",
+    12
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con reducción por ser conjuntas",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2009.",
+   "corto": "Mínimo de toda la serie (desde 2009)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,7 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "declaraciones-renta-sin-impuesto-pct": {
+  "periodo": "2024",
+  "valor": 30.5,
+  "texto": "30,5 % (2024)",
+  "serie": [
+   [
+    "2023",
+    30.6
+   ],
+   [
+    "2024",
+    30.5
+   ]
+  ],
+  "nombre": "Declaraciones de la renta a las que no les toca pagar IRPF",
+  "variacion_anual": {
+   "texto": "Baja 0,1 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "base-imponible-media-renta": {
+  "periodo": "2024",
+  "valor": 27839,
+  "texto": "27.839 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    25807
+   ],
+   [
+    "2024",
+    27839
+   ]
+  ],
+  "nombre": "Lo que tributa de media cada declaración de la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 7,9 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declaraciones-renta-a-pagar-pct": {
+  "periodo": "2024",
+  "valor": 28.1,
+  "texto": "28,1 % (2024)",
+  "serie": [
+   [
+    "2023",
+    25.8
+   ],
+   [
+    "2024",
+    28.1
+   ]
+  ],
+  "nombre": "Declaraciones de la renta que salen a pagar",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 30,3 %.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 30.3,
+    "texto": "30,3 % (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,3 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "importe-renta-a-pagar": {
+  "periodo": "2024",
+  "valor": 20692.4,
+  "texto": "20.692,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    16857.4
+   ],
+   [
+    "2024",
+    20692.4
+   ]
+  ],
+  "nombre": "Lo que hay que pagar en la declaración de la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2015.",
+   "corto": "Máximo de toda la serie (desde 2015)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2015",
+   "serie_desde_texto": "2015",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 22,7 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "media-renta-a-pagar": {
+  "periodo": "2024",
+  "valor": 2994,
+  "texto": "2.994 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    2719
+   ],
+   [
+    "2024",
+    2994
+   ]
+  ],
+  "nombre": "Lo que hay que pagar de media en cada declaración de la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2015.",
+   "corto": "Máximo de toda la serie (desde 2015)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2015",
+   "serie_desde_texto": "2015",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 10,1 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declaraciones-renta-a-devolver-pct": {
+  "periodo": "2024",
+  "valor": 65.1,
+  "texto": "65,1 % (2024)",
+  "serie": [
+   [
+    "2023",
+    67.6
+   ],
+   [
+    "2024",
+    65.1
+   ]
+  ],
+  "nombre": "Declaraciones de la renta que salen a devolver",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 62,9 %.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 62.9,
+    "texto": "62,9 % (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 2,5 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "importe-renta-a-devolver": {
+  "periodo": "2024",
+  "valor": 13714.4,
+  "texto": "13.714,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    13462.6
+   ],
+   [
+    "2024",
+    13714.4
+   ]
+  ],
+  "nombre": "Lo que devuelve Hacienda en la declaración de la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2015.",
+   "corto": "Máximo de toda la serie (desde 2015)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2015",
+   "serie_desde_texto": "2015",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,9 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "media-renta-a-devolver": {
+  "periodo": "2024",
+  "valor": 856,
+  "texto": "856 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    830
+   ],
+   [
+    "2024",
+    856
+   ]
+  ],
+  "nombre": "Lo que devuelve Hacienda de media en cada declaración de la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2015.",
+   "corto": "Máximo de toda la serie (desde 2015)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2015",
+   "serie_desde_texto": "2015",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,1 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-planes-pensiones": {
+  "periodo": "2024",
+  "valor": 2963394,
+  "texto": "2.963.394 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    2640724
+   ],
+   [
+    "2024",
+    2963394
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con aportaciones a planes de pensiones",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2012, cuando fue de 3.125.439 declaraciones.",
+   "corto": "Máximo desde 2012",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2012",
+    "periodo_texto": "2012",
+    "valor": 3125439,
+    "texto": "3.125.439 declaraciones (2012)"
+   },
+   "anos": 12,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 12,2 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "aportaciones-planes-pensiones-renta": {
+  "periodo": "2024",
+  "valor": 3589.9,
+  "texto": "3.589,9 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    3305.4
+   ],
+   [
+    "2024",
+    3589.9
+   ]
+  ],
+  "nombre": "Dinero que se mete en planes de pensiones, según la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 3.696,2 millones €.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 3696.2,
+    "texto": "3.696,2 millones € (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,6 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "aportacion-media-plan-pensiones": {
+  "periodo": "2024",
+  "valor": 1211,
+  "texto": "1.211 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    1252
+   ],
+   [
+    "2024",
+    1211
+   ]
+  ],
+  "nombre": "Aportación media a un plan de pensiones, según la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2009.",
+   "corto": "Mínimo de toda la serie (desde 2009)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 3,3 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "declarantes-ahorros-renta": {
+  "periodo": "2024",
+  "valor": 10774748,
+  "texto": "10.774.748 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    9775317
+   ],
+   [
+    "2024",
+    10774748
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con intereses, dividendos o seguros de ahorro",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2018, cuando fue de 10.935.243 declaraciones.",
+   "corto": "Máximo desde 2018",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2018",
+    "periodo_texto": "2018",
+    "valor": 10935243,
+    "texto": "10.935.243 declaraciones (2018)"
+   },
+   "anos": 6,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 10,2 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "rendimientos-ahorro-renta": {
+  "periodo": "2024",
+  "valor": 30005.8,
+  "texto": "30.005,8 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    20552.7
+   ],
+   [
+    "2024",
+    30005.8
+   ]
+  ],
+  "nombre": "Intereses y dividendos que se declaran en la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 46,0 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "rendimiento-medio-ahorro-renta": {
+  "periodo": "2024",
+  "valor": 2785,
+  "texto": "2.785 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    2103
+   ],
+   [
+    "2024",
+    2785
+   ]
+  ],
+  "nombre": "Intereses y dividendos por declaración que los tiene",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 32,4 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-alquileres-renta": {
+  "periodo": "2024",
+  "valor": 3262026,
+  "texto": "3.262.026 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    3142656
+   ],
+   [
+    "2024",
+    3262026
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con ingresos por alquilar inmuebles",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2016.",
+   "corto": "Máximo de toda la serie (desde 2016)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2016",
+   "serie_desde_texto": "2016",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,8 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "ingresos-alquileres-renta": {
+  "periodo": "2024",
+  "valor": 32348.7,
+  "texto": "32.348,7 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    29502.4
+   ],
+   [
+    "2024",
+    32348.7
+   ]
+  ],
+  "nombre": "Alquileres que cobran los caseros particulares, según la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2016.",
+   "corto": "Máximo de toda la serie (desde 2016)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2016",
+   "serie_desde_texto": "2016",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 9,6 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "ingreso-medio-alquileres-renta": {
+  "periodo": "2024",
+  "valor": 9917,
+  "texto": "9.917 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    9388
+   ],
+   [
+    "2024",
+    9917
+   ]
+  ],
+  "nombre": "Alquileres que cobra al año cada casero, según la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2016.",
+   "corto": "Máximo de toda la serie (desde 2016)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2016",
+   "serie_desde_texto": "2016",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,6 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-actividades-economicas-renta": {
+  "periodo": "2024",
+  "valor": 3001342,
+  "texto": "3.001.342 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    2960730
+   ],
+   [
+    "2024",
+    3001342
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con ingresos de un negocio o como autónomo",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2014, cuando fue de 3.051.759 declaraciones.",
+   "corto": "Máximo desde 2014",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2014",
+    "periodo_texto": "2014",
+    "valor": 3051759,
+    "texto": "3.051.759 declaraciones (2014)"
+   },
+   "anos": 10,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,4 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "rendimiento-medio-actividades-economicas-renta": {
+  "periodo": "2024",
+  "valor": 16427,
+  "texto": "16.427 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    14826
+   ],
+   [
+    "2024",
+    16427
+   ]
+  ],
+  "nombre": "Lo que declaran ganar de media los negocios y autónomos en la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 10,8 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-cuota-sindical": {
+  "periodo": "2024",
+  "valor": 2277868,
+  "texto": "2.277.868 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    2227176
+   ],
+   [
+    "2024",
+    2277868
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con cuotas a un sindicato",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2013.",
+   "corto": "Máximo de toda la serie (desde 2013)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2013",
+   "serie_desde_texto": "2013",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,3 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "cuotas-sindicales-renta": {
+  "periodo": "2024",
+  "valor": 337.2,
+  "texto": "337,2 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    318.2
+   ],
+   [
+    "2024",
+    337.2
+   ]
+  ],
+  "nombre": "Cuotas a sindicatos que se declaran en la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2013.",
+   "corto": "Máximo de toda la serie (desde 2013)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2013",
+   "serie_desde_texto": "2013",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 6,0 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "cuota-sindical-media": {
+  "periodo": "2024",
+  "valor": 148,
+  "texto": "148 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    143
+   ],
+   [
+    "2024",
+    148
+   ]
+  ],
+  "nombre": "Cuota media a un sindicato, según la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2013.",
+   "corto": "Máximo de toda la serie (desde 2013)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2013",
+   "serie_desde_texto": "2013",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,5 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-cuota-colegio-profesional": {
+  "periodo": "2024",
+  "valor": 796008,
+  "texto": "796.008 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    772473
+   ],
+   [
+    "2024",
+    796008
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con cuotas a un colegio profesional",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2013.",
+   "corto": "Máximo de toda la serie (desde 2013)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2013",
+   "serie_desde_texto": "2013",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,0 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "cuota-media-colegio-profesional": {
+  "periodo": "2024",
+  "valor": 244,
+  "texto": "244 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    245
+   ],
+   [
+    "2024",
+    244
+   ]
+  ],
+  "nombre": "Cuota media a un colegio profesional, según la renta",
+  "variacion_anual": {
+   "texto": "Baja 0,4 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "declarantes-pension-alimentos-hijos": {
+  "periodo": "2024",
+  "valor": 385879,
+  "texto": "385.879 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    364746
+   ],
+   [
+    "2024",
+    385879
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con pensión de alimentos a los hijos",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,8 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "pension-alimentos-media-hijos": {
+  "periodo": "2024",
+  "valor": 4638,
+  "texto": "4.638 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    4696
+   ],
+   [
+    "2024",
+    4638
+   ]
+  ],
+  "nombre": "Pensión de alimentos media a los hijos, según la renta",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2009.",
+   "corto": "Mínimo de toda la serie (desde 2009)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 1,2 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "declarantes-deduccion-vivienda": {
+  "periodo": "2024",
+  "valor": 2593332,
+  "texto": "2.593.332 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    2796781
+   ],
+   [
+    "2024",
+    2593332
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con deducción por la compra de la vivienda",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2009.",
+   "corto": "Mínimo de toda la serie (desde 2009)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 7,3 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "deduccion-vivienda-importe": {
+  "periodo": "2024",
+  "valor": 2063.4,
+  "texto": "2.063,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    2153.2
+   ],
+   [
+    "2024",
+    2063.4
+   ]
+  ],
+  "nombre": "Lo que se ahorra en la renta por la deducción por la compra de la vivienda",
+  "variacion_anual": {
+   "texto": "Baja 4,2 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "declarantes-deducciones-autonomicas": {
+  "periodo": "2024",
+  "valor": 3424461,
+  "texto": "3.424.461 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    3267486
+   ],
+   [
+    "2024",
+    3424461
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con deducciones de su comunidad autónoma",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,8 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "deducciones-autonomicas-importe": {
+  "periodo": "2024",
+  "valor": 1044.7,
+  "texto": "1.044,7 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    944.3
+   ],
+   [
+    "2024",
+    1044.7
+   ]
+  ],
+  "nombre": "Lo que se ahorra en la renta por las deducciones de las comunidades autónomas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 10,6 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-deduccion-maternidad": {
+  "periodo": "2024",
+  "valor": 796576,
+  "texto": "796.576 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    808611
+   ],
+   [
+    "2024",
+    796576
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con deducción por maternidad",
+  "variacion_anual": {
+   "texto": "Baja 1,5 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "deduccion-maternidad-importe": {
+  "periodo": "2024",
+  "valor": 784.4,
+  "texto": "784,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    804.7
+   ],
+   [
+    "2024",
+    784.4
+   ]
+  ],
+  "nombre": "Lo que se ahorra en la renta por la deducción por maternidad",
+  "variacion_anual": {
+   "texto": "Baja 2,5 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "declarantes-deduccion-guarderia": {
+  "periodo": "2024",
+  "valor": 437645,
+  "texto": "437.645 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    430116
+   ],
+   [
+    "2024",
+    437645
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con ayuda por gastos de guardería",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2019, cuando fue de 451.433 declaraciones.",
+   "corto": "Máximo desde 2019",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2019",
+    "periodo_texto": "2019",
+    "valor": 451433,
+    "texto": "451.433 declaraciones (2019)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,8 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "deduccion-guarderia-media": {
+  "periodo": "2024",
+  "valor": 575,
+  "texto": "575 € al año (2024)",
+  "serie": [
+   [
+    "2023",
+    577
+   ],
+   [
+    "2024",
+    575
+   ]
+  ],
+  "nombre": "Ayuda media por gastos de guardería en la renta",
+  "variacion_anual": {
+   "texto": "Baja 0,3 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "declarantes-deduccion-familia-numerosa": {
+  "periodo": "2024",
+  "valor": 1003571,
+  "texto": "1.003.571 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    956401
+   ],
+   [
+    "2024",
+    1003571
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con deducción por familia numerosa",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2015.",
+   "corto": "Máximo de toda la serie (desde 2015)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2015",
+   "serie_desde_texto": "2015",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,9 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "deduccion-familia-numerosa-importe": {
+  "periodo": "2024",
+  "valor": 1004.9,
+  "texto": "1.004,9 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    961.7
+   ],
+   [
+    "2024",
+    1004.9
+   ]
+  ],
+  "nombre": "Lo que se ahorra en la renta por la deducción por familia numerosa",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2015.",
+   "corto": "Máximo de toda la serie (desde 2015)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2015",
+   "serie_desde_texto": "2015",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,5 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-deduccion-hijo-discapacidad": {
+  "periodo": "2024",
+  "valor": 449058,
+  "texto": "449.058 declaraciones (2024)",
+  "serie": [
+   [
+    "2023",
+    421349
+   ],
+   [
+    "2024",
+    449058
+   ]
+  ],
+  "nombre": "Declaraciones de la renta con deducción por un hijo con discapacidad",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2015.",
+   "corto": "Máximo de toda la serie (desde 2015)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2015",
+   "serie_desde_texto": "2015",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 6,6 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-iva": {
+  "periodo": "2025",
+  "valor": 4007609,
+  "texto": "4.007.609 declarantes (2025)",
+  "serie": [
+   [
+    "2023",
+    3874802
+   ],
+   [
+    "2024",
+    3943094
+   ],
+   [
+    "2025",
+    4007609
+   ]
+  ],
+  "nombre": "Empresas y autónomos que declaran el IVA",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,6 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-iva-empresas": {
+  "periodo": "2025",
+  "valor": 2847535,
+  "texto": "2.847.535 declarantes (2025)",
+  "serie": [
+   [
+    "2023",
+    2739419
+   ],
+   [
+    "2024",
+    2798319
+   ],
+   [
+    "2025",
+    2847535
+   ]
+  ],
+  "nombre": "Negocios que declaran el IVA",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,8 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-iva-profesionales": {
+  "periodo": "2025",
+  "valor": 663603,
+  "texto": "663.603 declarantes (2025)",
+  "serie": [
+   [
+    "2023",
+    632532
+   ],
+   [
+    "2024",
+    644841
+   ],
+   [
+    "2025",
+    663603
+   ]
+  ],
+  "nombre": "Profesionales que declaran el IVA",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,9 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-iva-arrendadores": {
+  "periodo": "2025",
+  "valor": 146821,
+  "texto": "146.821 declarantes (2025)",
+  "serie": [
+   [
+    "2023",
+    162719
+   ],
+   [
+    "2024",
+    156041
+   ],
+   [
+    "2025",
+    146821
+   ]
+  ],
+  "nombre": "Propietarios que alquilan locales y declaran el IVA",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2011.",
+   "corto": "Mínimo de toda la serie (desde 2011)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 5,9 % en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "declarantes-iva-agricultores": {
+  "periodo": "2025",
+  "valor": 117319,
+  "texto": "117.319 declarantes (2025)",
+  "serie": [
+   [
+    "2023",
+    116636
+   ],
+   [
+    "2024",
+    116853
+   ],
+   [
+    "2025",
+    117319
+   ]
+  ],
+  "nombre": "Agricultores y ganaderos que declaran el IVA",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 118.243 declarantes.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 118243,
+    "texto": "118.243 declarantes (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,4 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-iva-modulos": {
+  "periodo": "2025",
+  "valor": 220916,
+  "texto": "220.916 declarantes (2025)",
+  "serie": [
+   [
+    "2023",
+    210131
+   ],
+   [
+    "2024",
+    215538
+   ],
+   [
+    "2025",
+    220916
+   ]
+  ],
+  "nombre": "Autónomos que pagan el IVA por módulos",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2015, cuando fue de 255.196 declarantes.",
+   "corto": "Máximo desde 2015",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2015",
+    "periodo_texto": "2015",
+    "valor": 255196,
+    "texto": "255.196 declarantes (2015)"
+   },
+   "anos": 10,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,5 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "ventas-con-iva": {
+  "periodo": "2025",
+  "valor": 2293353,
+  "texto": "2.293.353 millones € (2025)",
+  "serie": [
+   [
+    "2023",
+    2090776
+   ],
+   [
+    "2024",
+    2155170
+   ],
+   [
+    "2025",
+    2293353
+   ]
+  ],
+  "nombre": "Ventas con IVA que declaran las empresas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 6,4 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "ventas-iva-superreducido-pct": {
+  "periodo": "2025",
+  "valor": 9.3,
+  "texto": "9,3 % (2025)",
+  "serie": [
+   [
+    "2023",
+    8.2
+   ],
+   [
+    "2024",
+    8.8
+   ],
+   [
+    "2025",
+    9.3
+   ]
+  ],
+  "nombre": "Ventas al IVA del 4 % o menos",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,5 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "ventas-iva-reducido-pct": {
+  "periodo": "2025",
+  "valor": 21.2,
+  "texto": "21,2 % (2025)",
+  "serie": [
+   [
+    "2023",
+    23.2
+   ],
+   [
+    "2024",
+    22.6
+   ],
+   [
+    "2025",
+    21.2
+   ]
+  ],
+  "nombre": "Ventas al IVA reducido (10 %)",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2022, cuando fue de 21,0 %.",
+   "corto": "Mínimo desde 2022",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2022",
+    "periodo_texto": "2022",
+    "valor": 21,
+    "texto": "21,0 % (2022)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 1,4 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "ventas-iva-general-pct": {
+  "periodo": "2025",
+  "valor": 69.4,
+  "texto": "69,4 % (2025)",
+  "serie": [
+   [
+    "2023",
+    68.7
+   ],
+   [
+    "2024",
+    68.7
+   ],
+   [
+    "2025",
+    69.4
+   ]
+  ],
+  "nombre": "Ventas al IVA general (21 %)",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2022, cuando fue de 70,7 %.",
+   "corto": "Máximo desde 2022",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2022",
+    "periodo_texto": "2022",
+    "valor": 70.7,
+    "texto": "70,7 % (2022)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,7 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "recargo-equivalencia-iva": {
+  "periodo": "2025",
+  "valor": 651,
+  "texto": "651 millones € (2025)",
+  "serie": [
+   [
+    "2023",
+    614
+   ],
+   [
+    "2024",
+    625
+   ],
+   [
+    "2025",
+    651
+   ]
+  ],
+  "nombre": "Recargo de equivalencia que pagan los comercios",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,2 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "iva-devuelto": {
+  "periodo": "2025",
+  "valor": 30765,
+  "texto": "30.765 millones € (2025)",
+  "serie": [
+   [
+    "2023",
+    29194
+   ],
+   [
+    "2024",
+    29800
+   ],
+   [
+    "2025",
+    30765
+   ]
+  ],
+  "nombre": "IVA que piden de vuelta las empresas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2022, cuando fue de 30.788 millones €.",
+   "corto": "Máximo desde 2022",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2022",
+    "periodo_texto": "2022",
+    "valor": 30788,
+    "texto": "30.788 millones € (2022)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,2 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "cerveza-consumo": {
+  "periodo": "2025",
+  "valor": 3968,
+  "texto": "3.968 millones de litros (2025)",
+  "serie": [
+   [
+    "2023",
+    4045
+   ],
+   [
+    "2024",
+    4035
+   ],
+   [
+    "2025",
+    3968
+   ]
+  ],
+  "nombre": "Cerveza que se consume en España",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 3.821 millones de litros.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 3821,
+    "texto": "3.821 millones de litros (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 1,7 % en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "bebidas-espirituosas-consumo": {
+  "periodo": "2025",
+  "valor": 254.6,
+  "texto": "254,6 millones de litros (2025)",
+  "serie": [
+   [
+    "2023",
+    262.1
+   ],
+   [
+    "2024",
+    258.6
+   ],
+   [
+    "2025",
+    254.6
+   ]
+  ],
+  "nombre": "Ginebra, ron, whisky y otros licores que se consumen en España",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 238,4 millones de litros.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 238.4,
+    "texto": "238,4 millones de litros (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 1,5 % en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "cigarrillos-cajetillas": {
+  "periodo": "2025",
+  "valor": 1959,
+  "texto": "1.959 millones de cajetillas (2025)",
+  "serie": [
+   [
+    "2023",
+    1995
+   ],
+   [
+    "2024",
+    2046
+   ],
+   [
+    "2025",
+    1959
+   ]
+  ],
+  "nombre": "Cajetillas de tabaco que se venden",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 1.942 millones de cajetillas.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 1942,
+    "texto": "1.942 millones de cajetillas (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 4,3 % en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "tabaco-liar-consumo": {
+  "periodo": "2025",
+  "valor": 5949,
+  "texto": "5.949 toneladas (2025)",
+  "serie": [
+   [
+    "2023",
+    6053
+   ],
+   [
+    "2024",
+    6134
+   ],
+   [
+    "2025",
+    5949
+   ]
+  ],
+  "nombre": "Tabaco de liar que se vende",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 5.747 toneladas.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 5747,
+    "texto": "5.747 toneladas (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 3,0 % en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "precio-cajetilla-tabaco": {
+  "periodo": "2025",
+  "valor": 5.36,
+  "texto": "5,36 € (2025)",
+  "serie": [
+   [
+    "2023",
+    4.88
+   ],
+   [
+    "2024",
+    5.06
+   ],
+   [
+    "2025",
+    5.36
+   ]
+  ],
+  "nombre": "Precio medio de una cajetilla de tabaco",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 1995.",
+   "corto": "Máximo de toda la serie (desde 1995)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "1995",
+   "serie_desde_texto": "1995",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,9 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "impuestos-cajetilla-tabaco-pct": {
+  "periodo": "2025",
+  "valor": 77.9,
+  "texto": "77,9 % (2025)",
+  "serie": [
+   [
+    "2023",
+    77.9
+   ],
+   [
+    "2024",
+    77.5
+   ],
+   [
+    "2025",
+    77.9
+   ]
+  ],
+  "nombre": "Parte del precio de una cajetilla de tabaco que son impuestos",
+  "variacion_anual": {
+   "texto": "Sube 0,4 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "impuestos-gasolina-litro": {
+  "periodo": "2025",
+  "valor": 0.733,
+  "texto": "0,733 €/litro (2025)",
+  "serie": [
+   [
+    "2023",
+    0.758
+   ],
+   [
+    "2024",
+    0.748
+   ],
+   [
+    "2025",
+    0.733
+   ]
+  ],
+  "nombre": "Impuestos que se pagan por cada litro de gasolina",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 0,716 €/litro.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 0.716,
+    "texto": "0,716 €/litro (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 2,0 % en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "impuestos-gasolina-pct": {
+  "periodo": "2025",
+  "valor": 49.1,
+  "texto": "49,1 % (2025)",
+  "serie": [
+   [
+    "2023",
+    46.3
+   ],
+   [
+    "2024",
+    47.4
+   ],
+   [
+    "2025",
+    49.1
+   ]
+  ],
+  "nombre": "Parte del precio de la gasolina que son impuestos",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 51,4 %.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 51.4,
+    "texto": "51,4 % (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,7 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "impuestos-gasoleo-litro": {
+  "periodo": "2025",
+  "valor": 0.626,
+  "texto": "0,626 €/litro (2025)",
+  "serie": [
+   [
+    "2023",
+    0.649
+   ],
+   [
+    "2024",
+    0.634
+   ],
+   [
+    "2025",
+    0.626
+   ]
+  ],
+  "nombre": "Impuestos que se pagan por cada litro de gasóleo",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 0,596 €/litro.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 0.596,
+    "texto": "0,596 €/litro (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 1,3 % en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "impuestos-gasoleo-pct": {
+  "periodo": "2025",
+  "valor": 44,
+  "texto": "44,0 % (2025)",
+  "serie": [
+   [
+    "2023",
+    41.7
+   ],
+   [
+    "2024",
+    43.1
+   ],
+   [
+    "2025",
+    44
+   ]
+  ],
+  "nombre": "Parte del precio del gasóleo que son impuestos",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 47,7 %.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 47.7,
+    "texto": "47,7 % (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,9 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "devolucion-gasoleo-transportistas": {
+  "periodo": "2025",
+  "valor": 351.3,
+  "texto": "351,3 millones € (2025)",
+  "serie": [
+   [
+    "2023",
+    336.1
+   ],
+   [
+    "2024",
+    359
+   ],
+   [
+    "2025",
+    351.3
+   ]
+  ],
+  "nombre": "Lo que Hacienda devuelve a los transportistas por el gasóleo",
+  "variacion_anual": {
+   "texto": "Baja 2,1 % en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "devolucion-gasoleo-agricultores": {
+  "periodo": "2025",
+  "valor": 65.1,
+  "texto": "65,1 millones € (2025)",
+  "serie": [
+   [
+    "2023",
+    84.2
+   ],
+   [
+    "2024",
+    70.7
+   ],
+   [
+    "2025",
+    65.1
+   ]
+  ],
+  "nombre": "Lo que Hacienda devuelve a los agricultores y ganaderos por el gasóleo",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2007.",
+   "corto": "Mínimo de toda la serie (desde 2007)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2007",
+   "serie_desde_texto": "2007",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 7,9 % en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "precio-coche-nuevo-sin-impuestos": {
+  "periodo": "2025",
+  "valor": 23188,
+  "texto": "23.188 € (2025)",
+  "serie": [
+   [
+    "2023",
+    22931
+   ],
+   [
+    "2024",
+    23002
+   ],
+   [
+    "2025",
+    23188
+   ]
+  ],
+  "nombre": "Precio medio de un coche nuevo, sin impuestos",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008",
+   "serie_desde_texto": "2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,8 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "impuesto-matriculacion-medio-pct": {
+  "periodo": "2025",
+  "valor": 2.6,
+  "texto": "2,60 % (2025)",
+  "serie": [
+   [
+    "2023",
+    3.2
+   ],
+   [
+    "2024",
+    3.21
+   ],
+   [
+    "2025",
+    2.6
+   ]
+  ],
+  "nombre": "Impuesto de matriculación que paga de media un coche",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2020, cuando fue de 2,03 %.",
+   "corto": "Mínimo desde 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": 2.03,
+    "texto": "2,03 % (2020)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,61 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "coches-sin-impuesto-matriculacion-pct": {
+  "periodo": "2025",
+  "valor": 55.1,
+  "texto": "55,1 % (2025)",
+  "serie": [
+   [
+    "2023",
+    45.1
+   ],
+   [
+    "2024",
+    45.1
+   ],
+   [
+    "2025",
+    55.1
+   ]
+  ],
+  "nombre": "Coches nuevos que no pagan impuesto de matriculación",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 61,0 %.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 61,
+    "texto": "61,0 % (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 10,0 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "pisos-vendidos-particulares": {
+  "periodo": "2024",
+  "valor": 362616,
+  "texto": "362.616 viviendas (2024)",
+  "serie": [
+   [
+    "2024",
+    362616
+   ]
+  ],
+  "nombre": "Viviendas que venden los particulares, según la renta"
+ },
+ "precio-venta-piso-particulares": {
+  "periodo": "2024",
+  "valor": 173074,
+  "texto": "173.074 € (2024)",
+  "serie": [
+   [
+    "2024",
+    173074
+   ]
+  ],
+  "nombre": "Precio medio de las viviendas que venden los particulares"
+ },
+ "precio-venta-piso-particulares-m2": {
+  "periodo": "2024",
+  "valor": 1730,
+  "texto": "1.730 €/m² (2024)",
+  "serie": [
+   [
+    "2024",
+    1730
+   ]
+  ],
+  "nombre": "Precio por metro cuadrado de las viviendas que venden los particulares"
+ },
+ "precio-compra-piso-vendido-particulares": {
+  "periodo": "2024",
+  "valor": 134400,
+  "texto": "134.400 € (2024)",
+  "serie": [
+   [
+    "2024",
+    134400
+   ]
+  ],
+  "nombre": "Lo que costó en su día la vivienda que se vende"
+ },
+ "revalorizacion-piso-vendido-particulares": {
+  "periodo": "2024",
+  "valor": 28.8,
+  "texto": "28,8 % (2024)",
+  "serie": [
+   [
+    "2024",
+    28.8
+   ]
+  ],
+  "nombre": "Cuánto más cara se vende la vivienda de lo que costó"
+ },
+ "pisos-vendidos-con-perdidas-pct": {
+  "periodo": "2024",
+  "valor": 31.4,
+  "texto": "31,4 % (2024)",
+  "serie": [
+   [
+    "2024",
+    31.4
+   ]
+  ],
+  "nombre": "Viviendas que se venden por menos de lo que costaron"
  }
 }

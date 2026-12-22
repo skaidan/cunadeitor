@@ -23,30 +23,9 @@
   "legislatura": {
    "linea_base": {
     "ultima_ejecucion": "2026-12-22",
-    "ultima_sin_fallos": null,
-    "n_fallos": 3105,
-    "fallos": {
-     "precio-material-cemento": "El historial de «Precio de los materiales de obra: cemento» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-acero": "El historial de «Precio de los materiales de obra: acero» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-energia": "El historial de «Precio de los materiales de obra: energía» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-ligantes": "El historial de «Precio de los materiales de obra: ligantes (betunes)» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-aridos-rocas": "El historial de «Precio de los materiales de obra: áridos y rocas» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-ceramica": "El historial de «Precio de los materiales de obra: cerámica» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-madera": "El historial de «Precio de los materiales de obra: madera» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-aluminio": "El historial de «Precio de los materiales de obra: aluminio» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-cobre": "El historial de «Precio de los materiales de obra: cobre» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-vidrio": "El historial de «Precio de los materiales de obra: vidrio» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-plasticos": "El historial de «Precio de los materiales de obra: productos plásticos» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-quimicos": "El historial de «Precio de los materiales de obra: productos químicos» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-materiales-electronicos": "El historial de «Precio de los materiales de obra: materiales electrónicos» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-focos-luminarias": "El historial de «Precio de los materiales de obra: focos y luminarias» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "precio-material-explosivos": "El historial de «Precio de los materiales de obra: explosivos» empieza el 2026-12-19: no se puede saber cómo estaba antes.",
-     "salario-anual-industrias-extractivas": "El historial de «Salario medio anual en las industrias extractivas» empieza el 2026-12-20: no se puede saber cómo estaba antes.",
-     "salario-anual-industria-manufacturera": "El historial de «Salario medio anual en la industria manufacturera» empieza el 2026-12-20: no se puede saber cómo estaba antes.",
-     "salario-anual-energia": "El historial de «Salario medio anual en el suministro de energía» empieza el 2026-12-20: no se puede saber cómo estaba antes.",
-     "salario-anual-agua-residuos": "El historial de «Salario medio anual en agua, saneamiento y residuos» empieza el 2026-12-20: no se puede saber cómo estaba antes.",
-     "salario-anual-construccion": "El historial de «Salario medio anual en la construcción» empieza el 2026-12-20: no se puede saber cómo estaba antes."
-    }
+    "ultima_sin_fallos": "2026-12-22",
+    "n_fallos": 0,
+    "fallos": {}
    },
    "actual": {
     "ultima_ejecucion": "2026-12-22",

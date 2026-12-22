@@ -13,6 +13,79 @@
   "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
   "publicaciones": [
    {
+    "que_se_publico": "Comisión Nacional de los Mercados y la Competencia",
+    "periodo": "octubre de 2026",
+    "llego_a_la_web": "2026-12-22, 19:59 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "moviles-100hab",
+      "nombre": "Líneas de móvil por cada 100 habitantes",
+      "ultimo_dato": "128,8 líneas por 100 hab. (octubre de 2026)",
+      "en_un_anio": "Sube 1,6 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en enero de 2008.",
+      "fuente": "Comisión Nacional de los Mercados y la Competencia (CNMC), estadísticas de telecomunicaciones (CNMCData, licencia CC BY-SA 4.0)",
+      "enlace": "https://comovaespana.es/indicador/moviles-100hab/"
+     },
+     {
+      "id": "portabilidades-movil",
+      "nombre": "Números de móvil que se cambian de compañía",
+      "ultimo_dato": "502.421 portabilidades al mes (octubre de 2026)",
+      "en_un_anio": "Baja 18,6 % en un año",
+      "fuente": "Comisión Nacional de los Mercados y la Competencia (CNMC), estadísticas de telecomunicaciones (CNMCData, licencia CC BY-SA 4.0)",
+      "enlace": "https://comovaespana.es/indicador/portabilidades-movil/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "Banco de España",
+    "periodo": "noviembre de 2026",
+    "llego_a_la_web": "2026-12-22, 19:59 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "letras-12-meses",
+      "nombre": "Letras del Tesoro a 12 meses",
+      "ultimo_dato": "3,06 % (noviembre de 2026)",
+      "en_un_anio": "Sube 1,08 puntos en un año",
+      "contexto_historico": "Es el dato más alto desde julio de 2024, cuando fue de 3,32 %.",
+      "fuente": "Banco de España, Boletín Estadístico (mercado secundario de deuda)",
+      "enlace": "https://comovaespana.es/indicador/letras-12-meses/"
+     },
+     {
+      "id": "capitalizacion-bolsa-energia",
+      "nombre": "Valor en la Bolsa de Madrid de las empresas de petróleo y energía",
+      "ultimo_dato": "288,2 miles de millones € (noviembre de 2026)",
+      "en_un_anio": "Sube 28,9 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en enero de 2005.",
+      "fuente": "Banco de España, Boletín Estadístico (cuadro 22.23)",
+      "enlace": "https://comovaespana.es/indicador/capitalizacion-bolsa-energia/"
+     },
+     {
+      "id": "capitalizacion-bolsa-industria-construccion",
+      "nombre": "Valor en la Bolsa de Madrid de las empresas de materiales básicos, industria y construcción",
+      "ultimo_dato": "69,7 miles de millones € (noviembre de 2026)",
+      "en_un_anio": "Sube 9,4 % en un año",
+      "fuente": "Banco de España, Boletín Estadístico (cuadro 22.23)",
+      "enlace": "https://comovaespana.es/indicador/capitalizacion-bolsa-industria-construccion/"
+     },
+     {
+      "id": "capitalizacion-bolsa-bienes-consumo",
+      "nombre": "Valor en la Bolsa de Madrid de las empresas de bienes de consumo",
+      "ultimo_dato": "211,6 miles de millones € (noviembre de 2026)",
+      "en_un_anio": "Sube 17,4 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en enero de 2005.",
+      "fuente": "Banco de España, Boletín Estadístico (cuadro 22.23)",
+      "enlace": "https://comovaespana.es/indicador/capitalizacion-bolsa-bienes-consumo/"
+     }
+    ],
+    "otros_indicadores": [
+     "capitalizacion-bolsa-servicios-consumo",
+     "capitalizacion-bolsa-tecnologia",
+     "capitalizacion-bolsa-financiero-inmobiliario",
+     "capitalizacion-bolsa-extranjeras",
+     "contratacion-bolsa"
+    ]
+   },
+   {
     "que_se_publico": "Hoteles",
     "periodo": "noviembre de 2026",
     "llego_a_la_web": "2026-12-22, 9:12 (hora peninsular)",
@@ -233,87 +306,6 @@
      "muertes-digestivo",
      "muertes-genitourinario",
      "muertes-causas-externas"
-    ]
-   },
-   {
-    "que_se_publico": "Dirección General de Tráfico",
-    "periodo": "noviembre de 2026",
-    "llego_a_la_web": "2026-12-21, 19:48 (hora peninsular)",
-    "indicadores": [
-     {
-      "id": "matriculaciones-turismos",
-      "nombre": "Coches matriculados (últimos 12 meses)",
-      "ultimo_dato": "1.386.216 turismos en 12 meses (noviembre de 2026)",
-      "en_un_anio": "Sube 6,4 % en un año",
-      "contexto_historico": "Es el dato más alto desde junio de 2019, cuando fue de 1.388.048 turismos en 12 meses.",
-      "fuente": "Dirección General de Tráfico (vía Banco de España)",
-      "enlace": "https://comovaespana.es/indicador/matriculaciones-turismos/"
-     },
-     {
-      "id": "matriculaciones-electrificados",
-      "nombre": "Vehículos eléctricos e híbridos matriculados (últimos 12 meses)",
-      "ultimo_dato": "906.292 vehículos en 12 meses (noviembre de 2026)",
-      "en_un_anio": "Sube 24,0 % en un año",
-      "fuente": "Dirección General de Tráfico (vía Banco de España)",
-      "enlace": "https://comovaespana.es/indicador/matriculaciones-electrificados/"
-     }
-    ]
-   },
-   {
-    "que_se_publico": "INE",
-    "periodo": "tercer trimestre de 2026",
-    "llego_a_la_web": "2026-12-21, 19:48 (hora peninsular)",
-    "indicadores": [
-     {
-      "id": "viajes-residentes",
-      "nombre": "Viajes de los residentes",
-      "ultimo_dato": "58.421.481 viajes (tercer trimestre de 2026)",
-      "en_un_anio": "Sube 0,3 % en un año",
-      "contexto_historico": "Es el dato más alto desde el tercer trimestre de 2024, cuando fue de 60.413.605 viajes.",
-      "fuente": "INE, Encuesta de Turismo de Residentes (ETR)",
-      "enlace": "https://comovaespana.es/indicador/viajes-residentes/"
-     },
-     {
-      "id": "pernoctaciones-residentes",
-      "nombre": "Noches que pasan de viaje los residentes",
-      "ultimo_dato": "387.442.028 pernoctaciones (tercer trimestre de 2026)",
-      "en_un_anio": "Sube 3,8 % en un año",
-      "contexto_historico": "Es el dato más alto desde el tercer trimestre de 2024, cuando fue de 393.345.364 pernoctaciones.",
-      "fuente": "INE, Encuesta de Turismo de Residentes (ETR)",
-      "enlace": "https://comovaespana.es/indicador/pernoctaciones-residentes/"
-     },
-     {
-      "id": "duracion-viajes-residentes",
-      "nombre": "Duración media de los viajes de los residentes",
-      "ultimo_dato": "6,63 noches (tercer trimestre de 2026)",
-      "en_un_anio": "Sube 3,4 % en un año",
-      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el primer trimestre de 2015.",
-      "fuente": "INE, Encuesta de Turismo de Residentes (ETR)",
-      "enlace": "https://comovaespana.es/indicador/duracion-viajes-residentes/"
-     },
-     {
-      "id": "gasto-viajes-residentes",
-      "nombre": "Gasto de los residentes en sus viajes",
-      "ultimo_dato": "26.351 millones € (tercer trimestre de 2026)",
-      "en_un_anio": "Sube 5,3 % en un año",
-      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el primer trimestre de 2015.",
-      "fuente": "INE, Encuesta de Turismo de Residentes (ETR)",
-      "enlace": "https://comovaespana.es/indicador/gasto-viajes-residentes/"
-     }
-    ],
-    "otros_indicadores": [
-     "gasto-viaje-residentes",
-     "gasto-diario-viajes-residentes",
-     "viajes-residentes-espana",
-     "gasto-viajes-residentes-espana",
-     "gasto-viaje-residentes-espana",
-     "duracion-viajes-residentes-espana",
-     "viajes-residentes-extranjero",
-     "gasto-viajes-residentes-extranjero",
-     "gasto-viaje-residentes-extranjero",
-     "duracion-viajes-residentes-extranjero",
-     "viajes-residentes-misma-comunidad",
-     "viajes-residentes-otra-comunidad"
     ]
    }
   ]
@@ -931,7 +923,7 @@
   }
  ],
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-22T08:11:38.490Z",
+ "datos_actualizados": "2026-12-22T18:55:08.000Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."
