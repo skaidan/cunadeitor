@@ -1,0 +1,421 @@
+{
+ "que_es": "¿Cómo va España? reúne los datos oficiales de España (INE, Eurostat, Banco de España, BCE, Seguridad Social, BOE, Congreso, CIS...) sin opinión: cada cifra lleva su fuente y su fecha.",
+ "informe_de_ultima_hora": {
+  "titulo": "La CNMC calcula que la alta velocidad perdió un 2 % de viajeros en el tercer trimestre de 2026",
+  "organismo": "CNMC",
+  "publicado": "2026-12-21T10:31:06Z",
+  "entradilla": "La CNMC ha publicado sus datos del tercer trimestre de 2026 sobre el transporte por ferrocarril. Recoge cuántos viajeros usaron la alta velocidad, cuánto costaron los billetes en cada corredor y cómo evolucionó el transporte de mercancías.",
+  "tipo": "articulo",
+  "generado_con_ia": true,
+  "contexto_indicadores_oficiales": [
+   {
+    "id": "viajeros-alta-velocidad",
+    "nombre": "Viajeros de alta velocidad",
+    "unidad": "miles de viajeros",
+    "decimales": 0,
+    "frecuencia": "mensual",
+    "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
+    "fuente_url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176906&menu=ultiDatos&idp=1254735576820",
+    "enlace": "/indicador/viajeros-alta-velocidad/",
+    "nota": "Serie de contexto actualizada con la fuente. Puede incluir datos posteriores a la publicación del informe. Sus magnitudes y periodos deben leerse por separado de las cifras y previsiones del informe.",
+    "ultimo": {
+     "periodo": "2026-10",
+     "valor": 3651,
+     "estado": "provisional",
+     "periodo_texto": "octubre de 2026"
+    }
+   },
+   {
+    "id": "mercancias-tren",
+    "nombre": "Mercancías en tren",
+    "unidad": "toneladas",
+    "decimales": 0,
+    "frecuencia": "trimestral",
+    "fuente": "INE, Estadística sobre Transporte Ferroviario",
+    "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=24315",
+    "enlace": "/indicador/mercancias-tren/",
+    "nota": "Serie de contexto actualizada con la fuente. Puede incluir datos posteriores a la publicación del informe. Sus magnitudes y periodos deben leerse por separado de las cifras y previsiones del informe.",
+    "ultimo": {
+     "periodo": "2026-Q3",
+     "valor": 5487111,
+     "estado": "provisional",
+     "periodo_texto": "tercer trimestre de 2026"
+    }
+   },
+   {
+    "id": "viajeros-cercanias",
+    "nombre": "Viajeros de Cercanías",
+    "unidad": "miles de viajeros",
+    "decimales": 0,
+    "frecuencia": "mensual",
+    "fuente": "Instituto Nacional de Estadística, Estadística de Transporte de Viajeros",
+    "fuente_url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176906&menu=ultiDatos&idp=1254735576820",
+    "enlace": "/indicador/viajeros-cercanias/",
+    "nota": "Serie de contexto actualizada con la fuente. Puede incluir datos posteriores a la publicación del informe. Sus magnitudes y periodos deben leerse por separado de las cifras y previsiones del informe.",
+    "ultimo": {
+     "periodo": "2026-10",
+     "valor": 52111,
+     "estado": "provisional",
+     "periodo_texto": "octubre de 2026"
+    }
+   }
+  ],
+  "enlace": "https://comovaespana.es/informes/2026-12-21-la-cnmc-calcula-que-la-alta-velocidad-perdio-un-2-de-viajeros-en-el/",
+  "informe_original": "https://www.cnmc.es/sites/default/files/Certificado_ENS_CNMC_2026.pdf",
+  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-21-la-cnmc-calcula-que-la-alta-velocidad-perdio-un-2-de-viajeros-en-el\"` da el texto entero, las gráficas y comparaciones disponibles, las series oficiales de contexto y sus fuentes.",
+  "nota": "Resumen propio a partir del informe de su fuente; sus conclusiones no son estadísticas oficiales de la web. Texto generado con inteligencia artificial y comprobado contra el informe."
+ },
+ "cifras_principales": [
+  {
+   "id": "tasa-paro",
+   "nombre": "Tasa de paro",
+   "ultimo_dato": "10,18 % (tercer trimestre de 2026)",
+   "en_un_anio": "Baja 0,27 puntos en un año",
+   "fuente": "INE, Encuesta de Población Activa",
+   "enlace": "https://comovaespana.es/indicador/tasa-paro/"
+  },
+  {
+   "id": "pib-variacion-anual",
+   "nombre": "Crecimiento del PIB",
+   "ultimo_dato": "2,7 % (tercer trimestre de 2026, provisional)",
+   "unidad": "%",
+   "que_mide": "Cuánto ha crecido la economía respecto al mismo trimestre del año anterior, descontando la inflación.",
+   "fuente": "INE, Contabilidad Nacional Trimestral; por comunidad, estimación de la AIReF (METCAP)",
+   "enlace": "https://comovaespana.es/indicador/pib-variacion-anual/"
+  },
+  {
+   "id": "ipc-general",
+   "nombre": "Inflación (IPC)",
+   "ultimo_dato": "4,0 % (noviembre de 2026)",
+   "unidad": "%",
+   "que_mide": "Cuánto han subido los precios respecto al mismo mes del año anterior.",
+   "fuente": "INE, Índice de Precios de Consumo",
+   "enlace": "https://comovaespana.es/indicador/ipc-general/"
+  },
+  {
+   "id": "deuda-pib",
+   "nombre": "Deuda pública",
+   "ultimo_dato": "100,3 % del PIB (tercer trimestre de 2026)",
+   "en_un_anio": "Baja 2,7 puntos en un año",
+   "contexto_historico": "Es el dato más bajo desde el cuarto trimestre de 2019, cuando fue de 97,7 % del PIB.",
+   "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo",
+   "enlace": "https://comovaespana.es/indicador/deuda-pib/"
+  },
+  {
+   "id": "deficit-pib",
+   "nombre": "Déficit público",
+   "ultimo_dato": "-2,4 % del PIB (2025)",
+   "en_un_anio": "El déficit se reduce 0,8 puntos en un año",
+   "contexto_historico": "Es el dato más alto desde 2007, cuando fue de 1,9 % del PIB.",
+   "fuente": "Eurostat (notificación del Protocolo de Déficit Excesivo); el último año, IGAE (contabilidad nacional trimestral de las administraciones públicas)",
+   "enlace": "https://comovaespana.es/indicador/deficit-pib/"
+  },
+  {
+   "id": "precio-vivienda",
+   "nombre": "Precio de la vivienda",
+   "ultimo_dato": "11,9 % (tercer trimestre de 2026)",
+   "unidad": "%",
+   "que_mide": "Cuánto ha cambiado el precio de compra de la vivienda (nueva y usada) respecto al mismo trimestre del año anterior.",
+   "fuente": "INE, Índice de Precios de Vivienda",
+   "enlace": "https://comovaespana.es/indicador/precio-vivienda/"
+  },
+  {
+   "id": "euribor-12m",
+   "nombre": "Euríbor a 12 meses",
+   "ultimo_dato": "3,314 % (noviembre de 2026)",
+   "en_un_anio": "Sube 1,10 puntos en un año",
+   "contexto_historico": "Es el dato más alto desde julio de 2024, cuando fue de 3,526 %.",
+   "fuente": "Banco Central Europeo",
+   "enlace": "https://comovaespana.es/indicador/euribor-12m/"
+  },
+  {
+   "id": "ibex-35",
+   "nombre": "IBEX 35",
+   "ultimo_dato": "19.394,1 puntos (noviembre de 2026)",
+   "en_un_anio": "Sube 18,5 % en un año",
+   "fuente": "Bolsa de Madrid (BME y Banco de España, Boletín Estadístico 22.25)",
+   "enlace": "https://comovaespana.es/indicador/ibex-35/"
+  },
+  {
+   "id": "prima-riesgo",
+   "nombre": "Prima de riesgo",
+   "ultimo_dato": "60 puntos básicos (noviembre de 2026)",
+   "en_un_anio": "Sube 8 puntos en un año",
+   "fuente": "Banco Central Europeo (rendimiento del bono a 10 años de España menos el de Alemania)",
+   "enlace": "https://comovaespana.es/indicador/prima-riesgo/"
+  },
+  {
+   "id": "poblacion",
+   "nombre": "Población residente",
+   "ultimo_dato": "49.935.642 personas (1 de octubre de 2026, provisional)",
+   "en_un_anio": "Sube 0,8 % en un año",
+   "contexto_historico": "Es el dato más alto de toda la serie, que empieza el 1 de enero de 1971.",
+   "fuente": "INE, Estadística Continua de Población",
+   "enlace": "https://comovaespana.es/indicador/poblacion/"
+  },
+  {
+   "id": "afiliados-ss",
+   "nombre": "Afiliados a la Seguridad Social",
+   "ultimo_dato": "22.613.129 personas (noviembre de 2026)",
+   "en_un_anio": "Sube 3,6 % en un año",
+   "contexto_historico": "Es el dato más alto en un mes de noviembre de toda la serie, que empieza en 2001.",
+   "fuente": "Ministerio de Inclusión, Seguridad Social y Migraciones, serie de afiliación media por regímenes",
+   "enlace": "https://comovaespana.es/indicador/afiliados-ss/"
+  },
+  {
+   "id": "salario-medio",
+   "nombre": "Salario medio anual",
+   "ultimo_dato": "29.540,26 € (2024)",
+   "en_un_anio": "Sube 5,3 % en un año",
+   "contexto_historico": "Es el dato más alto de toda la serie, que empieza en 2008.",
+   "fuente": "INE, Encuesta Anual de Estructura Salarial",
+   "enlace": "https://comovaespana.es/indicador/salario-medio/"
+  }
+ ],
+ "secciones": [
+  {
+   "id": "empleo",
+   "nombre": "Empleo",
+   "de_que_va": "Cuánta gente trabaja, cuánta busca trabajo y cuánto se cobra.",
+   "enlace": "https://comovaespana.es/empleo/"
+  },
+  {
+   "id": "economia",
+   "nombre": "Economía",
+   "de_que_va": "Cuánto produce el país y cómo evoluciona frente a Europa.",
+   "enlace": "https://comovaespana.es/economia/"
+  },
+  {
+   "id": "empresas-hogares",
+   "nombre": "Empresas y hogares",
+   "de_que_va": "La economía de cerca: las empresas, lo que ahorran y gastan los hogares y el turismo.",
+   "enlace": "https://comovaespana.es/empresas-hogares/"
+  },
+  {
+   "id": "precios",
+   "nombre": "Precios",
+   "de_que_va": "Lo que cuesta vivir: la inflación, qué sube y qué baja, la cesta de básicos y los carburantes.",
+   "enlace": "https://comovaespana.es/precios/"
+  },
+  {
+   "id": "vivienda",
+   "nombre": "Vivienda",
+   "de_que_va": "Comprar, alquilar y construir: precios por zona, hipotecas y leyes.",
+   "enlace": "https://comovaespana.es/vivienda/"
+  },
+  {
+   "id": "cuentas-publicas",
+   "nombre": "Cuentas públicas",
+   "de_que_va": "Lo que el Estado ingresa, gasta y debe.",
+   "enlace": "https://comovaespana.es/cuentas-publicas/"
+  },
+  {
+   "id": "presupuestos",
+   "nombre": "Presupuestos",
+   "de_que_va": "Los Presupuestos Generales del Estado, partida a partida.",
+   "herramienta": "presupuestos_del_estado",
+   "enlace": "https://comovaespana.es/presupuestos/"
+  },
+  {
+   "id": "contratos-subvenciones",
+   "nombre": "Contratos y subvenciones",
+   "de_que_va": "A quién subvenciona y qué sale a concurso en el sector público.",
+   "herramienta": "contratos_y_subvenciones",
+   "enlace": "https://comovaespana.es/contratos-subvenciones/"
+  },
+  {
+   "id": "infraestructuras",
+   "nombre": "Infraestructuras",
+   "de_que_va": "Cuánto se invierte en carreteras y ferrocarril, cuánto se acaba ejecutando y cuánta gente usa el transporte público, los aeropuertos y los puertos.",
+   "enlace": "https://comovaespana.es/infraestructuras/"
+  },
+  {
+   "id": "gobierno",
+   "nombre": "Gobierno y política",
+   "de_que_va": "Quién gobierna, con qué apoyos y cómo se compara con gobiernos anteriores.",
+   "herramienta": "gobierno",
+   "enlace": "https://comovaespana.es/gobierno/"
+  },
+  {
+   "id": "balance",
+   "nombre": "Balance de mandato",
+   "de_que_va": "Qué España deja cada presidente: el antes y el después de su mandato, con las mismas reglas para todos.",
+   "herramienta": "balance_presidente",
+   "enlace": "https://comovaespana.es/balance/"
+  },
+  {
+   "id": "leyes",
+   "nombre": "Leyes",
+   "de_que_va": "Las leyes que se aprueban, se modifican y se derogan.",
+   "herramienta": "buscar_leyes",
+   "enlace": "https://comovaespana.es/leyes/"
+  },
+  {
+   "id": "encuestas",
+   "nombre": "Encuestas",
+   "de_que_va": "Lo que dicen los sondeos electorales, lo que acaba pasando y qué empresa se acerca más.",
+   "herramienta": "encuestas_electorales",
+   "enlace": "https://comovaespana.es/encuestas/"
+  },
+  {
+   "id": "noticias",
+   "nombre": "Noticias",
+   "de_que_va": "La misma noticia, contada por cada medio: titular, enlace y orientación del medio.",
+   "herramienta": "titulares_de_prensa",
+   "enlace": "https://comovaespana.es/noticias/"
+  },
+  {
+   "id": "mercados",
+   "nombre": "Bolsa y mercados",
+   "de_que_va": "El IBEX 35, la deuda del Estado y el euro.",
+   "enlace": "https://comovaespana.es/mercados/"
+  },
+  {
+   "id": "demografia",
+   "nombre": "Demografía",
+   "de_que_va": "Cuántos somos, cuántos nacen, cuántos llegan y cuánto vivimos.",
+   "enlace": "https://comovaespana.es/demografia/"
+  },
+  {
+   "id": "desigualdad",
+   "nombre": "Desigualdad y bienestar",
+   "de_que_va": "Pobreza, renta y reparto de la riqueza.",
+   "enlace": "https://comovaespana.es/desigualdad/"
+  },
+  {
+   "id": "servicios-publicos",
+   "nombre": "Servicios públicos",
+   "de_que_va": "Sanidad, educación, justicia y seguridad.",
+   "enlace": "https://comovaespana.es/servicios-publicos/"
+  },
+  {
+   "id": "energia-clima",
+   "nombre": "Energía y clima",
+   "de_que_va": "Con qué se produce la electricidad y lo que cuesta, el agua de los embalses y la del grifo, la basura y el reciclaje, las emisiones y la dependencia del exterior.",
+   "enlace": "https://comovaespana.es/energia-clima/"
+  },
+  {
+   "id": "territorios",
+   "nombre": "Territorios",
+   "de_que_va": "La ficha de cada comunidad autónoma y cada provincia.",
+   "herramienta": "consultar_territorio",
+   "enlace": "https://comovaespana.es/territorios/"
+  },
+  {
+   "id": "europa",
+   "nombre": "España en Europa",
+   "de_que_va": "La posición de España en la Unión Europea.",
+   "herramienta": "comparar_territorios",
+   "enlace": "https://comovaespana.es/europa/"
+  },
+  {
+   "id": "mundo",
+   "nombre": "España en el mundo",
+   "de_que_va": "España frente a la OCDE y el G20, y lo que prevé el FMI.",
+   "enlace": "https://comovaespana.es/mundo/"
+  }
+ ],
+ "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
+ "datos_actualizados": "2026-12-22T08:11:38.490Z",
+ "enlace": "https://comovaespana.es",
+ "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
+ "lo_ultimo": {
+  "titular": "Estancia media en los hoteles: 2,72 noches en noviembre de 2026 (provisional)",
+  "metodo": "plantillas",
+  "version_editorial": 3,
+  "generado": "2026-12-22T09:30:16.788Z",
+  "puntos": [
+   {
+    "texto": "Estancia media en los hoteles: 2,72 noches en noviembre de 2026 (provisional). El dato anterior (octubre de 2026, provisional) era de 3,08 noches. Noches que pasa de media cada viajero en los hoteles (pernoctaciones entre viajeros).",
+    "indicador": "estancia-media-hoteles",
+    "periodo": "2026-11",
+    "texto_periodo": "noviembre de 2026",
+    "fuente": {
+     "name": "INE, Coyuntura Turística Hotelera (EOH)",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=2065"
+    },
+    "estado": "provisional",
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-22T08:12:37.000Z",
+    "recogido": "2026-12-22T08:11:38.490Z",
+    "valido_hasta": "2026-12-23T08:12:37.000Z"
+   },
+   {
+    "texto": "Se registraron 41.626 hipotecas sobre viviendas en octubre de 2026 (provisional). En octubre de 2025, el dato era de 51.801 hipotecas. Cuenta hipotecas inscritas en el Registro de la Propiedad; no mide el importe de una cuota.",
+    "indicador": "hipotecas-vivienda",
+    "periodo": "2026-10",
+    "texto_periodo": "octubre de 2026",
+    "fuente": {
+     "name": "INE, Estadística de Hipotecas",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=13896"
+    },
+    "estado": "provisional",
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-18T08:01:21.000Z",
+    "recogido": "2026-12-22T04:27:31.167Z",
+    "valido_hasta": "2026-12-25T08:01:21.000Z"
+   },
+   {
+    "texto": "La gasolina 95 costaba de media 1,432 €/litro el 21 de diciembre de 2026. Se ha corregido el valor del mismo periodo: antes figuraba 1,422 €/litro. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
+    "indicador": "gasolina-95-estaciones",
+    "periodo": "2026-12-21",
+    "texto_periodo": "21 de diciembre de 2026",
+    "fuente": {
+     "name": "Ministerio para la Transición Ecológica, precios de carburantes en las estaciones de servicio (media calculada por ¿Cómo va España?)",
+     "url": "https://geoportalgasolineras.es/"
+    },
+    "estado": null,
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-22T05:30:01.401Z",
+    "recogido": "2026-12-22T07:29:39.000Z",
+    "valido_hasta": "2026-12-24T00:00:00.000Z"
+   },
+   {
+    "texto": "Los embalses estaban al 56,8 % de su capacidad el 15 de diciembre de 2026. Es una medición semanal de las reservas de los embalses españoles.",
+    "indicador": "agua-embalsada",
+    "periodo": "2026-12-15",
+    "texto_periodo": "15 de diciembre de 2026",
+    "fuente": {
+     "name": "Ministerio para la Transición Ecológica, Boletín Hidrológico",
+     "url": "https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico.html"
+    },
+    "estado": null,
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-16T05:03:29.000Z",
+    "recogido": "2026-12-22T04:27:31.167Z",
+    "valido_hasta": "2026-12-23T05:03:29.000Z"
+   },
+   {
+    "texto": "El precio mayorista de la electricidad fue de 116,95 €/MWh el 22 de diciembre de 2026. El 22 de diciembre de 2025, el dato era de 70,60 €/MWh. Es la media diaria del mercado diario peninsular, zona española de OMIE. No es el precio de la factura doméstica, que incluye otros componentes.",
+    "indicador": "precio-electricidad",
+    "periodo": "2026-12-22",
+    "texto_periodo": "22 de diciembre de 2026",
+    "fuente": {
+     "name": "OMIE, operador del mercado ibérico de electricidad",
+     "url": "https://www.omie.es/es/market-results/daily/daily-market/daily-hourly-price"
+    },
+    "estado": null,
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-21T18:48:53.000Z",
+    "recogido": "2026-12-22T04:27:31.167Z",
+    "valido_hasta": "2026-12-25T00:00:00.000Z"
+   },
+   {
+    "texto": "El euríbor a 12 meses se situó en el 3,348 % el 18 de diciembre de 2026. El 18 de diciembre de 2025, el dato era del 2,264 %. Es una observación diaria, no la media mensual que se emplea como referencia en muchas hipotecas.",
+    "indicador": "euribor-12m-diario",
+    "periodo": "2026-12-18",
+    "texto_periodo": "18 de diciembre de 2026",
+    "fuente": {
+     "name": "Banco de España, tipos de interés (cuadro 1.7)",
+     "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/ti_1_7.csv"
+    },
+    "estado": null,
+    "publicado_fuente": null,
+    "observado_en_web": "2026-12-21T14:36:25.000Z",
+    "recogido": "2026-12-22T04:27:31.167Z",
+    "valido_hasta": "2026-12-24T00:00:00.000Z"
+   }
+  ],
+  "nota": "Selección automática mediante reglas y plantillas; cada titular cuenta un hecho con su periodo y fuente. La recogida no acredita la fecha de publicación de la fuente."
+ }
+}

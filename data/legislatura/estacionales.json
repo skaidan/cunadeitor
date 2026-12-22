@@ -9196,5 +9196,185 @@
   "correlacion": -0.013,
   "estacional": false,
   "frecuencia": "trimestral"
+ },
+ "produccion-grandes-empresas-variacion": {
+  "fuerza": 0.249,
+  "correlacion": -0.327,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "valor-anadido-grandes-empresas-variacion": {
+  "fuerza": 0.024,
+  "correlacion": -0.876,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "gastos-personal-grandes-empresas-variacion": {
+  "fuerza": 0.367,
+  "correlacion": -0.433,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "empleo-grandes-empresas-variacion": {
+  "fuerza": 0.503,
+  "correlacion": 0.641,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "salario-medio-grandes-empresas-variacion": {
+  "fuerza": 0.329,
+  "correlacion": -0.649,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "resultado-bruto-grandes-empresas-variacion": {
+  "fuerza": 0.024,
+  "correlacion": -0.882,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "gastos-financieros-grandes-empresas-variacion": {
+  "fuerza": 0.309,
+  "correlacion": -0.454,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "beneficio-ordinario-grandes-empresas-variacion": {
+  "fuerza": 0.081,
+  "correlacion": -0.696,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "consumo-gasoleo-agricola": {
+  "fuerza": 0.808,
+  "correlacion": 0.728,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "consumo-gasoleo-calefaccion": {
+  "fuerza": 0.962,
+  "correlacion": 0.948,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "consumo-queroseno-aviacion": {
+  "fuerza": 0.988,
+  "correlacion": 0.994,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "consumo-glp": {
+  "fuerza": 0.653,
+  "correlacion": 0.645,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "consumo-glp-envasado": {
+  "fuerza": 0.981,
+  "correlacion": 0.976,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "consumo-fueloleos": {
+  "fuerza": 0.351,
+  "correlacion": 0.08,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "consumo-productos-petroliferos": {
+  "fuerza": 0.787,
+  "correlacion": 0.72,
+  "estacional": true,
+  "frecuencia": "mensual"
+ },
+ "existencias-petroleo": {
+  "fuerza": 0.583,
+  "correlacion": 0.291,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-irnr": {
+  "fuerza": 0.212,
+  "correlacion": -0.441,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-hidrocarburos": {
+  "fuerza": 0.221,
+  "correlacion": 0.363,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-tabaco": {
+  "fuerza": 0.297,
+  "correlacion": -0.366,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-alcohol": {
+  "fuerza": 0.297,
+  "correlacion": -0.595,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-cerveza": {
+  "fuerza": 0.179,
+  "correlacion": 0.219,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-electricidad": {
+  "fuerza": 0.053,
+  "correlacion": -0.94,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-envases-plastico": {
+  "fuerza": null,
+  "correlacion": null,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-primas-seguros": {
+  "fuerza": 0.213,
+  "correlacion": -0.41,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-trafico-exterior": {
+  "fuerza": 0.176,
+  "correlacion": -0.777,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-transacciones-financieras": {
+  "fuerza": 0.295,
+  "correlacion": -0.15,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-servicios-digitales": {
+  "fuerza": 0.082,
+  "correlacion": -0.505,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-juego": {
+  "fuerza": 0.277,
+  "correlacion": -0.474,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "recaudacion-medioambientales": {
+  "fuerza": 0.217,
+  "correlacion": -0.403,
+  "estacional": false,
+  "frecuencia": "mensual"
+ },
+ "leche-recogida": {
+  "fuerza": 0.972,
+  "correlacion": 0.954,
+  "estacional": true,
+  "frecuencia": "mensual"
  }
 }
