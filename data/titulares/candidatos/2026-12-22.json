@@ -1271,5 +1271,40 @@
   "tema": "Actualidad",
   "fecha": "2026-12-22",
   "consulta": "impuestos"
+ },
+ {
+  "id": "ecec2d721851",
+  "medio": "Diario Sur",
+  "orientacion": 5.7,
+  "titular": "Un terremoto de 4,7 grados en Granada se deja sentir con fuerza en la provincia de Málaga",
+  "url": "https://www.diariosur.es/malaga/terremoto-grados-granada-deja-sentir-fuerza-provincia-20261222223347-nt.html",
+  "hora": "22 de diciembre a las 22:34",
+  "noticia": "Un terremoto de magnitud 4,5 sacude Granada y Málaga: \"Ha sido largo y un movimiento grandísimo\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-22"
+ },
+ {
+  "id": "f596fce8a151",
+  "medio": "El Diario Montañés",
+  "orientacion": 6.41,
+  "titular": "Moscú niega su implicación en la explosión que causó 20 muertos en Serbia",
+  "url": "https://www.eldiariomontanes.es/internacional/europa/moscu-niega-implicacion-explosion-causo-muertos-serbia-20261222201339-ntrc.html",
+  "hora": "22 de diciembre a las 20:13",
+  "noticia": "Moscú niega su implicación en la explosión que causó 20 muertos en Serbia",
+  "tema": "Actualidad",
+  "fecha": "2026-12-22",
+  "consulta": "sube"
+ },
+ {
+  "id": "3abfdc8f1a0a",
+  "medio": "La Razón",
+  "orientacion": 7.25,
+  "titular": "Suben a 20 los muertos causados por las detonaciones en la fábrica de explosivos de Serbia",
+  "url": "https://www.larazon.es/internacional/suben-20-muertos-causados-detonaciones-fabrica-explosivos-serbia_202612226b2a8001a7447d0a78c8233b.html",
+  "hora": "22 de diciembre a las 14:49",
+  "noticia": "Moscú niega su implicación en la explosión que causó 20 muertos en Serbia",
+  "tema": "Actualidad",
+  "fecha": "2026-12-22",
+  "consulta": "sube"
  }
 ]

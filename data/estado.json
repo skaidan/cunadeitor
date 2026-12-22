@@ -285,6 +285,14 @@
     "n_fallos": 0,
     "fallos": {}
    }
+  },
+  "presidentes": {
+   "recogida": {
+    "ultima_ejecucion": "2026-12-22",
+    "ultima_sin_fallos": "2026-12-22",
+    "n_fallos": 0,
+    "fallos": {}
+   }
   }
  },
  "mcp": {
