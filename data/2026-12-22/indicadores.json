@@ -341929,5 +341929,8590 @@
    "comparado_con": "T3 2025",
    "sentido": "baja"
   }
+ },
+ "personal-administraciones": {
+  "periodo": "2026-01",
+  "valor": 3071725,
+  "texto": "3.071.725 personas (enero de 2026)",
+  "serie": [
+   [
+    "2023-01",
+    2970563
+   ],
+   [
+    "2023-07",
+    2981574
+   ],
+   [
+    "2024-01",
+    2978716
+   ],
+   [
+    "2024-07",
+    3010963
+   ],
+   [
+    "2025-01",
+    3033304
+   ],
+   [
+    "2025-07",
+    3076565
+   ],
+   [
+    "2026-01",
+    3071725
+   ]
+  ],
+  "nombre": "Personal de las administraciones públicas",
+  "variacion_anual": {
+   "texto": "Sube 1,3 % en un año",
+   "comparado_con": "ene 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda": {
+  "periodo": "2026-Q3",
+  "valor": 705324.6,
+  "texto": "705.325 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    588279.3
+   ],
+   [
+    "2023-Q2",
+    614119.6
+   ],
+   [
+    "2023-Q3",
+    588291.8
+   ],
+   [
+    "2023-Q4",
+    636840.2
+   ],
+   [
+    "2024-Q1",
+    585619.3
+   ],
+   [
+    "2024-Q2",
+    633251
+   ],
+   [
+    "2024-Q3",
+    611709.1
+   ],
+   [
+    "2024-Q4",
+    669071.1
+   ],
+   [
+    "2025-Q1",
+    619831.4
+   ],
+   [
+    "2025-Q2",
+    658968
+   ],
+   [
+    "2025-Q3",
+    647165.7
+   ],
+   [
+    "2025-Q4",
+    710094.2
+   ],
+   [
+    "2026-Q1",
+    645760.1
+   ],
+   [
+    "2026-Q2",
+    719432.3
+   ],
+   [
+    "2026-Q3",
+    705324.6
+   ]
+  ],
+  "nombre": "Ventas de las empresas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 9,0 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-agricultura": {
+  "periodo": "2026-Q3",
+  "valor": 9675.2,
+  "texto": "9.675 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    8976
+   ],
+   [
+    "2023-Q2",
+    9498.6
+   ],
+   [
+    "2023-Q3",
+    8605.6
+   ],
+   [
+    "2023-Q4",
+    9379.4
+   ],
+   [
+    "2024-Q1",
+    8707
+   ],
+   [
+    "2024-Q2",
+    9277.4
+   ],
+   [
+    "2024-Q3",
+    8788.7
+   ],
+   [
+    "2024-Q4",
+    10163.4
+   ],
+   [
+    "2025-Q1",
+    9381.8
+   ],
+   [
+    "2025-Q2",
+    10081.1
+   ],
+   [
+    "2025-Q3",
+    9553.6
+   ],
+   [
+    "2025-Q4",
+    10678.8
+   ],
+   [
+    "2026-Q1",
+    9547.3
+   ],
+   [
+    "2026-Q2",
+    10374.7
+   ],
+   [
+    "2026-Q3",
+    9675.2
+   ]
+  ],
+  "nombre": "Ventas de las empresas agrarias y pesqueras, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,3 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-industria": {
+  "periodo": "2026-Q3",
+  "valor": 172526,
+  "texto": "172.526 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    155747.3
+   ],
+   [
+    "2023-Q2",
+    160414.2
+   ],
+   [
+    "2023-Q3",
+    147667.5
+   ],
+   [
+    "2023-Q4",
+    158766.8
+   ],
+   [
+    "2024-Q1",
+    151852.3
+   ],
+   [
+    "2024-Q2",
+    164248.3
+   ],
+   [
+    "2024-Q3",
+    150934.8
+   ],
+   [
+    "2024-Q4",
+    164238.8
+   ],
+   [
+    "2025-Q1",
+    160353.2
+   ],
+   [
+    "2025-Q2",
+    166057.7
+   ],
+   [
+    "2025-Q3",
+    156610.1
+   ],
+   [
+    "2025-Q4",
+    169739.9
+   ],
+   [
+    "2026-Q1",
+    161035.9
+   ],
+   [
+    "2026-Q2",
+    179821.2
+   ],
+   [
+    "2026-Q3",
+    172526
+   ]
+  ],
+  "nombre": "Ventas de las empresas de la industria, según Hacienda",
+  "variacion_anual": {
+   "texto": "Sube 10,2 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-industria-manufacturera": {
+  "periodo": "2026-Q3",
+  "valor": 163462.6,
+  "texto": "163.463 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    149509.1
+   ],
+   [
+    "2023-Q2",
+    154414.6
+   ],
+   [
+    "2023-Q3",
+    141406.5
+   ],
+   [
+    "2023-Q4",
+    152099.3
+   ],
+   [
+    "2024-Q1",
+    145790.1
+   ],
+   [
+    "2024-Q2",
+    158064.2
+   ],
+   [
+    "2024-Q3",
+    144200.2
+   ],
+   [
+    "2024-Q4",
+    157078.5
+   ],
+   [
+    "2025-Q1",
+    153164.2
+   ],
+   [
+    "2025-Q2",
+    159041.6
+   ],
+   [
+    "2025-Q3",
+    148942.1
+   ],
+   [
+    "2025-Q4",
+    161568.6
+   ],
+   [
+    "2026-Q1",
+    153269.4
+   ],
+   [
+    "2026-Q2",
+    171527.2
+   ],
+   [
+    "2026-Q3",
+    163462.6
+   ]
+  ],
+  "nombre": "Ventas de las empresas de la industria manufacturera, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 9,7 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-material-transporte": {
+  "periodo": "2026-Q3",
+  "valor": 23040.1,
+  "texto": "23.040 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    24627.4
+   ],
+   [
+    "2023-Q2",
+    26596.4
+   ],
+   [
+    "2023-Q3",
+    20908.1
+   ],
+   [
+    "2023-Q4",
+    27642.4
+   ],
+   [
+    "2024-Q1",
+    24411.2
+   ],
+   [
+    "2024-Q2",
+    27066.7
+   ],
+   [
+    "2024-Q3",
+    21161.5
+   ],
+   [
+    "2024-Q4",
+    27855.2
+   ],
+   [
+    "2025-Q1",
+    26371
+   ],
+   [
+    "2025-Q2",
+    28101.9
+   ],
+   [
+    "2025-Q3",
+    22844.9
+   ],
+   [
+    "2025-Q4",
+    29155.7
+   ],
+   [
+    "2026-Q1",
+    25875.9
+   ],
+   [
+    "2026-Q2",
+    28226.8
+   ],
+   [
+    "2026-Q3",
+    23040.1
+   ]
+  ],
+  "nombre": "Ventas de las empresas de fabricación de vehículos y transporte, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,9 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-quimica-farmacia": {
+  "periodo": "2026-Q3",
+  "valor": 23299.7,
+  "texto": "23.300 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    19973.2
+   ],
+   [
+    "2023-Q2",
+    20107.4
+   ],
+   [
+    "2023-Q3",
+    18620.5
+   ],
+   [
+    "2023-Q4",
+    19639
+   ],
+   [
+    "2024-Q1",
+    19947.6
+   ],
+   [
+    "2024-Q2",
+    21156.9
+   ],
+   [
+    "2024-Q3",
+    20465.6
+   ],
+   [
+    "2024-Q4",
+    20697.7
+   ],
+   [
+    "2025-Q1",
+    22074.7
+   ],
+   [
+    "2025-Q2",
+    21620.8
+   ],
+   [
+    "2025-Q3",
+    20994.5
+   ],
+   [
+    "2025-Q4",
+    21232.6
+   ],
+   [
+    "2026-Q1",
+    21514.6
+   ],
+   [
+    "2026-Q2",
+    24298.6
+   ],
+   [
+    "2026-Q3",
+    23299.7
+   ]
+  ],
+  "nombre": "Ventas de las empresas químicas y farmacéuticas, según Hacienda",
+  "variacion_anual": {
+   "texto": "Sube 11,0 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-alimentacion": {
+  "periodo": "2026-Q3",
+  "valor": 40882.3,
+  "texto": "40.882 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    36124.9
+   ],
+   [
+    "2023-Q2",
+    38794.8
+   ],
+   [
+    "2023-Q3",
+    38297.5
+   ],
+   [
+    "2023-Q4",
+    38555.1
+   ],
+   [
+    "2024-Q1",
+    36800
+   ],
+   [
+    "2024-Q2",
+    39748.1
+   ],
+   [
+    "2024-Q3",
+    39266.8
+   ],
+   [
+    "2024-Q4",
+    40794.6
+   ],
+   [
+    "2025-Q1",
+    37797.9
+   ],
+   [
+    "2025-Q2",
+    40396
+   ],
+   [
+    "2025-Q3",
+    40575.9
+   ],
+   [
+    "2025-Q4",
+    41530.4
+   ],
+   [
+    "2026-Q1",
+    37873.1
+   ],
+   [
+    "2026-Q2",
+    40414.9
+   ],
+   [
+    "2026-Q3",
+    40882.3
+   ]
+  ],
+  "nombre": "Ventas de las empresas de alimentos, bebidas y tabaco, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,8 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-textil": {
+  "periodo": "2026-Q3",
+  "valor": 4388.3,
+  "texto": "4.388 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    4832.6
+   ],
+   [
+    "2023-Q2",
+    4566
+   ],
+   [
+    "2023-Q3",
+    4149.2
+   ],
+   [
+    "2023-Q4",
+    4262.1
+   ],
+   [
+    "2024-Q1",
+    4579.9
+   ],
+   [
+    "2024-Q2",
+    4590.4
+   ],
+   [
+    "2024-Q3",
+    4283.9
+   ],
+   [
+    "2024-Q4",
+    4372.5
+   ],
+   [
+    "2025-Q1",
+    4607.8
+   ],
+   [
+    "2025-Q2",
+    4518.2
+   ],
+   [
+    "2025-Q3",
+    4321.5
+   ],
+   [
+    "2025-Q4",
+    4401.4
+   ],
+   [
+    "2026-Q1",
+    4401.1
+   ],
+   [
+    "2026-Q2",
+    4501.9
+   ],
+   [
+    "2026-Q3",
+    4388.3
+   ]
+  ],
+  "nombre": "Ventas de las empresas textiles, de ropa y de calzado, según Hacienda",
+  "variacion_anual": {
+   "texto": "Sube 1,5 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-construccion": {
+  "periodo": "2026-Q3",
+  "valor": 43714.7,
+  "texto": "43.715 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    34727.5
+   ],
+   [
+    "2023-Q2",
+    37744.2
+   ],
+   [
+    "2023-Q3",
+    35439.9
+   ],
+   [
+    "2023-Q4",
+    41815.1
+   ],
+   [
+    "2024-Q1",
+    34502.7
+   ],
+   [
+    "2024-Q2",
+    38865.3
+   ],
+   [
+    "2024-Q3",
+    37661.1
+   ],
+   [
+    "2024-Q4",
+    46606.4
+   ],
+   [
+    "2025-Q1",
+    38463.5
+   ],
+   [
+    "2025-Q2",
+    41809.3
+   ],
+   [
+    "2025-Q3",
+    41106.2
+   ],
+   [
+    "2025-Q4",
+    51602.4
+   ],
+   [
+    "2026-Q1",
+    40742.8
+   ],
+   [
+    "2026-Q2",
+    47568.4
+   ],
+   [
+    "2026-Q3",
+    43714.7
+   ]
+  ],
+  "nombre": "Ventas de las empresas de la construcción, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre desde 2008, cuando fue de 60.411 millones €.",
+   "corto": "Máximo en un tercer trimestre desde 2008",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "desde": {
+    "periodo": "2008-Q3",
+    "periodo_texto": "tercer trimestre de 2008",
+    "meses": "julio a septiembre de 2008",
+    "valor": 60411,
+    "texto": "60.411 millones € (tercer trimestre de 2008)"
+   },
+   "anos": 18,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 6,3 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-inmobiliarias": {
+  "periodo": "2026-Q3",
+  "valor": 12163.2,
+  "texto": "12.163 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    9327.8
+   ],
+   [
+    "2023-Q2",
+    9851.6
+   ],
+   [
+    "2023-Q3",
+    9900.2
+   ],
+   [
+    "2023-Q4",
+    11985.7
+   ],
+   [
+    "2024-Q1",
+    10706.7
+   ],
+   [
+    "2024-Q2",
+    10964.6
+   ],
+   [
+    "2024-Q3",
+    10932.1
+   ],
+   [
+    "2024-Q4",
+    12558.3
+   ],
+   [
+    "2025-Q1",
+    11298.1
+   ],
+   [
+    "2025-Q2",
+    11772.9
+   ],
+   [
+    "2025-Q3",
+    11934.6
+   ],
+   [
+    "2025-Q4",
+    14949
+   ],
+   [
+    "2026-Q1",
+    12038.4
+   ],
+   [
+    "2026-Q2",
+    12363.6
+   ],
+   [
+    "2026-Q3",
+    12163.2
+   ]
+  ],
+  "nombre": "Ventas de las empresas inmobiliarias, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,9 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-comercio": {
+  "periodo": "2026-Q3",
+  "valor": 287570.7,
+  "texto": "287.571 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    253898.7
+   ],
+   [
+    "2023-Q2",
+    258011.8
+   ],
+   [
+    "2023-Q3",
+    244967.7
+   ],
+   [
+    "2023-Q4",
+    264583.6
+   ],
+   [
+    "2024-Q1",
+    247599.2
+   ],
+   [
+    "2024-Q2",
+    260814
+   ],
+   [
+    "2024-Q3",
+    251226.8
+   ],
+   [
+    "2024-Q4",
+    274660.5
+   ],
+   [
+    "2025-Q1",
+    255864.8
+   ],
+   [
+    "2025-Q2",
+    271039.4
+   ],
+   [
+    "2025-Q3",
+    265036.9
+   ],
+   [
+    "2025-Q4",
+    288074.2
+   ],
+   [
+    "2026-Q1",
+    269111.8
+   ],
+   [
+    "2026-Q2",
+    295213.2
+   ],
+   [
+    "2026-Q3",
+    287570.7
+   ]
+  ],
+  "nombre": "Ventas de las empresas de comercio, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,5 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-comercio-mayor": {
+  "periodo": "2026-Q3",
+  "valor": 200107.2,
+  "texto": "200.107 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    186589.9
+   ],
+   [
+    "2023-Q2",
+    187000.4
+   ],
+   [
+    "2023-Q3",
+    172269.7
+   ],
+   [
+    "2023-Q4",
+    186341.5
+   ],
+   [
+    "2024-Q1",
+    178176.7
+   ],
+   [
+    "2024-Q2",
+    187226.7
+   ],
+   [
+    "2024-Q3",
+    176236.6
+   ],
+   [
+    "2024-Q4",
+    193156.1
+   ],
+   [
+    "2025-Q1",
+    182932
+   ],
+   [
+    "2025-Q2",
+    192521.3
+   ],
+   [
+    "2025-Q3",
+    184414.3
+   ],
+   [
+    "2025-Q4",
+    200019.7
+   ],
+   [
+    "2026-Q1",
+    190796.7
+   ],
+   [
+    "2026-Q2",
+    209382
+   ],
+   [
+    "2026-Q3",
+    200107.2
+   ]
+  ],
+  "nombre": "Ventas de las empresas de comercio al por mayor, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,5 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-comercio-minorista": {
+  "periodo": "2026-Q3",
+  "valor": 87463.5,
+  "texto": "87.464 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    67308.8
+   ],
+   [
+    "2023-Q2",
+    71011.4
+   ],
+   [
+    "2023-Q3",
+    72698
+   ],
+   [
+    "2023-Q4",
+    78242.2
+   ],
+   [
+    "2024-Q1",
+    69422.5
+   ],
+   [
+    "2024-Q2",
+    73587.3
+   ],
+   [
+    "2024-Q3",
+    74990.3
+   ],
+   [
+    "2024-Q4",
+    81504.3
+   ],
+   [
+    "2025-Q1",
+    72932.9
+   ],
+   [
+    "2025-Q2",
+    78518.1
+   ],
+   [
+    "2025-Q3",
+    80622.6
+   ],
+   [
+    "2025-Q4",
+    88054.5
+   ],
+   [
+    "2026-Q1",
+    78315.1
+   ],
+   [
+    "2026-Q2",
+    85831.2
+   ],
+   [
+    "2026-Q3",
+    87463.5
+   ]
+  ],
+  "nombre": "Ventas de las empresas de comercio minorista, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,5 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-transporte": {
+  "periodo": "2026-Q3",
+  "valor": 43944.9,
+  "texto": "43.945 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    33081.9
+   ],
+   [
+    "2023-Q2",
+    34986.6
+   ],
+   [
+    "2023-Q3",
+    33071.6
+   ],
+   [
+    "2023-Q4",
+    35560.6
+   ],
+   [
+    "2024-Q1",
+    33859.3
+   ],
+   [
+    "2024-Q2",
+    37244.6
+   ],
+   [
+    "2024-Q3",
+    36685.5
+   ],
+   [
+    "2024-Q4",
+    37621.7
+   ],
+   [
+    "2025-Q1",
+    37188
+   ],
+   [
+    "2025-Q2",
+    38820
+   ],
+   [
+    "2025-Q3",
+    38789.1
+   ],
+   [
+    "2025-Q4",
+    40790
+   ],
+   [
+    "2026-Q1",
+    39073.5
+   ],
+   [
+    "2026-Q2",
+    43516.3
+   ],
+   [
+    "2026-Q3",
+    43944.9
+   ]
+  ],
+  "nombre": "Ventas de las empresas de transporte y almacenamiento, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 13,3 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-informacion-comunicaciones": {
+  "periodo": "2026-Q3",
+  "valor": 28641.1,
+  "texto": "28.641 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    22713.6
+   ],
+   [
+    "2023-Q2",
+    23147.1
+   ],
+   [
+    "2023-Q3",
+    23311.5
+   ],
+   [
+    "2023-Q4",
+    27819.2
+   ],
+   [
+    "2024-Q1",
+    24669.1
+   ],
+   [
+    "2024-Q2",
+    25041.9
+   ],
+   [
+    "2024-Q3",
+    24563.6
+   ],
+   [
+    "2024-Q4",
+    28992.6
+   ],
+   [
+    "2025-Q1",
+    25770.8
+   ],
+   [
+    "2025-Q2",
+    26100.6
+   ],
+   [
+    "2025-Q3",
+    25656.5
+   ],
+   [
+    "2025-Q4",
+    31248.7
+   ],
+   [
+    "2026-Q1",
+    27475.2
+   ],
+   [
+    "2026-Q2",
+    28545.1
+   ],
+   [
+    "2026-Q3",
+    28641.1
+   ]
+  ],
+  "nombre": "Ventas de las empresas de información y comunicaciones, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 11,6 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-servicios-empresas": {
+  "periodo": "2026-Q3",
+  "valor": 67401.7,
+  "texto": "67.402 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    50705.3
+   ],
+   [
+    "2023-Q2",
+    54417.7
+   ],
+   [
+    "2023-Q3",
+    54273.4
+   ],
+   [
+    "2023-Q4",
+    62020.3
+   ],
+   [
+    "2024-Q1",
+    52082.3
+   ],
+   [
+    "2024-Q2",
+    57826.5
+   ],
+   [
+    "2024-Q3",
+    57090.4
+   ],
+   [
+    "2024-Q4",
+    67706.2
+   ],
+   [
+    "2025-Q1",
+    57819.2
+   ],
+   [
+    "2025-Q2",
+    61455.9
+   ],
+   [
+    "2025-Q3",
+    61736.9
+   ],
+   [
+    "2025-Q4",
+    73582.5
+   ],
+   [
+    "2026-Q1",
+    61549
+   ],
+   [
+    "2026-Q2",
+    67457.7
+   ],
+   [
+    "2026-Q3",
+    67401.7
+   ]
+  ],
+  "nombre": "Ventas de las empresas de servicios a otras empresas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 9,2 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-hosteleria": {
+  "periodo": "2026-Q3",
+  "valor": 28595,
+  "texto": "28.595 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    12453.5
+   ],
+   [
+    "2023-Q2",
+    18466.2
+   ],
+   [
+    "2023-Q3",
+    22766.2
+   ],
+   [
+    "2023-Q4",
+    16613.7
+   ],
+   [
+    "2024-Q1",
+    14300.9
+   ],
+   [
+    "2024-Q2",
+    20599.2
+   ],
+   [
+    "2024-Q3",
+    24738.1
+   ],
+   [
+    "2024-Q4",
+    17804.8
+   ],
+   [
+    "2025-Q1",
+    15222.3
+   ],
+   [
+    "2025-Q2",
+    22552.1
+   ],
+   [
+    "2025-Q3",
+    26828.5
+   ],
+   [
+    "2025-Q4",
+    19471.8
+   ],
+   [
+    "2026-Q1",
+    16335.5
+   ],
+   [
+    "2026-Q2",
+    24278.1
+   ],
+   [
+    "2026-Q3",
+    28595
+   ]
+  ],
+  "nombre": "Ventas de las empresas de hostelería, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 6,6 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-servicios-sociales-culturales": {
+  "periodo": "2026-Q3",
+  "valor": 11092,
+  "texto": "11.092 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    6647.7
+   ],
+   [
+    "2023-Q2",
+    7581.5
+   ],
+   [
+    "2023-Q3",
+    8288.2
+   ],
+   [
+    "2023-Q4",
+    8295.7
+   ],
+   [
+    "2024-Q1",
+    7339.8
+   ],
+   [
+    "2024-Q2",
+    8369.4
+   ],
+   [
+    "2024-Q3",
+    9088
+   ],
+   [
+    "2024-Q4",
+    8718.5
+   ],
+   [
+    "2025-Q1",
+    8469.7
+   ],
+   [
+    "2025-Q2",
+    9278.9
+   ],
+   [
+    "2025-Q3",
+    9913.3
+   ],
+   [
+    "2025-Q4",
+    9956.9
+   ],
+   [
+    "2026-Q1",
+    8850.5
+   ],
+   [
+    "2026-Q2",
+    10293.8
+   ],
+   [
+    "2026-Q3",
+    11092
+   ]
+  ],
+  "nombre": "Ventas de las empresas de servicios sociales y culturales, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 11,9 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda": {
+  "periodo": "2026-Q3",
+  "valor": 13752083,
+  "texto": "13.752.083 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    11773526
+   ],
+   [
+    "2023-Q2",
+    12386609
+   ],
+   [
+    "2023-Q3",
+    12428532
+   ],
+   [
+    "2023-Q4",
+    12374432
+   ],
+   [
+    "2024-Q1",
+    12156693
+   ],
+   [
+    "2024-Q2",
+    12787337
+   ],
+   [
+    "2024-Q3",
+    12828570
+   ],
+   [
+    "2024-Q4",
+    12794699
+   ],
+   [
+    "2025-Q1",
+    12505541
+   ],
+   [
+    "2025-Q2",
+    13180653
+   ],
+   [
+    "2025-Q3",
+    13248446
+   ],
+   [
+    "2025-Q4",
+    13193975
+   ],
+   [
+    "2026-Q1",
+    12906214
+   ],
+   [
+    "2026-Q2",
+    13660597
+   ],
+   [
+    "2026-Q3",
+    13752083
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,8 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-agricultura": {
+  "periodo": "2026-Q3",
+  "valor": 305600,
+  "texto": "305.600 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    262641
+   ],
+   [
+    "2023-Q2",
+    285685
+   ],
+   [
+    "2023-Q3",
+    260512
+   ],
+   [
+    "2023-Q4",
+    267940
+   ],
+   [
+    "2024-Q1",
+    267873
+   ],
+   [
+    "2024-Q2",
+    297362
+   ],
+   [
+    "2024-Q3",
+    273017
+   ],
+   [
+    "2024-Q4",
+    285699
+   ],
+   [
+    "2025-Q1",
+    275993
+   ],
+   [
+    "2025-Q2",
+    307820
+   ],
+   [
+    "2025-Q3",
+    282576
+   ],
+   [
+    "2025-Q4",
+    290265
+   ],
+   [
+    "2026-Q1",
+    288758
+   ],
+   [
+    "2026-Q2",
+    322021
+   ],
+   [
+    "2026-Q3",
+    305600
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas agrarias y pesqueras, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,1 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-industria": {
+  "periodo": "2026-Q3",
+  "valor": 1984529,
+  "texto": "1.984.529 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    1834937
+   ],
+   [
+    "2023-Q2",
+    1864021
+   ],
+   [
+    "2023-Q3",
+    1871578
+   ],
+   [
+    "2023-Q4",
+    1868236
+   ],
+   [
+    "2024-Q1",
+    1865283
+   ],
+   [
+    "2024-Q2",
+    1892356
+   ],
+   [
+    "2024-Q3",
+    1901384
+   ],
+   [
+    "2024-Q4",
+    1901492
+   ],
+   [
+    "2025-Q1",
+    1901174
+   ],
+   [
+    "2025-Q2",
+    1925939
+   ],
+   [
+    "2025-Q3",
+    1941210
+   ],
+   [
+    "2025-Q4",
+    1932418
+   ],
+   [
+    "2026-Q1",
+    1928749
+   ],
+   [
+    "2026-Q2",
+    1967263
+   ],
+   [
+    "2026-Q3",
+    1984529
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de la industria, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde el cuarto trimestre de 2008, cuando fue de 2.009.683 personas.",
+   "corto": "Máximo desde el cuarto trimestre de 2008",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2008-Q4",
+    "periodo_texto": "cuarto trimestre de 2008",
+    "meses": "octubre a diciembre de 2008",
+    "valor": 2009683,
+    "texto": "2.009.683 personas (cuarto trimestre de 2008)"
+   },
+   "anos": 17.8,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,2 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-industria-manufacturera": {
+  "periodo": "2026-Q3",
+  "valor": 1830044,
+  "texto": "1.830.044 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    1697798
+   ],
+   [
+    "2023-Q2",
+    1725826
+   ],
+   [
+    "2023-Q3",
+    1729741
+   ],
+   [
+    "2023-Q4",
+    1728686
+   ],
+   [
+    "2024-Q1",
+    1726500
+   ],
+   [
+    "2024-Q2",
+    1750880
+   ],
+   [
+    "2024-Q3",
+    1757575
+   ],
+   [
+    "2024-Q4",
+    1757514
+   ],
+   [
+    "2025-Q1",
+    1759012
+   ],
+   [
+    "2025-Q2",
+    1780487
+   ],
+   [
+    "2025-Q3",
+    1790649
+   ],
+   [
+    "2025-Q4",
+    1783163
+   ],
+   [
+    "2026-Q1",
+    1783679
+   ],
+   [
+    "2026-Q2",
+    1817976
+   ],
+   [
+    "2026-Q3",
+    1830044
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de la industria manufacturera, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde el cuarto trimestre de 2008, cuando fue de 1.857.204 personas.",
+   "corto": "Máximo desde el cuarto trimestre de 2008",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2008-Q4",
+    "periodo_texto": "cuarto trimestre de 2008",
+    "meses": "octubre a diciembre de 2008",
+    "valor": 1857204,
+    "texto": "1.857.204 personas (cuarto trimestre de 2008)"
+   },
+   "anos": 17.8,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,2 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-material-transporte": {
+  "periodo": "2026-Q3",
+  "valor": 158660,
+  "texto": "158.660 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    153375
+   ],
+   [
+    "2023-Q2",
+    155440
+   ],
+   [
+    "2023-Q3",
+    155207
+   ],
+   [
+    "2023-Q4",
+    156279
+   ],
+   [
+    "2024-Q1",
+    156759
+   ],
+   [
+    "2024-Q2",
+    157317
+   ],
+   [
+    "2024-Q3",
+    155994
+   ],
+   [
+    "2024-Q4",
+    156161
+   ],
+   [
+    "2025-Q1",
+    156837
+   ],
+   [
+    "2025-Q2",
+    157238
+   ],
+   [
+    "2025-Q3",
+    157167
+   ],
+   [
+    "2025-Q4",
+    157948
+   ],
+   [
+    "2026-Q1",
+    158996
+   ],
+   [
+    "2026-Q2",
+    160351
+   ],
+   [
+    "2026-Q3",
+    158660
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de fabricación de vehículos y transporte, según Hacienda",
+  "variacion_anual": {
+   "texto": "Sube 0,9 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-quimica-farmacia": {
+  "periodo": "2026-Q3",
+  "valor": 176951,
+  "texto": "176.951 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    156304
+   ],
+   [
+    "2023-Q2",
+    160023
+   ],
+   [
+    "2023-Q3",
+    159241
+   ],
+   [
+    "2023-Q4",
+    160341
+   ],
+   [
+    "2024-Q1",
+    161387
+   ],
+   [
+    "2024-Q2",
+    164530
+   ],
+   [
+    "2024-Q3",
+    165332
+   ],
+   [
+    "2024-Q4",
+    167360
+   ],
+   [
+    "2025-Q1",
+    170190
+   ],
+   [
+    "2025-Q2",
+    171441
+   ],
+   [
+    "2025-Q3",
+    171434
+   ],
+   [
+    "2025-Q4",
+    172136
+   ],
+   [
+    "2026-Q1",
+    173682
+   ],
+   [
+    "2026-Q2",
+    177362
+   ],
+   [
+    "2026-Q3",
+    176951
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas químicas y farmacéuticas, según Hacienda",
+  "variacion_anual": {
+   "texto": "Sube 3,2 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-alimentacion": {
+  "periodo": "2026-Q3",
+  "valor": 452008,
+  "texto": "452.008 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    397198
+   ],
+   [
+    "2023-Q2",
+    407360
+   ],
+   [
+    "2023-Q3",
+    418052
+   ],
+   [
+    "2023-Q4",
+    414837
+   ],
+   [
+    "2024-Q1",
+    408155
+   ],
+   [
+    "2024-Q2",
+    417573
+   ],
+   [
+    "2024-Q3",
+    425911
+   ],
+   [
+    "2024-Q4",
+    424403
+   ],
+   [
+    "2025-Q1",
+    420248
+   ],
+   [
+    "2025-Q2",
+    429095
+   ],
+   [
+    "2025-Q3",
+    439196
+   ],
+   [
+    "2025-Q4",
+    433670
+   ],
+   [
+    "2026-Q1",
+    429635
+   ],
+   [
+    "2026-Q2",
+    441401
+   ],
+   [
+    "2026-Q3",
+    452008
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de alimentos, bebidas y tabaco, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,9 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-textil": {
+  "periodo": "2026-Q3",
+  "valor": 108048,
+  "texto": "108.048 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    119321
+   ],
+   [
+    "2023-Q2",
+    120459
+   ],
+   [
+    "2023-Q3",
+    117426
+   ],
+   [
+    "2023-Q4",
+    117044
+   ],
+   [
+    "2024-Q1",
+    115928
+   ],
+   [
+    "2024-Q2",
+    116192
+   ],
+   [
+    "2024-Q3",
+    113479
+   ],
+   [
+    "2024-Q4",
+    112923
+   ],
+   [
+    "2025-Q1",
+    112999
+   ],
+   [
+    "2025-Q2",
+    112937
+   ],
+   [
+    "2025-Q3",
+    110806
+   ],
+   [
+    "2025-Q4",
+    110379
+   ],
+   [
+    "2026-Q1",
+    108511
+   ],
+   [
+    "2026-Q2",
+    109094
+   ],
+   [
+    "2026-Q3",
+    108048
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas textiles, de ropa y de calzado, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde el segundo trimestre de 2020, cuando fue de 100.321 personas.",
+   "corto": "Mínimo desde el segundo trimestre de 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020-Q2",
+    "periodo_texto": "segundo trimestre de 2020",
+    "meses": "abril a junio de 2020",
+    "valor": 100321,
+    "texto": "100.321 personas (segundo trimestre de 2020)"
+   },
+   "anos": 6.3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 2,5 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "baja"
+  }
+ },
+ "trabajadores-empresas-hacienda-construccion": {
+  "periodo": "2026-Q3",
+  "valor": 1308826,
+  "texto": "1.308.826 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    1132740
+   ],
+   [
+    "2023-Q2",
+    1155952
+   ],
+   [
+    "2023-Q3",
+    1153700
+   ],
+   [
+    "2023-Q4",
+    1154158
+   ],
+   [
+    "2024-Q1",
+    1154944
+   ],
+   [
+    "2024-Q2",
+    1186180
+   ],
+   [
+    "2024-Q3",
+    1187345
+   ],
+   [
+    "2024-Q4",
+    1187916
+   ],
+   [
+    "2025-Q1",
+    1191678
+   ],
+   [
+    "2025-Q2",
+    1222866
+   ],
+   [
+    "2025-Q3",
+    1234444
+   ],
+   [
+    "2025-Q4",
+    1238922
+   ],
+   [
+    "2026-Q1",
+    1251356
+   ],
+   [
+    "2026-Q2",
+    1288913
+   ],
+   [
+    "2026-Q3",
+    1308826
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de la construcción, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde el tercer trimestre de 2009, cuando fue de 1.343.659 personas.",
+   "corto": "Máximo desde el tercer trimestre de 2009",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2009-Q3",
+    "periodo_texto": "tercer trimestre de 2009",
+    "meses": "julio a septiembre de 2009",
+    "valor": 1343659,
+    "texto": "1.343.659 personas (tercer trimestre de 2009)"
+   },
+   "anos": 17,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 6,0 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-inmobiliarias": {
+  "periodo": "2026-Q3",
+  "valor": 218034,
+  "texto": "218.034 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    184084
+   ],
+   [
+    "2023-Q2",
+    189992
+   ],
+   [
+    "2023-Q3",
+    190412
+   ],
+   [
+    "2023-Q4",
+    196205
+   ],
+   [
+    "2024-Q1",
+    191166
+   ],
+   [
+    "2024-Q2",
+    197879
+   ],
+   [
+    "2024-Q3",
+    199211
+   ],
+   [
+    "2024-Q4",
+    205123
+   ],
+   [
+    "2025-Q1",
+    199273
+   ],
+   [
+    "2025-Q2",
+    207309
+   ],
+   [
+    "2025-Q3",
+    207053
+   ],
+   [
+    "2025-Q4",
+    213872
+   ],
+   [
+    "2026-Q1",
+    207000
+   ],
+   [
+    "2026-Q2",
+    216022
+   ],
+   [
+    "2026-Q3",
+    218034
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas inmobiliarias, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,3 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-comercio": {
+  "periodo": "2026-Q3",
+  "valor": 2958289,
+  "texto": "2.958.289 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    2680605
+   ],
+   [
+    "2023-Q2",
+    2752936
+   ],
+   [
+    "2023-Q3",
+    2742873
+   ],
+   [
+    "2023-Q4",
+    2763103
+   ],
+   [
+    "2024-Q1",
+    2722974
+   ],
+   [
+    "2024-Q2",
+    2797774
+   ],
+   [
+    "2024-Q3",
+    2798289
+   ],
+   [
+    "2024-Q4",
+    2821642
+   ],
+   [
+    "2025-Q1",
+    2781244
+   ],
+   [
+    "2025-Q2",
+    2856753
+   ],
+   [
+    "2025-Q3",
+    2864414
+   ],
+   [
+    "2025-Q4",
+    2886870
+   ],
+   [
+    "2026-Q1",
+    2843343
+   ],
+   [
+    "2026-Q2",
+    2935219
+   ],
+   [
+    "2026-Q3",
+    2958289
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de comercio, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,3 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-comercio-mayor": {
+  "periodo": "2026-Q3",
+  "valor": 1490047,
+  "texto": "1.490.047 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    1395178
+   ],
+   [
+    "2023-Q2",
+    1431394
+   ],
+   [
+    "2023-Q3",
+    1392777
+   ],
+   [
+    "2023-Q4",
+    1431569
+   ],
+   [
+    "2024-Q1",
+    1418080
+   ],
+   [
+    "2024-Q2",
+    1460942
+   ],
+   [
+    "2024-Q3",
+    1422752
+   ],
+   [
+    "2024-Q4",
+    1462644
+   ],
+   [
+    "2025-Q1",
+    1445366
+   ],
+   [
+    "2025-Q2",
+    1481877
+   ],
+   [
+    "2025-Q3",
+    1446486
+   ],
+   [
+    "2025-Q4",
+    1483633
+   ],
+   [
+    "2026-Q1",
+    1469078
+   ],
+   [
+    "2026-Q2",
+    1517225
+   ],
+   [
+    "2026-Q3",
+    1490047
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de comercio al por mayor, según Hacienda",
+  "variacion_anual": {
+   "texto": "Sube 3,0 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-comercio-minorista": {
+  "periodo": "2026-Q3",
+  "valor": 1468242,
+  "texto": "1.468.242 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    1285426
+   ],
+   [
+    "2023-Q2",
+    1321542
+   ],
+   [
+    "2023-Q3",
+    1350096
+   ],
+   [
+    "2023-Q4",
+    1331534
+   ],
+   [
+    "2024-Q1",
+    1304894
+   ],
+   [
+    "2024-Q2",
+    1336831
+   ],
+   [
+    "2024-Q3",
+    1375537
+   ],
+   [
+    "2024-Q4",
+    1358999
+   ],
+   [
+    "2025-Q1",
+    1335877
+   ],
+   [
+    "2025-Q2",
+    1374876
+   ],
+   [
+    "2025-Q3",
+    1417928
+   ],
+   [
+    "2025-Q4",
+    1403236
+   ],
+   [
+    "2026-Q1",
+    1374265
+   ],
+   [
+    "2026-Q2",
+    1417994
+   ],
+   [
+    "2026-Q3",
+    1468242
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de comercio minorista, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,5 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-transporte": {
+  "periodo": "2026-Q3",
+  "valor": 949501,
+  "texto": "949.501 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    795584
+   ],
+   [
+    "2023-Q2",
+    822262
+   ],
+   [
+    "2023-Q3",
+    835661
+   ],
+   [
+    "2023-Q4",
+    846996
+   ],
+   [
+    "2024-Q1",
+    827906
+   ],
+   [
+    "2024-Q2",
+    845935
+   ],
+   [
+    "2024-Q3",
+    856671
+   ],
+   [
+    "2024-Q4",
+    867813
+   ],
+   [
+    "2025-Q1",
+    868361
+   ],
+   [
+    "2025-Q2",
+    895961
+   ],
+   [
+    "2025-Q3",
+    913589
+   ],
+   [
+    "2025-Q4",
+    919699
+   ],
+   [
+    "2026-Q1",
+    907338
+   ],
+   [
+    "2026-Q2",
+    931839
+   ],
+   [
+    "2026-Q3",
+    949501
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de transporte y almacenamiento, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,9 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-informacion-comunicaciones": {
+  "periodo": "2026-Q3",
+  "valor": 654464,
+  "texto": "654.464 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    597828
+   ],
+   [
+    "2023-Q2",
+    611890
+   ],
+   [
+    "2023-Q3",
+    603518
+   ],
+   [
+    "2023-Q4",
+    613777
+   ],
+   [
+    "2024-Q1",
+    617268
+   ],
+   [
+    "2024-Q2",
+    636974
+   ],
+   [
+    "2024-Q3",
+    620614
+   ],
+   [
+    "2024-Q4",
+    635388
+   ],
+   [
+    "2025-Q1",
+    633822
+   ],
+   [
+    "2025-Q2",
+    645106
+   ],
+   [
+    "2025-Q3",
+    641660
+   ],
+   [
+    "2025-Q4",
+    653500
+   ],
+   [
+    "2026-Q1",
+    644010
+   ],
+   [
+    "2026-Q2",
+    668353
+   ],
+   [
+    "2026-Q3",
+    654464
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de información y comunicaciones, según Hacienda",
+  "variacion_anual": {
+   "texto": "Sube 2,0 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-servicios-empresas": {
+  "periodo": "2026-Q3",
+  "valor": 2828894,
+  "texto": "2.828.894 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    2365172
+   ],
+   [
+    "2023-Q2",
+    2487438
+   ],
+   [
+    "2023-Q3",
+    2521867
+   ],
+   [
+    "2023-Q4",
+    2529174
+   ],
+   [
+    "2024-Q1",
+    2459592
+   ],
+   [
+    "2024-Q2",
+    2593272
+   ],
+   [
+    "2024-Q3",
+    2629220
+   ],
+   [
+    "2024-Q4",
+    2649822
+   ],
+   [
+    "2025-Q1",
+    2555198
+   ],
+   [
+    "2025-Q2",
+    2687920
+   ],
+   [
+    "2025-Q3",
+    2718184
+   ],
+   [
+    "2025-Q4",
+    2734243
+   ],
+   [
+    "2026-Q1",
+    2642046
+   ],
+   [
+    "2026-Q2",
+    2795862
+   ],
+   [
+    "2026-Q3",
+    2828894
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de servicios a otras empresas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,1 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-hosteleria": {
+  "periodo": "2026-Q3",
+  "valor": 1625918,
+  "texto": "1.625.918 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    1222530
+   ],
+   [
+    "2023-Q2",
+    1462712
+   ],
+   [
+    "2023-Q3",
+    1475616
+   ],
+   [
+    "2023-Q4",
+    1377165
+   ],
+   [
+    "2024-Q1",
+    1299811
+   ],
+   [
+    "2024-Q2",
+    1534509
+   ],
+   [
+    "2024-Q3",
+    1537753
+   ],
+   [
+    "2024-Q4",
+    1435199
+   ],
+   [
+    "2025-Q1",
+    1324897
+   ],
+   [
+    "2025-Q2",
+    1592741
+   ],
+   [
+    "2025-Q3",
+    1594595
+   ],
+   [
+    "2025-Q4",
+    1489834
+   ],
+   [
+    "2026-Q1",
+    1377794
+   ],
+   [
+    "2026-Q2",
+    1642143
+   ],
+   [
+    "2026-Q3",
+    1625918
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de hostelería, según Hacienda",
+  "variacion_anual": {
+   "texto": "Sube 2,0 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "trabajadores-empresas-hacienda-servicios-sociales-culturales": {
+  "periodo": "2026-Q3",
+  "valor": 918028,
+  "texto": "918.028 personas (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    697406
+   ],
+   [
+    "2023-Q2",
+    753720
+   ],
+   [
+    "2023-Q3",
+    772795
+   ],
+   [
+    "2023-Q4",
+    757678
+   ],
+   [
+    "2024-Q1",
+    749876
+   ],
+   [
+    "2024-Q2",
+    805096
+   ],
+   [
+    "2024-Q3",
+    825066
+   ],
+   [
+    "2024-Q4",
+    804604
+   ],
+   [
+    "2025-Q1",
+    773901
+   ],
+   [
+    "2025-Q2",
+    838239
+   ],
+   [
+    "2025-Q3",
+    850722
+   ],
+   [
+    "2025-Q4",
+    834352
+   ],
+   [
+    "2026-Q1",
+    815819
+   ],
+   [
+    "2026-Q2",
+    892963
+   ],
+   [
+    "2026-Q3",
+    918028
+   ]
+  ],
+  "nombre": "Trabajadores de las empresas de servicios sociales y culturales, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 7,9 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda": {
+  "periodo": "2026-Q3",
+  "valor": 6419,
+  "texto": "6.419 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    5897
+   ],
+   [
+    "2023-Q2",
+    5951
+   ],
+   [
+    "2023-Q3",
+    5734
+   ],
+   [
+    "2023-Q4",
+    6380
+   ],
+   [
+    "2024-Q1",
+    6199
+   ],
+   [
+    "2024-Q2",
+    6256
+   ],
+   [
+    "2024-Q3",
+    5984
+   ],
+   [
+    "2024-Q4",
+    6641
+   ],
+   [
+    "2025-Q1",
+    6450
+   ],
+   [
+    "2025-Q2",
+    6481
+   ],
+   [
+    "2025-Q3",
+    6210
+   ],
+   [
+    "2025-Q4",
+    6874
+   ],
+   [
+    "2026-Q1",
+    6666
+   ],
+   [
+    "2026-Q2",
+    6697
+   ],
+   [
+    "2026-Q3",
+    6419
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,4 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-agricultura": {
+  "periodo": "2026-Q3",
+  "valor": 3901,
+  "texto": "3.901 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    3363
+   ],
+   [
+    "2023-Q2",
+    3555
+   ],
+   [
+    "2023-Q3",
+    3431
+   ],
+   [
+    "2023-Q4",
+    3762
+   ],
+   [
+    "2024-Q1",
+    3587
+   ],
+   [
+    "2024-Q2",
+    3785
+   ],
+   [
+    "2024-Q3",
+    3604
+   ],
+   [
+    "2024-Q4",
+    3840
+   ],
+   [
+    "2025-Q1",
+    3746
+   ],
+   [
+    "2025-Q2",
+    3963
+   ],
+   [
+    "2025-Q3",
+    3808
+   ],
+   [
+    "2025-Q4",
+    4091
+   ],
+   [
+    "2026-Q1",
+    3925
+   ],
+   [
+    "2026-Q2",
+    4134
+   ],
+   [
+    "2026-Q3",
+    3901
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas agrarias y pesqueras, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,4 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-industria": {
+  "periodo": "2026-Q3",
+  "valor": 7935,
+  "texto": "7.935 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    7329
+   ],
+   [
+    "2023-Q2",
+    7708
+   ],
+   [
+    "2023-Q3",
+    7114
+   ],
+   [
+    "2023-Q4",
+    8084
+   ],
+   [
+    "2024-Q1",
+    7666
+   ],
+   [
+    "2024-Q2",
+    8037
+   ],
+   [
+    "2024-Q3",
+    7457
+   ],
+   [
+    "2024-Q4",
+    8452
+   ],
+   [
+    "2025-Q1",
+    7965
+   ],
+   [
+    "2025-Q2",
+    8343
+   ],
+   [
+    "2025-Q3",
+    7699
+   ],
+   [
+    "2025-Q4",
+    8710
+   ],
+   [
+    "2026-Q1",
+    8198
+   ],
+   [
+    "2026-Q2",
+    8552
+   ],
+   [
+    "2026-Q3",
+    7935
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de la industria, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,1 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-industria-manufacturera": {
+  "periodo": "2026-Q3",
+  "valor": 7975,
+  "texto": "7.975 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    7329
+   ],
+   [
+    "2023-Q2",
+    7720
+   ],
+   [
+    "2023-Q3",
+    7131
+   ],
+   [
+    "2023-Q4",
+    8106
+   ],
+   [
+    "2024-Q1",
+    7667
+   ],
+   [
+    "2024-Q2",
+    8060
+   ],
+   [
+    "2024-Q3",
+    7474
+   ],
+   [
+    "2024-Q4",
+    8484
+   ],
+   [
+    "2025-Q1",
+    7982
+   ],
+   [
+    "2025-Q2",
+    8369
+   ],
+   [
+    "2025-Q3",
+    7731
+   ],
+   [
+    "2025-Q4",
+    8734
+   ],
+   [
+    "2026-Q1",
+    8214
+   ],
+   [
+    "2026-Q2",
+    8582
+   ],
+   [
+    "2026-Q3",
+    7975
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de la industria manufacturera, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,2 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-material-transporte": {
+  "periodo": "2026-Q3",
+  "valor": 10073,
+  "texto": "10.073 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    9211
+   ],
+   [
+    "2023-Q2",
+    10794
+   ],
+   [
+    "2023-Q3",
+    9249
+   ],
+   [
+    "2023-Q4",
+    10221
+   ],
+   [
+    "2024-Q1",
+    9387
+   ],
+   [
+    "2024-Q2",
+    10911
+   ],
+   [
+    "2024-Q3",
+    9558
+   ],
+   [
+    "2024-Q4",
+    10612
+   ],
+   [
+    "2025-Q1",
+    9617
+   ],
+   [
+    "2025-Q2",
+    11229
+   ],
+   [
+    "2025-Q3",
+    9836
+   ],
+   [
+    "2025-Q4",
+    10764
+   ],
+   [
+    "2026-Q1",
+    9774
+   ],
+   [
+    "2026-Q2",
+    11507
+   ],
+   [
+    "2026-Q3",
+    10073
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de fabricación de vehículos y transporte, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,4 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-quimica-farmacia": {
+  "periodo": "2026-Q3",
+  "valor": 10942,
+  "texto": "10.942 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    11114
+   ],
+   [
+    "2023-Q2",
+    10694
+   ],
+   [
+    "2023-Q3",
+    9655
+   ],
+   [
+    "2023-Q4",
+    11091
+   ],
+   [
+    "2024-Q1",
+    11940
+   ],
+   [
+    "2024-Q2",
+    11498
+   ],
+   [
+    "2024-Q3",
+    10395
+   ],
+   [
+    "2024-Q4",
+    12151
+   ],
+   [
+    "2025-Q1",
+    12640
+   ],
+   [
+    "2025-Q2",
+    12098
+   ],
+   [
+    "2025-Q3",
+    10689
+   ],
+   [
+    "2025-Q4",
+    12266
+   ],
+   [
+    "2026-Q1",
+    12588
+   ],
+   [
+    "2026-Q2",
+    12128
+   ],
+   [
+    "2026-Q3",
+    10942
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas químicas y farmacéuticas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,4 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-alimentacion": {
+  "periodo": "2026-Q3",
+  "valor": 6642,
+  "texto": "6.642 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    6166
+   ],
+   [
+    "2023-Q2",
+    6385
+   ],
+   [
+    "2023-Q3",
+    5929
+   ],
+   [
+    "2023-Q4",
+    6722
+   ],
+   [
+    "2024-Q1",
+    6452
+   ],
+   [
+    "2024-Q2",
+    6640
+   ],
+   [
+    "2024-Q3",
+    6200
+   ],
+   [
+    "2024-Q4",
+    6868
+   ],
+   [
+    "2025-Q1",
+    6728
+   ],
+   [
+    "2025-Q2",
+    6899
+   ],
+   [
+    "2025-Q3",
+    6448
+   ],
+   [
+    "2025-Q4",
+    7153
+   ],
+   [
+    "2026-Q1",
+    6878
+   ],
+   [
+    "2026-Q2",
+    7065
+   ],
+   [
+    "2026-Q3",
+    6642
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de alimentos, bebidas y tabaco, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,0 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-textil": {
+  "periodo": "2026-Q3",
+  "valor": 5990,
+  "texto": "5.990 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    5046
+   ],
+   [
+    "2023-Q2",
+    5468
+   ],
+   [
+    "2023-Q3",
+    5174
+   ],
+   [
+    "2023-Q4",
+    5779
+   ],
+   [
+    "2024-Q1",
+    5316
+   ],
+   [
+    "2024-Q2",
+    5725
+   ],
+   [
+    "2024-Q3",
+    5390
+   ],
+   [
+    "2024-Q4",
+    6096
+   ],
+   [
+    "2025-Q1",
+    5560
+   ],
+   [
+    "2025-Q2",
+    6013
+   ],
+   [
+    "2025-Q3",
+    5641
+   ],
+   [
+    "2025-Q4",
+    6440
+   ],
+   [
+    "2026-Q1",
+    5804
+   ],
+   [
+    "2026-Q2",
+    6329
+   ],
+   [
+    "2026-Q3",
+    5990
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas textiles, de ropa y de calzado, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 6,2 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-construccion": {
+  "periodo": "2026-Q3",
+  "valor": 6394,
+  "texto": "6.394 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    5463
+   ],
+   [
+    "2023-Q2",
+    6121
+   ],
+   [
+    "2023-Q3",
+    5578
+   ],
+   [
+    "2023-Q4",
+    6661
+   ],
+   [
+    "2024-Q1",
+    5776
+   ],
+   [
+    "2024-Q2",
+    6448
+   ],
+   [
+    "2024-Q3",
+    5842
+   ],
+   [
+    "2024-Q4",
+    6948
+   ],
+   [
+    "2025-Q1",
+    6007
+   ],
+   [
+    "2025-Q2",
+    6717
+   ],
+   [
+    "2025-Q3",
+    6100
+   ],
+   [
+    "2025-Q4",
+    7248
+   ],
+   [
+    "2026-Q1",
+    6320
+   ],
+   [
+    "2026-Q2",
+    7026
+   ],
+   [
+    "2026-Q3",
+    6394
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de la construcción, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,8 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-inmobiliarias": {
+  "periodo": "2026-Q3",
+  "valor": 7160,
+  "texto": "7.160 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    6676
+   ],
+   [
+    "2023-Q2",
+    6611
+   ],
+   [
+    "2023-Q3",
+    6355
+   ],
+   [
+    "2023-Q4",
+    7138
+   ],
+   [
+    "2024-Q1",
+    6861
+   ],
+   [
+    "2024-Q2",
+    6825
+   ],
+   [
+    "2024-Q3",
+    6611
+   ],
+   [
+    "2024-Q4",
+    7410
+   ],
+   [
+    "2025-Q1",
+    7179
+   ],
+   [
+    "2025-Q2",
+    7081
+   ],
+   [
+    "2025-Q3",
+    6919
+   ],
+   [
+    "2025-Q4",
+    7659
+   ],
+   [
+    "2026-Q1",
+    7548
+   ],
+   [
+    "2026-Q2",
+    7388
+   ],
+   [
+    "2026-Q3",
+    7160
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas inmobiliarias, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,5 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-comercio": {
+  "periodo": "2026-Q3",
+  "valor": 6451,
+  "texto": "6.451 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    6139
+   ],
+   [
+    "2023-Q2",
+    6032
+   ],
+   [
+    "2023-Q3",
+    5799
+   ],
+   [
+    "2023-Q4",
+    6348
+   ],
+   [
+    "2024-Q1",
+    6467
+   ],
+   [
+    "2024-Q2",
+    6382
+   ],
+   [
+    "2024-Q3",
+    6050
+   ],
+   [
+    "2024-Q4",
+    6623
+   ],
+   [
+    "2025-Q1",
+    6763
+   ],
+   [
+    "2025-Q2",
+    6600
+   ],
+   [
+    "2025-Q3",
+    6303
+   ],
+   [
+    "2025-Q4",
+    6838
+   ],
+   [
+    "2026-Q1",
+    7007
+   ],
+   [
+    "2026-Q2",
+    6817
+   ],
+   [
+    "2026-Q3",
+    6451
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de comercio, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,3 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-comercio-mayor": {
+  "periodo": "2026-Q3",
+  "valor": 7541,
+  "texto": "7.541 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    7063
+   ],
+   [
+    "2023-Q2",
+    6973
+   ],
+   [
+    "2023-Q3",
+    6695
+   ],
+   [
+    "2023-Q4",
+    7402
+   ],
+   [
+    "2024-Q1",
+    7390
+   ],
+   [
+    "2024-Q2",
+    7429
+   ],
+   [
+    "2024-Q3",
+    7004
+   ],
+   [
+    "2024-Q4",
+    7732
+   ],
+   [
+    "2025-Q1",
+    7681
+   ],
+   [
+    "2025-Q2",
+    7681
+   ],
+   [
+    "2025-Q3",
+    7288
+   ],
+   [
+    "2025-Q4",
+    8025
+   ],
+   [
+    "2026-Q1",
+    8014
+   ],
+   [
+    "2026-Q2",
+    7947
+   ],
+   [
+    "2026-Q3",
+    7541
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de comercio al por mayor, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,5 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-comercio-minorista": {
+  "periodo": "2026-Q3",
+  "valor": 5345,
+  "texto": "5.345 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    5135
+   ],
+   [
+    "2023-Q2",
+    5012
+   ],
+   [
+    "2023-Q3",
+    4874
+   ],
+   [
+    "2023-Q4",
+    5215
+   ],
+   [
+    "2024-Q1",
+    5464
+   ],
+   [
+    "2024-Q2",
+    5237
+   ],
+   [
+    "2024-Q3",
+    5063
+   ],
+   [
+    "2024-Q4",
+    5431
+   ],
+   [
+    "2025-Q1",
+    5770
+   ],
+   [
+    "2025-Q2",
+    5434
+   ],
+   [
+    "2025-Q3",
+    5297
+   ],
+   [
+    "2025-Q4",
+    5584
+   ],
+   [
+    "2026-Q1",
+    5931
+   ],
+   [
+    "2026-Q2",
+    5608
+   ],
+   [
+    "2026-Q3",
+    5345
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de comercio minorista, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,9 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-transporte": {
+  "periodo": "2026-Q3",
+  "valor": 7402,
+  "texto": "7.402 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    6965
+   ],
+   [
+    "2023-Q2",
+    7115
+   ],
+   [
+    "2023-Q3",
+    6774
+   ],
+   [
+    "2023-Q4",
+    7387
+   ],
+   [
+    "2024-Q1",
+    7194
+   ],
+   [
+    "2024-Q2",
+    7367
+   ],
+   [
+    "2024-Q3",
+    7045
+   ],
+   [
+    "2024-Q4",
+    7630
+   ],
+   [
+    "2025-Q1",
+    7308
+   ],
+   [
+    "2025-Q2",
+    7607
+   ],
+   [
+    "2025-Q3",
+    7138
+   ],
+   [
+    "2025-Q4",
+    7796
+   ],
+   [
+    "2026-Q1",
+    7547
+   ],
+   [
+    "2026-Q2",
+    7814
+   ],
+   [
+    "2026-Q3",
+    7402
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de transporte y almacenamiento, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,7 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-informacion-comunicaciones": {
+  "periodo": "2026-Q3",
+  "valor": 10066,
+  "texto": "10.066 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    9275
+   ],
+   [
+    "2023-Q2",
+    9067
+   ],
+   [
+    "2023-Q3",
+    9086
+   ],
+   [
+    "2023-Q4",
+    9913
+   ],
+   [
+    "2024-Q1",
+    9861
+   ],
+   [
+    "2024-Q2",
+    9609
+   ],
+   [
+    "2024-Q3",
+    9510
+   ],
+   [
+    "2024-Q4",
+    10247
+   ],
+   [
+    "2025-Q1",
+    10184
+   ],
+   [
+    "2025-Q2",
+    10021
+   ],
+   [
+    "2025-Q3",
+    9771
+   ],
+   [
+    "2025-Q4",
+    10538
+   ],
+   [
+    "2026-Q1",
+    10441
+   ],
+   [
+    "2026-Q2",
+    10331
+   ],
+   [
+    "2026-Q3",
+    10066
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de información y comunicaciones, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,0 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-servicios-empresas": {
+  "periodo": "2026-Q3",
+  "valor": 6191,
+  "texto": "6.191 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    5626
+   ],
+   [
+    "2023-Q2",
+    5488
+   ],
+   [
+    "2023-Q3",
+    5386
+   ],
+   [
+    "2023-Q4",
+    5938
+   ],
+   [
+    "2024-Q1",
+    6026
+   ],
+   [
+    "2024-Q2",
+    5898
+   ],
+   [
+    "2024-Q3",
+    5700
+   ],
+   [
+    "2024-Q4",
+    6243
+   ],
+   [
+    "2025-Q1",
+    6267
+   ],
+   [
+    "2025-Q2",
+    6100
+   ],
+   [
+    "2025-Q3",
+    5946
+   ],
+   [
+    "2025-Q4",
+    6541
+   ],
+   [
+    "2026-Q1",
+    6515
+   ],
+   [
+    "2026-Q2",
+    6337
+   ],
+   [
+    "2026-Q3",
+    6191
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de servicios a otras empresas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,1 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-hosteleria": {
+  "periodo": "2026-Q3",
+  "valor": 4176,
+  "texto": "4.176 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    3310
+   ],
+   [
+    "2023-Q2",
+    3414
+   ],
+   [
+    "2023-Q3",
+    3605
+   ],
+   [
+    "2023-Q4",
+    3691
+   ],
+   [
+    "2024-Q1",
+    3486
+   ],
+   [
+    "2024-Q2",
+    3611
+   ],
+   [
+    "2024-Q3",
+    3809
+   ],
+   [
+    "2024-Q4",
+    3885
+   ],
+   [
+    "2025-Q1",
+    3723
+   ],
+   [
+    "2025-Q2",
+    3777
+   ],
+   [
+    "2025-Q3",
+    4003
+   ],
+   [
+    "2025-Q4",
+    4048
+   ],
+   [
+    "2026-Q1",
+    3835
+   ],
+   [
+    "2026-Q2",
+    3970
+   ],
+   [
+    "2026-Q3",
+    4176
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de hostelería, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,3 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-empresas-hacienda-servicios-sociales-culturales": {
+  "periodo": "2026-Q3",
+  "valor": 4789,
+  "texto": "4.789 € al trimestre (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    3989
+   ],
+   [
+    "2023-Q2",
+    4440
+   ],
+   [
+    "2023-Q3",
+    4471
+   ],
+   [
+    "2023-Q4",
+    4979
+   ],
+   [
+    "2024-Q1",
+    4154
+   ],
+   [
+    "2024-Q2",
+    4500
+   ],
+   [
+    "2024-Q3",
+    4412
+   ],
+   [
+    "2024-Q4",
+    5073
+   ],
+   [
+    "2025-Q1",
+    4313
+   ],
+   [
+    "2025-Q2",
+    4664
+   ],
+   [
+    "2025-Q3",
+    4581
+   ],
+   [
+    "2025-Q4",
+    5203
+   ],
+   [
+    "2026-Q1",
+    4437
+   ],
+   [
+    "2026-Q2",
+    4754
+   ],
+   [
+    "2026-Q3",
+    4789
+   ]
+  ],
+  "nombre": "Salario medio del trimestre en las empresas de servicios sociales y culturales, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,5 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-bienes-consumo": {
+  "periodo": "2026-Q3",
+  "valor": 78515.1,
+  "texto": "78.515 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    60390.3
+   ],
+   [
+    "2023-Q2",
+    63913.4
+   ],
+   [
+    "2023-Q3",
+    65554.9
+   ],
+   [
+    "2023-Q4",
+    70099.4
+   ],
+   [
+    "2024-Q1",
+    62197.3
+   ],
+   [
+    "2024-Q2",
+    65838.6
+   ],
+   [
+    "2024-Q3",
+    67549.7
+   ],
+   [
+    "2024-Q4",
+    73024.4
+   ],
+   [
+    "2025-Q1",
+    65162.8
+   ],
+   [
+    "2025-Q2",
+    70131.5
+   ],
+   [
+    "2025-Q3",
+    72268.3
+   ],
+   [
+    "2025-Q4",
+    78699.9
+   ],
+   [
+    "2026-Q1",
+    69693
+   ],
+   [
+    "2026-Q2",
+    76880.3
+   ],
+   [
+    "2026-Q3",
+    78515.1
+   ]
+  ],
+  "nombre": "Ventas de bienes de consumo en España, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,6 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-servicios-consumo": {
+  "periodo": "2026-Q3",
+  "valor": 53086.5,
+  "texto": "53.087 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    31855.1
+   ],
+   [
+    "2023-Q2",
+    38437.1
+   ],
+   [
+    "2023-Q3",
+    42530.8
+   ],
+   [
+    "2023-Q4",
+    38809.4
+   ],
+   [
+    "2024-Q1",
+    34653.9
+   ],
+   [
+    "2024-Q2",
+    41905.7
+   ],
+   [
+    "2024-Q3",
+    45901.2
+   ],
+   [
+    "2024-Q4",
+    40946.5
+   ],
+   [
+    "2025-Q1",
+    37556.6
+   ],
+   [
+    "2025-Q2",
+    45051.1
+   ],
+   [
+    "2025-Q3",
+    49115.8
+   ],
+   [
+    "2025-Q4",
+    45035.7
+   ],
+   [
+    "2026-Q1",
+    39671.2
+   ],
+   [
+    "2026-Q2",
+    48900.7
+   ],
+   [
+    "2026-Q3",
+    53086.5
+   ]
+  ],
+  "nombre": "Ventas de servicios de consumo en España, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el tercer trimestre de 2008.",
+   "corto": "Máximo de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,1 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-equipo-software": {
+  "periodo": "2026-Q3",
+  "valor": 35500.6,
+  "texto": "35.501 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    30736.3
+   ],
+   [
+    "2023-Q2",
+    32241.5
+   ],
+   [
+    "2023-Q3",
+    27580
+   ],
+   [
+    "2023-Q4",
+    35023.1
+   ],
+   [
+    "2024-Q1",
+    30847.6
+   ],
+   [
+    "2024-Q2",
+    34066.2
+   ],
+   [
+    "2024-Q3",
+    29264.3
+   ],
+   [
+    "2024-Q4",
+    37352.5
+   ],
+   [
+    "2025-Q1",
+    33863.7
+   ],
+   [
+    "2025-Q2",
+    36485.8
+   ],
+   [
+    "2025-Q3",
+    32942.8
+   ],
+   [
+    "2025-Q4",
+    40801.3
+   ],
+   [
+    "2026-Q1",
+    36291.3
+   ],
+   [
+    "2026-Q2",
+    39709
+   ],
+   [
+    "2026-Q3",
+    35500.6
+   ]
+  ],
+  "nombre": "Ventas de equipo y software para invertir en España, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 7,8 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-bienes-intermedios": {
+  "periodo": "2026-Q3",
+  "valor": 332191.8,
+  "texto": "332.192 millones € (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    281068
+   ],
+   [
+    "2023-Q2",
+    293489.9
+   ],
+   [
+    "2023-Q3",
+    280154.2
+   ],
+   [
+    "2023-Q4",
+    300798.7
+   ],
+   [
+    "2024-Q1",
+    278505.2
+   ],
+   [
+    "2024-Q2",
+    302455.4
+   ],
+   [
+    "2024-Q3",
+    289548.2
+   ],
+   [
+    "2024-Q4",
+    316558.9
+   ],
+   [
+    "2025-Q1",
+    293912.5
+   ],
+   [
+    "2025-Q2",
+    314559.2
+   ],
+   [
+    "2025-Q3",
+    307594.3
+   ],
+   [
+    "2025-Q4",
+    334394.7
+   ],
+   [
+    "2026-Q1",
+    308561.9
+   ],
+   [
+    "2026-Q2",
+    340129
+   ],
+   [
+    "2026-Q3",
+    332191.8
+   ]
+  ],
+  "nombre": "Ventas de materiales y suministros a otras empresas en España, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2008.",
+   "corto": "Máximo en un tercer trimestre de toda la serie (desde 2008)",
+   "tipo": "máximo",
+   "comparado_con": "el mismo trimestre de otros años",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2008-Q3",
+   "serie_desde_texto": "tercer trimestre de 2008",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,0 % en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-empresas-hacienda-real-variacion": {
+  "periodo": "2026-Q3",
+  "valor": 3.2,
+  "texto": "3,2 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    3.9
+   ],
+   [
+    "2023-Q2",
+    1
+   ],
+   [
+    "2023-Q3",
+    0.2
+   ],
+   [
+    "2023-Q4",
+    0
+   ],
+   [
+    "2024-Q1",
+    0.6
+   ],
+   [
+    "2024-Q2",
+    1.4
+   ],
+   [
+    "2024-Q3",
+    3.1
+   ],
+   [
+    "2024-Q4",
+    3.9
+   ],
+   [
+    "2025-Q1",
+    3.9
+   ],
+   [
+    "2025-Q2",
+    3.9
+   ],
+   [
+    "2025-Q3",
+    3.5
+   ],
+   [
+    "2025-Q4",
+    4.9
+   ],
+   [
+    "2026-Q1",
+    2.3
+   ],
+   [
+    "2026-Q2",
+    3.4
+   ],
+   [
+    "2026-Q3",
+    3.2
+   ]
+  ],
+  "nombre": "Ventas de las empresas sin inflación, según Hacienda (variación anual)",
+  "variacion_anual": {
+   "texto": "Baja 0,3 puntos en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "baja"
+  }
+ },
+ "ventas-consumo-hacienda-real-variacion": {
+  "periodo": "2026-Q3",
+  "valor": 4.6,
+  "texto": "4,6 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    5.7
+   ],
+   [
+    "2023-Q2",
+    4.1
+   ],
+   [
+    "2023-Q3",
+    3.2
+   ],
+   [
+    "2023-Q4",
+    3.5
+   ],
+   [
+    "2024-Q1",
+    4.5
+   ],
+   [
+    "2024-Q2",
+    2.4
+   ],
+   [
+    "2024-Q3",
+    3.8
+   ],
+   [
+    "2024-Q4",
+    4.7
+   ],
+   [
+    "2025-Q1",
+    3.2
+   ],
+   [
+    "2025-Q2",
+    5.9
+   ],
+   [
+    "2025-Q3",
+    4.3
+   ],
+   [
+    "2025-Q4",
+    6.6
+   ],
+   [
+    "2026-Q1",
+    6.8
+   ],
+   [
+    "2026-Q2",
+    5.3
+   ],
+   [
+    "2026-Q3",
+    4.6
+   ]
+  ],
+  "nombre": "Ventas para el consumo sin inflación, según Hacienda (variación anual)",
+  "variacion_anual": {
+   "texto": "Sube 0,3 puntos en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "ventas-inversion-hacienda-real-variacion": {
+  "periodo": "2026-Q3",
+  "valor": 5.5,
+  "texto": "5,5 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    9.1
+   ],
+   [
+    "2023-Q2",
+    8.8
+   ],
+   [
+    "2023-Q3",
+    4
+   ],
+   [
+    "2023-Q4",
+    4.4
+   ],
+   [
+    "2024-Q1",
+    0.9
+   ],
+   [
+    "2024-Q2",
+    1.9
+   ],
+   [
+    "2024-Q3",
+    3.6
+   ],
+   [
+    "2024-Q4",
+    2.7
+   ],
+   [
+    "2025-Q1",
+    5
+   ],
+   [
+    "2025-Q2",
+    4.3
+   ],
+   [
+    "2025-Q3",
+    4
+   ],
+   [
+    "2025-Q4",
+    8.6
+   ],
+   [
+    "2026-Q1",
+    4.8
+   ],
+   [
+    "2026-Q2",
+    5.7
+   ],
+   [
+    "2026-Q3",
+    5.5
+   ]
+  ],
+  "nombre": "Ventas para la inversión sin inflación, según Hacienda (variación anual)",
+  "variacion_anual": {
+   "texto": "Sube 1,5 puntos en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-agricultura": {
+  "periodo": "2025",
+  "valor": 12073,
+  "texto": "12.073 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    10713
+   ],
+   [
+    "2024",
+    11425
+   ],
+   [
+    "2025",
+    12073
+   ]
+  ],
+  "nombre": "Salario medio anual en la agricultura, la ganadería y la pesca, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,7 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-hacienda-agricultura": {
+  "periodo": "2025",
+  "valor": 584577,
+  "texto": "584.577 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    575876
+   ],
+   [
+    "2024",
+    582306
+   ],
+   [
+    "2025",
+    584577
+   ]
+  ],
+  "nombre": "Asalariados en la agricultura, la ganadería y la pesca, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2022, cuando fue de 594.654 personas.",
+   "corto": "Máximo desde 2022",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2022",
+    "periodo_texto": "2022",
+    "valor": 594654,
+    "texto": "594.654 personas (2022)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,4 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-agricultura-hombres": {
+  "periodo": "2025",
+  "valor": 13153,
+  "texto": "13.153 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    11873
+   ],
+   [
+    "2024",
+    12534
+   ],
+   [
+    "2025",
+    13153
+   ]
+  ],
+  "nombre": "Salario medio anual de los hombres en la agricultura, la ganadería y la pesca, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,9 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-agricultura-mujeres": {
+  "periodo": "2025",
+  "valor": 9435,
+  "texto": "9.435 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    7955
+   ],
+   [
+    "2024",
+    8756
+   ],
+   [
+    "2025",
+    9435
+   ]
+  ],
+  "nombre": "Salario medio anual de las mujeres en la agricultura, la ganadería y la pesca, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 7,8 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-energia-agua": {
+  "periodo": "2025",
+  "valor": 34839,
+  "texto": "34.839 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    33276
+   ],
+   [
+    "2024",
+    33997
+   ],
+   [
+    "2025",
+    34839
+   ]
+  ],
+  "nombre": "Salario medio anual en la energía, el agua y las minas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,5 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-hacienda-energia-agua": {
+  "periodo": "2025",
+  "valor": 232317,
+  "texto": "232.317 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    226764
+   ],
+   [
+    "2024",
+    231094
+   ],
+   [
+    "2025",
+    232317
+   ]
+  ],
+  "nombre": "Asalariados en la energía, el agua y las minas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2011, cuando fue de 242.507 personas.",
+   "corto": "Máximo desde 2011",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2011",
+    "periodo_texto": "2011",
+    "valor": 242507,
+    "texto": "242.507 personas (2011)"
+   },
+   "anos": 14,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,5 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-energia-agua-hombres": {
+  "periodo": "2025",
+  "valor": 35985,
+  "texto": "35.985 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    34432
+   ],
+   [
+    "2024",
+    35130
+   ],
+   [
+    "2025",
+    35985
+   ]
+  ],
+  "nombre": "Salario medio anual de los hombres en la energía, el agua y las minas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,4 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-energia-agua-mujeres": {
+  "periodo": "2025",
+  "valor": 31562,
+  "texto": "31.562 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    29790
+   ],
+   [
+    "2024",
+    30658
+   ],
+   [
+    "2025",
+    31562
+   ]
+  ],
+  "nombre": "Salario medio anual de las mujeres en la energía, el agua y las minas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,9 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-industria": {
+  "periodo": "2025",
+  "valor": 30427,
+  "texto": "30.427 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    28076
+   ],
+   [
+    "2024",
+    29354
+   ],
+   [
+    "2025",
+    30427
+   ]
+  ],
+  "nombre": "Salario medio anual en la industria, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,7 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-hacienda-industria": {
+  "periodo": "2025",
+  "valor": 1968254,
+  "texto": "1.968.254 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    1906230
+   ],
+   [
+    "2024",
+    1935610
+   ],
+   [
+    "2025",
+    1968254
+   ]
+  ],
+  "nombre": "Asalariados en la industria, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,7 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-industria-hombres": {
+  "periodo": "2025",
+  "valor": 32152,
+  "texto": "32.152 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    29892
+   ],
+   [
+    "2024",
+    31122
+   ],
+   [
+    "2025",
+    32152
+   ]
+  ],
+  "nombre": "Salario medio anual de los hombres en la industria, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,3 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-industria-mujeres": {
+  "periodo": "2025",
+  "valor": 26489,
+  "texto": "26.489 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    23855
+   ],
+   [
+    "2024",
+    25291
+   ],
+   [
+    "2025",
+    26489
+   ]
+  ],
+  "nombre": "Salario medio anual de las mujeres en la industria, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,7 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-construccion": {
+  "periodo": "2025",
+  "valor": 24379,
+  "texto": "24.379 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    22375
+   ],
+   [
+    "2024",
+    23408
+   ],
+   [
+    "2025",
+    24379
+   ]
+  ],
+  "nombre": "Salario medio anual en la construcción y las inmobiliarias, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,1 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-hacienda-construccion": {
+  "periodo": "2025",
+  "valor": 1734786,
+  "texto": "1.734.786 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    1644643
+   ],
+   [
+    "2024",
+    1683979
+   ],
+   [
+    "2025",
+    1734786
+   ]
+  ],
+  "nombre": "Asalariados en la construcción y las inmobiliarias, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,0 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-construccion-hombres": {
+  "periodo": "2025",
+  "valor": 24685,
+  "texto": "24.685 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    22615
+   ],
+   [
+    "2024",
+    23727
+   ],
+   [
+    "2025",
+    24685
+   ]
+  ],
+  "nombre": "Salario medio anual de los hombres en la construcción y las inmobiliarias, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,0 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-construccion-mujeres": {
+  "periodo": "2025",
+  "valor": 23290,
+  "texto": "23.290 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    21497
+   ],
+   [
+    "2024",
+    22274
+   ],
+   [
+    "2025",
+    23290
+   ]
+  ],
+  "nombre": "Salario medio anual de las mujeres en la construcción y las inmobiliarias, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,6 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-comercio-transporte": {
+  "periodo": "2025",
+  "valor": 24111,
+  "texto": "24.111 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    22288
+   ],
+   [
+    "2024",
+    23250
+   ],
+   [
+    "2025",
+    24111
+   ]
+  ],
+  "nombre": "Salario medio anual en el comercio, los talleres y el transporte, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,7 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-hacienda-comercio-transporte": {
+  "periodo": "2025",
+  "valor": 4580726,
+  "texto": "4.580.726 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    4368598
+   ],
+   [
+    "2024",
+    4467584
+   ],
+   [
+    "2025",
+    4580726
+   ]
+  ],
+  "nombre": "Asalariados en el comercio, los talleres y el transporte, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,5 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-comercio-transporte-hombres": {
+  "periodo": "2025",
+  "valor": 27045,
+  "texto": "27.045 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    25223
+   ],
+   [
+    "2024",
+    26195
+   ],
+   [
+    "2025",
+    27045
+   ]
+  ],
+  "nombre": "Salario medio anual de los hombres en el comercio, los talleres y el transporte, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,2 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-comercio-transporte-mujeres": {
+  "periodo": "2025",
+  "valor": 20399,
+  "texto": "20.399 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    18580
+   ],
+   [
+    "2024",
+    19536
+   ],
+   [
+    "2025",
+    20399
+   ]
+  ],
+  "nombre": "Salario medio anual de las mujeres en el comercio, los talleres y el transporte, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,4 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-informacion-comunicaciones": {
+  "periodo": "2025",
+  "valor": 40036,
+  "texto": "40.036 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    37114
+   ],
+   [
+    "2024",
+    38548
+   ],
+   [
+    "2025",
+    40036
+   ]
+  ],
+  "nombre": "Salario medio anual en la información y las comunicaciones, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,9 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-hacienda-informacion-comunicaciones": {
+  "periodo": "2025",
+  "valor": 668958,
+  "texto": "668.958 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    631594
+   ],
+   [
+    "2024",
+    655102
+   ],
+   [
+    "2025",
+    668958
+   ]
+  ],
+  "nombre": "Asalariados en la información y las comunicaciones, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,1 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-informacion-comunicaciones-hombres": {
+  "periodo": "2025",
+  "valor": 43050,
+  "texto": "43.050 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    40170
+   ],
+   [
+    "2024",
+    41531
+   ],
+   [
+    "2025",
+    43050
+   ]
+  ],
+  "nombre": "Salario medio anual de los hombres en la información y las comunicaciones, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,7 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-informacion-comunicaciones-mujeres": {
+  "periodo": "2025",
+  "valor": 34834,
+  "texto": "34.834 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    31876
+   ],
+   [
+    "2024",
+    33393
+   ],
+   [
+    "2025",
+    34834
+   ]
+  ],
+  "nombre": "Salario medio anual de las mujeres en la información y las comunicaciones, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,3 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-finanzas": {
+  "periodo": "2025",
+  "valor": 53251,
+  "texto": "53.251 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    48300
+   ],
+   [
+    "2024",
+    50614
+   ],
+   [
+    "2025",
+    53251
+   ]
+  ],
+  "nombre": "Salario medio anual en los bancos y seguros, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,2 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-hacienda-finanzas": {
+  "periodo": "2025",
+  "valor": 389424,
+  "texto": "389.424 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    381578
+   ],
+   [
+    "2024",
+    385959
+   ],
+   [
+    "2025",
+    389424
+   ]
+  ],
+  "nombre": "Asalariados en los bancos y seguros, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 392.991 personas.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 392991,
+    "texto": "392.991 personas (2021)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,9 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-finanzas-hombres": {
+  "periodo": "2025",
+  "valor": 62439,
+  "texto": "62.439 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    57072
+   ],
+   [
+    "2024",
+    59459
+   ],
+   [
+    "2025",
+    62439
+   ]
+  ],
+  "nombre": "Salario medio anual de los hombres en los bancos y seguros, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,0 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-finanzas-mujeres": {
+  "periodo": "2025",
+  "valor": 45146,
+  "texto": "45.146 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    40535
+   ],
+   [
+    "2024",
+    42845
+   ],
+   [
+    "2025",
+    45146
+   ]
+  ],
+  "nombre": "Salario medio anual de las mujeres en los bancos y seguros, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,4 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-servicios-empresas": {
+  "periodo": "2025",
+  "valor": 23551,
+  "texto": "23.551 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    21614
+   ],
+   [
+    "2024",
+    22660
+   ],
+   [
+    "2025",
+    23551
+   ]
+  ],
+  "nombre": "Salario medio anual en los servicios a empresas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,9 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-hacienda-servicios-empresas": {
+  "periodo": "2025",
+  "valor": 3203053,
+  "texto": "3.203.053 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    2979600
+   ],
+   [
+    "2024",
+    3092140
+   ],
+   [
+    "2025",
+    3203053
+   ]
+  ],
+  "nombre": "Asalariados en los servicios a empresas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,6 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-servicios-empresas-hombres": {
+  "periodo": "2025",
+  "valor": 27377,
+  "texto": "27.377 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    25322
+   ],
+   [
+    "2024",
+    26456
+   ],
+   [
+    "2025",
+    27377
+   ]
+  ],
+  "nombre": "Salario medio anual de los hombres en los servicios a empresas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,5 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-servicios-empresas-mujeres": {
+  "periodo": "2025",
+  "valor": 19947,
+  "texto": "19.947 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    18153
+   ],
+   [
+    "2024",
+    19103
+   ],
+   [
+    "2025",
+    19947
+   ]
+  ],
+  "nombre": "Salario medio anual de las mujeres en los servicios a empresas, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,4 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-servicios-sociales": {
+  "periodo": "2025",
+  "valor": 31009,
+  "texto": "31.009 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    29320
+   ],
+   [
+    "2024",
+    30227
+   ],
+   [
+    "2025",
+    31009
+   ]
+  ],
+  "nombre": "Salario medio anual en la administración, la educación y la sanidad, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,6 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-hacienda-servicios-sociales": {
+  "periodo": "2025",
+  "valor": 4935319,
+  "texto": "4.935.319 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    4702124
+   ],
+   [
+    "2024",
+    4835756
+   ],
+   [
+    "2025",
+    4935319
+   ]
+  ],
+  "nombre": "Asalariados en la administración, la educación y la sanidad, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,1 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-servicios-sociales-hombres": {
+  "periodo": "2025",
+  "valor": 35174,
+  "texto": "35.174 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    33247
+   ],
+   [
+    "2024",
+    34232
+   ],
+   [
+    "2025",
+    35174
+   ]
+  ],
+  "nombre": "Salario medio anual de los hombres en la administración, la educación y la sanidad, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,8 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-servicios-sociales-mujeres": {
+  "periodo": "2025",
+  "valor": 28749,
+  "texto": "28.749 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    27136
+   ],
+   [
+    "2024",
+    28031
+   ],
+   [
+    "2025",
+    28749
+   ]
+  ],
+  "nombre": "Salario medio anual de las mujeres en la administración, la educación y la sanidad, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,6 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-servicios-personales-ocio": {
+  "periodo": "2025",
+  "valor": 14867,
+  "texto": "14.867 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    13589
+   ],
+   [
+    "2024",
+    14277
+   ],
+   [
+    "2025",
+    14867
+   ]
+  ],
+  "nombre": "Salario medio anual en los servicios personales y de ocio, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,1 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-hacienda-servicios-personales-ocio": {
+  "periodo": "2025",
+  "valor": 2842276,
+  "texto": "2.842.276 personas (2025)",
+  "serie": [
+   [
+    "2023",
+    2681792
+   ],
+   [
+    "2024",
+    2768461
+   ],
+   [
+    "2025",
+    2842276
+   ]
+  ],
+  "nombre": "Asalariados en los servicios personales y de ocio, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,7 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-servicios-personales-ocio-hombres": {
+  "periodo": "2025",
+  "valor": 16998,
+  "texto": "16.998 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    15682
+   ],
+   [
+    "2024",
+    16401
+   ],
+   [
+    "2025",
+    16998
+   ]
+  ],
+  "nombre": "Salario medio anual de los hombres en los servicios personales y de ocio, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,6 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-medio-hacienda-servicios-personales-ocio-mujeres": {
+  "periodo": "2025",
+  "valor": 13005,
+  "texto": "13.005 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    11754
+   ],
+   [
+    "2024",
+    12412
+   ],
+   [
+    "2025",
+    13005
+   ]
+  ],
+  "nombre": "Salario medio anual de las mujeres en los servicios personales y de ocio, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,8 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "asalariados-mas-5-smi-pct": {
+  "periodo": "2025",
+  "valor": 2.5,
+  "texto": "2,5 % (2025)",
+  "serie": [
+   [
+    "2023",
+    2.6
+   ],
+   [
+    "2024",
+    2.6
+   ],
+   [
+    "2025",
+    2.5
+   ]
+  ],
+  "nombre": "Asalariados que cobran en el año más de cinco veces el salario mínimo",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2011.",
+   "corto": "Mínimo de toda la serie (desde 2011)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,1 puntos en un año",
+   "comparado_con": "2024",
+   "sentido": "baja"
+  }
+ },
+ "salario-completo-10-peor-pagado-hacienda": {
+  "periodo": "2025",
+  "valor": 18154,
+  "texto": "18.154 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    16608
+   ],
+   [
+    "2024",
+    17373
+   ],
+   [
+    "2025",
+    18154
+   ]
+  ],
+  "nombre": "Salario por debajo del cual está el 10 % que menos cobra, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2019.",
+   "corto": "Máximo de toda la serie (desde 2019)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2019",
+   "serie_desde_texto": "2019",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,5 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-mediano-completo-hacienda": {
+  "periodo": "2025",
+  "valor": 26449,
+  "texto": "26.449 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    24420
+   ],
+   [
+    "2024",
+    25428
+   ],
+   [
+    "2025",
+    26449
+   ]
+  ],
+  "nombre": "Salario mediano a año completo, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2019.",
+   "corto": "Máximo de toda la serie (desde 2019)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2019",
+   "serie_desde_texto": "2019",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,0 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-completo-10-mejor-pagado-hacienda": {
+  "periodo": "2025",
+  "valor": 53788,
+  "texto": "53.788 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    50206
+   ],
+   [
+    "2024",
+    52095
+   ],
+   [
+    "2025",
+    53788
+   ]
+  ],
+  "nombre": "Salario a partir del cual se está en el 10 % que más cobra, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2019.",
+   "corto": "Máximo de toda la serie (desde 2019)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2019",
+   "serie_desde_texto": "2019",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,2 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "salario-completo-1-mejor-pagado-hacienda": {
+  "periodo": "2025",
+  "valor": 117352,
+  "texto": "117.352 € al año (2025)",
+  "serie": [
+   [
+    "2023",
+    108881
+   ],
+   [
+    "2024",
+    113906
+   ],
+   [
+    "2025",
+    117352
+   ]
+  ],
+  "nombre": "Salario a partir del cual se está en el 1 % que más cobra, según Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2019.",
+   "corto": "Máximo de toda la serie (desde 2019)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2019",
+   "serie_desde_texto": "2019",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 3,0 % en un año",
+   "comparado_con": "2024",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-empresas": {
+  "periodo": "2024",
+  "valor": 8.4,
+  "texto": "8,4 % (2024)",
+  "serie": [
+   [
+    "2023",
+    7.9
+   ],
+   [
+    "2024",
+    8.4
+   ]
+  ],
+  "nombre": "Margen de las empresas sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,5 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-sin-energia": {
+  "periodo": "2024",
+  "valor": 8.3,
+  "texto": "8,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    7.8
+   ],
+   [
+    "2024",
+    8.3
+   ]
+  ],
+  "nombre": "Margen de las empresas sobre sus ventas, sin la energía",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,5 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-agricultura": {
+  "periodo": "2024",
+  "valor": 14,
+  "texto": "14,0 % (2024)",
+  "serie": [
+   [
+    "2023",
+    12.2
+   ],
+   [
+    "2024",
+    14
+   ]
+  ],
+  "nombre": "Margen de las empresas agrarias y pesqueras sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,8 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-industria": {
+  "periodo": "2024",
+  "valor": 7.5,
+  "texto": "7,5 % (2024)",
+  "serie": [
+   [
+    "2023",
+    7
+   ],
+   [
+    "2024",
+    7.5
+   ]
+  ],
+  "nombre": "Margen de la industria manufacturera sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,5 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-alimentacion": {
+  "periodo": "2024",
+  "valor": 6.6,
+  "texto": "6,6 % (2024)",
+  "serie": [
+   [
+    "2023",
+    5.9
+   ],
+   [
+    "2024",
+    6.6
+   ]
+  ],
+  "nombre": "Margen de los fabricantes de alimentos sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2009, cuando fue de 7,0 %.",
+   "corto": "Máximo desde 2009",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2009",
+    "periodo_texto": "2009",
+    "valor": 7,
+    "texto": "7,0 % (2009)"
+   },
+   "anos": 15,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,7 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-bebidas": {
+  "periodo": "2024",
+  "valor": 11.3,
+  "texto": "11,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    11.3
+   ],
+   [
+    "2024",
+    11.3
+   ]
+  ],
+  "nombre": "Margen de los fabricantes de bebidas sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 11,8 %.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 11.8,
+    "texto": "11,8 % (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sin cambios en un año",
+   "comparado_con": "2023",
+   "sentido": "igual"
+  }
+ },
+ "margen-contable-textil": {
+  "periodo": "2024",
+  "valor": 6.1,
+  "texto": "6,1 % (2024)",
+  "serie": [
+   [
+    "2023",
+    6.1
+   ],
+   [
+    "2024",
+    6.1
+   ]
+  ],
+  "nombre": "Margen de los fabricantes de ropa, tejidos y calzado sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2017, cuando fue de 6,7 %.",
+   "corto": "Máximo desde 2017",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2017",
+    "periodo_texto": "2017",
+    "valor": 6.7,
+    "texto": "6,7 % (2017)"
+   },
+   "anos": 7,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sin cambios en un año",
+   "comparado_con": "2023",
+   "sentido": "igual"
+  }
+ },
+ "margen-contable-refino": {
+  "periodo": "2024",
+  "valor": 0.9,
+  "texto": "0,9 % (2024)",
+  "serie": [
+   [
+    "2023",
+    1.4
+   ],
+   [
+    "2024",
+    0.9
+   ]
+  ],
+  "nombre": "Margen de las refinerías de petróleo sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2020, cuando fue de 0,4 %.",
+   "corto": "Mínimo desde 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": 0.4,
+    "texto": "0,4 % (2020)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,5 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "margen-contable-quimica": {
+  "periodo": "2024",
+  "valor": 8.5,
+  "texto": "8,5 % (2024)",
+  "serie": [
+   [
+    "2023",
+    7.5
+   ],
+   [
+    "2024",
+    8.5
+   ]
+  ],
+  "nombre": "Margen de la industria química sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 10,4 %.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 10.4,
+    "texto": "10,4 % (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,0 punto en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-farmacia": {
+  "periodo": "2024",
+  "valor": 16.2,
+  "texto": "16,2 % (2024)",
+  "serie": [
+   [
+    "2023",
+    15.7
+   ],
+   [
+    "2024",
+    16.2
+   ]
+  ],
+  "nombre": "Margen de los laboratorios farmacéuticos sobre sus ventas",
+  "variacion_anual": {
+   "texto": "Sube 0,5 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-metal": {
+  "periodo": "2024",
+  "valor": 7.3,
+  "texto": "7,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    6.7
+   ],
+   [
+    "2024",
+    7.3
+   ]
+  ],
+  "nombre": "Margen de la metalurgia y los productos de metal sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2009, cuando fue de 12,4 %.",
+   "corto": "Máximo desde 2009",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2009",
+    "periodo_texto": "2009",
+    "valor": 12.4,
+    "texto": "12,4 % (2009)"
+   },
+   "anos": 15,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,6 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-maquinaria": {
+  "periodo": "2024",
+  "valor": 9.3,
+  "texto": "9,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    8.2
+   ],
+   [
+    "2024",
+    9.3
+   ]
+  ],
+  "nombre": "Margen de los fabricantes de maquinaria sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,1 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-automovil": {
+  "periodo": "2024",
+  "valor": 5.4,
+  "texto": "5,4 % (2024)",
+  "serie": [
+   [
+    "2023",
+    5.2
+   ],
+   [
+    "2024",
+    5.4
+   ]
+  ],
+  "nombre": "Margen de los fabricantes de coches y sus piezas sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009. En 2018 se registró la misma cifra.",
+   "corto": "Máximo de toda la serie (desde 2009) · compartido con 2018",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,2 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-electricidad-gas": {
+  "periodo": "2024",
+  "valor": 18.9,
+  "texto": "18,9 % (2024)",
+  "serie": [
+   [
+    "2023",
+    17.1
+   ],
+   [
+    "2024",
+    18.9
+   ]
+  ],
+  "nombre": "Margen de las eléctricas y gasistas sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2016, cuando también fue de 18,9 %.",
+   "corto": "Máximo desde 2016",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2016",
+    "periodo_texto": "2016",
+    "valor": 18.9,
+    "texto": "18,9 % (2016)"
+   },
+   "anos": 8,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,8 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-agua-residuos": {
+  "periodo": "2024",
+  "valor": 10.4,
+  "texto": "10,4 % (2024)",
+  "serie": [
+   [
+    "2023",
+    9.2
+   ],
+   [
+    "2024",
+    10.4
+   ]
+  ],
+  "nombre": "Margen de las empresas de agua y residuos sobre sus ventas",
+  "variacion_anual": {
+   "texto": "Sube 1,2 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-construccion": {
+  "periodo": "2024",
+  "valor": 7.2,
+  "texto": "7,2 % (2024)",
+  "serie": [
+   [
+    "2023",
+    6.6
+   ],
+   [
+    "2024",
+    7.2
+   ]
+  ],
+  "nombre": "Margen de las constructoras sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2012, cuando fue de 9,6 %.",
+   "corto": "Máximo desde 2012",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2012",
+    "periodo_texto": "2012",
+    "valor": 9.6,
+    "texto": "9,6 % (2012)"
+   },
+   "anos": 12,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,6 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-concesionarios": {
+  "periodo": "2024",
+  "valor": 2.8,
+  "texto": "2,8 % (2024)",
+  "serie": [
+   [
+    "2023",
+    2.9
+   ],
+   [
+    "2024",
+    2.8
+   ]
+  ],
+  "nombre": "Margen de los concesionarios de coches sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 2,6 %.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 2.6,
+    "texto": "2,6 % (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,1 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "margen-contable-comercio-mayor": {
+  "periodo": "2024",
+  "valor": 4.4,
+  "texto": "4,4 % (2024)",
+  "serie": [
+   [
+    "2023",
+    4.2
+   ],
+   [
+    "2024",
+    4.4
+   ]
+  ],
+  "nombre": "Margen de los mayoristas sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,2 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-comercio-minorista": {
+  "periodo": "2024",
+  "valor": 5.2,
+  "texto": "5,2 % (2024)",
+  "serie": [
+   [
+    "2023",
+    4.8
+   ],
+   [
+    "2024",
+    5.2
+   ]
+  ],
+  "nombre": "Margen del comercio minorista sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,4 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-supermercados": {
+  "periodo": "2024",
+  "valor": 5.2,
+  "texto": "5,2 % (2024)",
+  "serie": [
+   [
+    "2023",
+    4.8
+   ],
+   [
+    "2024",
+    5.2
+   ]
+  ],
+  "nombre": "Margen de los supermercados y grandes almacenes sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,4 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-gasolineras": {
+  "periodo": "2024",
+  "valor": 3.8,
+  "texto": "3,8 % (2024)",
+  "serie": [
+   [
+    "2023",
+    3.1
+   ],
+   [
+    "2024",
+    3.8
+   ]
+  ],
+  "nombre": "Margen de las gasolineras sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2009, cuando fue de 4,0 %.",
+   "corto": "Máximo desde 2009",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2009",
+    "periodo_texto": "2009",
+    "valor": 4,
+    "texto": "4,0 % (2009)"
+   },
+   "anos": 15,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,7 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-transporte-terrestre": {
+  "periodo": "2024",
+  "valor": 10.7,
+  "texto": "10,7 % (2024)",
+  "serie": [
+   [
+    "2023",
+    10.6
+   ],
+   [
+    "2024",
+    10.7
+   ]
+  ],
+  "nombre": "Margen del transporte por tierra sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2017, cuando fue de 11,3 %.",
+   "corto": "Máximo desde 2017",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2017",
+    "periodo_texto": "2017",
+    "valor": 11.3,
+    "texto": "11,3 % (2017)"
+   },
+   "anos": 7,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,1 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-transporte-maritimo": {
+  "periodo": "2024",
+  "valor": 8.3,
+  "texto": "8,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    7.3
+   ],
+   [
+    "2024",
+    8.3
+   ]
+  ],
+  "nombre": "Margen de las navieras sobre sus ventas",
+  "variacion_anual": {
+   "texto": "Sube 1,0 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-aerolineas": {
+  "periodo": "2024",
+  "valor": 11.5,
+  "texto": "11,5 % (2024)",
+  "serie": [
+   [
+    "2023",
+    12.3
+   ],
+   [
+    "2024",
+    11.5
+   ]
+  ],
+  "nombre": "Margen de las aerolíneas sobre sus ventas",
+  "variacion_anual": {
+   "texto": "Baja 0,8 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "margen-contable-hosteleria": {
+  "periodo": "2024",
+  "valor": 13.3,
+  "texto": "13,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    12
+   ],
+   [
+    "2024",
+    13.3
+   ]
+  ],
+  "nombre": "Margen de la hostelería sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2009.",
+   "corto": "Máximo de toda la serie (desde 2009)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009",
+   "serie_desde_texto": "2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,3 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-telecomunicaciones": {
+  "periodo": "2024",
+  "valor": 19,
+  "texto": "19,0 % (2024)",
+  "serie": [
+   [
+    "2023",
+    16.4
+   ],
+   [
+    "2024",
+    19
+   ]
+  ],
+  "nombre": "Margen de las empresas de telecomunicaciones sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2020, cuando fue de 21,9 %.",
+   "corto": "Máximo desde 2020",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": 21.9,
+    "texto": "21,9 % (2020)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 2,6 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-informatica": {
+  "periodo": "2024",
+  "valor": 8.5,
+  "texto": "8,5 % (2024)",
+  "serie": [
+   [
+    "2023",
+    8.1
+   ],
+   [
+    "2024",
+    8.5
+   ]
+  ],
+  "nombre": "Margen de las empresas de informática sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2017, cuando fue de 8,7 %.",
+   "corto": "Máximo desde 2017",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2017",
+    "periodo_texto": "2017",
+    "valor": 8.7,
+    "texto": "8,7 % (2017)"
+   },
+   "anos": 7,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,4 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-inmobiliarias": {
+  "periodo": "2024",
+  "valor": 27.4,
+  "texto": "27,4 % (2024)",
+  "serie": [
+   [
+    "2023",
+    26.4
+   ],
+   [
+    "2024",
+    27.4
+   ]
+  ],
+  "nombre": "Margen de las inmobiliarias sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 30,7 %.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 30.7,
+    "texto": "30,7 % (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,0 punto en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-servicios-profesionales": {
+  "periodo": "2024",
+  "valor": 9.1,
+  "texto": "9,1 % (2024)",
+  "serie": [
+   [
+    "2023",
+    8.8
+   ],
+   [
+    "2024",
+    9.1
+   ]
+  ],
+  "nombre": "Margen de los servicios profesionales sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2019, cuando fue de 9,2 %.",
+   "corto": "Máximo desde 2019",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2019",
+    "periodo_texto": "2019",
+    "valor": 9.2,
+    "texto": "9,2 % (2019)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,3 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-ett": {
+  "periodo": "2024",
+  "valor": 2.3,
+  "texto": "2,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    1.9
+   ],
+   [
+    "2024",
+    2.3
+   ]
+  ],
+  "nombre": "Margen de las empresas de trabajo temporal sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2018, cuando fue de 2,5 %.",
+   "corto": "Máximo desde 2018",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2018",
+    "periodo_texto": "2018",
+    "valor": 2.5,
+    "texto": "2,5 % (2018)"
+   },
+   "anos": 6,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,4 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "margen-contable-agencias-viajes": {
+  "periodo": "2024",
+  "valor": 2.7,
+  "texto": "2,7 % (2024)",
+  "serie": [
+   [
+    "2023",
+    2.9
+   ],
+   [
+    "2024",
+    2.7
+   ]
+  ],
+  "nombre": "Margen de las agencias de viajes sobre sus ventas",
+  "variacion_anual": {
+   "texto": "Baja 0,2 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "margen-contable-seguridad": {
+  "periodo": "2024",
+  "valor": 8,
+  "texto": "8,0 % (2024)",
+  "serie": [
+   [
+    "2023",
+    8.7
+   ],
+   [
+    "2024",
+    8
+   ]
+  ],
+  "nombre": "Margen de las empresas de seguridad privada sobre sus ventas",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2020, cuando fue de 5,5 %.",
+   "corto": "Mínimo desde 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": 5.5,
+    "texto": "5,5 % (2020)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,7 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "margen-iva-empresas": {
+  "periodo": "2026-Q3",
+  "valor": 13,
+  "texto": "13,0 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    12.6
+   ],
+   [
+    "2023-Q2",
+    12.6
+   ],
+   [
+    "2023-Q3",
+    12.8
+   ],
+   [
+    "2023-Q4",
+    12.8
+   ],
+   [
+    "2024-Q1",
+    12.9
+   ],
+   [
+    "2024-Q2",
+    13
+   ],
+   [
+    "2024-Q3",
+    13
+   ],
+   [
+    "2024-Q4",
+    12.8
+   ],
+   [
+    "2025-Q1",
+    12.6
+   ],
+   [
+    "2025-Q2",
+    12.6
+   ],
+   [
+    "2025-Q3",
+    12.8
+   ],
+   [
+    "2025-Q4",
+    12.8
+   ],
+   [
+    "2026-Q1",
+    12.7
+   ],
+   [
+    "2026-Q2",
+    12.7
+   ],
+   [
+    "2026-Q3",
+    13
+   ]
+  ],
+  "nombre": "Margen de las empresas en los últimos doce meses, según el IVA",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 2009. En tercer trimestre de 2024 se registró la misma cifra.",
+   "corto": "Máximo de toda la serie (desde 2009) · compartido con tercer trimestre de 2024",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2009-Q4",
+   "serie_desde_texto": "cuarto trimestre de 2009",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,2 puntos en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "sube"
+  }
+ },
+ "margen-iva-empresas-sin-energia": {
+  "periodo": "2026-Q3",
+  "valor": 11,
+  "texto": "11,0 % (tercer trimestre de 2026)",
+  "serie": [
+   [
+    "2023-Q1",
+    10.2
+   ],
+   [
+    "2023-Q2",
+    10.4
+   ],
+   [
+    "2023-Q3",
+    10.9
+   ],
+   [
+    "2023-Q4",
+    11.2
+   ],
+   [
+    "2024-Q1",
+    11.3
+   ],
+   [
+    "2024-Q2",
+    11.4
+   ],
+   [
+    "2024-Q3",
+    11.5
+   ],
+   [
+    "2024-Q4",
+    11.5
+   ],
+   [
+    "2025-Q1",
+    11.3
+   ],
+   [
+    "2025-Q2",
+    11.4
+   ],
+   [
+    "2025-Q3",
+    11.4
+   ],
+   [
+    "2025-Q4",
+    11.5
+   ],
+   [
+    "2026-Q1",
+    11.3
+   ],
+   [
+    "2026-Q2",
+    11.1
+   ],
+   [
+    "2026-Q3",
+    11
+   ]
+  ],
+  "nombre": "Margen de las empresas sin la energía en los últimos doce meses, según el IVA",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde el tercer trimestre de 2023, cuando fue de 10,9 %.",
+   "corto": "Mínimo desde el tercer trimestre de 2023",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2023-Q3",
+    "periodo_texto": "tercer trimestre de 2023",
+    "meses": "julio a septiembre de 2023",
+    "valor": 10.9,
+    "texto": "10,9 % (tercer trimestre de 2023)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,4 puntos en un año",
+   "comparado_con": "T3 2025",
+   "sentido": "baja"
+  }
+ },
+ "declarantes-patrimonio": {
+  "periodo": "2024",
+  "valor": 227424,
+  "texto": "227.424 personas (2024)",
+  "serie": [
+   [
+    "2023",
+    228575
+   ],
+   [
+    "2024",
+    227424
+   ]
+  ],
+  "nombre": "Personas que declaran el impuesto sobre el patrimonio",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2020, cuando fue de 218.991 personas.",
+   "corto": "Mínimo desde 2020",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2020",
+    "periodo_texto": "2020",
+    "valor": 218991,
+    "texto": "218.991 personas (2020)"
+   },
+   "anos": 4,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,5 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "pagan-impuesto-patrimonio": {
+  "periodo": "2024",
+  "valor": 185031,
+  "texto": "185.031 personas (2024)",
+  "serie": [
+   [
+    "2023",
+    192041
+   ],
+   [
+    "2024",
+    185031
+   ]
+  ],
+  "nombre": "Personas que pagan el impuesto sobre el patrimonio",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2019, cuando fue de 183.523 personas.",
+   "corto": "Mínimo desde 2019",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2019",
+    "periodo_texto": "2019",
+    "valor": 183523,
+    "texto": "183.523 personas (2019)"
+   },
+   "anos": 5,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 3,7 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "impuesto-patrimonio-importe": {
+  "periodo": "2024",
+  "valor": 2153.7,
+  "texto": "2.153,7 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    1926.3
+   ],
+   [
+    "2024",
+    2153.7
+   ]
+  ],
+  "nombre": "Lo que se paga por el impuesto sobre el patrimonio",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 11,8 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "impuesto-patrimonio-medio": {
+  "periodo": "2024",
+  "valor": 11640,
+  "texto": "11.640 € (2024)",
+  "serie": [
+   [
+    "2023",
+    10031
+   ],
+   [
+    "2024",
+    11640
+   ]
+  ],
+  "nombre": "Impuesto sobre el patrimonio por persona que lo paga",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 16,0 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "impuesto-patrimonio-bonificacion": {
+  "periodo": "2024",
+  "valor": 949.7,
+  "texto": "949,7 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    786.8
+   ],
+   [
+    "2024",
+    949.7
+   ]
+  ],
+  "nombre": "Impuesto sobre el patrimonio que perdonan las comunidades",
+  "variacion_anual": {
+   "texto": "Sube 20,7 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "patrimonio-declarado": {
+  "periodo": "2024",
+  "valor": 986984.7,
+  "texto": "986.984,7 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    934020.4
+   ],
+   [
+    "2024",
+    986984.7
+   ]
+  ],
+  "nombre": "Patrimonio que se declara a Hacienda",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,7 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "patrimonio-medio-declarado": {
+  "periodo": "2024",
+  "valor": 4339844,
+  "texto": "4.339.844 € (2024)",
+  "serie": [
+   [
+    "2023",
+    4086276
+   ],
+   [
+    "2024",
+    4339844
+   ]
+  ],
+  "nombre": "Patrimonio medio de quien declara el impuesto",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 6,2 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "patrimonio-medio-declarado-hombres": {
+  "periodo": "2024",
+  "valor": 5019289,
+  "texto": "5.019.289 € (2024)",
+  "serie": [
+   [
+    "2023",
+    4784514
+   ],
+   [
+    "2024",
+    5019289
+   ]
+  ],
+  "nombre": "Patrimonio medio de los hombres que declaran el impuesto",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 4,9 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "patrimonio-medio-declarado-mujeres": {
+  "periodo": "2024",
+  "valor": 3647698,
+  "texto": "3.647.698 € (2024)",
+  "serie": [
+   [
+    "2023",
+    3377183
+   ],
+   [
+    "2024",
+    3647698
+   ]
+  ],
+  "nombre": "Patrimonio medio de las mujeres que declaran el impuesto",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 8,0 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-patrimonio-mujeres-pct": {
+  "periodo": "2024",
+  "valor": 49.5,
+  "texto": "49,5 % (2024)",
+  "serie": [
+   [
+    "2023",
+    49.6
+   ],
+   [
+    "2024",
+    49.5
+   ]
+  ],
+  "nombre": "Mujeres entre quienes declaran el impuesto sobre el patrimonio",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2012, cuando fue de 49,3 %.",
+   "corto": "Mínimo desde 2012",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2012",
+    "periodo_texto": "2012",
+    "valor": 49.3,
+    "texto": "49,3 % (2012)"
+   },
+   "anos": 12,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,1 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "declarantes-patrimonio-mas-6-millones": {
+  "periodo": "2024",
+  "valor": 12425,
+  "texto": "12.425 personas (2024)",
+  "serie": [
+   [
+    "2023",
+    10995
+   ],
+   [
+    "2024",
+    12425
+   ]
+  ],
+  "nombre": "Personas con más de 6 millones de euros en el impuesto sobre el patrimonio",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 13,0 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-patrimonio-mas-30-millones": {
+  "periodo": "2024",
+  "valor": 1023,
+  "texto": "1.023 personas (2024)",
+  "serie": [
+   [
+    "2023",
+    865
+   ],
+   [
+    "2024",
+    1023
+   ]
+  ],
+  "nombre": "Personas con más de 30 millones de euros en el impuesto sobre el patrimonio",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 18,3 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "patrimonio-declarado-exento-pct": {
+  "periodo": "2024",
+  "valor": 44.1,
+  "texto": "44,1 % (2024)",
+  "serie": [
+   [
+    "2023",
+    44.3
+   ],
+   [
+    "2024",
+    44.1
+   ]
+  ],
+  "nombre": "Parte del patrimonio declarado que no paga el impuesto",
+  "variacion_anual": {
+   "texto": "Baja 0,2 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "patrimonio-declarado-inmuebles-pct": {
+  "periodo": "2024",
+  "valor": 17.6,
+  "texto": "17,6 % (2024)",
+  "serie": [
+   [
+    "2023",
+    18.5
+   ],
+   [
+    "2024",
+    17.6
+   ]
+  ],
+  "nombre": "Inmuebles en el patrimonio declarado",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2015, cuando también fue de 17,6 %.",
+   "corto": "Mínimo desde 2015",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2015",
+    "periodo_texto": "2015",
+    "valor": 17.6,
+    "texto": "17,6 % (2015)"
+   },
+   "anos": 9,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,9 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "patrimonio-declarado-empresas-no-cotizadas-pct": {
+  "periodo": "2024",
+  "valor": 45.3,
+  "texto": "45,3 % (2024)",
+  "serie": [
+   [
+    "2023",
+    44.7
+   ],
+   [
+    "2024",
+    45.3
+   ]
+  ],
+  "nombre": "Empresas que no cotizan en el patrimonio declarado",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 0,6 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "patrimonio-declarado-acciones-cotizadas-pct": {
+  "periodo": "2024",
+  "valor": 7.9,
+  "texto": "7,9 % (2024)",
+  "serie": [
+   [
+    "2023",
+    8.2
+   ],
+   [
+    "2024",
+    7.9
+   ]
+  ],
+  "nombre": "Acciones de bolsa en el patrimonio declarado",
+  "variacion_anual": {
+   "texto": "Baja 0,3 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "patrimonio-declarado-fondos-pct": {
+  "periodo": "2024",
+  "valor": 15.5,
+  "texto": "15,5 % (2024)",
+  "serie": [
+   [
+    "2023",
+    14.3
+   ],
+   [
+    "2024",
+    15.5
+   ]
+  ],
+  "nombre": "Fondos de inversión en el patrimonio declarado",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 1,2 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "patrimonio-declarado-cuentas-pct": {
+  "periodo": "2024",
+  "valor": 6.5,
+  "texto": "6,5 % (2024)",
+  "serie": [
+   [
+    "2023",
+    7
+   ],
+   [
+    "2024",
+    6.5
+   ]
+  ],
+  "nombre": "Cuentas y depósitos en el patrimonio declarado",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2011.",
+   "corto": "Mínimo de toda la serie (desde 2011)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,5 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "patrimonio-declarado-deuda-bonos-pct": {
+  "periodo": "2024",
+  "valor": 1.6,
+  "texto": "1,6 % (2024)",
+  "serie": [
+   [
+    "2023",
+    1.6
+   ],
+   [
+    "2024",
+    1.6
+   ]
+  ],
+  "nombre": "Deuda pública y bonos en el patrimonio declarado",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2018, cuando también fue de 1,6 %.",
+   "corto": "Máximo desde 2018",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2018",
+    "periodo_texto": "2018",
+    "valor": 1.6,
+    "texto": "1,6 % (2018)"
+   },
+   "anos": 6,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sin cambios en un año",
+   "comparado_con": "2023",
+   "sentido": "igual"
+  }
+ },
+ "patrimonio-declarado-seguros-pct": {
+  "periodo": "2024",
+  "valor": 1.7,
+  "texto": "1,7 % (2024)",
+  "serie": [
+   [
+    "2023",
+    1.8
+   ],
+   [
+    "2024",
+    1.7
+   ]
+  ],
+  "nombre": "Seguros de vida y rentas en el patrimonio declarado",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2012, cuando también fue de 1,7 %.",
+   "corto": "Mínimo desde 2012",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2012",
+    "periodo_texto": "2012",
+    "valor": 1.7,
+    "texto": "1,7 % (2012)"
+   },
+   "anos": 12,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,1 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "patrimonio-declarado-negocio-propio-pct": {
+  "periodo": "2024",
+  "valor": 1.2,
+  "texto": "1,2 % (2024)",
+  "serie": [
+   [
+    "2023",
+    1.3
+   ],
+   [
+    "2024",
+    1.2
+   ]
+  ],
+  "nombre": "Negocio propio en el patrimonio declarado",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo de toda la serie, que empieza en 2011.",
+   "corto": "Mínimo de toda la serie (desde 2011)",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 0,1 puntos en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "patrimonio-declarado-arte": {
+  "periodo": "2024",
+  "valor": 940.2,
+  "texto": "940,2 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    955.2
+   ],
+   [
+    "2024",
+    940.2
+   ]
+  ],
+  "nombre": "Arte y antigüedades en el impuesto sobre el patrimonio",
+  "contexto_historico": {
+   "texto": "Es el dato más bajo desde 2021, cuando fue de 854,7 millones €.",
+   "corto": "Mínimo desde 2021",
+   "tipo": "mínimo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 854.7,
+    "texto": "854,7 millones € (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Baja 1,6 % en un año",
+   "comparado_con": "2023",
+   "sentido": "baja"
+  }
+ },
+ "patrimonio-declarado-vehiculos-joyas": {
+  "periodo": "2024",
+  "valor": 1377.4,
+  "texto": "1.377,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    1228.4
+   ],
+   [
+    "2024",
+    1377.4
+   ]
+  ],
+  "nombre": "Coches, barcos y joyas en el impuesto sobre el patrimonio",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 12,1 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "patrimonio-declarado-criptomonedas": {
+  "periodo": "2024",
+  "valor": 1823.4,
+  "texto": "1.823,4 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    915.8
+   ],
+   [
+    "2024",
+    1823.4
+   ]
+  ],
+  "nombre": "Criptomonedas en el impuesto sobre el patrimonio",
+  "contexto_historico": {
+   "texto": "Es el dato más alto desde 2021, cuando fue de 2.011,9 millones €.",
+   "corto": "Máximo desde 2021",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "desde": {
+    "periodo": "2021",
+    "periodo_texto": "2021",
+    "valor": 2011.9,
+    "texto": "2.011,9 millones € (2021)"
+   },
+   "anos": 3,
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 99,1 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "declarantes-patrimonio-criptomonedas": {
+  "periodo": "2024",
+  "valor": 2640,
+  "texto": "2.640 personas (2024)",
+  "serie": [
+   [
+    "2023",
+    1973
+   ],
+   [
+    "2024",
+    2640
+   ]
+  ],
+  "nombre": "Personas que declaran criptomonedas en el impuesto sobre el patrimonio",
+  "variacion_anual": {
+   "texto": "Sube 33,8 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
+ },
+ "patrimonio-declarado-deudas": {
+  "periodo": "2024",
+  "valor": 28374.9,
+  "texto": "28.374,9 millones € (2024)",
+  "serie": [
+   [
+    "2023",
+    26836.2
+   ],
+   [
+    "2024",
+    28374.9
+   ]
+  ],
+  "nombre": "Deudas de quienes declaran el impuesto sobre el patrimonio",
+  "contexto_historico": {
+   "texto": "Es el dato más alto de toda la serie, que empieza en 2011.",
+   "corto": "Máximo de toda la serie (desde 2011)",
+   "tipo": "máximo",
+   "comparado_con": "toda la serie comparable",
+   "record_de_toda_la_serie": true,
+   "serie_desde": "2011",
+   "serie_desde_texto": "2011",
+   "aviso": "Dice qué puesto ocupa el dato en la serie, no por qué. Dilo con su periodo y sin atribuir causas."
+  },
+  "variacion_anual": {
+   "texto": "Sube 5,7 % en un año",
+   "comparado_con": "2023",
+   "sentido": "sube"
+  }
  }
 }

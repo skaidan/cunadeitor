@@ -9376,5 +9376,383 @@
   "correlacion": 0.954,
   "estacional": true,
   "frecuencia": "mensual"
+ },
+ "ventas-empresas-hacienda": {
+  "fuerza": 0.967,
+  "correlacion": 0.979,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-agricultura": {
+  "fuerza": 0.953,
+  "correlacion": 0.994,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-industria": {
+  "fuerza": 0.906,
+  "correlacion": 0.909,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-industria-manufacturera": {
+  "fuerza": 0.914,
+  "correlacion": 0.918,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-material-transporte": {
+  "fuerza": 0.987,
+  "correlacion": 0.976,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-quimica-farmacia": {
+  "fuerza": 0.458,
+  "correlacion": 0.38,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-alimentacion": {
+  "fuerza": 0.931,
+  "correlacion": 0.875,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-textil": {
+  "fuerza": 0.79,
+  "correlacion": 0.972,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-construccion": {
+  "fuerza": 0.963,
+  "correlacion": 0.979,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-inmobiliarias": {
+  "fuerza": 0.899,
+  "correlacion": 0.988,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-comercio": {
+  "fuerza": 0.975,
+  "correlacion": 0.989,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-comercio-mayor": {
+  "fuerza": 0.96,
+  "correlacion": 0.971,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-comercio-minorista": {
+  "fuerza": 0.991,
+  "correlacion": 0.998,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-transporte": {
+  "fuerza": 0.789,
+  "correlacion": 0.896,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-informacion-comunicaciones": {
+  "fuerza": 0.987,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-servicios-empresas": {
+  "fuerza": 0.976,
+  "correlacion": 0.963,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-hosteleria": {
+  "fuerza": 0.994,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-servicios-sociales-culturales": {
+  "fuerza": 0.92,
+  "correlacion": 0.885,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda": {
+  "fuerza": 0.993,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-agricultura": {
+  "fuerza": 0.977,
+  "correlacion": 0.963,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-industria": {
+  "fuerza": 0.941,
+  "correlacion": 0.998,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-industria-manufacturera": {
+  "fuerza": 0.941,
+  "correlacion": 0.997,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-material-transporte": {
+  "fuerza": 0.758,
+  "correlacion": 0.872,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-quimica-farmacia": {
+  "fuerza": 0.562,
+  "correlacion": 0.306,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-alimentacion": {
+  "fuerza": 0.977,
+  "correlacion": 1.0,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-textil": {
+  "fuerza": 0.759,
+  "correlacion": 0.867,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-construccion": {
+  "fuerza": 0.977,
+  "correlacion": 0.971,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-inmobiliarias": {
+  "fuerza": 0.981,
+  "correlacion": 0.991,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-comercio": {
+  "fuerza": 0.987,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-comercio-mayor": {
+  "fuerza": 0.991,
+  "correlacion": 0.993,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-comercio-minorista": {
+  "fuerza": 0.993,
+  "correlacion": 1.0,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-transporte": {
+  "fuerza": 0.899,
+  "correlacion": 0.854,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-informacion-comunicaciones": {
+  "fuerza": 0.759,
+  "correlacion": 0.762,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-servicios-empresas": {
+  "fuerza": 0.993,
+  "correlacion": 0.991,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-hosteleria": {
+  "fuerza": 0.996,
+  "correlacion": 0.997,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "trabajadores-empresas-hacienda-servicios-sociales-culturales": {
+  "fuerza": 0.977,
+  "correlacion": 0.985,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda": {
+  "fuerza": 0.999,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-agricultura": {
+  "fuerza": 0.975,
+  "correlacion": 0.966,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-industria": {
+  "fuerza": 0.999,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-industria-manufacturera": {
+  "fuerza": 0.999,
+  "correlacion": 1.0,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-material-transporte": {
+  "fuerza": 0.995,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-quimica-farmacia": {
+  "fuerza": 0.989,
+  "correlacion": 0.986,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-alimentacion": {
+  "fuerza": 0.991,
+  "correlacion": 0.988,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-textil": {
+  "fuerza": 0.985,
+  "correlacion": 1.0,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-construccion": {
+  "fuerza": 0.999,
+  "correlacion": 1.0,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-inmobiliarias": {
+  "fuerza": 0.989,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-comercio": {
+  "fuerza": 0.993,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-comercio-mayor": {
+  "fuerza": 0.996,
+  "correlacion": 0.999,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-comercio-minorista": {
+  "fuerza": 0.986,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-transporte": {
+  "fuerza": 0.982,
+  "correlacion": 0.962,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-informacion-comunicaciones": {
+  "fuerza": 0.988,
+  "correlacion": 0.984,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-servicios-empresas": {
+  "fuerza": 0.992,
+  "correlacion": 0.996,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-hosteleria": {
+  "fuerza": 0.982,
+  "correlacion": 0.974,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "salario-empresas-hacienda-servicios-sociales-culturales": {
+  "fuerza": 0.99,
+  "correlacion": 0.976,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-bienes-consumo": {
+  "fuerza": 0.988,
+  "correlacion": 0.997,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-servicios-consumo": {
+  "fuerza": 0.99,
+  "correlacion": 0.993,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-equipo-software": {
+  "fuerza": 0.992,
+  "correlacion": 0.991,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-bienes-intermedios": {
+  "fuerza": 0.979,
+  "correlacion": 0.974,
+  "estacional": true,
+  "frecuencia": "trimestral"
+ },
+ "ventas-empresas-hacienda-real-variacion": {
+  "fuerza": 0.283,
+  "correlacion": -0.764,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "ventas-consumo-hacienda-real-variacion": {
+  "fuerza": 0.201,
+  "correlacion": -0.864,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "ventas-inversion-hacienda-real-variacion": {
+  "fuerza": 0.261,
+  "correlacion": -0.96,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "margen-iva-empresas": {
+  "fuerza": 0.562,
+  "correlacion": 0.172,
+  "estacional": false,
+  "frecuencia": "trimestral"
+ },
+ "margen-iva-empresas-sin-energia": {
+  "fuerza": 0.606,
+  "correlacion": 0.765,
+  "estacional": true,
+  "frecuencia": "trimestral"
  }
 }
