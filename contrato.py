@@ -26,6 +26,7 @@ import cunadeitor
 import desgloses
 import oficial
 import contratos
+import presidentes
 import presupuestos
 
 REINTENTOS = 2
@@ -284,6 +285,9 @@ CONTRATO = [
     E("presupuestos", "presupuestos_del_estado", {}, formas(*presupuestos.claves(presupuestos.LISTA_POLITICAS))),
     # contratos.py (las claves salen de contratos.CLAVES, las mismas que exige contratos.validar)
     *[E("contratos", "contratos_y_subvenciones", contratos.LLAMADAS[v], formas(*contratos.CLAVES[v]), id=v) for v in contratos.LLAMADAS],
+    # presidentes.py (las claves salen de presidentes.CLAVES y CLAVES_DETALLE, las mismas que exigen sus funciones de validación)
+    E("presidentes", "comparar_presidentes", {}, formas(*presidentes.CLAVES)),
+    E("presidentes", "comparar_presidentes", {"indicador": "tasa-paro"}, formas(*presidentes.CLAVES_DETALLE), id="detalle"),
     E("presupuestos", "presupuestos_del_estado", {"ver": "ministerios"}, formas(*presupuestos.claves(presupuestos.LISTA_MINISTERIOS)), id="ministerios"),
     # informes.py
     E("informes", "informes_de_organismos", {"dias": 120},

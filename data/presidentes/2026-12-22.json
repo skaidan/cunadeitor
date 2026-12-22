@@ -1,0 +1,1619 @@
+{
+ "recogido": "2026-12-22",
+ "aviso_de_contexto": "El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor.",
+ "reglas": "Mismas reglas para todos: un periodo es de quien gobierna en su punto medio; el punto de partida es el último dato del antecesor; se comparan medias de 12 meses; las tasas de variación se resumen con su media y no se valoran; los euros se dan también descontando precios; «sin cambio apreciable» si se mueve menos de la mitad de lo habitual en un año.",
+ "como_leer_la_tabla": "En «A → B», A es el valor al empezar el mandato y B al acabar (o ahora). Los porcentajes sueltos son el cambio en el mandato; «al año», la media anual.",
+ "columnas": [
+  "Suárez",
+  "Calvo-Sotelo",
+  "González",
+  "Aznar",
+  "Zapatero",
+  "Rajoy",
+  "Sánchez"
+ ],
+ "presidentes": [
+  {
+   "presidente": "Adolfo Suárez",
+   "partido": "UCD",
+   "mandato": "17 de junio de 1977 – 26 de febrero de 1981",
+   "anos_en_el_cargo": "3,7",
+   "lo_que_le_toco": ""
+  },
+  {
+   "presidente": "Leopoldo Calvo-Sotelo",
+   "partido": "UCD",
+   "mandato": "26 de febrero de 1981 – 2 de diciembre de 1982",
+   "anos_en_el_cargo": "1,8",
+   "lo_que_le_toco": ""
+  },
+  {
+   "presidente": "Felipe González",
+   "partido": "PSOE",
+   "mandato": "2 de diciembre de 1982 – 5 de mayo de 1996",
+   "anos_en_el_cargo": "13,4",
+   "lo_que_le_toco": ""
+  },
+  {
+   "presidente": "José María Aznar",
+   "partido": "PP",
+   "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+   "anos_en_el_cargo": "8,0",
+   "lo_que_le_toco": "Entrada en el euro y años de expansión"
+  },
+  {
+   "presidente": "José Luis Rodríguez Zapatero",
+   "partido": "PSOE",
+   "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+   "anos_en_el_cargo": "7,7",
+   "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008"
+  },
+  {
+   "presidente": "Mariano Rajoy",
+   "partido": "PP",
+   "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+   "anos_en_el_cargo": "6,4",
+   "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación"
+  },
+  {
+   "presidente": "Pedro Sánchez",
+   "partido": "PSOE",
+   "mandato": "2 de junio de 2018 – hoy",
+   "anos_en_el_cargo": "8,6",
+   "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania"
+  }
+ ],
+ "tabla": [
+  {
+   "dato": "Tasa de paro",
+   "indicador": "tasa-paro",
+   "Suárez": "4,7 → 12,1 %",
+   "Calvo-Sotelo": "12,1 → 15,8 %",
+   "González": "15,8 → 22,7 %",
+   "Aznar": "22,7 → 11,4 %",
+   "Zapatero": "11,4 → 21,4 %",
+   "Rajoy": "21,4 → 16,2 %",
+   "Sánchez": "16,2 → 10,2 %"
+  },
+  {
+   "dato": "Afiliados a la Seguridad Social",
+   "indicador": "afiliados-ss-ultimo-dia",
+   "Suárez": "Sin serie comparable",
+   "Calvo-Sotelo": "Sin serie comparable",
+   "González": "+15,9 %",
+   "Aznar": "+35,7 %",
+   "Zapatero": "+3,3 %",
+   "Rajoy": "+6,0 %",
+   "Sánchez": "+20,4 %"
+  },
+  {
+   "dato": "Crecimiento medio del PIB",
+   "indicador": "pib-variacion-anual",
+   "Suárez": "Sin serie comparable",
+   "Calvo-Sotelo": "Sin serie comparable",
+   "González": "Sin serie comparable",
+   "Aznar": "3,7 % al año",
+   "Zapatero": "1,3 % al año",
+   "Rajoy": "1,3 % al año",
+   "Sánchez": "2,0 % al año"
+  },
+  {
+   "dato": "Inflación media",
+   "indicador": "ipc-general",
+   "Suárez": "18,3 % al año",
+   "Calvo-Sotelo": "14,5 % al año",
+   "González": "6,9 % al año",
+   "Aznar": "2,9 % al año",
+   "Zapatero": "2,7 % al año",
+   "Rajoy": "0,9 % al año",
+   "Sánchez": "3,0 % al año"
+  },
+  {
+   "dato": "Deuda pública, % del PIB",
+   "indicador": "deuda-pib",
+   "Suárez": "Sin serie comparable",
+   "Calvo-Sotelo": "Sin serie comparable",
+   "González": "Sin serie comparable",
+   "Aznar": "62,5 → 48,5 %",
+   "Zapatero": "48,5 → 66,5 %",
+   "Rajoy": "66,5 → 101,5 %",
+   "Sánchez": "101,5 → 100,9 %"
+  },
+  {
+   "dato": "Déficit público, % del PIB",
+   "indicador": "deficit-pib",
+   "Suárez": "Sin serie comparable",
+   "Calvo-Sotelo": "Sin serie comparable",
+   "González": "Sin serie comparable",
+   "Aznar": "−6,8 → −0,4 %",
+   "Zapatero": "−0,4 → −9,7 %",
+   "Rajoy": "−9,7 → −3,1 %",
+   "Sánchez": "−3,1 → −2,4 %"
+  },
+  {
+   "dato": "Salario mínimo, descontando precios",
+   "indicador": "salario-minimo",
+   "Suárez": "Sin serie comparable",
+   "Calvo-Sotelo": "−0,5 %",
+   "González": "−4,1 %",
+   "Aznar": "−5,5 %",
+   "Zapatero": "+14,4 %",
+   "Rajoy": "+8,5 %",
+   "Sánchez": "Sin serie comparable"
+  },
+  {
+   "dato": "Pensión media, descontando precios",
+   "indicador": "pension-media",
+   "Suárez": "Sin serie comparable",
+   "Calvo-Sotelo": "−5,4 %",
+   "González": "+36,2 %",
+   "Aznar": "+14,8 %",
+   "Zapatero": "+18,1 %",
+   "Rajoy": "+9,2 %",
+   "Sánchez": "+15,1 %"
+  },
+  {
+   "dato": "Precio de la vivienda, descontando precios",
+   "indicador": "precio-vivienda-m2",
+   "Suárez": "Sin serie comparable",
+   "Calvo-Sotelo": "Sin serie comparable",
+   "González": "Sin serie comparable",
+   "Aznar": "+59,5 %",
+   "Zapatero": "+3,2 %",
+   "Rajoy": "−15,0 %",
+   "Sánchez": "+15,3 %"
+  },
+  {
+   "dato": "Prima de riesgo, puntos básicos",
+   "indicador": "prima-riesgo",
+   "Suárez": "Sin serie comparable",
+   "Calvo-Sotelo": "Sin serie comparable",
+   "González": "Sin serie comparable",
+   "Aznar": "401 → 6",
+   "Zapatero": "6 → 283",
+   "Rajoy": "283 → 104",
+   "Sánchez": "104 → 48"
+  }
+ ],
+ "textos": {
+  "metodo": "https://comovaespana.es/metodologia/#balance",
+  "enlace": "https://comovaespana.es/balance/comparar/",
+  "como_citar": "Comparativa de mandatos con datos oficiales, vía ¿Cómo va España? (https://comovaespana.es/balance/comparar/). El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, y no sirven para decidir quién gobernó mejor."
+ },
+ "indicadores": {
+  "tasa-paro": {
+   "indicador": {
+    "id": "tasa-paro",
+    "nombre": "Tasa de paro",
+    "unidad": "%",
+    "area": "Empleo"
+   },
+   "ruptura_de_serie": {
+    "desde": "Primer trimestre de 2001",
+    "explicacion": "Empieza a aplicarse una definición de parado más estricta (Reglamento 1897/2000 de la CE). El INE avisa de que los datos de antes y de después no son directamente comparables: parte del escalón de ese trimestre es del cambio de definición. Los datos de 1976 a 2001 son las series de ese periodo que publica el INE; desde 2002, la EPA actual.",
+    "aviso": "Los mandatos de antes y de después de ese cambio no se comparan sin más."
+   },
+   "como_se_compara": "Valor al empezar y al acabar cada mandato, con medias de 12 meses.",
+   "sin_serie": [],
+   "mandatos": [
+    {
+     "presidente": "Adolfo Suárez",
+     "partido": "UCD",
+     "mandato": "17 de junio de 1977 – 26 de febrero de 1981",
+     "anos_en_el_cargo": "3,7",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1976-Q3",
+       "hasta": "1977-Q2",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "1980-Q2",
+       "hasta": "1981-Q1",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "4,7 %",
+     "al_acabar": "12,1 %",
+     "cambio": "+7,4 puntos"
+    },
+    {
+     "presidente": "Leopoldo Calvo-Sotelo",
+     "partido": "UCD",
+     "mandato": "26 de febrero de 1981 – 2 de diciembre de 1982",
+     "anos_en_el_cargo": "1,8",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1980-Q2",
+       "hasta": "1981-Q1",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "1982-Q1",
+       "hasta": "1982-Q4",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "12,1 %",
+     "al_acabar": "15,8 %",
+     "cambio": "+3,7 puntos"
+    },
+    {
+     "presidente": "Felipe González",
+     "partido": "PSOE",
+     "mandato": "2 de diciembre de 1982 – 5 de mayo de 1996",
+     "anos_en_el_cargo": "13,4",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1982-Q1",
+       "hasta": "1982-Q4",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "1995-Q2",
+       "hasta": "1996-Q1",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "15,8 %",
+     "al_acabar": "22,7 %",
+     "cambio": "+6,9 puntos"
+    },
+    {
+     "presidente": "José María Aznar",
+     "partido": "PP",
+     "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+     "anos_en_el_cargo": "8,0",
+     "lo_que_le_toco": "Entrada en el euro y años de expansión",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1995-Q2",
+       "hasta": "1996-Q1",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2003-Q2",
+       "hasta": "2004-Q1",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "22,7 %",
+     "al_acabar": "11,4 %",
+     "cambio": "−11,3 puntos"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "partido": "PSOE",
+     "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+     "anos_en_el_cargo": "7,7",
+     "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2003-Q2",
+       "hasta": "2004-Q1",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2011-Q1",
+       "hasta": "2011-Q4",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "11,4 %",
+     "al_acabar": "21,4 %",
+     "cambio": "+10,0 puntos"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "partido": "PP",
+     "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+     "anos_en_el_cargo": "6,4",
+     "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2011-Q1",
+       "hasta": "2011-Q4",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2017-Q3",
+       "hasta": "2018-Q2",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "21,4 %",
+     "al_acabar": "16,2 %",
+     "cambio": "−5,2 puntos"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "partido": "PSOE",
+     "mandato": "2 de junio de 2018 – hoy",
+     "anos_en_el_cargo": "8,6",
+     "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2017-Q3",
+       "hasta": "2018-Q2",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2025-Q4",
+       "hasta": "2026-Q3",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "16,2 %",
+     "al_acabar": "10,2 %",
+     "cambio": "−6,0 puntos"
+    }
+   ],
+   "textos": {
+    "fuente": {
+     "nombre": "INE, Encuesta de Población Activa",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=65334",
+     "codigo_serie": [
+      {
+       "organismo": "INE",
+       "codigo": "EPA452434",
+       "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/EPA452434?nult=24&tip=A"
+      },
+      {
+       "organismo": "INE, Encuesta de Población Activa",
+       "codigo": "años anteriores: data/historico/tasa-paro.json",
+       "parte": "años anteriores a la serie actual"
+      }
+     ]
+    },
+    "metodo": "https://comovaespana.es/metodologia/#balance"
+   },
+   "recogido": "2026-12-22"
+  },
+  "afiliados-ss-ultimo-dia": {
+   "indicador": {
+    "id": "afiliados-ss-ultimo-dia",
+    "nombre": "Afiliados a la Seguridad Social el último día del mes",
+    "unidad": "personas",
+    "area": "Empleo"
+   },
+   "ruptura_de_serie": null,
+   "como_se_compara": "Valor al empezar y al acabar cada mandato, con medias de 12 meses.",
+   "sin_serie": [
+    "Adolfo Suárez",
+    "Leopoldo Calvo-Sotelo"
+   ],
+   "mandatos": [
+    {
+     "presidente": "Felipe González",
+     "partido": "PSOE",
+     "mandato": "2 de diciembre de 1982 – 5 de mayo de 1996",
+     "anos_en_el_cargo": "13,4",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1982-01",
+       "hasta": "1982-11",
+       "observaciones": 11
+      },
+      "al_acabar": {
+       "desde": "1995-05",
+       "hasta": "1996-04",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "10,67 M",
+     "al_acabar": "12,36 M",
+     "cambio": "+15,9 %",
+     "detalle": "1,69 millones más"
+    },
+    {
+     "presidente": "José María Aznar",
+     "partido": "PP",
+     "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+     "anos_en_el_cargo": "8,0",
+     "lo_que_le_toco": "Entrada en el euro y años de expansión",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1995-05",
+       "hasta": "1996-04",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2003-05",
+       "hasta": "2004-04",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "12,36 M",
+     "al_acabar": "16,77 M",
+     "cambio": "+35,7 %",
+     "detalle": "4,41 millones más"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "partido": "PSOE",
+     "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+     "anos_en_el_cargo": "7,7",
+     "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2003-05",
+       "hasta": "2004-04",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2011-01",
+       "hasta": "2011-12",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "16,77 M",
+     "al_acabar": "17,33 M",
+     "cambio": "+3,3 %",
+     "detalle": "555.999 más"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "partido": "PP",
+     "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+     "anos_en_el_cargo": "6,4",
+     "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2011-01",
+       "hasta": "2011-12",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2017-06",
+       "hasta": "2018-05",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "17,33 M",
+     "al_acabar": "18,37 M",
+     "cambio": "+6,0 %",
+     "detalle": "1,04 millones más"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "partido": "PSOE",
+     "mandato": "2 de junio de 2018 – hoy",
+     "anos_en_el_cargo": "8,6",
+     "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2017-06",
+       "hasta": "2018-05",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2025-12",
+       "hasta": "2026-11",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "18,37 M",
+     "al_acabar": "22,12 M",
+     "cambio": "+20,4 %",
+     "detalle": "3,75 millones más"
+    }
+   ],
+   "textos": {
+    "fuente": {
+     "nombre": "Ministerio de Inclusión, Seguridad Social y Migraciones (el último mes, de su banco de datos; la serie larga, vía Banco de España, Boletín Estadístico 24.19)",
+     "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be2419.csv",
+     "codigo_serie": [
+      {
+       "organismo": "Banco de España",
+       "codigo": "DEPSEGS1AF_XRTODS.M (cuadro be2419)",
+       "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be2419.csv"
+      },
+      {
+       "organismo": "Seguridad Social",
+       "codigo": "banco de datos PX «Afiliados en alta laboral», total nacional (último día del mes)",
+       "parte": "periodos más recientes, que esta fuente publica antes",
+       "url": "https://w6.seg-social.es/PXWeb/pxweb/es/"
+      }
+     ]
+    },
+    "metodo": "https://comovaespana.es/metodologia/#balance"
+   },
+   "recogido": "2026-12-22"
+  },
+  "pib-variacion-anual": {
+   "indicador": {
+    "id": "pib-variacion-anual",
+    "nombre": "Crecimiento del PIB",
+    "unidad": "%",
+    "area": "Economía"
+   },
+   "ruptura_de_serie": null,
+   "como_se_compara": "Es una tasa de variación: de cada mandato se da su media y entre qué valores se movió, no dos fechas.",
+   "sin_serie": [
+    "Adolfo Suárez",
+    "Leopoldo Calvo-Sotelo",
+    "Felipe González"
+   ],
+   "mandatos": [
+    {
+     "presidente": "José María Aznar",
+     "partido": "PP",
+     "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+     "anos_en_el_cargo": "8,0",
+     "lo_que_le_toco": "Entrada en el euro y años de expansión",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "1996-Q2",
+       "hasta": "2004-Q1",
+       "observaciones": 32
+      }
+     },
+     "media": "3,7 %",
+     "recorrido": "Entre 2,5 % y 5,4 %",
+     "detalle": "Mínimo en T2 1996 y máximo en T2 2000"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "partido": "PSOE",
+     "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+     "anos_en_el_cargo": "7,7",
+     "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "2004-Q2",
+       "hasta": "2011-Q4",
+       "observaciones": 31
+      }
+     },
+     "media": "1,3 %",
+     "recorrido": "Entre −4,4 % y 4,1 %",
+     "detalle": "Mínimo en T1 2009 y máximo en T2 2006"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "partido": "PP",
+     "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+     "anos_en_el_cargo": "6,4",
+     "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "2012-Q1",
+       "hasta": "2018-Q2",
+       "observaciones": 26
+      }
+     },
+     "media": "1,3 %",
+     "recorrido": "Entre −3,2 % y 4,3 %",
+     "detalle": "Mínimo en T4 2012 y máximo en T3 2015"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "partido": "PSOE",
+     "mandato": "2 de junio de 2018 – hoy",
+     "anos_en_el_cargo": "8,6",
+     "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "2018-Q3",
+       "hasta": "2026-Q3",
+       "observaciones": 33
+      }
+     },
+     "media": "2,0 %",
+     "recorrido": "Entre −21,5 % y 19,8 %",
+     "detalle": "Mínimo en T2 2020 y máximo en T2 2021"
+    }
+   ],
+   "textos": {
+    "fuente": {
+     "nombre": "INE, Contabilidad Nacional Trimestral; por comunidad, estimación de la AIReF (METCAP)",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=67824",
+     "codigo_serie": [
+      {
+       "organismo": "INE",
+       "codigo": "CNTR6654",
+       "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/CNTR6654?nult=24&tip=A"
+      }
+     ]
+    },
+    "metodo": "https://comovaespana.es/metodologia/#balance"
+   },
+   "recogido": "2026-12-22"
+  },
+  "ipc-general": {
+   "indicador": {
+    "id": "ipc-general",
+    "nombre": "Inflación (IPC)",
+    "unidad": "%",
+    "area": "Precios"
+   },
+   "ruptura_de_serie": null,
+   "como_se_compara": "Es una tasa de variación: de cada mandato se da su media y entre qué valores se movió, no dos fechas.",
+   "sin_serie": [],
+   "mandatos": [
+    {
+     "presidente": "Adolfo Suárez",
+     "partido": "UCD",
+     "mandato": "17 de junio de 1977 – 26 de febrero de 1981",
+     "anos_en_el_cargo": "3,7",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "1977-07",
+       "hasta": "1981-02",
+       "observaciones": 44
+      }
+     },
+     "media": "18,3 %",
+     "recorrido": "Entre 14,0 % y 28,4 %",
+     "detalle": "Mínimo en feb 1981 y máximo en ago 1977"
+    },
+    {
+     "presidente": "Leopoldo Calvo-Sotelo",
+     "partido": "UCD",
+     "mandato": "26 de febrero de 1981 – 2 de diciembre de 1982",
+     "anos_en_el_cargo": "1,8",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "1981-03",
+       "hasta": "1982-11",
+       "observaciones": 21
+      }
+     },
+     "media": "14,5 %",
+     "recorrido": "Entre 13,2 % y 16,1 %",
+     "detalle": "Mínimo en nov 1982 y máximo en jun 1982"
+    },
+    {
+     "presidente": "Felipe González",
+     "partido": "PSOE",
+     "mandato": "2 de diciembre de 1982 – 5 de mayo de 1996",
+     "anos_en_el_cargo": "13,4",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "1982-12",
+       "hasta": "1996-04",
+       "observaciones": 161
+      }
+     },
+     "media": "6,9 %",
+     "recorrido": "Entre 3,4 % y 14,0 %",
+     "detalle": "Mínimo en mar 1996 y máximo en dic 1982"
+    },
+    {
+     "presidente": "José María Aznar",
+     "partido": "PP",
+     "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+     "anos_en_el_cargo": "8,0",
+     "lo_que_le_toco": "Entrada en el euro y años de expansión",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "1996-05",
+       "hasta": "2004-04",
+       "observaciones": 96
+      }
+     },
+     "media": "2,9 %",
+     "recorrido": "Entre 1,4 % y 4,2 %",
+     "detalle": "Mínimo en nov 1998 y máximo en may 2001"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "partido": "PSOE",
+     "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+     "anos_en_el_cargo": "7,7",
+     "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "2004-05",
+       "hasta": "2011-12",
+       "observaciones": 92
+      }
+     },
+     "media": "2,7 %",
+     "recorrido": "Entre −1,4 % y 5,3 %",
+     "detalle": "Mínimo en jul 2009 y máximo en jul 2008"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "partido": "PP",
+     "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+     "anos_en_el_cargo": "6,4",
+     "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "2012-01",
+       "hasta": "2018-05",
+       "observaciones": 77
+      }
+     },
+     "media": "0,9 %",
+     "recorrido": "Entre −1,3 % y 3,5 %",
+     "detalle": "Mínimo en ene 2015 y máximo en oct 2012"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "partido": "PSOE",
+     "mandato": "2 de junio de 2018 – hoy",
+     "anos_en_el_cargo": "8,6",
+     "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania",
+     "periodos_nacionales": {
+      "media": {
+       "desde": "2018-06",
+       "hasta": "2026-11",
+       "observaciones": 102
+      }
+     },
+     "media": "3,0 %",
+     "recorrido": "Entre −0,9 % y 10,8 %",
+     "detalle": "Mínimo en may 2020 y máximo en jul 2022"
+    }
+   ],
+   "textos": {
+    "fuente": {
+     "nombre": "INE, Índice de Precios de Consumo",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=76134",
+     "codigo_serie": [
+      {
+       "organismo": "INE",
+       "codigo": "IPC290750",
+       "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC290750?nult=24&tip=A"
+      }
+     ]
+    },
+    "metodo": "https://comovaespana.es/metodologia/#balance"
+   },
+   "recogido": "2026-12-22"
+  },
+  "deuda-pib": {
+   "indicador": {
+    "id": "deuda-pib",
+    "nombre": "Deuda pública",
+    "unidad": "% del PIB",
+    "area": "Cuentas públicas"
+   },
+   "ruptura_de_serie": null,
+   "como_se_compara": "Valor al empezar y al acabar cada mandato, con medias de 12 meses.",
+   "sin_serie": [
+    "Adolfo Suárez",
+    "Leopoldo Calvo-Sotelo",
+    "Felipe González"
+   ],
+   "mandatos": [
+    {
+     "presidente": "José María Aznar",
+     "partido": "PP",
+     "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+     "anos_en_el_cargo": "8,0",
+     "lo_que_le_toco": "Entrada en el euro y años de expansión",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1995-Q2",
+       "hasta": "1996-Q1",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2003-Q2",
+       "hasta": "2004-Q1",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "62,5 %",
+     "al_acabar": "48,5 %",
+     "cambio": "−14,0 puntos"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "partido": "PSOE",
+     "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+     "anos_en_el_cargo": "7,7",
+     "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2003-Q2",
+       "hasta": "2004-Q1",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2011-Q1",
+       "hasta": "2011-Q4",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "48,5 %",
+     "al_acabar": "66,5 %",
+     "cambio": "+18,0 puntos"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "partido": "PP",
+     "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+     "anos_en_el_cargo": "6,4",
+     "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2011-Q1",
+       "hasta": "2011-Q4",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2017-Q3",
+       "hasta": "2018-Q2",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "66,5 %",
+     "al_acabar": "101,5 %",
+     "cambio": "+35,0 puntos"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "partido": "PSOE",
+     "mandato": "2 de junio de 2018 – hoy",
+     "anos_en_el_cargo": "8,6",
+     "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2017-Q3",
+       "hasta": "2018-Q2",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2025-Q4",
+       "hasta": "2026-Q3",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "101,5 %",
+     "al_acabar": "100,9 %",
+     "cambio": "−0,6 puntos"
+    }
+   ],
+   "textos": {
+    "fuente": {
+     "nombre": "Banco de España, deuda según el Protocolo de Déficit Excesivo",
+     "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be1107.csv",
+     "codigo_serie": [
+      {
+       "organismo": "Banco de España",
+       "codigo": "DTNPDE2010_P0000P_PS_APU (cuadro be1107)",
+       "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be1107.csv"
+      }
+     ]
+    },
+    "metodo": "https://comovaespana.es/metodologia/#balance"
+   },
+   "recogido": "2026-12-22"
+  },
+  "deficit-pib": {
+   "indicador": {
+    "id": "deficit-pib",
+    "nombre": "Déficit público",
+    "unidad": "% del PIB",
+    "area": "Cuentas públicas"
+   },
+   "ruptura_de_serie": null,
+   "como_se_compara": "Valor al empezar y al acabar cada mandato.",
+   "sin_serie": [
+    "Adolfo Suárez",
+    "Leopoldo Calvo-Sotelo",
+    "Felipe González"
+   ],
+   "mandatos": [
+    {
+     "presidente": "José María Aznar",
+     "partido": "PP",
+     "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+     "anos_en_el_cargo": "8,0",
+     "lo_que_le_toco": "Entrada en el euro y años de expansión",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1995",
+       "hasta": "1995",
+       "observaciones": 1
+      },
+      "al_acabar": {
+       "desde": "2003",
+       "hasta": "2003",
+       "observaciones": 1
+      }
+     },
+     "al_empezar": "−6,8 %",
+     "al_acabar": "−0,4 %",
+     "cambio": "+6,4 puntos"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "partido": "PSOE",
+     "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+     "anos_en_el_cargo": "7,7",
+     "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2003",
+       "hasta": "2003",
+       "observaciones": 1
+      },
+      "al_acabar": {
+       "desde": "2011",
+       "hasta": "2011",
+       "observaciones": 1
+      }
+     },
+     "al_empezar": "−0,4 %",
+     "al_acabar": "−9,7 %",
+     "cambio": "−9,3 puntos"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "partido": "PP",
+     "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+     "anos_en_el_cargo": "6,4",
+     "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2011",
+       "hasta": "2011",
+       "observaciones": 1
+      },
+      "al_acabar": {
+       "desde": "2017",
+       "hasta": "2017",
+       "observaciones": 1
+      }
+     },
+     "al_empezar": "−9,7 %",
+     "al_acabar": "−3,1 %",
+     "cambio": "+6,6 puntos"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "partido": "PSOE",
+     "mandato": "2 de junio de 2018 – hoy",
+     "anos_en_el_cargo": "8,6",
+     "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2017",
+       "hasta": "2017",
+       "observaciones": 1
+      },
+      "al_acabar": {
+       "desde": "2025",
+       "hasta": "2025",
+       "observaciones": 1
+      }
+     },
+     "al_empezar": "−3,1 %",
+     "al_acabar": "−2,4 %",
+     "cambio": "+0,7 puntos"
+    }
+   ],
+   "textos": {
+    "fuente": {
+     "nombre": "Eurostat (notificación del Protocolo de Déficit Excesivo); el último año, IGAE (contabilidad nacional trimestral de las administraciones públicas)",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+     "codigo_serie": [
+      {
+       "organismo": "Eurostat",
+       "codigo": "gov_10dd_edpt1 (na_item=B9, sector=S13, unit=PC_GDP, geo=ES)",
+       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?na_item=B9&sector=S13&unit=PC_GDP&geo=ES"
+      },
+      {
+       "organismo": "IGAE",
+       "codigo": "contabilidad nacional trimestral de las administraciones públicas (cuarto trimestre acumulado)",
+       "parte": "periodos más recientes, que esta fuente publica antes",
+       "url": "https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/Paginas/itnofinancierasTotal.aspx"
+      }
+     ]
+    },
+    "metodo": "https://comovaespana.es/metodologia/#balance"
+   },
+   "recogido": "2026-12-22"
+  },
+  "salario-minimo": {
+   "indicador": {
+    "id": "salario-minimo",
+    "nombre": "Salario mínimo (SMI)",
+    "unidad": "€/mes",
+    "area": "Empleo"
+   },
+   "ruptura_de_serie": null,
+   "como_se_compara": "Valor al empezar y al acabar cada mandato.",
+   "sin_serie": [
+    "Adolfo Suárez"
+   ],
+   "mandatos": [
+    {
+     "presidente": "Leopoldo Calvo-Sotelo",
+     "partido": "UCD",
+     "mandato": "26 de febrero de 1981 – 2 de diciembre de 1982",
+     "anos_en_el_cargo": "1,8",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1981-02",
+       "hasta": "1981-02",
+       "observaciones": 1
+      },
+      "al_acabar": {
+       "desde": "1982-11",
+       "hasta": "1982-11",
+       "observaciones": 1
+      }
+     },
+     "al_empezar": "136,85 €",
+     "al_acabar": "170,93 €",
+     "cambio": "+24,9 %",
+     "detalle": "−0,5 % descontando precios"
+    },
+    {
+     "presidente": "Felipe González",
+     "partido": "PSOE",
+     "mandato": "2 de diciembre de 1982 – 5 de mayo de 1996",
+     "anos_en_el_cargo": "13,4",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1982-11",
+       "hasta": "1982-11",
+       "observaciones": 1
+      },
+      "al_acabar": {
+       "desde": "1996-04",
+       "hasta": "1996-04",
+       "observaciones": 1
+      }
+     },
+     "al_empezar": "170,93 €",
+     "al_acabar": "390,18 €",
+     "cambio": "+128,3 %",
+     "detalle": "−4,1 % descontando precios"
+    },
+    {
+     "presidente": "José María Aznar",
+     "partido": "PP",
+     "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+     "anos_en_el_cargo": "8,0",
+     "lo_que_le_toco": "Entrada en el euro y años de expansión",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1996-04",
+       "hasta": "1996-04",
+       "observaciones": 1
+      },
+      "al_acabar": {
+       "desde": "2004-04",
+       "hasta": "2004-04",
+       "observaciones": 1
+      }
+     },
+     "al_empezar": "390,18 €",
+     "al_acabar": "460,50 €",
+     "cambio": "+18,0 %",
+     "detalle": "−5,5 % descontando precios"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "partido": "PSOE",
+     "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+     "anos_en_el_cargo": "7,7",
+     "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2004-04",
+       "hasta": "2004-04",
+       "observaciones": 1
+      },
+      "al_acabar": {
+       "desde": "2011-12",
+       "hasta": "2011-12",
+       "observaciones": 1
+      }
+     },
+     "al_empezar": "460,50 €",
+     "al_acabar": "641,40 €",
+     "cambio": "+39,3 %",
+     "detalle": "+14,4 % descontando precios"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "partido": "PP",
+     "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+     "anos_en_el_cargo": "6,4",
+     "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2011-12",
+       "hasta": "2011-12",
+       "observaciones": 1
+      },
+      "al_acabar": {
+       "desde": "2018-05",
+       "hasta": "2018-05",
+       "observaciones": 1
+      }
+     },
+     "al_empezar": "641,40 €",
+     "al_acabar": "735,90 €",
+     "cambio": "+14,7 %",
+     "detalle": "+8,5 % descontando precios"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "partido": "PSOE",
+     "mandato": "2 de junio de 2018 – hoy",
+     "anos_en_el_cargo": "8,6",
+     "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2018-05",
+       "hasta": "2018-05",
+       "observaciones": 1
+      },
+      "al_acabar": {
+       "desde": "2026-12",
+       "hasta": "2026-12",
+       "observaciones": 1
+      }
+     },
+     "al_empezar": "735,90 €",
+     "al_acabar": "1.221 €",
+     "cambio": "+65,9 %"
+    }
+   ],
+   "textos": {
+    "fuente": {
+     "nombre": "Ministerio de Trabajo (vía Banco de España, Boletín Estadístico 24.25); los meses más recientes, cuantía vigente del real decreto del año (BOE)",
+     "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be2425.csv",
+     "codigo_serie": [
+      {
+       "organismo": "Banco de España",
+       "codigo": "D_1LK00510 (cuadro be2425)",
+       "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be2425.csv"
+      },
+      {
+       "organismo": "BOE",
+       "codigo": "Real Decreto 126/2026, de 18 de febrero (salario mínimo de 2026)",
+       "parte": "periodos más recientes, que esta fuente publica antes",
+       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815"
+      }
+     ]
+    },
+    "metodo": "https://comovaespana.es/metodologia/#balance"
+   },
+   "recogido": "2026-12-22"
+  },
+  "pension-media": {
+   "indicador": {
+    "id": "pension-media",
+    "nombre": "Pensión media",
+    "unidad": "€/mes",
+    "area": "Cuentas públicas"
+   },
+   "ruptura_de_serie": null,
+   "como_se_compara": "Valor al empezar y al acabar cada mandato, con medias de 12 meses.",
+   "sin_serie": [
+    "Adolfo Suárez"
+   ],
+   "mandatos": [
+    {
+     "presidente": "Leopoldo Calvo-Sotelo",
+     "partido": "UCD",
+     "mandato": "26 de febrero de 1981 – 2 de diciembre de 1982",
+     "anos_en_el_cargo": "1,8",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1981-01",
+       "hasta": "1981-02",
+       "observaciones": 2
+      },
+      "al_acabar": {
+       "desde": "1981-12",
+       "hasta": "1982-11",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "102,47 €",
+     "al_acabar": "116,04 €",
+     "cambio": "+13,3 %",
+     "detalle": "−5,4 % descontando precios"
+    },
+    {
+     "presidente": "Felipe González",
+     "partido": "PSOE",
+     "mandato": "2 de diciembre de 1982 – 5 de mayo de 1996",
+     "anos_en_el_cargo": "13,4",
+     "lo_que_le_toco": "",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1981-12",
+       "hasta": "1982-11",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "1995-05",
+       "hasta": "1996-04",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "116,04 €",
+     "al_acabar": "386,71 €",
+     "cambio": "+233,2 %",
+     "detalle": "+36,2 % descontando precios"
+    },
+    {
+     "presidente": "José María Aznar",
+     "partido": "PP",
+     "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+     "anos_en_el_cargo": "8,0",
+     "lo_que_le_toco": "Entrada en el euro y años de expansión",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1995-05",
+       "hasta": "1996-04",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2003-05",
+       "hasta": "2004-04",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "386,71 €",
+     "al_acabar": "556,04 €",
+     "cambio": "+43,8 %",
+     "detalle": "+14,8 % descontando precios"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "partido": "PSOE",
+     "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+     "anos_en_el_cargo": "7,7",
+     "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2003-05",
+       "hasta": "2004-04",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2011-01",
+       "hasta": "2011-12",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "556,04 €",
+     "al_acabar": "804,94 €",
+     "cambio": "+44,8 %",
+     "detalle": "+18,1 % descontando precios"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "partido": "PP",
+     "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+     "anos_en_el_cargo": "6,4",
+     "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2011-01",
+       "hasta": "2011-12",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2017-06",
+       "hasta": "2018-05",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "804,94 €",
+     "al_acabar": "927,61 €",
+     "cambio": "+15,2 %",
+     "detalle": "+9,2 % descontando precios"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "partido": "PSOE",
+     "mandato": "2 de junio de 2018 – hoy",
+     "anos_en_el_cargo": "8,6",
+     "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2017-06",
+       "hasta": "2018-05",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2025-12",
+       "hasta": "2026-11",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "927,61 €",
+     "al_acabar": "1.367 €",
+     "cambio": "+47,3 %",
+     "detalle": "+15,1 % descontando precios"
+    }
+   ],
+   "textos": {
+    "fuente": {
+     "nombre": "Seguridad Social (la serie nacional, vía Banco de España, Boletín Estadístico 24.21; el último mes y los territorios, de su estadística mensual)",
+     "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be2421.csv",
+     "codigo_serie": [
+      {
+       "organismo": "Banco de España",
+       "codigo": "D_1JCDI000 (cuadro be2421)",
+       "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be2421.csv"
+      },
+      {
+       "organismo": "Seguridad Social",
+       "codigo": "pensiones contributivas en vigor",
+       "parte": "periodos más recientes, que esta fuente publica antes",
+       "url": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST23/EST24"
+      }
+     ]
+    },
+    "metodo": "https://comovaespana.es/metodologia/#balance"
+   },
+   "recogido": "2026-12-22"
+  },
+  "precio-vivienda-m2": {
+   "indicador": {
+    "id": "precio-vivienda-m2",
+    "nombre": "Precio de la vivienda por metro cuadrado",
+    "unidad": "€/m²",
+    "area": "Vivienda"
+   },
+   "ruptura_de_serie": null,
+   "como_se_compara": "Valor al empezar y al acabar cada mandato, con medias de 12 meses.",
+   "sin_serie": [
+    "Adolfo Suárez",
+    "Leopoldo Calvo-Sotelo",
+    "Felipe González"
+   ],
+   "mandatos": [
+    {
+     "presidente": "José María Aznar",
+     "partido": "PP",
+     "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+     "anos_en_el_cargo": "8,0",
+     "lo_que_le_toco": "Entrada en el euro y años de expansión",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1995-Q2",
+       "hasta": "1996-Q1",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2003-Q2",
+       "hasta": "2004-Q1",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "686,8 €/m²",
+     "al_acabar": "1.373 €/m²",
+     "cambio": "+99,9 %",
+     "detalle": "+59,5 % descontando precios"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "partido": "PSOE",
+     "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+     "anos_en_el_cargo": "7,7",
+     "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2003-Q2",
+       "hasta": "2004-Q1",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2011-Q1",
+       "hasta": "2011-Q4",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "1.373 €/m²",
+     "al_acabar": "1.740 €/m²",
+     "cambio": "+26,8 %",
+     "detalle": "+3,2 % descontando precios"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "partido": "PP",
+     "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+     "anos_en_el_cargo": "6,4",
+     "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2011-Q1",
+       "hasta": "2011-Q4",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2017-Q3",
+       "hasta": "2018-Q2",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "1.740 €/m²",
+     "al_acabar": "1.563 €/m²",
+     "cambio": "−10,2 %",
+     "detalle": "−15,0 % descontando precios"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "partido": "PSOE",
+     "mandato": "2 de junio de 2018 – hoy",
+     "anos_en_el_cargo": "8,6",
+     "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2017-Q3",
+       "hasta": "2018-Q2",
+       "observaciones": 4
+      },
+      "al_acabar": {
+       "desde": "2025-Q3",
+       "hasta": "2026-Q2",
+       "observaciones": 4
+      }
+     },
+     "al_empezar": "1.563 €/m²",
+     "al_acabar": "2.264 €/m²",
+     "cambio": "+44,8 %",
+     "detalle": "+15,3 % descontando precios"
+    }
+   ],
+   "textos": {
+    "fuente": {
+     "nombre": "Ministerio de Vivienda y Agenda Urbana, valor tasado de la vivienda libre",
+     "url": "https://boletinestadistico.transportes.gob.es/2?orden=35000000",
+     "codigo_serie": [
+      {
+       "organismo": "Ministerio de Vivienda y Agenda Urbana",
+       "codigo": "Boletín estadístico, tablas 35101000 (España, comunidades y provincias) y 35103500 (municipios de más de 25.000 habitantes)",
+       "url": "https://boletinestadistico.transportes.gob.es/2?orden=35000000"
+      }
+     ]
+    },
+    "metodo": "https://comovaespana.es/metodologia/#balance"
+   },
+   "recogido": "2026-12-22"
+  },
+  "prima-riesgo": {
+   "indicador": {
+    "id": "prima-riesgo",
+    "nombre": "Prima de riesgo",
+    "unidad": "puntos básicos",
+    "area": "Bolsa y mercados"
+   },
+   "ruptura_de_serie": null,
+   "como_se_compara": "Valor al empezar y al acabar cada mandato, con medias de 12 meses.",
+   "sin_serie": [
+    "Adolfo Suárez",
+    "Leopoldo Calvo-Sotelo",
+    "Felipe González"
+   ],
+   "mandatos": [
+    {
+     "presidente": "José María Aznar",
+     "partido": "PP",
+     "mandato": "5 de mayo de 1996 – 17 de abril de 2004",
+     "anos_en_el_cargo": "8,0",
+     "lo_que_le_toco": "Entrada en el euro y años de expansión",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "1995-05",
+       "hasta": "1996-04",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2003-05",
+       "hasta": "2004-04",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "401",
+     "al_acabar": "6",
+     "cambio": "−395 puntos básicos"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "partido": "PSOE",
+     "mandato": "17 de abril de 2004 – 21 de diciembre de 2011",
+     "anos_en_el_cargo": "7,7",
+     "lo_que_le_toco": "Burbuja inmobiliaria y crisis financiera de 2008",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2003-05",
+       "hasta": "2004-04",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2011-01",
+       "hasta": "2011-12",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "6",
+     "al_acabar": "283",
+     "cambio": "+277 puntos básicos"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "partido": "PP",
+     "mandato": "21 de diciembre de 2011 – 2 de junio de 2018",
+     "anos_en_el_cargo": "6,4",
+     "lo_que_le_toco": "Crisis del euro, rescate bancario y recuperación",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2011-01",
+       "hasta": "2011-12",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2017-06",
+       "hasta": "2018-05",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "283",
+     "al_acabar": "104",
+     "cambio": "−179 puntos básicos"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "partido": "PSOE",
+     "mandato": "2 de junio de 2018 – hoy",
+     "anos_en_el_cargo": "8,6",
+     "lo_que_le_toco": "Pandemia, crisis de precios y guerra de Ucrania",
+     "periodos_nacionales": {
+      "al_empezar": {
+       "desde": "2017-06",
+       "hasta": "2018-05",
+       "observaciones": 12
+      },
+      "al_acabar": {
+       "desde": "2025-12",
+       "hasta": "2026-11",
+       "observaciones": 12
+      }
+     },
+     "al_empezar": "104",
+     "al_acabar": "48",
+     "cambio": "−56 puntos básicos"
+    }
+   ],
+   "textos": {
+    "fuente": {
+     "nombre": "Banco Central Europeo (rendimiento del bono a 10 años de España menos el de Alemania)",
+     "url": "https://data.ecb.europa.eu/data/datasets/IRS",
+     "codigo_serie": [
+      {
+       "organismo": "BCE",
+       "codigo": "IRS.M.ES.L.L40.CI.0000.EUR.N.Z",
+       "parte": "A, en A − B",
+       "url": "https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.ES.L.L40.CI.0000.EUR.N.Z"
+      },
+      {
+       "organismo": "BCE",
+       "codigo": "IRS.M.DE.L.L40.CI.0000.EUR.N.Z",
+       "parte": "B, en A − B",
+       "url": "https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.DE.L.L40.CI.0000.EUR.N.Z"
+      }
+     ]
+    },
+    "metodo": "https://comovaespana.es/metodologia/#balance"
+   },
+   "recogido": "2026-12-22"
+  }
+ }
+}

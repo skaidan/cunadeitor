@@ -13,6 +13,7 @@ import pathlib
 import municipios as M
 import erratas
 from afondo import TEMAS
+import presidentes
 import presupuestos
 import votaciones
 from legislatura import leer, nombres_territorios, pagina_territorio, slug
@@ -37,6 +38,7 @@ PAGINAS = [  # (título, URL, contexto)
     ("BOE diario", "boe.html", "Disposiciones generales publicadas"),
     ("Parámetros oficiales", "parametros.html", "Salario mínimo, IPREM, pensiones, impuestos y más"),
     ("Presupuestos del Estado", "presupuestos.html", "Situación, gasto por políticas y por ministerios"),
+    ("Presidentes", "presidentes.html", "Cómo se movió cada indicador principal en cada mandato, sin valorar"),
     ("Contratos y subvenciones", "contratos.html", "Contratación pública de los últimos 12 meses, mayores contratos y subvenciones"),
     ("Votaciones del Pleno", "votaciones.html", "Balance por grupo: derrotas, votaciones ajustadas y coincidencia"),
     ("El bolsillo", "bolsillo.html", "Inflación por tipo de hogar y comunidad, lo que ha subido la vida, salario mínimo y vivienda"),
@@ -184,6 +186,13 @@ def indice_presupuestos(root):
     return out
 
 
+def indice_presidentes(root):
+    c = presidentes.ultima_copia(root)
+    if not c:
+        return []
+    return [{"t": f"Presidentes: {f['dato']}", "g": "Presidentes", "u": f"{presidentes.PAGINA}#{f['indicador']}", "d": "Indicador por mandato"} for f in c[1].get("tabla") or []]
+
+
 def construir(root):
     leg = root / "data" / "legislatura"
     base = leer(leg / "linea-base.json")
@@ -196,6 +205,7 @@ def construir(root):
            *indice_erratas(root),
            *indice_votaciones(root),
            *indice_presupuestos(root),
+           *indice_presidentes(root),
            *({"t": t, "g": "Página", "u": u, "d": d} for t, u, d in paginas)]
     return sorted(out, key=lambda e: (e["g"], e["t"], e["u"]))
 

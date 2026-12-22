@@ -214,7 +214,7 @@ class Paginas(unittest.TestCase):
 
         def sin_red(*a, **k):
             raise RuntimeError("sin red")
-        nombres = ("legislatura", "memoria", "oficial", "promesas", "verificar", "titulares", "estado", "bolsillo", "afondo", "votaciones", "presupuestos", "contratos", "desgloses", "cunadeitor", "municipios")
+        nombres = ("legislatura", "memoria", "oficial", "promesas", "verificar", "titulares", "estado", "bolsillo", "afondo", "votaciones", "presupuestos", "contratos", "presidentes", "desgloses", "cunadeitor", "municipios")
         mods = {n: importlib.import_module(n) for n in nombres}
         with mock.patch("builtins.print"), mock.patch("sys.stderr"):
             parches = [mock.patch.object(m, "call_tool", sin_red) for m in mods.values() if hasattr(m, "call_tool")]
@@ -233,6 +233,7 @@ class Paginas(unittest.TestCase):
                 mods["votaciones"].main(cls.root)
                 mods["presupuestos"].main(cls.root)
                 mods["contratos"].main(cls.root)
+                mods["presidentes"].main(cls.root)
                 mods["oficial"].main(cls.root)
                 mods["estado"].main(cls.root)
                 mods["cunadeitor"].generar_informes(cls.root)

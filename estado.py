@@ -38,6 +38,7 @@ BLOQUES = {
     "afondo": {t["tema"]: t["titulo"] for t in TEMAS},
     "presupuestos": {"recogida": "Presupuestos del Estado"},
     "contratos": {"recogida": "Contratos y subvenciones"},
+    "presidentes": {"recogida": "Presidentes (comparar_presidentes)"},
     "informes": {"recogida": "Informes de organismos", "organismos": "Organismos desconocidos"},
     "votaciones": {"xv": "Votaciones: cierre de la XV", "xvi": "Votaciones de la XVI"},
 }

@@ -234,8 +234,22 @@ def seccion_contratos(base=None):
             "<li><strong>Feed y semanal.</strong> Una ventana nueva genera una entrada con su número de adjudicaciones y su importe.</li></ul>")
 
 
+def seccion_presidentes():
+    return ("<h2 id=\"presidentes\">12. Presidentes</h2>"
+            "<p>La página de <a href=\"presidentes.html\">presidentes</a> usa <code>comparar_presidentes</code> del MCP: cómo se movió cada indicador principal en cada mandato, con las reglas de la fuente "
+            "(<a href=\"https://comovaespana.es/metodologia/#balance\">método</a>), que se copian tal cual en la página.</p><ul>"
+            "<li><strong>Aviso.</strong> «El contexto de cada mandato es muy diferente: cada presidente recibió un país distinto y le tocó un mundo distinto. Estos datos enseñan qué pasó, no por qué, "
+            "y no sirven para decidir quién gobernó mejor.»</li>"
+            "<li><strong>Contexto.</strong> El contexto de cada mandato es el texto de ¿Cómo va España?, sin cambios.</li>"
+            "<li><strong>Sin valorar.</strong> La página no ordena por resultado, no colorea las subidas o bajadas y no resalta a ningún presidente: va siempre en orden cronológico. "
+            "No guardamos la valoración «mejor si» de la fuente.</li>"
+            "<li><strong>Datos guardados.</strong> Cada día se pide la tabla y el detalle de cada indicador; solo se guarda una copia en <code>data/presidentes/</code> si cambia algo que se muestra. "
+            "Si un indicador falla se usa su último detalle guardado. No hay base fijada.</li>"
+            "<li><strong>Feed.</strong> Solo un cambio en la lista de presidentes o de mandatos genera una entrada; un cambio de cifra, no. El semanal no lo recoge.</li></ul>")
+
+
 def seccion_calendario():
-    return ("<h2 id=\"calendario\">12. Calendario</h2>"
+    return ("<h2 id=\"calendario\">13. Calendario</h2>"
             "<p>La página de <a href=\"calendario.html\">calendario</a> usa la última copia de <code>proximas_publicaciones</code> del MCP, que guardamos cada día y que cubre los 14 días siguientes. "
             "Sin red: no pide nada. Agrupa por semana ISO (lunes a domingo) desde hoy; lo de días pasados no sale, y si la última copia no es de hoy la página lo dice.</p><ul>"
             "<li><strong>Páginas que cambiarán.</strong> Se ligan por el id de cada indicador de la publicación, sin suponer nada más: el área del informe de la legislatura si el indicador tiene línea base, "
@@ -250,7 +264,7 @@ def seccion_calendario():
 
 
 def seccion_accesibilidad():
-    return ("<h2 id=\"accesibilidad\">13. Accesibilidad</h2>"
+    return ("<h2 id=\"accesibilidad\">14. Accesibilidad</h2>"
             "<p>Lo que se ha comprobado:</p><ul>"
             "<li>Que ninguna página se sale de la pantalla a 375 píxeles de ancho: el 15-12-2026 se midieron en Edge las 280 páginas generadas con los datos del 14-12-2026 "
             "y ninguna se sale. Es una medición hecha a mano con el navegador, no un test automático. Las tablas anchas se desplazan dentro de su caja.</li>"
@@ -268,7 +282,7 @@ def seccion_accesibilidad():
 
 
 def seccion_fuentes():
-    return (f"<h2 id=\"fuentes\">14. Fuentes y licencia</h2>"
+    return (f"<h2 id=\"fuentes\">15. Fuentes y licencia</h2>"
             f"<p>Los datos vienen de <a href=\"https://comovaespana.es/\">¿Cómo va España?</a> a través de su MCP "
             f"(<a href=\"https://comovaespana.es/mcp\">comovaespana.es/mcp</a>), que a su vez cita cada fuente oficial (INE, Eurostat, Banco de España, "
             f"BOE, Congreso y otras). Se reutilizan con la licencia <strong>CC BY 4.0</strong>: se puede copiar y reutilizar citando la fuente. "
@@ -280,10 +294,10 @@ def render(base, sin_base, ing=None, cierre_votaciones=None, sin_def=None, base_
     indice = "".join(f"<li><a href=\"#{a}\">{t}</a></li>" for a, t in (
         ("linea-base", "Qué es la línea base"), ("valoracion", "Cómo se valora"), ("verificacion", "Verificación de declaraciones, titulares y promesas"),
         ("ia", "Qué hace una IA y qué no"), ("datos-guardados", "Qué guardamos y las revisiones"), ("limitaciones", "Limitaciones conocidas"),
-        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("presupuestos", "Presupuestos"), ("contratos", "Contratos"), ("calendario", "Calendario"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
+        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("presupuestos", "Presupuestos"), ("contratos", "Contratos"), ("presidentes", "Presidentes"), ("calendario", "Calendario"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
     body = ("<h1>Metodología</h1><p>Cómo se calculan las cifras de esta web y qué parte hace una IA.</p>"
             f"<ol>{indice}</ol>" + seccion_base(base, sin_base, sin_def) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
-            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_presupuestos(base_presupuestos) + seccion_contratos(base_contratos) + seccion_calendario() + seccion_accesibilidad() + seccion_fuentes())
+            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_presupuestos(base_presupuestos) + seccion_contratos(base_contratos) + seccion_presidentes() + seccion_calendario() + seccion_accesibilidad() + seccion_fuentes())
     return PAGE.format(body=body, repo=escape(REPO))
 
 

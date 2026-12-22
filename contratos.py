@@ -57,7 +57,7 @@ def exigir(condicion, mensaje):
 
 TIPOS = {"str": lambda v: isinstance(v, str) and bool(v.strip()), "int": lambda v: isinstance(v, int) and not isinstance(v, bool),
          "num": lambda v: isinstance(v, (int, float)) and not isinstance(v, bool) and v == v and abs(v) != float("inf"), "bool": lambda v: isinstance(v, bool),
-         "list": lambda v: isinstance(v, list), "dict": lambda v: isinstance(v, dict)}
+         "list": lambda v: isinstance(v, list), "dict": lambda v: isinstance(v, dict), "any": lambda v: True}
 
 
 def comprobar_clave(r, spec):

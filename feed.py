@@ -11,6 +11,7 @@ Entradas, solo de los últimos 30 días:
   bolsillo    por día en que llega un mes nuevo de inflación por tipo de hogar: todos los hogares, antes → ahora (bolsillo.py)
   afondo      por tema y día con dato nuevo: la cifra principal antes → ahora (afondo.py)
   errata      una por errata, en su fecha de corrección: qué estaba mal y lo correcto (erratas.py)
+  presidentes una cuando cambia la lista de presidentes o de mandatos (presidentes.py), no por cifras;
   contratos una por ventana de 12 meses guardada (contratos.py);
   presupuestos cuando cambia el ejercicio o la situación (aprobado o prorrogado) de los Presupuestos del Estado (presupuestos.py); los cambios de importe no generan entrada
   informes    por informe oficial publicado (Banco de España, BCE, OCDE, FMI, Comisión Europea, AIReF, CNMC), en el día en Madrid en que se vio por primera vez (informes.py)
@@ -35,6 +36,7 @@ from titulares import cargar_candidatos, ficheros
 from votaciones import AJUSTADA, cargar_dias
 import informes
 import contratos
+import presidentes
 import presupuestos
 
 BASE_URL = "https://skaidan.github.io/cunadeitor/"
@@ -274,6 +276,16 @@ def entradas_contratos(root):
     return out
 
 
+def entradas_presidentes(root):
+    """Una entrada por copia de data/presidentes/ en la que cambia la lista de presidentes o de mandatos; los cambios de cifras no."""
+    out = []
+    for dia, d in presidentes.cambios_de_lista(root):
+        items = [f"<li>{escape(p['presidente'])} ({escape(p['partido'])}): {escape(p['mandato'])}</li>" for p in d["presidentes"]]
+        html = "<p>Cambia la lista de presidentes o de mandatos de la comparativa. No se valora.</p>" + lista(items, len(items))
+        out.append(entrada("presidentes", dia, None, f"Presidentes: cambia la lista de mandatos ({d['presidentes'][-1]['presidente']})", f"{BASE_URL}presidentes.html", html))
+    return out
+
+
 def entradas_informes(root):
     """Una entrada por informe del acumulado data/informes/publicados.json, con id estable a partir de su enlace y enlazando solo el informe oficial."""
     out = []
@@ -435,7 +447,7 @@ def entradas(root, hoy):
     nombres = nombres_indicadores(root)
     todas = (entradas_novedades(copias, base, frozenset(i for i, e in est.items() if e["estacional"]), nombres=nombres)
              + entradas_records(copias, base, nombres) + entradas_titulares(root) + entradas_revisiones(copias, base, nombres=nombres)
-             + entradas_boe(root) + entradas_parametros(root) + entradas_bolsillo(root) + entradas_afondo(root) + entradas_votaciones(root) + entradas_informes(root) + entradas_presupuestos(root) + entradas_contratos(root) + entradas_gobierno(root) + entradas_erratas(root) + entradas_semanales(root, hoy))
+             + entradas_boe(root) + entradas_parametros(root) + entradas_bolsillo(root) + entradas_afondo(root) + entradas_votaciones(root) + entradas_informes(root) + entradas_presupuestos(root) + entradas_contratos(root) + entradas_presidentes(root) + entradas_gobierno(root) + entradas_erratas(root) + entradas_semanales(root, hoy))
     desde = (hoy - datetime.timedelta(days=DIAS)).isoformat()
     return sorted((e for e in todas if desde <= e["fecha"] <= hoy.isoformat()), key=lambda e: (e["fecha"], e["id"]), reverse=True)
 
