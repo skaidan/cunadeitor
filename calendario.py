@@ -13,6 +13,7 @@ import pathlib
 from html import escape
 
 import bolsillo
+import informes
 import pagina
 from legislatura import leer, slug
 
@@ -48,14 +49,20 @@ def contexto(root):
     return {"base": leer(leg / "linea-base.json"), "balance": leer(leg / "territorios-balance-base.json")}
 
 
+def url_area(indicador_id, ctx):
+    """legislatura/<área>.html#<id> si el indicador tiene línea base; None si no."""
+    b = ctx["base"].get(indicador_id)
+    return f"{LEG}{slug(b['seccion'])}.html#{indicador_id}" if isinstance(b, dict) and b.get("seccion") else None
+
+
 def paginas_de(indicador_id, ctx):
     """[(título, url relativa a site/)] de las páginas que cambian cuando se publica el indicador, sin repetir y en este orden:
     el área del informe de la legislatura (si tiene línea base), el balance por territorio (si está en el balance territorial) y el bolsillo (si lo alimenta).
     Sin relación clara, ninguna: A fondo no se enlaza porque no hay relación por indicador."""
     out = []
-    b = ctx["base"].get(indicador_id)
-    if isinstance(b, dict) and b.get("seccion"):
-        out.append((f"Informe de la legislatura: {b['seccion']}", f"{LEG}{slug(b['seccion'])}.html#{indicador_id}"))
+    area = url_area(indicador_id, ctx)
+    if area:
+        out.append((f"Informe de la legislatura: {ctx['base'][indicador_id]['seccion']}", area))
     t = ctx["balance"].get(indicador_id) or {}
     niveles = [n for n in ("comunidades", "provincias") if t.get(n)]
     if niveles:
@@ -126,12 +133,81 @@ def fila(p, hoy, ctx, habitual=None):
             f"<td>{escape(p.get('periodo') or '')}</td><td>{escape(p.get('organismo') or '')}</td><td>{cal}</td><td>{enlaces}</td></tr>")
 
 
-def render(copia, ctx, hoy):
-    """copia: (día, datos) o None."""
+COMOVAESPANA = "https://comovaespana.es/indicador/"
+DIAS_PUBLICADOS = 30
+
+
+def enlaces_relacionados(urls, ctx):
+    """Cada URL de comovaespana.es/indicador/<id>/ pasa a nuestra página del indicador si tiene línea base; si no, queda el enlace de comovaespana."""
+    out = []
+    for u in urls or []:
+        i = informes.id_indicador(u)
+        if not i:
+            continue
+        destino = url_area(i, ctx)
+        if destino:
+            out.append(f'<a href="{escape(destino)}">{escape(ctx["base"][i].get("nombre") or i)}</a>')
+        else:
+            out.append(f'<a href="{escape(u)}">{escape(i)}</a> (en ¿Cómo va España?)')
+    return "; ".join(out) or SIN_PAGINAS
+
+
+def enlace_informe(nombre, url):
+    return f'<a href="{escape(url)}">{escape(nombre)}</a>' if url else escape(nombre)
+
+
+def proximos_de(datos, hoy):
+    """Próximos informes desde hoy; los de solo mes («por confirmar») van al final de su mes y el mes en curso aún cuenta."""
+    mes = hoy.isoformat()[:7]
+    ps = [p for p in (datos or {}).get("proximos") or [] if (p["fecha"] >= hoy.isoformat() if len(p["fecha"]) == 10 else p["fecha"] >= mes)]
+    return sorted(ps, key=lambda p: (p["fecha"][:7], len(p["fecha"]) == 7, p["fecha"], p.get("hora") or ""))
+
+
+def publicados_de(publicados, hoy):
+    """[(día en Madrid, datos)] de lo visto en los últimos DIAS_PUBLICADOS días, del más reciente al más antiguo."""
+    desde = (hoy - datetime.timedelta(days=DIAS_PUBLICADOS)).isoformat()
+    out = [(informes.fecha_madrid(d["visto"]), d, enlace) for enlace, d in publicados]
+    return sorted(((f, d, e) for f, d, e in out if desde <= f <= hoy.isoformat()), key=lambda t: t[0], reverse=True)
+
+
+def cargar_informes(root):
+    """(datos de la última copia de data/informes/ o None, [(enlace, datos)] publicados)."""
+    ultima = informes.ultima_copia(root)
+    return (ultima[1] if ultima else None), informes.cargar_publicados(root)
+
+
+def seccion_informes(datos, publicados, ctx, hoy):
+    cabecera = ("<h2 id=\"informes\">Informes de organismos</h2><p>Banco de España, Banco Central Europeo, OCDE, FMI, Comisión Europea, AIReF y CNMC. "
+                "Solo organismos oficiales y solo el enlace al informe; no mostramos resúmenes hechos con IA. Las fechas «por confirmar» son el mes habitual, no una fecha anunciada.</p>")
+    if datos is None and not publicados:
+        return cabecera + "<p>Todavía no hay datos de informes de organismos.</p>"
+    prox = proximos_de(datos, hoy)
+    filas = ""
+    for p in prox:
+        fecha = (p.get("fecha_texto") or p["fecha"]) if len(p["fecha"]) == 7 else etiqueta_dia(p["fecha"], hoy)
+        if p.get("fecha_por_confirmar") and "confirmar" not in fecha:
+            fecha += " (por confirmar)"
+        filas += (f"<tr><td>{fecha if len(p['fecha']) == 10 else escape(fecha)}</td><td>{escape(p.get('hora') or '')}</td><td>{escape(p['organismo'])}</td>"
+                  f"<td>{enlace_informe(p['informe'], p.get('enlace_del_organismo'))}</td><td>{enlaces_relacionados(p.get('datos_relacionados'), ctx)}</td></tr>")
+    out = cabecera + "<h3>Próximos</h3>" + (f"<div class=\"tabla\"><table><tr><th>Fecha</th><th>Hora</th><th>Organismo</th><th>Informe</th><th>Datos relacionados</th></tr>{filas}</table></div>"
+                                          if prox else "<p>No hay informes previstos en los próximos meses.</p>")
+    pub = publicados_de(publicados, hoy)
+    filas = "".join(f"<tr><td>{escape(fecha_es(f))}</td><td>{escape(d['organismo'])}</td><td>{enlace_informe(d['informe'], e)}</td></tr>" for f, d, e in pub)
+    return out + f"<h3>Publicados en los últimos {DIAS_PUBLICADOS} días</h3>" + (
+        f"<div class=\"tabla\"><table><tr><th>Fecha</th><th>Organismo</th><th>Informe</th></tr>{filas}</table></div>" if pub
+        else "<p>No se ha visto ningún informe nuevo en este periodo.</p>")
+
+
+def render(copia, ctx, hoy, informes_=None):
+    """copia: (día, datos) o None. informes_: (datos de la última copia de informes o None, publicados) o None."""
+    return _render(copia, ctx, hoy, seccion_informes(*informes_, ctx, hoy) if informes_ else "")
+
+
+def _render(copia, ctx, hoy, extra):
     cabecera = ("<h1>Calendario de publicaciones</h1><p>Qué publican los organismos oficiales y qué páginas de esta web cambiarán cuando lo hagan. "
                 "Solo sale lo que queda desde hoy; los datos se recogen cuando la web de origen los publica, así que un dato puede retrasarse y la página cambiará entonces.</p>")
     if not copia:
-        return PAGE.format(body=cabecera + "<p>Todavía no hay una copia del calendario.</p>")
+        return PAGE.format(body=cabecera + "<p>Todavía no hay una copia del calendario.</p>" + extra)
     dia, datos = copia
     aviso = (f"<p class=\"aviso\">Calendario del {fecha_es(dia)}: es la última copia disponible, no la de hoy ({fecha_es(hoy.isoformat())}).</p>" if dia != hoy.isoformat() else "")
     cuerpo = ""
@@ -147,15 +223,15 @@ def render(copia, ctx, hoy):
     cita = f"<p>{escape(datos['como_citar'])}</p>" if datos.get("como_citar") else ""
     hora = f"<p>{escape(datos['hora'])}</p>" if datos.get("hora") else ""
     nota = (f"<p>La web de origen lo recoge {escape(habitual)}; nuestras páginas cambian después. Si alguna publicación difiere, lo dice en su fila.</p>" if habitual else "")
-    return PAGE.format(body=cabecera + nota + aviso + hora + cuerpo + pie + cita)
+    return PAGE.format(body=cabecera + nota + aviso + hora + cuerpo + extra + pie + cita)
 
 
 def main(root=pathlib.Path("."), hoy=None):
-    hoy = hoy or datetime.date.today()
+    hoy = hoy or pagina.hoy_madrid()
     copia = ultima_copia(root)
     out = root / "site" / PAGINA
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(render(copia, contexto(root), hoy), encoding="utf-8")
+    out.write_text(render(copia, contexto(root), hoy, cargar_informes(root)), encoding="utf-8")
     n = sum(len(ps) for _, ps in semanas(copia[1].get("publicaciones") or [], hoy)) if copia else 0
     print(f"ok {hoy.isoformat()}: {n} publicaciones desde hoy, copia {copia[0] if copia else 'ninguna'}, {out}")
     return 0

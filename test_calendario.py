@@ -180,6 +180,80 @@ class Pagina(Base):
         self.assertEqual(C.main(self.root, D(2026, 12, 15)), 0)
 
 
+def prox(fecha, informe="Informe", organismo="Banco de España", **kw):
+    return {"fecha": fecha, "fecha_texto": kw.pop("fecha_texto", fecha), "organismo": organismo, "informe": informe, "enlace_del_organismo": f"https://example.org/{informe}",
+            "datos_relacionados": kw.pop("datos", []), **kw}
+
+
+class Informes(Base):
+    def escribir(self, proximos=(), publicados=None):
+        d = self.root / "data" / "informes"
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "2026-12-22.json").write_text(json.dumps({"proximos": list(proximos), "ultimos_publicados": []}), encoding="utf-8")
+        (d / "publicados.json").write_text(json.dumps(publicados or {}), encoding="utf-8")
+
+    def seccion(self, hoy=D(2026, 12, 22)):
+        h = self.pagina(hoy)
+        i = h.index('id="informes"')
+        return h[i:h.index("</main>")]
+
+    def test_proximos_con_mes_por_confirmar_van_al_final_de_su_mes_y_lo_pasado_fuera(self):
+        self.escribir([prox("2027-01", "Mensual", "FMI", fecha_texto="enero de 2027 (por confirmar)", fecha_por_confirmar=True), prox("2027-01-28", "Dia"), prox("2027-01-05", "Pronto"),
+                       prox("2026-12-21", "Ayer"), prox("2026-12", "MesPasado?", fecha_por_confirmar=True, fecha_texto="diciembre de 2026 (por confirmar)"), prox("2027-02-04", "Feb")])
+        h = self.seccion()
+        self.assertNotIn("Ayer", h)
+        orden = [h.index(x) for x in ("Pronto", "Dia", "Mensual", "Feb")]
+        self.assertEqual(orden, sorted(orden))
+        self.assertIn("enero de 2027 (por confirmar)", h)
+        self.assertIn("martes 05-01-2027", h)
+        self.assertIn("MesPasado?", h)  # el mes en curso aún cuenta
+        self.assertNotIn("MesPasado?", self.seccion(D(2027, 1, 2)))
+
+    def test_publicados_30_dias_con_hora_de_madrid(self):
+        pub = {"https://example.org/a": {"organismo": "OCDE", "informe": "A reciente", "visto": "2026-12-21T23:30:00Z", "datos_relacionados": []},
+               "https://example.org/b": {"organismo": "AIReF", "informe": "B viejo", "visto": "2026-11-01T10:00:00Z", "datos_relacionados": []},
+               "https://example.org/c": {"organismo": "CNMC", "informe": "C justo", "visto": "2026-11-22T10:00:00Z", "datos_relacionados": []}}
+        self.escribir(publicados=pub)
+        h = self.seccion()
+        self.assertIn("<td>22-12-2026</td><td>OCDE</td>", h)  # 23:30 UTC del 21 es el 22 en Madrid
+        self.assertNotIn("21-12-2026", h)
+        self.assertIn('href="https://example.org/a"', h)
+        self.assertNotIn("B viejo", h)
+        self.assertIn("C justo", h)
+        self.assertLess(h.index("A reciente"), h.index("C justo"))
+
+    def test_datos_relacionados_con_enlace_propio_o_de_comovaespana(self):
+        (self.root / "data" / "legislatura").mkdir(parents=True)
+        (self.root / "data" / "legislatura" / "linea-base.json").write_text(json.dumps({"tasa-paro": {"seccion": "Empleo", "nombre": "Tasa de paro"}}), encoding="utf-8")
+        self.escribir([prox("2027-02-04", datos=["https://comovaespana.es/indicador/tasa-paro/", "https://comovaespana.es/indicador/tipo-bce/", "https://example.org/raro"])])
+        h = self.seccion()
+        self.assertIn('<a href="legislatura/empleo.html#tasa-paro">Tasa de paro</a>', h)
+        self.assertIn('<a href="https://comovaespana.es/indicador/tipo-bce/">tipo-bce</a>', h)
+        self.assertNotIn("raro", h)
+
+    def test_sin_datos_una_frase_y_con_calendario_vacio_tambien(self):
+        self.assertIn("Todavía no hay datos de informes de organismos", self.seccion())
+        self.escribir()
+        h = self.seccion()
+        self.assertIn("No hay informes previstos", h)
+        self.assertIn("No se ha visto ningún informe nuevo", h)
+
+    def test_sin_resumenes_de_ia_y_con_solo_el_enlace_oficial(self):
+        self.escribir([prox("2027-02-04", "Oficial")])
+        h = self.seccion()
+        self.assertIn('href="https://example.org/Oficial"', h)
+        self.assertIn("no mostramos resúmenes hechos con IA", h)
+
+
+class HoyMadrid(unittest.TestCase):
+    def test_a_las_23_30_utc_de_invierno_ya_es_el_dia_siguiente(self):
+        UTC = datetime.timezone.utc
+        self.assertEqual(pagina.hoy_madrid(datetime.datetime(2026, 12, 22, 23, 30, tzinfo=UTC)), D(2026, 12, 23))
+        self.assertEqual(pagina.hoy_madrid(datetime.datetime(2026, 12, 22, 22, 30, tzinfo=UTC)), D(2026, 12, 22))
+        self.assertEqual(pagina.hoy_madrid(datetime.datetime(2026, 7, 22, 22, 30, tzinfo=UTC)), D(2026, 7, 23))  # verano: UTC+2
+        self.assertIsInstance(pagina.hoy_madrid(), D)
+
+
 class Portada(unittest.TestCase):
     def test_bloque_con_lo_que_queda_de_la_semana(self):
         proximas = {"publicaciones": [pub("2026-12-14", "Pasada"), pub("2026-12-15", "IPC"), pub("2026-12-20", "Domingo"), pub("2026-12-21", "Otra semana")]}
@@ -211,6 +285,15 @@ class Portada(unittest.TestCase):
             en_portada = [(f, q) for f, q in ((x["fecha"], x["que_se_publica"]) for x in ps) if re.search(re.escape(f"{'-'.join(reversed(f.split('-')))} ") + r"\d\d:\d\d · " + re.escape(q) + r" \(", h)]
             self.assertEqual(sorted(en_portada), sorted(esperadas), hoy)
         self.assertEqual(pagina.semana_de(D(2027, 1, 3)), (D(2026, 12, 28), D(2027, 1, 3)))
+
+    def test_la_portada_usa_el_hoy_que_se_le_pasa(self):
+        datos = {"resumen_de_espana": {"cifras_principales": []}, "ultimos_datos": {"publicaciones": []}, "proximas_publicaciones": {"publicaciones": [pub("2026-12-22", "Del 22"), pub("2026-12-23", "Del 23")]}}
+        h = cunadeitor.render("2026-12-22", datos, hoy=D(2026, 12, 23))  # el día del informe es el 22 (UTC) pero en Madrid ya es el 23
+        bloque = h[h.index("Esta semana se publica"):h.index("Próximas publicaciones")]
+        self.assertIn("Del 23", bloque)
+        self.assertNotIn("Del 22", bloque)
+        h = cunadeitor.render("2026-12-22", datos)
+        self.assertIn("Del 22", h[h.index("Esta semana se publica"):h.index("Próximas publicaciones")])
 
     def test_la_portada_lo_lleva(self):
         datos = {"resumen_de_espana": {"cifras_principales": []}, "ultimos_datos": {"publicaciones": []}, "proximas_publicaciones": {"publicaciones": [pub("2026-12-15", "IPC")]}}

@@ -278,6 +278,12 @@ CONTRATO = [
     E("votaciones", "buscar_votaciones", {"desde": BASE_DIA, "limite": 50},
       formas("legislatura:str", "encontradas:int", "votaciones:list", "votaciones[].id:str", "votaciones[].fecha:str", "votaciones[].resultado:str",
              "votaciones[].diferencia_entre_si_y_no:int", "votaciones[].voto_de_cada_grupo:dict", "votaciones[].votos"), id="xvi"),
+    # informes.py
+    E("informes", "informes_de_organismos", {"dias": 120},
+      formas("proximos:list", "proximos[].fecha:str", "proximos[].organismo:str", "proximos[].informe:str", "proximos[].fecha_texto:str?", "proximos[].hora:str?",
+             "proximos[].fecha_por_confirmar:bool?", "proximos[].enlace_del_organismo:str?", "proximos[].datos_relacionados:list?",
+             "ultimos_publicados:list", "ultimos_publicados[].organismo:str", "ultimos_publicados[].informe:str", "ultimos_publicados[].visto:str",
+             "ultimos_publicados[].enlace:str", "ultimos_publicados[].datos_relacionados:list?", "como_citar:str")),
     # memoria.py
     E("memoria", "consultar_indicador", {"indicador": "tasa-paro", "publicado_el": DIA_CON_BOE, "desde": "2023", "max_puntos": 60}, formas("serie.puntos:list")),
     E("memoria", "previsiones_economicas", {"anio": 2026},
@@ -321,9 +327,9 @@ CONTRATO = [
     # bolsillo.py
     E("bolsillo", "datos_a_fondo", {"tema": "inflacion_por_hogar"}, con_funcion(bolsillo, bolsillo.pedir_hogares)),
     E("bolsillo", "datos_a_fondo", {"tema": "mapa_de_la_inflacion"}, con_funcion(bolsillo, bolsillo.pedir_comunidades)),
-    E("bolsillo", "calculadoras", _vida, ambas(con_funcion(bolsillo, bolsillo.pedir_vida, 2019), formas("estado_del_ultimo_ipc:str", "aviso:str?"))),
+    E("bolsillo", "calculadoras", _vida, ambas(con_funcion(bolsillo, bolsillo.pedir_vida, 2019), formas("estado_del_ultimo_ipc:str?", "aviso:str?"))),
     E("bolsillo", "calculadoras", {"calculo": "sueldo_frente_a_precios", "desde_ano": 2019, "sueldo_entonces": 900, "sueldo_ahora": 1184},
-      formas("desde:str", "hasta:str", "poder_de_compra:str", "resultado:str", "estado_del_ultimo_ipc:str", "aviso:str?")),
+      formas("desde:str", "hasta:str", "poder_de_compra:str", "resultado:str", "estado_del_ultimo_ipc:str?", "aviso:str?")),
     E("bolsillo", "calculadoras", {"calculo": "cuota_hipoteca", "importe": bolsillo.HIPOTECA["capital"], "anos": bolsillo.HIPOTECA["anos"], "diferencial": bolsillo.HIPOTECA["diferencial"]},
       formas("cuota_al_mes:str")),
     E("bolsillo", "calculadoras", {"calculo": "anos_de_sueldo_para_un_piso", "metros": bolsillo.PISO_M2}, formas("anos_de_sueldo:num")),

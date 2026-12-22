@@ -5,6 +5,7 @@ ya preparada: cada <table> dentro de un <div class="tabla"> (que desplaza en hor
 """
 import datetime
 import re
+import zoneinfo
 
 SECCIONES = [("Inicio", ""), ("Legislatura", "legislatura/"), ("Verificaciones", "verificaciones/"), ("Promesas", "promesas/"), ("Memoria", "memoria/"),
              ("Titulares", "titulares/"), ("Semanal", "semanal/"), ("Calendario", "calendario.html"), ("Bolsillo", "bolsillo.html"), ("Votaciones", "votaciones.html"), ("A fondo", "fondo/"), ("Buscar", "buscar.html"),
@@ -81,6 +82,12 @@ RE_PROTEGIDO = re.compile(r"(<script\b.*?</script>|<style\b.*?</style>|<!--.*?--
 def _tablas(html):
     html = RE_TABLA.sub(lambda m: m.group(0) if m.group(1) else f'<div class="tabla">{m.group(2)}</div>', html)
     return RE_TABLA.sub(lambda m: (m.group(1) or "") + RE_FILA.sub(_scope_fila, m.group(2)), html)
+
+
+def hoy_madrid(ahora=None):
+    """El día en Madrid (el runner de Actions está en UTC). `ahora` (un datetime con zona) se pasa en los tests."""
+    ahora = ahora or datetime.datetime.now(datetime.timezone.utc)
+    return ahora.astimezone(zoneinfo.ZoneInfo("Europe/Madrid")).date()
 
 
 def semana_de(dia):

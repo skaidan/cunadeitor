@@ -56,6 +56,11 @@ class Metodologia(unittest.TestCase):
         self.assertIn("2 indicadores tienen un historial que empieza después del 6-12-2026: se muestran con su dato actual, sin línea base ni valoración.", html)
         self.assertIn("Otros 1 no se han podido pedir por un fallo pasajero del MCP", html)
 
+    def test_calendario_explica_mes_y_por_confirmar(self):
+        h = M.seccion_calendario()
+        self.assertIn("Si el organismo solo ha anunciado el mes, sale el mes; si la fecha no está confirmada, se indica «por confirmar».", h)
+        self.assertNotIn("son el mes habitual", h)
+
     def test_enlaces_internos_relativos(self):
         with tempfile.TemporaryDirectory() as t:
             html = self.generar(pathlib.Path(t))

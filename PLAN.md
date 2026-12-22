@@ -160,7 +160,7 @@ El mismo balance, pero en marcha: la referencia es el día de las elecciones y s
 - **Votaciones por grupo** (`buscar_votaciones`): balance de cada grupo en la XVI (con el Gobierno, votaciones ajustadas, derrotas). **Hecho (15-12-2026)** en `votaciones.py` y `site/votaciones.html`: cierre de la XV, balance de la XVI día a día, derrotas, ajustadas y coincidencia; «con el Gobierno» queda para cuando haya Gobierno investido.
 - **Presupuestos** (`presupuestos_del_estado`): aprobados o prorrogados, y gasto por políticas en la base y ahora.
 - **Contratos y subvenciones** (`contratos_y_subvenciones`): totales por mes y las mayores adjudicaciones.
-- **Informes de organismos** (`informes_de_organismos`): Banco de España, BCE y OCDE en el calendario y el feed.
+- **Informes de organismos** (`informes_de_organismos`): Banco de España, BCE y OCDE en el calendario y el feed. **Hecho (22-12-2026):** `informes.py` (red, una vez al día; `data/informes/AAAA-MM-DD.json` solo si cambia y acumulado `publicados.json`), sección «Informes de organismos» en `calendario.html` y entradas en el feed y el semanal. Solo organismos oficiales (Banco de España, BCE, OCDE, FMI, Comisión Europea, AIReF y CNMC); fuera OCU, Funcas y los textos hechos con IA.
 
 **6.3 Más contexto para cada cifra.**
 - **Presidentes** (`comparar_presidentes`): cómo se movió cada indicador principal con Aznar, Zapatero, Rajoy y Sánchez, sin valorar a nadie.

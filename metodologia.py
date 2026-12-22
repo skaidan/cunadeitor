@@ -214,6 +214,10 @@ def seccion_calendario():
             "el balance por territorio si está en <code>territorios-balance-base.json</code> y el bolsillo si lo alimenta (los ingredientes de vivienda, el salario mínimo y los indicadores <code>ipc-</code>, "
             "porque la inflación por hogar y los cálculos de «lo que ha subido la vida» y «sueldo frente a precios» los hace el MCP con el IPC). Un indicador que no está en ninguna página nuestra sale con «—». "
             "«A fondo» no se enlaza: sus temas se piden cada semana y no hay una relación por indicador.</li>"
+            "<li><strong>Informes de organismos.</strong> Se pide una vez al día <code>informes_de_organismos</code> (próximos 120 días y últimos publicados) y solo entran el Banco de España, el Banco Central Europeo, la OCDE, el FMI, la Comisión Europea, la AIReF y la CNMC. "
+            "Quedan fuera la OCU, que la propia herramienta llama fuente no oficial, y Funcas, que es privada; un organismo desconocido se descarta y se avisa en la página de estado. "
+            "Tampoco mostramos los resúmenes de la herramienta: están hechos con IA, así que solo enlazamos el informe oficial. Si el organismo solo ha anunciado el mes, sale el mes; si la fecha no está confirmada, se indica «por confirmar». "
+            "Lo publicado se acumula en <code>data/informes/publicados.json</code> (con la primera vez que se vio) y se muestra en Madrid.</li>"
             "<li><strong>Retrasos.</strong> Un dato puede retrasarse: la página cambia cuando la web de origen lo recoge y se vuelve a generar, no a la hora de la publicación.</li></ul>")
 
 

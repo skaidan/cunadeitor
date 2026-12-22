@@ -89,7 +89,8 @@ def bloque_semana(proximas, hoy, p=""):
         + f'<p><a href="{p}calendario.html">Calendario completo y páginas que cambiarán</a></p>'
 
 
-def render(day, data, p=""):
+def render(day, data, p="", hoy=None):
+    # hoy: el día en Madrid que decide «esta semana» en la portada (por defecto, el del informe)
     # p: prefijo para llegar a la raíz del sitio desde la página ("" en la portada, "../" en informes/)
     resumen, ultimos, proximas = (data[t] for t in SNAPSHOT_TOOLS)
     rows = "".join(
@@ -108,7 +109,7 @@ def render(day, data, p=""):
 <h2>Cifras principales</h2>
 <table><tr><th>Indicador</th><th>Último dato</th><th>En un año</th><th>Fuente</th></tr>{rows}</table>
 <h2>Publicado en los últimos días</h2><ul>{publicado}</ul>
-{bloque_semana(proximas, datetime.date.fromisoformat(day), p)}
+{bloque_semana(proximas, hoy or datetime.date.fromisoformat(day), p)}
 <h2>Próximas publicaciones</h2><ul>{agenda}</ul>
 <p>Seguimiento oficial: <a href="{p}boe.html">BOE diario</a> · <a href="{p}parametros.html">Parámetros oficiales</a></p>"""
     pie = f'<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). <a href="{p}feed.xml">Suscríbete (RSS/Atom)</a> · <a href="{p}erratas.html">Erratas</a></p>'
@@ -145,7 +146,7 @@ def main(out):
     for name, d in data.items():
         (snap / f"{name}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
     days = generar_informes(out)
-    (out / "site" / "index.html").write_text(render(day, data))
+    (out / "site" / "index.html").write_text(render(day, data, hoy=pagina.hoy_madrid()))
     print(f"ok {day}: {snap}, {len(days)} informes en {out / 'site' / 'informes'}")
 
 

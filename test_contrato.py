@@ -349,7 +349,7 @@ class ClavesObligatorias(unittest.TestCase):
 
     def test_sueldo_frente_a_precios(self):
         e = entrada_de("calculadoras", calculo="sueldo_frente_a_precios")
-        self.casos(e, SUELDO, ["estado_del_ultimo_ipc", "poder_de_compra", "resultado"], siguen_bien=["aviso"])  # el aviso solo viene con un IPC de avance
+        self.casos(e, SUELDO, ["poder_de_compra", "resultado"], siguen_bien=["aviso", "estado_del_ultimo_ipc"])  # ambos solo vienen con un IPC de avance
 
     def test_gobierno_presidente_nombrado_debe_estar_aunque_sea_null(self):
         self.casos(entrada_de("gobierno"), GOBIERNO, ["legislatura.presidente_nombrado", "presidente", "vicepresidentes_y_ministros.0.cargo"])
