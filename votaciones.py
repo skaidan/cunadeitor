@@ -14,7 +14,7 @@ from html import escape
 
 import pagina
 from cunadeitor import call_tool
-from legislatura import BASE_DIA, anotar, fijar, guardar, leer, motivo
+from legislatura import BASE_DIA, anotar, fecha_corta, fijar, guardar, leer, motivo
 
 AJUSTADA = 5  # votación ajustada: la diferencia entre síes y noes es de 5 votos o menos
 SIN_DERROTAS = ("MIXTO",)  # el Grupo Mixto reúne a partidos distintos: no se cuentan sus derrotas ni su % del lado del resultado
@@ -227,12 +227,6 @@ def votaciones_xvi(root):
 
 def fecha_es(iso):
     return "-".join(reversed(iso.split("-")))
-
-
-def fecha_corta(iso):
-    """2026-10-02 -> 2-10-2026, como el resto del sitio."""
-    a, m, d = iso.split("-")
-    return f"{int(d)}-{int(m)}-{a}"
 
 
 def periodo_es(periodo):

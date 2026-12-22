@@ -8,6 +8,8 @@ import datetime
 import json
 import pathlib
 import sys
+import time
+import urllib.error
 import urllib.request
 from html import escape
 import pagina
@@ -24,7 +26,28 @@ def parse_sse(body):
     return json.loads(body)
 
 
-def rpc(method, params):
+ESPERAS = (2, 5)  # segundos de pausa antes del reintento 1 y 2
+REINTENTABLES = (502, 503, 504)
+
+
+def rpc(method, params, reintentar=True, esperar=None):
+    """Una llamada JSON-RPC. Con `reintentar`, ante 502/503/504, error de red o timeout reintenta hasta len(ESPERAS) veces con esas pausas;
+    cualquier otro error (4xx, 500, JSON inválido) sube sin reintentar. `esperar` (por defecto time.sleep) se puede inyectar en los tests."""
+    esperar = esperar or time.sleep
+    for pausa in (*ESPERAS, None) if reintentar else (None,):
+        try:
+            return _rpc(method, params)
+        except urllib.error.HTTPError as e:
+            if pausa is None or e.code not in REINTENTABLES:
+                raise
+            e.close()
+        except (urllib.error.URLError, TimeoutError):  # URLError cubre los fallos de red; el timeout puede llegar sin envolver
+            if pausa is None:
+                raise
+        esperar(pausa)
+
+
+def _rpc(method, params):
     payload = {"jsonrpc": "2.0", "id": 1, "method": method, "params": params}
     req = urllib.request.Request(URL, json.dumps(payload).encode(), headers={
         "Content-Type": "application/json",

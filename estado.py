@@ -39,8 +39,8 @@ BLOQUES = {
     "votaciones": {"xv": "Votaciones: cierre de la XV", "xvi": "Votaciones de la XVI"},
 }
 SEMANALES = {"afondo"}  # se piden cada semana: «no se ha ejecutado hoy» sería una falsa alarma; se avisa si pasan más de ESPERA_AVISO días
-ESPERADO_BASE = ("Se pide con el historial del MCP, que empieza después del 29-N: sin historial anterior no se puede saber cómo estaba "
-                 "el indicador. Se reintenta en cada ejecución.")
+ESPERADO_BASE = ("Se pide con el historial del MCP. Los indicadores cuyo historial empieza después del margen de la línea base no son un fallo: "
+                 "se fijan en data/legislatura/sin-base.json y no se vuelven a pedir. Lo que queda aquí es un fallo pasajero, que se reintenta en cada ejecución.")
 ESPERADO_TERR = ("Las bases y el balance territoriales se piden en el periodo exacto, sin reintentar con otros, y sus fallos no "
                  "ponen el job en rojo (CRITICOS en legislatura.py). Se reintentan en cada ejecución.")
 ESPERADOS = {("legislatura", "linea_base"): ESPERADO_BASE,

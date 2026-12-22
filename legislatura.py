@@ -239,14 +239,29 @@ def motivo(e):
     return m.group(1) if m else str(e)[:200]
 
 
-def completar(path, claves, fetch, compacto=False):
-    """Pide solo las claves que faltan en path (nunca sobrescribe) y devuelve (datos, fallos)."""
+class SinBase(RuntimeError):
+    """El historial del indicador empieza después de BASE_LIMITE: respuesta definitiva, nunca tendrá línea base."""
+    def __init__(self, desde):
+        super().__init__(f"el historial empieza el {desde}, después de {BASE_LIMITE}")
+        self.desde = desde
+
+
+def completar(path, claves, fetch, compacto=False, sin_base=None):
+    """Pide solo las claves que faltan en path (nunca sobrescribe) y devuelve (datos, fallos).
+    sin_base: ruta de un fichero fijado y acumulativo {id: desde}: sus ids no se piden, y las claves en las que fetch lanza SinBase se añaden (nunca se borran) y no son fallo."""
     datos, fallos, nuevos = leer(path), {}, 0
+    definitivos = leer(sin_base) if sin_base else {}
+    nuevos_def = 0
     try:
-        for k in [k for k in claves if k not in datos]:
+        for k in [k for k in claves if k not in datos and k not in definitivos]:
             try:
                 datos[k] = fetch(k)
                 nuevos += 1
+            except SinBase as e:
+                definitivos[k] = e.desde
+                nuevos_def += 1
+                if nuevos_def % 25 == 0:
+                    guardar(sin_base, definitivos, True)
             except Exception as e:  # el fallo se reintenta en la siguiente ejecución
                 fallos[k] = motivo(e)
                 print("fallo", k, fallos[k])
@@ -255,6 +270,8 @@ def completar(path, claves, fetch, compacto=False):
     finally:
         if nuevos:
             guardar(path, datos, compacto)
+        if nuevos_def:
+            guardar(sin_base, definitivos, True)
     return datos, fallos
 
 
@@ -280,6 +297,8 @@ def consultar_base(id_):
             return dia, call_tool("consultar_indicador", {"indicador": id_, "publicado_el": dia})
         except RuntimeError as e:
             m = RE_EMPIEZA.search(str(e))
+            if dia == BASE_DIA and m and m.group(1) > BASE_LIMITE:
+                raise SinBase(m.group(1)) from e
             if dia != BASE_DIA or not m or not BASE_DIA <= m.group(1) <= BASE_LIMITE:
                 raise
             dia = m.group(1)
@@ -781,6 +800,19 @@ def render_sin_base(sin_base, fs):
     return f"<h2>Indicadores sin línea base ({len(sin_base)})</h2><p>Se muestran sin valorar y se reintentan en cada ejecución.</p><ul>{li}</ul>"
 
 
+def fecha_corta(iso):
+    a, m, d = iso.split("-")
+    return f"{int(d)}-{int(m)}-{a}"
+
+
+def render_sin_base_definitiva(n):
+    """Una frase con el recuento, sin lista: son miles. Se muestran con su dato actual, sin línea base ni valoración."""
+    if not n:
+        return ""
+    return (f"<p>{f'{n:,}'.replace(',', '.')} indicadores tienen un historial que empieza después del {fecha_corta(BASE_LIMITE)}: "
+            "se muestran con su dato actual, sin línea base ni valoración.</p>")
+
+
 def render_area(area, fs, aviso, consulta):
     body = (f"<h1>{escape(area)}</h1><p><a href=\"index.html\">Volver al resumen</a></p>"
             f"<p class=\"aviso\">{escape(aviso)}</p><p>{texto_recuento(f['val'] for f in fs)}</p>"
@@ -1039,7 +1071,7 @@ def render_europa(ids, por_id, base, actual, ue_base, ue_hoy, aviso):
     return PAGE.format(title="España frente a la UE · Legislatura", body=body)
 
 
-def render_index(fs, principales, base, aviso, consulta, politica, terr_base, terr_hoy, novedades_html="", sin_base=None):
+def render_index(fs, principales, base, aviso, consulta, politica, terr_base, terr_hoy, novedades_html="", sin_base=None, n_sin_base=0):
     areas = {}
     for f in fs:
         areas.setdefault(f["c"]["seccion"], []).append(f)
@@ -1070,7 +1102,7 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
             f"un año antes, calculada con la serie actual (que puede haber sido revisada).</p>"
             f"<h2>Recuento desde el 29-N</h2><p>Total: {texto_recuento(f['val'] for f in fs)}</p>"
             f"<table><tr><th>Área</th><th>Recuento</th></tr>{por_area}</table>"
-            f"{render_sin_base(sin_base or {}, fs)}"
+            f"{render_sin_base(sin_base or {}, fs)}{render_sin_base_definitiva(n_sin_base)}"
             f"<h2>Indicadores principales</h2><p>Gráficas: España (línea continua), media UE (discontinua) y línea base (vertical).</p>{prin}{politica}")
     return con_atom(PAGE.format(title="Informe de la legislatura", body=body), "../feed.xml", "Cuñadeitor: novedades")
 
@@ -1082,7 +1114,8 @@ def main(root=pathlib.Path(".")):
     catalogo = read_resource("comovaespana://indicadores")["indicadores"]
     por_cat = {c["id"]: c for c in catalogo}
     ids = list(por_cat)
-    base, f_base = completar(leg / "linea-base.json", ids, lambda i: base_indicador(por_cat[i]))
+    base, f_base = completar(leg / "linea-base.json", ids, lambda i: base_indicador(por_cat[i]), sin_base=leg / "sin-base.json")
+    n_sin_base = sum(1 for i in leer(leg / "sin-base.json") if i in por_cat)
     principales, xv, f_ctx = contexto_xv(leg)
     actual, f_act = completar(hoy / "indicadores.json", ids, dato_actual)
     est_datos, f_es = completar(leg / "estacionales.json", [i for i in ids if i in actual and not actual[i].get("ya_variacion_anual") and estacionalidad(actual[i]["serie"], actual[i]["periodo"])],
@@ -1123,7 +1156,7 @@ def main(root=pathlib.Path(".")):
     out = root / "site" / "legislatura"
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(render_index(fs, principales, base, aviso, consulta, render_xvi(pol_hoy, day) + render_politica(pol_xv, pol_hoy, cis_b),
-                                                 terr_base, terr_hoy, render_novedades(novedades(anterior, actual) if anterior else None, fs, day), f_base))
+                                                 terr_base, terr_hoy, render_novedades(novedades(anterior, actual) if anterior else None, fs, day), f_base, n_sin_base))
     guardar(leg / "sin-linea-base.json", f_base)  # no es un fichero fijado: se reescribe cada vez
     areas = {}
     for f in fs:

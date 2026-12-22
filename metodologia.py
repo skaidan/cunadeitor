@@ -36,26 +36,30 @@ def pct(x):
     return f"{round(x * 100)} %"
 
 
-def frase_base(base, sin_base):
+def frase_base(base, sin_base, sin_def=None):
     """Cuántos indicadores tienen línea base y de qué ediciones; vacío si todavía no existe el fichero."""
     if not base:
         return ""
     ediciones = sorted({b["edicion"] for b in base.values()})
     texto = (f" Hoy {miles(len(base))} indicadores tienen línea base, con ediciones del {escape(fecha_es(ediciones[0]))} "
              f"al {escape(fecha_es(ediciones[-1]))}.")
+    if sin_def:
+        texto += (f" {miles(len(sin_def))} indicadores tienen un historial que empieza después del {escape(fecha_corta(BASE_LIMITE))}: "
+                  "se muestran con su dato actual, sin línea base ni valoración. Es una respuesta definitiva del MCP: se guardan en <code>data/legislatura/sin-base.json</code> "
+                  "(solo se añaden ids, nunca se borran) y no se vuelven a pedir.")
     if sin_base:
-        texto += f" Otros {miles(len(sin_base))} no tienen línea base porque su historial archivado empieza después del {escape(fecha_es(BASE_LIMITE))} y quedan fuera de las valoraciones."
+        texto += f" Otros {miles(len(sin_base))} no se han podido pedir por un fallo pasajero del MCP y se reintentan en cada ejecución; quedan fuera de las valoraciones mientras tanto."
     return texto
 
 
-def seccion_base(base, sin_base):
+def seccion_base(base, sin_base, sin_def=None):
     return (f"<h2 id=\"linea-base\">1. Qué es la línea base</h2>"
             f"<p>Cuñadeitor compara lo que dicen los datos hoy con lo que decían en la edición archivada más cercana al {escape(fecha_es(BASE_DIA))}, día de las elecciones generales (el 29-N), hasta el {escape(fecha_es(BASE_LIMITE))} como máximo. "
             f"Cada bloque fija su «línea base» de una forma distinta, según lo que permite la fuente:</p><ul>"
             f"<li><strong>Indicadores.</strong> La edición archivada de cada indicador más cercana al 29-N. El archivo del MCP empieza el "
             f"{escape(fecha_es(BOE_DESDE))}, así que casi siempre es la primera edición disponible; solo se acepta una edición como máximo del "
             f"{escape(fecha_es(BASE_LIMITE))}. Los indicadores que no tienen historial hasta esa fecha quedan fuera: sin saber cómo estaban, no se pueden valorar."
-            f"{frase_base(base, sin_base)}</li>"
+            f"{frase_base(base, sin_base, sin_def)}</li>"
             f"<li><strong>Comunidades, provincias y puestos entre los 27 países de la UE.</strong> No hay archivo por fecha: se pide una sola vez, "
             f"el primer día que se ejecuta, el valor del mismo periodo que tiene la línea base de ese indicador. Es el primer dato recogido y puede "
             f"incluir revisiones posteriores al 29-N. Para la UE, si Eurostat aún no tiene ese periodo, se prueba con los dos anteriores.</li>"
@@ -240,13 +244,13 @@ def seccion_fuentes():
             f"El código es público: <a href=\"{REPO}\">{REPO}</a>. Si encuentras un error, abre una incidencia allí. Los errores que se llegaron a publicar y ya están corregidos están en la <a href=\"erratas.html\">fe de erratas</a>.</p>")
 
 
-def render(base, sin_base, ing=None, cierre_votaciones=None):
+def render(base, sin_base, ing=None, cierre_votaciones=None, sin_def=None):
     indice = "".join(f"<li><a href=\"#{a}\">{t}</a></li>" for a, t in (
         ("linea-base", "Qué es la línea base"), ("valoracion", "Cómo se valora"), ("verificacion", "Verificación de declaraciones, titulares y promesas"),
         ("ia", "Qué hace una IA y qué no"), ("datos-guardados", "Qué guardamos y las revisiones"), ("limitaciones", "Limitaciones conocidas"),
         ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("calendario", "Calendario"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
     body = ("<h1>Metodología</h1><p>Cómo se calculan las cifras de esta web y qué parte hace una IA.</p>"
-            f"<ol>{indice}</ol>" + seccion_base(base, sin_base) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
+            f"<ol>{indice}</ol>" + seccion_base(base, sin_base, sin_def) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
             + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_calendario() + seccion_accesibilidad() + seccion_fuentes())
     return PAGE.format(body=body, repo=escape(REPO))
 
@@ -255,7 +259,7 @@ def main(root=pathlib.Path(".")):
     leg = root / "data" / "legislatura"
     out = root / "site" / "metodologia.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(render(leer(leg / "linea-base.json"), leer(leg / "sin-linea-base.json"), ingredientes(ultimos_indicadores(root)), leer(root.joinpath(*RUTA_XV))), encoding="utf-8")
+    out.write_text(render(leer(leg / "linea-base.json"), leer(leg / "sin-linea-base.json"), ingredientes(ultimos_indicadores(root)), leer(root.joinpath(*RUTA_XV)), leer(leg / "sin-base.json")), encoding="utf-8")
     print(f"ok: {out}")
 
 

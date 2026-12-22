@@ -49,10 +49,12 @@ class Metodologia(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             root = pathlib.Path(t)
             L.guardar(root / "data/legislatura/linea-base.json", {"a": {"edicion": "2026-11-30"}, "b": {"edicion": "2026-12-05"}})
-            L.guardar(root / "data/legislatura/sin-linea-base.json", {"c": "sin historial"})
+            L.guardar(root / "data/legislatura/sin-linea-base.json", {"c": "fallo pasajero"})
+            L.guardar(root / "data/legislatura/sin-base.json", {"d": "2026-12-20", "e": "2026-12-21"})
             html = self.generar(root)
         self.assertIn("Hoy 2 indicadores tienen línea base, con ediciones del 30-11-2026 al 05-12-2026", html)
-        self.assertIn("Otros 1 no tienen línea base porque su historial archivado empieza después del 06-12-2026", html)
+        self.assertIn("2 indicadores tienen un historial que empieza después del 6-12-2026: se muestran con su dato actual, sin línea base ni valoración.", html)
+        self.assertIn("Otros 1 no se han podido pedir por un fallo pasajero del MCP", html)
 
     def test_enlaces_internos_relativos(self):
         with tempfile.TemporaryDirectory() as t:

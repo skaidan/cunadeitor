@@ -69,6 +69,45 @@ class T(unittest.TestCase):
                 L.consultar_base("x")
         self.assertEqual(m.call_count, 1)
 
+    def test_historial_posterior_al_margen_es_sinbase_definitivo(self):
+        err = RuntimeError("consultar_indicador: El historial de «X» empieza el 2026-12-20")
+        with mock.patch("legislatura.call_tool", side_effect=[err]):
+            with self.assertRaises(L.SinBase) as c:
+                L.consultar_base("x")
+        self.assertEqual(c.exception.desde, "2026-12-20")
+        # el último día del margen sigue valiendo
+        err = RuntimeError(f"El historial de «X» empieza el {L.BASE_LIMITE}")
+        with mock.patch("legislatura.call_tool", side_effect=[err, {"ok": 1}]):
+            self.assertEqual(L.consultar_base("x"), (L.BASE_LIMITE, {"ok": 1}))
+
+    def test_completar_fija_sin_base_una_vez_y_no_la_cuenta_como_fallo(self):
+        def fetch(k):
+            llamadas.append(k)
+            if k.startswith("n"):
+                raise L.SinBase("2026-12-20")
+            if k == "t":
+                raise RuntimeError("HTTP Error 502: Bad Gateway")
+            return {"valor": 1}
+        with tempfile.TemporaryDirectory() as d:
+            p, sb = pathlib.Path(d) / "linea-base.json", pathlib.Path(d) / "sin-base.json"
+            llamadas = []
+            datos, fallos = L.completar(p, ["a", "n1", "n2", "t"], fetch, sin_base=sb)
+            self.assertEqual((sorted(datos), sorted(fallos), llamadas), (["a"], ["t"], ["a", "n1", "n2", "t"]))  # n1 y n2 no son fallo
+            self.assertEqual(json.loads(sb.read_text()), {"n1": "2026-12-20", "n2": "2026-12-20"})
+            # segundo día: no se piden los sin base; el fallo pasajero sí se reintenta
+            llamadas.clear()
+            datos, fallos = L.completar(p, ["a", "n1", "n2", "t"], fetch, sin_base=sb)
+            self.assertEqual((llamadas, sorted(fallos)), (["t"], ["t"]))
+            # solo se añaden ids: lo ya guardado se conserva aunque ya no esté en el catálogo
+            L.completar(p, ["a", "n3", "t"], fetch, sin_base=sb)
+            self.assertEqual(sorted(json.loads(sb.read_text())), ["n1", "n2", "n3"])
+
+    def test_sin_base_definitiva_en_la_pagina_con_recuento_y_sin_lista(self):
+        h = L.render_sin_base_definitiva(3100)
+        self.assertIn("3.100 indicadores tienen un historial que empieza después del 6-12-2026: se muestran con su dato actual, sin línea base ni valoración.", h)
+        self.assertNotIn("<li>", h)
+        self.assertEqual(L.render_sin_base_definitiva(0), "")
+
     def test_no_sobrescribe_linea_base(self):
         with tempfile.TemporaryDirectory() as d:
             p = pathlib.Path(d) / "linea-base.json"

@@ -439,7 +439,7 @@ def probar(e, rpc, tools, ctx, contador, esperar):
 
 def ejecutar(rpc=None, tabla=None, esperar=time.sleep):
     """([(entrada, estado, detalle)], llamadas, avisos)."""
-    rpc = rpc or cunadeitor.rpc
+    rpc = rpc or (lambda m, p: cunadeitor.rpc(m, p, reintentar=False))  # los reintentos son los de `pedir`: no se multiplican
     tabla = CONTRATO if tabla is None else tabla
     contador, avisos, ctx = [0], [], {}
     tools = esquemas(rpc, contador, esperar)

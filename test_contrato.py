@@ -1,4 +1,5 @@
 import ast
+import io
 import json
 import pathlib
 import unittest
@@ -44,6 +45,11 @@ def correr(rpc, tabla):
 
 TOOLS = [herramienta("h", ("x", "y"))]
 BIEN = contenido({"a": 1, "b": [{"c": "t"}]})
+
+
+def http_error(codigo):
+    """HTTPError con cuerpo que se puede cerrar: sin él, al recogerlo sale un ResourceWarning."""
+    return urllib.error.HTTPError("u", codigo, "x", {}, io.BytesIO(b""))
 
 
 class Rutas(unittest.TestCase):
@@ -133,20 +139,20 @@ class Ejecutar(unittest.TestCase):
                 return {"result": {"tools": TOOLS}}
             intentos.append(1)
             if len(intentos) < 3:
-                raise urllib.error.HTTPError("u", 503, "x", {}, None)
+                raise http_error(503)
             return BIEN
         (e,), _, _ = self.estado(rpc, [entrada()])
         self.assertEqual(e[0], "bien")
 
     def test_429_y_408_se_reintentan_y_acaban_en_sin_respuesta(self):
         for codigo in (429, 408):
-            rpc = servidor(TOOLS, {"h": urllib.error.HTTPError("u", codigo, "x", {}, None)})
+            rpc = servidor(TOOLS, {"h": http_error(codigo)})
             (e,), _, _ = self.estado(rpc, [entrada()])
             self.assertEqual(e[0], "sin respuesta")
             self.assertEqual(sum(1 for m, _ in rpc.llamadas if m == "tools/call"), 3)
 
     def test_4xx_es_roto_sin_reintentos(self):
-        rpc = servidor(TOOLS, {"h": urllib.error.HTTPError("u", 400, "x", {}, None)})
+        rpc = servidor(TOOLS, {"h": http_error(400)})
         (e,), _, _ = self.estado(rpc, [entrada()])
         self.assertEqual(e[0], "roto")
         self.assertEqual(sum(1 for m, _ in rpc.llamadas if m == "tools/call"), 1)
