@@ -255,6 +255,20 @@
     "n_fallos": 0,
     "fallos": {}
    }
+  },
+  "informes": {
+   "recogida": {
+    "ultima_ejecucion": "2026-12-22",
+    "ultima_sin_fallos": "2026-12-22",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "organismos": {
+    "ultima_ejecucion": "2026-12-22",
+    "ultima_sin_fallos": "2026-12-22",
+    "n_fallos": 0,
+    "fallos": {}
+   }
   }
  },
  "mcp": {
