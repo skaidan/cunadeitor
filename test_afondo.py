@@ -334,7 +334,7 @@ class Paginas(unittest.TestCase):
         self.assertEqual(len(paginas), 9)
         for p in paginas:
             h = (self.root / "site" / "fondo" / p).read_text(encoding="utf-8")
-            self.assertIn('<a href="../presupuestos.html">Presupuestos</a><a href="../contratos.html">Contratos</a><a href="../presidentes.html">Presidentes</a><a href="../europeo.html">Europa</a><a href="../fondo/" aria-current="page">A fondo</a>', h)
+            self.assertIn('<a href="../presupuestos.html">Presupuestos</a><a href="../contratos.html">Contratos</a><a href="../presidentes.html">Presidentes</a><a href="../europeo.html">Europa</a><a href="../luz.html">Luz</a><a href="../fondo/" aria-current="page">A fondo</a>', h)
             self.assertNotIn("<th>", h)
             self.assertIn("Datos de ¿Cómo va España?" if p != "electricidad.html" else "Red Eléctrica", h)
 
@@ -419,7 +419,7 @@ class Paginas(unittest.TestCase):
         self.assertTrue({"fondo/"} | {f"fondo/{t['slug']}.html" for t in A.TEMAS} <= urls)
         self.assertEqual(len([u for u in urls if u.startswith("fondo/")]), 9)
         self.assertIn('id="afondo"', M.seccion_afondo())
-        self.assertIn("16. Fuentes y licencia", M.seccion_fuentes())
+        self.assertIn("17. Fuentes y licencia", M.seccion_fuentes())
 
     def test_estado_semanal_solo_avisa_pasados_ocho_dias(self):
         def marca(hoy, ult):

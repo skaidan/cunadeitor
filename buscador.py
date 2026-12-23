@@ -43,6 +43,7 @@ PAGINAS = [  # (título, URL, contexto)
     ("Parámetros oficiales", "parametros.html", "Salario mínimo, IPREM, pensiones, impuestos y más"),
     ("Presupuestos del Estado", "presupuestos.html", "Situación, gasto por políticas y por ministerios"),
     ("Parlamento Europeo", "europeo.html", "Qué votó cada partido español en las votaciones finales del Pleno"),
+    ("Precio de la luz", "luz.html", "Precio diario de la luz (PVPC y mayorista) desde el 29-N, con gráfica"),
     ("Presidentes", "presidentes.html", "Cómo se movió cada indicador principal en cada mandato, sin valorar"),
     ("Contratos y subvenciones", "contratos.html", "Contratación pública de los últimos 12 meses, mayores contratos y subvenciones"),
     ("Votaciones del Pleno", "votaciones.html", "Balance por grupo: derrotas, votaciones ajustadas y coincidencia"),

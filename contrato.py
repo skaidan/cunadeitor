@@ -27,6 +27,7 @@ import desgloses
 import oficial
 import contratos
 import europeo
+import luz
 import presidentes
 import presupuestos
 
@@ -292,6 +293,8 @@ CONTRATO = [
     # europeo.py (las claves salen de europeo.CLAVES_*, las mismas que exigen sus funciones de validación)
     E("europeo", "parlamento_europeo", europeo.LLAMADA_RESUMEN, formas(*europeo.CLAVES_RESUMEN)),
     E("europeo", "parlamento_europeo", {**europeo.LLAMADA_VOTACIONES, "desde": "2026-11", "hasta": "2026-12"}, formas(*europeo.CLAVES_VOTACIONES), id="votaciones"),
+    # luz.py (las claves salen de luz.claves, las mismas que exige luz.validar)
+    *[E("luz", "en_directo", {"tipo": luz.TIPOS[t], "fecha": BASE_DIA}, formas(*luz.claves(t)), id=t) for t in luz.TIPOS],
     E("presupuestos", "presupuestos_del_estado", {"ver": "ministerios"}, formas(*presupuestos.claves(presupuestos.LISTA_MINISTERIOS)), id="ministerios"),
     # informes.py
     E("informes", "informes_de_organismos", {"dias": 120},

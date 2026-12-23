@@ -268,8 +268,21 @@ def seccion_europeo():
             "<li><strong>Feed y semanal.</strong> Cada día de Pleno genera una entrada con su número de votaciones finales; el feed solo recoge los últimos 30 días, así que la primera recogida masiva no lo inunda. El resumen semanal, en cambio, muestra los Plenos de cada semana, también los anteriores a la primera recogida.</li></ul>")
 
 
+def seccion_luz():
+    return ("<h2 id=\"luz\">14. Luz</h2>"
+            "<p>La página de <a href=\"luz.html\">luz</a> usa <code>en_directo</code> del MCP con <code>precio_luz_pvpc</code> y <code>precio_luz_mayorista</code>, "
+            "un día cada vez y siempre con fecha (sin ella, el mayorista devuelve el de mañana si ya está publicado).</p><ul>"
+            "<li><strong>Qué es cada precio.</strong> El PVPC es la tarifa regulada peninsular de los hogares y se muestra su precio medio del día con todos los términos que da la fuente. "
+            "El mayorista es el precio del mercado (OMIE); no es la factura.</li>"
+            "<li><strong>Qué se guarda.</strong> Un fichero por día, desde el 29-11-2026 hasta hoy, en <code>data/luz/</code>, con la media, la hora más barata, la más cara y el precio de cada hora (pares hora y valor, "
+            "porque el día del cambio de hora tiene 23 o 25). Solo se piden los días que faltan o a los que les falta una de las dos partes; un día completo no se reescribe. "
+            "Una respuesta con otra fecha, con números no finitos, con menos de 23 o más de 25 horas o con una media fuera del rango de las horas se descarta y se anota en la página de estado.</li>"
+            "<li><strong>Cómo se lee.</strong> La página compara el último día con el 29-11-2026 en cifras, sin decir si es mejor o peor: el precio de un día depende del tiempo, la demanda y el gas, no solo de la política. "
+            "Las gráficas son las medias diarias y las horas del último día; la tabla tiene los mismos datos.</li></ul>")
+
+
 def seccion_calendario():
-    return ("<h2 id=\"calendario\">14. Calendario</h2>"
+    return ("<h2 id=\"calendario\">15. Calendario</h2>"
             "<p>La página de <a href=\"calendario.html\">calendario</a> usa la última copia de <code>proximas_publicaciones</code> del MCP, que guardamos cada día y que cubre los 14 días siguientes. "
             "Sin red: no pide nada. Agrupa por semana ISO (lunes a domingo) desde hoy; lo de días pasados no sale, y si la última copia no es de hoy la página lo dice.</p><ul>"
             "<li><strong>Páginas que cambiarán.</strong> Se ligan por el id de cada indicador de la publicación, sin suponer nada más: el área del informe de la legislatura si el indicador tiene línea base, "
@@ -284,7 +297,7 @@ def seccion_calendario():
 
 
 def seccion_accesibilidad():
-    return ("<h2 id=\"accesibilidad\">15. Accesibilidad</h2>"
+    return ("<h2 id=\"accesibilidad\">16. Accesibilidad</h2>"
             "<p>Lo que se ha comprobado:</p><ul>"
             "<li>Que ninguna página se sale de la pantalla a 375 píxeles de ancho: el 15-12-2026 se midieron en Edge las 280 páginas generadas con los datos del 14-12-2026 "
             "y ninguna se sale. Es una medición hecha a mano con el navegador, no un test automático. Las tablas anchas se desplazan dentro de su caja.</li>"
@@ -302,7 +315,7 @@ def seccion_accesibilidad():
 
 
 def seccion_fuentes():
-    return (f"<h2 id=\"fuentes\">16. Fuentes y licencia</h2>"
+    return (f"<h2 id=\"fuentes\">17. Fuentes y licencia</h2>"
             f"<p>Los datos vienen de <a href=\"https://comovaespana.es/\">¿Cómo va España?</a> a través de su MCP "
             f"(<a href=\"https://comovaespana.es/mcp\">comovaespana.es/mcp</a>), que a su vez cita cada fuente oficial (INE, Eurostat, Banco de España, "
             f"BOE, Congreso y otras). Se reutilizan con la licencia <strong>CC BY 4.0</strong>: se puede copiar y reutilizar citando la fuente. "
@@ -314,10 +327,10 @@ def render(base, sin_base, ing=None, cierre_votaciones=None, sin_def=None, base_
     indice = "".join(f"<li><a href=\"#{a}\">{t}</a></li>" for a, t in (
         ("linea-base", "Qué es la línea base"), ("valoracion", "Cómo se valora"), ("verificacion", "Verificación de declaraciones, titulares y promesas"),
         ("ia", "Qué hace una IA y qué no"), ("datos-guardados", "Qué guardamos y las revisiones"), ("limitaciones", "Limitaciones conocidas"),
-        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("presupuestos", "Presupuestos"), ("contratos", "Contratos"), ("presidentes", "Presidentes"), ("europeo", "Parlamento Europeo"), ("calendario", "Calendario"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
+        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("presupuestos", "Presupuestos"), ("contratos", "Contratos"), ("presidentes", "Presidentes"), ("europeo", "Parlamento Europeo"), ("luz", "Luz"), ("calendario", "Calendario"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
     body = ("<h1>Metodología</h1><p>Cómo se calculan las cifras de esta web y qué parte hace una IA.</p>"
             f"<ol>{indice}</ol>" + seccion_base(base, sin_base, sin_def) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
-            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_presupuestos(base_presupuestos) + seccion_contratos(base_contratos) + seccion_presidentes() + seccion_europeo() + seccion_calendario() + seccion_accesibilidad() + seccion_fuentes())
+            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_presupuestos(base_presupuestos) + seccion_contratos(base_contratos) + seccion_presidentes() + seccion_europeo() + seccion_luz() + seccion_calendario() + seccion_accesibilidad() + seccion_fuentes())
     return PAGE.format(body=body, repo=escape(REPO))
 
 
