@@ -618,7 +618,7 @@ def render_quien_gobierna(nombre, quien):
                + (f", desde el {escape(fecha_o_texto(g['preside_desde']))}" if g.get("preside_desde") else "") + "."
                + (f" Tipo de gobierno: {escape(g['tipo_de_gobierno'])}." if g.get("tipo_de_gobierno") else "")
                + (f" Partidos en el gobierno: {partidos}." if partidos else "")
-               + (f" Últimas elecciones: {escape(str(g['ultimas_elecciones']))}." if g.get("ultimas_elecciones") else "")
+               + (f" Últimas elecciones: {escape(str(fecha_o_texto(g['ultimas_elecciones'])))}." if g.get("ultimas_elecciones") else "")
                + f"{enlace_toma}{origen}{(' (comprobado el ' + escape(fecha_o_texto(comprobado)) + ')') if comprobado else ''}.</p>"
                "<p>Contexto: no se relaciona con los datos de esta página.</p>")
     return cuerpo

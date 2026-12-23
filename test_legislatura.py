@@ -1156,7 +1156,7 @@ class GobiernoXvi(unittest.TestCase):
         self.assertNotIn("Días hasta tener Gobierno", html)
 
     GOB = [{"comunidad": "Principado de Asturias", "presidente": "Ana <P>", "partido": "PSOE", "preside_desde": "2023-07-20", "partidos_en_el_gobierno": ["PSOE", "IU"],
-            "tipo_de_gobierno": "coalición", "ultimas_elecciones": "2023", "fuente_toma_de_posesion": "https://x/toma", "como_gobierna": "texto libre"}]
+            "tipo_de_gobierno": "coalición", "ultimas_elecciones": "2023-05-28", "fuente_toma_de_posesion": "https://x/toma", "como_gobierna": "texto libre"}]
 
     def com(self, gobiernos=None):
         r = {"gobiernos_autonomicos": self.GOB if gobiernos is None else gobiernos, "presidencias_por_partido": {}, "comprobado_el": "2026-12-20", "fuente": {"nombre": "Fuente", "url": "https://x/f"}, "como_citar": "c"}
@@ -1202,10 +1202,12 @@ class GobiernoXvi(unittest.TestCase):
         h1 = html.index("</h1>")
         self.assertLess(h1, html.index("Quién gobierna"))
         self.assertLess(html.index("Quién gobierna"), html.index("Todos los territorios"))  # justo debajo del h1
-        for t in ("Ana &lt;P&gt; (PSOE)", "desde el 20-7-2023", "coalición", "PSOE, IU", "Últimas elecciones: 2023", 'href="https://x/toma"', 'href="https://x/f"',
+        for t in ("Ana &lt;P&gt; (PSOE)", "desde el 20-7-2023", "coalición", "PSOE, IU", "Últimas elecciones: 28-5-2023", 'href="https://x/toma"', 'href="https://x/f"',
                   "Contexto: no se relaciona con los datos de esta página"):
             self.assertIn(t, html)
         self.assertNotIn("Ana <P>", html)
+        self.assertEqual(L.fecha_o_texto("2023"), "2023")  # sin formato AAAA-MM-DD, el texto tal cual
+        self.assertEqual(L.fecha_o_texto(2023), 2023)
         self.assertIn("La fuente no incluye el gobierno de Ceuta", L.render_territorio("comunidades", "Ceuta", [], {}, "a", quien=quien))
         self.assertNotIn("Quién gobierna", L.render_territorio("provincias", "Madrid", [], {}, "a", quien=quien))
         self.assertNotIn("Quién gobierna", L.render_territorio("comunidades", "Asturias", [], {}, "a"))  # sin datos, sin bloque
