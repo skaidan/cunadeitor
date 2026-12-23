@@ -13,6 +13,199 @@
   "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
   "publicaciones": [
    {
+    "que_se_publico": "Deuda externa",
+    "periodo": "tercer trimestre de 2026",
+    "llego_a_la_web": "2026-12-23, 10:16 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "deuda-externa-bruta",
+      "nombre": "Deuda externa bruta en euros",
+      "ultimo_dato": "2.982 miles de millones € (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 11,1 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el primer trimestre de 1993.",
+      "fuente": "Banco de España, posición de inversión internacional y deuda externa (Boletín Estadístico, cuadro 17.30)",
+      "enlace": "https://comovaespana.es/indicador/deuda-externa-bruta/"
+     },
+     {
+      "id": "deuda-externa-pib",
+      "nombre": "Deuda externa bruta",
+      "ultimo_dato": "169 % del PIB (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 7 puntos en un año",
+      "contexto_historico": "Es el dato más alto desde el cuarto trimestre de 2022, cuando fue de 171 % del PIB.",
+      "fuente": "Banco de España, deuda externa (Boletín Estadístico, cuadro 17.30)",
+      "enlace": "https://comovaespana.es/indicador/deuda-externa-pib/"
+     },
+     {
+      "id": "deuda-externa-neta-pib",
+      "nombre": "Deuda externa neta",
+      "ultimo_dato": "42 % del PIB (tercer trimestre de 2026)",
+      "en_un_anio": "Baja 2 puntos en un año",
+      "contexto_historico": "Es el dato más bajo desde el primer trimestre de 2005, cuando fue de 41 % del PIB.",
+      "fuente": "Banco de España, posición de inversión internacional y deuda externa (Boletín Estadístico, cuadro 17.30)",
+      "enlace": "https://comovaespana.es/indicador/deuda-externa-neta-pib/"
+     },
+     {
+      "id": "deuda-externa-aapp",
+      "nombre": "Deuda externa de las administraciones públicas",
+      "ultimo_dato": "844 miles de millones € (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 4,0 % en un año",
+      "fuente": "Banco de España, posición de inversión internacional y deuda externa (Boletín Estadístico, cuadro 17.32)",
+      "enlace": "https://comovaespana.es/indicador/deuda-externa-aapp/"
+     }
+    ],
+    "otros_indicadores": [
+     "deuda-externa-banco-espana",
+     "deuda-externa-bancos",
+     "deuda-externa-otros-sectores"
+    ]
+   },
+   {
+    "que_se_publico": "Balanza de pagos del trimestre",
+    "periodo": "tercer trimestre de 2026",
+    "llego_a_la_web": "2026-12-23, 10:16 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "balanza-servicios",
+      "nombre": "Saldo de servicios con el exterior (últimos 4 trimestres)",
+      "ultimo_dato": "123,6 miles de millones € (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 11,8 puntos en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 1993.",
+      "fuente": "Banco de España, balanza de pagos (Boletín Estadístico, cuadro 17.4)",
+      "enlace": "https://comovaespana.es/indicador/balanza-servicios/"
+     },
+     {
+      "id": "exportaciones-servicios-transformacion-reparacion",
+      "nombre": "Exportaciones de servicios: transformación y reparación de bienes (últimos 4 trimestres)",
+      "ultimo_dato": "5,6 miles de millones € (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 4,5 % en un año",
+      "contexto_historico": "Es el dato más alto desde el primer trimestre de 2023, cuando fue de 5,7 miles de millones €.",
+      "fuente": "Banco de España, balanza de pagos: servicios por tipo y por países (Boletín Estadístico, cuadros 17.4a y 17.4b)",
+      "enlace": "https://comovaespana.es/indicador/exportaciones-servicios-transformacion-reparacion/"
+     },
+     {
+      "id": "importaciones-servicios-transformacion-reparacion",
+      "nombre": "Importaciones de servicios: transformación y reparación de bienes (últimos 4 trimestres)",
+      "ultimo_dato": "3,5 miles de millones € (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 47,4 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 2013.",
+      "fuente": "Banco de España, balanza de pagos: servicios por tipo y por países (Boletín Estadístico, cuadros 17.4a y 17.4b)",
+      "enlace": "https://comovaespana.es/indicador/importaciones-servicios-transformacion-reparacion/"
+     },
+     {
+      "id": "exportaciones-servicios-transporte",
+      "nombre": "Exportaciones de servicios: transporte (últimos 4 trimestres)",
+      "ultimo_dato": "24,7 miles de millones € (tercer trimestre de 2026)",
+      "en_un_anio": "Sube 12,9 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 2013.",
+      "fuente": "Banco de España, balanza de pagos: servicios por tipo y por países (Boletín Estadístico, cuadros 17.4a y 17.4b)",
+      "enlace": "https://comovaespana.es/indicador/exportaciones-servicios-transporte/"
+     }
+    ],
+    "otros_indicadores": [
+     "importaciones-servicios-transporte",
+     "exportaciones-servicios-construccion",
+     "importaciones-servicios-construccion",
+     "exportaciones-servicios-seguros",
+     "importaciones-servicios-seguros",
+     "exportaciones-servicios-financieros",
+     "importaciones-servicios-financieros",
+     "exportaciones-servicios-propiedad-intelectual",
+     "importaciones-servicios-propiedad-intelectual",
+     "exportaciones-servicios-informatica-telecom",
+     "importaciones-servicios-informatica-telecom",
+     "exportaciones-servicios-empresariales"
+    ]
+   },
+   {
+    "que_se_publico": "Defunciones",
+    "periodo": "octubre de 2026",
+    "llego_a_la_web": "2026-12-23, 9:26 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "defunciones",
+      "nombre": "Defunciones",
+      "ultimo_dato": "35.149 personas (octubre de 2026, estimado)",
+      "en_un_anio": "Sube 0,8 % en un año",
+      "fuente": "INE, Estimación de defunciones",
+      "enlace": "https://comovaespana.es/indicador/defunciones/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "PIB",
+    "periodo": "tercer trimestre de 2026",
+    "llego_a_la_web": "2026-12-23, 9:01 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "pib-variacion-anual",
+      "nombre": "Crecimiento del PIB",
+      "ultimo_dato": "2,7 % (tercer trimestre de 2026, provisional)",
+      "unidad": "%",
+      "que_mide": "Cuánto ha crecido la economía respecto al mismo trimestre del año anterior, descontando la inflación.",
+      "fuente": "INE, Contabilidad Nacional Trimestral; por comunidad, estimación de la AIReF (METCAP)",
+      "enlace": "https://comovaespana.es/indicador/pib-variacion-anual/"
+     },
+     {
+      "id": "pib-euros",
+      "nombre": "PIB en euros (últimos cuatro trimestres)",
+      "ultimo_dato": "1.763,8 miles de millones € (tercer trimestre de 2026, provisional)",
+      "en_un_anio": "Sube 6,0 % en un año",
+      "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 1995.",
+      "fuente": "INE, Contabilidad Nacional Trimestral",
+      "enlace": "https://comovaespana.es/indicador/pib-euros/"
+     },
+     {
+      "id": "pib-consumo-hogares",
+      "nombre": "Consumo de los hogares, variación anual",
+      "ultimo_dato": "3,3 % (tercer trimestre de 2026, provisional)",
+      "unidad": "%",
+      "que_mide": "Cuánto ha crecido el gasto en consumo de los hogares respecto al mismo trimestre del año anterior, descontando la inflación.",
+      "fuente": "INE, Contabilidad Nacional Trimestral",
+      "enlace": "https://comovaespana.es/indicador/pib-consumo-hogares/"
+     },
+     {
+      "id": "pib-consumo-publico",
+      "nombre": "Consumo público, variación anual",
+      "ultimo_dato": "2,9 % (tercer trimestre de 2026, provisional)",
+      "unidad": "%",
+      "que_mide": "Cuánto ha crecido el gasto en consumo de las administraciones públicas respecto al mismo trimestre del año anterior, descontando la inflación.",
+      "contexto_historico": "Es el dato más alto desde el tercer trimestre de 2024, cuando fue de 3,9 %.",
+      "fuente": "INE, Contabilidad Nacional Trimestral",
+      "enlace": "https://comovaespana.es/indicador/pib-consumo-publico/"
+     }
+    ],
+    "otros_indicadores": [
+     "pib-inversion",
+     "pib-exportaciones",
+     "pib-importaciones",
+     "pib-demanda-nacional",
+     "pib-consumo-final",
+     "pib-consumo-hogares-duraderos",
+     "pib-consumo-hogares-semiduraderos",
+     "pib-consumo-hogares-no-duraderos",
+     "pib-consumo-hogares-servicios",
+     "pib-consumo-isflsh",
+     "pib-consumo-publico-individual",
+     "pib-consumo-publico-colectivo"
+    ]
+   },
+   {
+    "que_se_publico": "Nacimientos",
+    "periodo": "octubre de 2026",
+    "llego_a_la_web": "2026-12-23, 9:01 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "nacimientos",
+      "nombre": "Nacimientos",
+      "ultimo_dato": "29.175 personas (octubre de 2026, estimado)",
+      "en_un_anio": "Sube 1,5 % en un año",
+      "contexto_historico": "Es el dato más alto desde octubre de 2021, cuando fue de 30.135 personas.",
+      "fuente": "INE, Estimación mensual de nacimientos",
+      "enlace": "https://comovaespana.es/indicador/nacimientos/"
+     }
+    ]
+   },
+   {
     "que_se_publico": "Ministerio de Trabajo",
     "periodo": "septiembre de 2026",
     "llego_a_la_web": "2026-12-23, 6:33 (hora peninsular)",
@@ -240,65 +433,253 @@
      "capitalizacion-bolsa-extranjeras",
      "contratacion-bolsa"
     ]
-   },
-   {
-    "que_se_publico": "Hoteles",
-    "periodo": "noviembre de 2026",
-    "llego_a_la_web": "2026-12-22, 9:12 (hora peninsular)",
-    "indicadores": [
-     {
-      "id": "pernoctaciones-hoteleras",
-      "nombre": "Noches en hoteles",
-      "ultimo_dato": "19.395.488 pernoctaciones (noviembre de 2026, provisional)",
-      "en_un_anio": "Baja 4,1 % en un año",
-      "fuente": "INE, Coyuntura Turística Hotelera (EOH)",
-      "enlace": "https://comovaespana.es/indicador/pernoctaciones-hoteleras/"
-     },
-     {
-      "id": "viajeros-hoteles-residentes",
-      "nombre": "Viajeros en hoteles: residentes en España",
-      "ultimo_dato": "3.544.862 personas (noviembre de 2026, provisional)",
-      "en_un_anio": "Baja 6,7 % en un año",
-      "fuente": "INE, Coyuntura Turística Hotelera (EOH)",
-      "enlace": "https://comovaespana.es/indicador/viajeros-hoteles-residentes/"
-     },
-     {
-      "id": "pernoctaciones-hoteleras-residentes",
-      "nombre": "Noches en hoteles: residentes en España",
-      "ultimo_dato": "6.853.775 pernoctaciones (noviembre de 2026, provisional)",
-      "en_un_anio": "Baja 8,4 % en un año",
-      "contexto_historico": "Es el dato más bajo en un mes de noviembre desde 2021, cuando fue de 6.088.018 pernoctaciones.",
-      "fuente": "INE, Coyuntura Turística Hotelera (EOH)",
-      "enlace": "https://comovaespana.es/indicador/pernoctaciones-hoteleras-residentes/"
-     },
-     {
-      "id": "viajeros-hoteles-extranjeros",
-      "nombre": "Viajeros en hoteles: residentes en el extranjero",
-      "ultimo_dato": "3.581.644 personas (noviembre de 2026, provisional)",
-      "en_un_anio": "Sin cambios en un año",
-      "contexto_historico": "Es el dato más alto en un mes de noviembre de toda la serie, que empieza en 1999.",
-      "fuente": "INE, Coyuntura Turística Hotelera (EOH)",
-      "enlace": "https://comovaespana.es/indicador/viajeros-hoteles-extranjeros/"
-     }
-    ],
-    "otros_indicadores": [
-     "pernoctaciones-hoteleras-extranjeros",
-     "hoteles-abiertos",
-     "plazas-hoteleras",
-     "ocupacion-hotelera-plazas",
-     "ocupacion-hotelera-fin-semana",
-     "personal-hoteles",
-     "pernoctaciones-hoteles-cinco-estrellas",
-     "pernoctaciones-hoteles-cuatro-estrellas",
-     "pernoctaciones-hoteles-tres-estrellas",
-     "pernoctaciones-hoteles-dos-estrellas",
-     "pernoctaciones-hoteles-una-estrella",
-     "pernoctaciones-hoteles-hostales-dos-tres"
-    ]
    }
   ]
  },
  "publicaciones": [
+  {
+   "fecha": "2026-12-23",
+   "hora": "10:15",
+   "que_se_publico": "Deuda externa",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "deuda-externa-bruta",
+     "nombre": "Deuda externa bruta en euros",
+     "ultimo_dato": "2.982 miles de millones € (tercer trimestre de 2026)",
+     "en_un_anio": "Sube 11,1 % en un año",
+     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el primer trimestre de 1993.",
+     "fuente": "Banco de España, posición de inversión internacional y deuda externa (Boletín Estadístico, cuadro 17.30)",
+     "enlace": "https://comovaespana.es/indicador/deuda-externa-bruta/"
+    },
+    {
+     "id": "deuda-externa-pib",
+     "nombre": "Deuda externa bruta",
+     "ultimo_dato": "169 % del PIB (tercer trimestre de 2026)",
+     "en_un_anio": "Sube 7 puntos en un año",
+     "contexto_historico": "Es el dato más alto desde el cuarto trimestre de 2022, cuando fue de 171 % del PIB.",
+     "fuente": "Banco de España, deuda externa (Boletín Estadístico, cuadro 17.30)",
+     "enlace": "https://comovaespana.es/indicador/deuda-externa-pib/"
+    },
+    {
+     "id": "deuda-externa-neta-pib",
+     "nombre": "Deuda externa neta",
+     "ultimo_dato": "42 % del PIB (tercer trimestre de 2026)",
+     "en_un_anio": "Baja 2 puntos en un año",
+     "contexto_historico": "Es el dato más bajo desde el primer trimestre de 2005, cuando fue de 41 % del PIB.",
+     "fuente": "Banco de España, posición de inversión internacional y deuda externa (Boletín Estadístico, cuadro 17.30)",
+     "enlace": "https://comovaespana.es/indicador/deuda-externa-neta-pib/"
+    },
+    {
+     "id": "deuda-externa-aapp",
+     "nombre": "Deuda externa de las administraciones públicas",
+     "ultimo_dato": "844 miles de millones € (tercer trimestre de 2026)",
+     "en_un_anio": "Sube 4,0 % en un año",
+     "fuente": "Banco de España, posición de inversión internacional y deuda externa (Boletín Estadístico, cuadro 17.32)",
+     "enlace": "https://comovaespana.es/indicador/deuda-externa-aapp/"
+    }
+   ],
+   "otros_indicadores": [
+    "deuda-externa-banco-espana",
+    "deuda-externa-bancos",
+    "deuda-externa-otros-sectores"
+   ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "10:15",
+   "que_se_publico": "Balanza de pagos del trimestre",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "balanza-servicios",
+     "nombre": "Saldo de servicios con el exterior (últimos 4 trimestres)",
+     "ultimo_dato": "123,6 miles de millones € (tercer trimestre de 2026)",
+     "en_un_anio": "Sube 11,8 puntos en un año",
+     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 1993.",
+     "fuente": "Banco de España, balanza de pagos (Boletín Estadístico, cuadro 17.4)",
+     "enlace": "https://comovaespana.es/indicador/balanza-servicios/"
+    },
+    {
+     "id": "exportaciones-servicios-transformacion-reparacion",
+     "nombre": "Exportaciones de servicios: transformación y reparación de bienes (últimos 4 trimestres)",
+     "ultimo_dato": "5,6 miles de millones € (tercer trimestre de 2026)",
+     "en_un_anio": "Sube 4,5 % en un año",
+     "contexto_historico": "Es el dato más alto desde el primer trimestre de 2023, cuando fue de 5,7 miles de millones €.",
+     "fuente": "Banco de España, balanza de pagos: servicios por tipo y por países (Boletín Estadístico, cuadros 17.4a y 17.4b)",
+     "enlace": "https://comovaespana.es/indicador/exportaciones-servicios-transformacion-reparacion/"
+    },
+    {
+     "id": "importaciones-servicios-transformacion-reparacion",
+     "nombre": "Importaciones de servicios: transformación y reparación de bienes (últimos 4 trimestres)",
+     "ultimo_dato": "3,5 miles de millones € (tercer trimestre de 2026)",
+     "en_un_anio": "Sube 47,4 % en un año",
+     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 2013.",
+     "fuente": "Banco de España, balanza de pagos: servicios por tipo y por países (Boletín Estadístico, cuadros 17.4a y 17.4b)",
+     "enlace": "https://comovaespana.es/indicador/importaciones-servicios-transformacion-reparacion/"
+    },
+    {
+     "id": "exportaciones-servicios-transporte",
+     "nombre": "Exportaciones de servicios: transporte (últimos 4 trimestres)",
+     "ultimo_dato": "24,7 miles de millones € (tercer trimestre de 2026)",
+     "en_un_anio": "Sube 12,9 % en un año",
+     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 2013.",
+     "fuente": "Banco de España, balanza de pagos: servicios por tipo y por países (Boletín Estadístico, cuadros 17.4a y 17.4b)",
+     "enlace": "https://comovaespana.es/indicador/exportaciones-servicios-transporte/"
+    }
+   ],
+   "otros_indicadores": [
+    "importaciones-servicios-transporte",
+    "exportaciones-servicios-construccion",
+    "importaciones-servicios-construccion",
+    "exportaciones-servicios-seguros",
+    "importaciones-servicios-seguros",
+    "exportaciones-servicios-financieros",
+    "importaciones-servicios-financieros",
+    "exportaciones-servicios-propiedad-intelectual",
+    "importaciones-servicios-propiedad-intelectual",
+    "exportaciones-servicios-informatica-telecom",
+    "importaciones-servicios-informatica-telecom",
+    "exportaciones-servicios-empresariales"
+   ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publico": "PIB",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "pib-variacion-anual",
+     "nombre": "Crecimiento del PIB",
+     "ultimo_dato": "2,7 % (tercer trimestre de 2026, provisional)",
+     "unidad": "%",
+     "que_mide": "Cuánto ha crecido la economía respecto al mismo trimestre del año anterior, descontando la inflación.",
+     "fuente": "INE, Contabilidad Nacional Trimestral; por comunidad, estimación de la AIReF (METCAP)",
+     "enlace": "https://comovaespana.es/indicador/pib-variacion-anual/"
+    },
+    {
+     "id": "pib-euros",
+     "nombre": "PIB en euros (últimos cuatro trimestres)",
+     "ultimo_dato": "1.763,8 miles de millones € (tercer trimestre de 2026, provisional)",
+     "en_un_anio": "Sube 6,0 % en un año",
+     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en el cuarto trimestre de 1995.",
+     "fuente": "INE, Contabilidad Nacional Trimestral",
+     "enlace": "https://comovaespana.es/indicador/pib-euros/"
+    },
+    {
+     "id": "pib-consumo-hogares",
+     "nombre": "Consumo de los hogares, variación anual",
+     "ultimo_dato": "3,3 % (tercer trimestre de 2026, provisional)",
+     "unidad": "%",
+     "que_mide": "Cuánto ha crecido el gasto en consumo de los hogares respecto al mismo trimestre del año anterior, descontando la inflación.",
+     "fuente": "INE, Contabilidad Nacional Trimestral",
+     "enlace": "https://comovaespana.es/indicador/pib-consumo-hogares/"
+    },
+    {
+     "id": "pib-consumo-publico",
+     "nombre": "Consumo público, variación anual",
+     "ultimo_dato": "2,9 % (tercer trimestre de 2026, provisional)",
+     "unidad": "%",
+     "que_mide": "Cuánto ha crecido el gasto en consumo de las administraciones públicas respecto al mismo trimestre del año anterior, descontando la inflación.",
+     "contexto_historico": "Es el dato más alto desde el tercer trimestre de 2024, cuando fue de 3,9 %.",
+     "fuente": "INE, Contabilidad Nacional Trimestral",
+     "enlace": "https://comovaespana.es/indicador/pib-consumo-publico/"
+    }
+   ],
+   "otros_indicadores": [
+    "pib-inversion",
+    "pib-exportaciones",
+    "pib-importaciones",
+    "vab-agricultura",
+    "vab-industria",
+    "vab-industria-manufacturera",
+    "vab-construccion",
+    "vab-servicios",
+    "vab-comercio-transporte-hosteleria",
+    "vab-informacion-comunicaciones",
+    "vab-financieras",
+    "vab-inmobiliarias"
+   ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publico": "Nacimientos",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "nacimientos",
+     "nombre": "Nacimientos",
+     "ultimo_dato": "29.175 personas (octubre de 2026, estimado)",
+     "en_un_anio": "Sube 1,5 % en un año",
+     "contexto_historico": "Es el dato más alto desde octubre de 2021, cuando fue de 30.135 personas.",
+     "fuente": "INE, Estimación mensual de nacimientos",
+     "enlace": "https://comovaespana.es/indicador/nacimientos/"
+    }
+   ],
+   "noticia": {
+    "titulo": "29.175 nacimientos en octubre de 2026, el dato más alto desde octubre de 2021",
+    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-23-nacimientos-octubre-de-2026/",
+    "publicada": "2026-12-23T08:01:45Z",
+    "en_ingles": {
+     "enlace": "https://comovaespana.es/en/data-news/2026-12-23-nacimientos-octubre-de-2026/"
+    },
+    "otras_lenguas": {
+     "ca": {
+      "enlace": "https://comovaespana.es/ca/noticies-de-dades/2026-12-23-nacimientos-octubre-de-2026/"
+     },
+     "gl": {
+      "enlace": "https://comovaespana.es/gl/noticias-de-datos/2026-12-23-nacimientos-octubre-de-2026/"
+     },
+     "eu": {
+      "enlace": "https://comovaespana.es/eu/datu-berriak/2026-12-23-nacimientos-octubre-de-2026/"
+     }
+    }
+   },
+   "para_tu_pieza": {
+    "cifra": "29.175 personas",
+    "periodo": "octubre de 2026",
+    "estado": "Dato estimado",
+    "cambios": [
+     "Frente a septiembre de 2026: un 1,8 % más (28.655 personas)",
+     "Frente a octubre de 2025: un 1,5 % más (28.758 personas)"
+    ],
+    "record": "Es el dato más alto desde octubre de 2021, cuando fue de 30.135 personas.",
+    "comunidades": {
+     "periodo": "octubre de 2026",
+     "mas_alta": "Andalucía, 5.450 personas",
+     "mas_baja": "Ceuta, 63 personas"
+    },
+    "cita": "Nacimientos: 29.175 personas (octubre de 2026). Dato estimado. Fuente: INE, Estimación mensual de nacimientos, vía ¿Cómo va España? (https://comovaespana.es/indicador/nacimientos/).",
+    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/nacimientos/\" title=\"Nacimientos. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
+    "imagen": "https://comovaespana.es/grafica/nacimientos.png",
+    "csv": "https://comovaespana.es/datos/nacimientos.csv",
+    "csv_comunidades": "https://comovaespana.es/datos/nacimientos.ccaa.csv",
+    "siguiente": "Siguiente dato (noviembre de 2026): 20 de enero de 2027, a las 09:00"
+   }
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publico": "Defunciones",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "defunciones",
+     "nombre": "Defunciones",
+     "ultimo_dato": "35.149 personas (octubre de 2026, estimado)",
+     "en_un_anio": "Sube 0,8 % en un año",
+     "fuente": "INE, Estimación de defunciones",
+     "enlace": "https://comovaespana.es/indicador/defunciones/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-22",
    "hora": "09:00",
@@ -649,269 +1030,11 @@
     "ventas-servicios-profesionales",
     "ventas-servicios-administrativas"
    ]
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "09:00",
-   "que_se_publico": "Ventas de la industria",
-   "periodo": "octubre de 2026",
-   "organismo": "INE",
-   "indicadores": [
-    {
-     "id": "cifra-negocios-industria",
-     "nombre": "Ventas de la industria, variación anual",
-     "ultimo_dato": "6,4 % (octubre de 2026, provisional)",
-     "en_un_anio": "Sube 4,7 puntos en un año",
-     "fuente": "INE, Índices de Cifras de Negocios en la Industria",
-     "enlace": "https://comovaespana.es/indicador/cifra-negocios-industria/"
-    },
-    {
-     "id": "cifra-negocios-industria-consumo",
-     "nombre": "Ventas de la industria de bienes de consumo, variación anual",
-     "ultimo_dato": "-4,1 % (octubre de 2026, provisional)",
-     "unidad": "%",
-     "que_mide": "Cuánto ha cambiado en un año lo que facturan las empresas industriales con la venta de bienes de consumo, a precios corrientes (sube también si solo suben los precios) y sin corregir los días laborables, según los Índices de Cifras de Negocios en la Industria del INE.",
-     "fuente": "INE, Índices de Cifras de Negocios en la Industria",
-     "enlace": "https://comovaespana.es/indicador/cifra-negocios-industria-consumo/"
-    },
-    {
-     "id": "cifra-negocios-industria-consumo-duradero",
-     "nombre": "Ventas de la industria de bienes de consumo duradero, variación anual",
-     "ultimo_dato": "-8,1 % (octubre de 2026, provisional)",
-     "unidad": "%",
-     "que_mide": "Cuánto ha cambiado en un año lo que facturan las empresas industriales con la venta de bienes de consumo duradero, a precios corrientes (sube también si solo suben los precios) y sin corregir los días laborables, según los Índices de Cifras de Negocios en la Industria del INE.",
-     "contexto_historico": "Es el dato más bajo desde junio de 2024, cuando fue de -9,2 %.",
-     "fuente": "INE, Índices de Cifras de Negocios en la Industria",
-     "enlace": "https://comovaespana.es/indicador/cifra-negocios-industria-consumo-duradero/"
-    },
-    {
-     "id": "cifra-negocios-industria-consumo-no-duradero",
-     "nombre": "Ventas de la industria de bienes de consumo no duradero, variación anual",
-     "ultimo_dato": "-3,9 % (octubre de 2026, provisional)",
-     "unidad": "%",
-     "que_mide": "Cuánto ha cambiado en un año lo que facturan las empresas industriales con la venta de bienes de consumo no duradero, a precios corrientes (sube también si solo suben los precios) y sin corregir los días laborables, según los Índices de Cifras de Negocios en la Industria del INE.",
-     "fuente": "INE, Índices de Cifras de Negocios en la Industria",
-     "enlace": "https://comovaespana.es/indicador/cifra-negocios-industria-consumo-no-duradero/"
-    }
-   ],
-   "otros_indicadores": [
-    "cifra-negocios-industria-equipo",
-    "cifra-negocios-industria-intermedios",
-    "cifra-negocios-industria-energia",
-    "cifra-negocios-industria-manufacturera",
-    "cifra-negocios-industria-extractivas",
-    "cifra-negocios-industria-otras-extractivas",
-    "cifra-negocios-industria-alimentacion",
-    "cifra-negocios-industria-bebidas",
-    "cifra-negocios-industria-tabaco",
-    "cifra-negocios-industria-textil",
-    "cifra-negocios-industria-confeccion",
-    "cifra-negocios-industria-cuero-calzado"
-   ]
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "09:00",
-   "que_se_publico": "Coste laboral y salarios del trimestre",
-   "periodo": "tercer trimestre de 2026",
-   "organismo": "INE",
-   "indicadores": [
-    {
-     "id": "coste-salarial-trabajador",
-     "nombre": "Coste salarial por trabajador al mes",
-     "ultimo_dato": "2.345,02 €/mes (tercer trimestre de 2026)",
-     "en_un_anio": "Sube 3,4 % en un año",
-     "contexto_historico": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2000.",
-     "fuente": "INE, Encuesta Trimestral de Coste Laboral",
-     "enlace": "https://comovaespana.es/indicador/coste-salarial-trabajador/"
-    }
-   ],
-   "noticia": {
-    "titulo": "El coste salarial por trabajador sube un 3,4 % en un año, hasta 2.345,02 €/mes en el tercer trimestre de 2026",
-    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-17-coste-salarial-trabajador-tercer-trimestre-de-2026/",
-    "publicada": "2026-12-17T08:03:09Z",
-    "en_ingles": {
-     "enlace": "https://comovaespana.es/en/data-news/2026-12-17-coste-salarial-trabajador-tercer-trimestre-de-2026/"
-    },
-    "otras_lenguas": {
-     "ca": {
-      "enlace": "https://comovaespana.es/ca/noticies-de-dades/2026-12-17-coste-salarial-trabajador-tercer-trimestre-de-2026/"
-     },
-     "gl": {
-      "enlace": "https://comovaespana.es/gl/noticias-de-datos/2026-12-17-coste-salarial-trabajador-tercer-trimestre-de-2026/"
-     },
-     "eu": {
-      "enlace": "https://comovaespana.es/eu/datu-berriak/2026-12-17-coste-salarial-trabajador-tercer-trimestre-de-2026/"
-     }
-    }
-   },
-   "para_tu_pieza": {
-    "cifra": "2.345,02 €/mes",
-    "periodo": "tercer trimestre de 2026",
-    "cambios": [
-     "Frente a segundo trimestre de 2026: un 6,7 % menos (2.512,68 €/mes)",
-     "Frente a tercer trimestre de 2025: un 3,4 % más (2.268,00 €/mes)"
-    ],
-    "record": "Es el dato más alto en un tercer trimestre de toda la serie, que empieza en 2000.",
-    "comunidades": {
-     "periodo": "tercer trimestre de 2026",
-     "mas_alta": "Madrid, 2.818,44 €/mes",
-     "mas_baja": "Extremadura, 1.946,08 €/mes"
-    },
-    "cita": "Coste salarial por trabajador al mes: 2.345,02 €/mes (tercer trimestre de 2026). Fuente: INE, Encuesta Trimestral de Coste Laboral, vía ¿Cómo va España? (https://comovaespana.es/indicador/coste-salarial-trabajador/).",
-    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/coste-salarial-trabajador/\" title=\"Coste salarial por trabajador al mes. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
-    "imagen": "https://comovaespana.es/grafica/coste-salarial-trabajador.png",
-    "csv": "https://comovaespana.es/datos/coste-salarial-trabajador.csv",
-    "csv_comunidades": "https://comovaespana.es/datos/coste-salarial-trabajador.ccaa.csv",
-    "siguiente": "Siguiente dato (cuarto trimestre de 2026): 16 de marzo de 2027, a las 09:00"
-   },
-   "otros_indicadores": [
-    "coste-laboral-trabajador",
-    "horas-efectivas-mes",
-    "vacantes",
-    "coste-laboral-trabajador-industria",
-    "coste-laboral-trabajador-construccion",
-    "coste-laboral-trabajador-servicios",
-    "coste-laboral-trabajador-industrias-extractivas",
-    "coste-laboral-trabajador-industria-manufacturera",
-    "coste-laboral-trabajador-energia",
-    "coste-laboral-trabajador-agua-residuos",
-    "coste-laboral-trabajador-comercio",
-    "coste-laboral-trabajador-transporte"
-   ]
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "11:00",
-   "que_se_publico": "PIB por comunidades y provincias",
-   "periodo": "2025",
-   "organismo": "INE",
-   "indicadores": [
-    {
-     "id": "pib-per-capita-territorios",
-     "nombre": "PIB por habitante por territorio",
-     "ultimo_dato": "34.237 € (2025, avance)",
-     "en_un_anio": "Sube 4,7 % en un año",
-     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en 2000.",
-     "fuente": "INE, Contabilidad Regional de España",
-     "enlace": "https://comovaespana.es/indicador/pib-per-capita-territorios/"
-    },
-    {
-     "id": "pib-territorios",
-     "nombre": "PIB por territorio",
-     "ultimo_dato": "1.690.012 millones de euros (2025, avance)",
-     "en_un_anio": "Sube 5,7 % en un año",
-     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en 2000.",
-     "fuente": "INE, Contabilidad Regional de España",
-     "enlace": "https://comovaespana.es/indicador/pib-territorios/"
-    },
-    {
-     "id": "pib-crecimiento-territorios",
-     "nombre": "PIB regional, variación anual",
-     "ultimo_dato": "2,6 % (2025, avance)",
-     "unidad": "%",
-     "que_mide": "Cuánto creció en un año la economía de España y de cada comunidad, descontando la inflación (variación del PIB en volumen).",
-     "fuente": "INE, Contabilidad Regional de España",
-     "enlace": "https://comovaespana.es/indicador/pib-crecimiento-territorios/"
-    },
-    {
-     "id": "renta-disponible-hogares-habitante",
-     "nombre": "Renta disponible de los hogares por habitante",
-     "ultimo_dato": "21.012 € (2025, avance)",
-     "en_un_anio": "Sube 3,6 % en un año",
-     "contexto_historico": "Es el dato más alto de toda la serie, que empieza en 2000.",
-     "fuente": "INE, Contabilidad Regional de España",
-     "enlace": "https://comovaespana.es/indicador/renta-disponible-hogares-habitante/"
-    }
-   ],
-   "otros_indicadores": [
-    "inversion-territorios",
-    "renta-primaria-hogares",
-    "rentas-propiedad-hogares",
-    "excedente-renta-mixta-hogares",
-    "prestaciones-sociales-hogares",
-    "impuestos-renta-hogares",
-    "cotizaciones-sociales-hogares",
-    "renta-disponible-hogares-territorios",
-    "transferencias-especie-hogares",
-    "renta-disponible-ajustada-hogares",
-    "asalariados-contabilidad-regional",
-    "horas-asalariados-territorios"
-   ]
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "09:00",
-   "que_se_publico": "Compraventas de viviendas",
-   "periodo": "octubre de 2026",
-   "organismo": "INE",
-   "indicadores": [
-    {
-     "id": "compraventas-vivienda",
-     "nombre": "Compraventas de vivienda",
-     "ultimo_dato": "52.172 viviendas (octubre de 2026, provisional)",
-     "en_un_anio": "Baja 22,4 % en un año",
-     "fuente": "INE, Estadística de Transmisiones de Derechos de la Propiedad",
-     "enlace": "https://comovaespana.es/indicador/compraventas-vivienda/"
-    }
-   ],
-   "noticia": {
-    "titulo": "52.172 compraventas de vivienda en octubre de 2026",
-    "enlace": "https://comovaespana.es/noticias-de-datos/2026-12-16-compraventas-vivienda-octubre-de-2026/",
-    "publicada": "2026-12-16T08:01:58Z",
-    "en_ingles": {
-     "enlace": "https://comovaespana.es/en/data-news/2026-12-16-compraventas-vivienda-octubre-de-2026/"
-    },
-    "otras_lenguas": {
-     "ca": {
-      "enlace": "https://comovaespana.es/ca/noticies-de-dades/2026-12-16-compraventas-vivienda-octubre-de-2026/"
-     },
-     "gl": {
-      "enlace": "https://comovaespana.es/gl/noticias-de-datos/2026-12-16-compraventas-vivienda-octubre-de-2026/"
-     },
-     "eu": {
-      "enlace": "https://comovaespana.es/eu/datu-berriak/2026-12-16-compraventas-vivienda-octubre-de-2026/"
-     }
-    }
-   },
-   "para_tu_pieza": {
-    "cifra": "52.172 viviendas",
-    "periodo": "octubre de 2026",
-    "estado": "Dato provisional",
-    "cambios": [
-     "Frente a septiembre de 2026: un 4,4 % menos (54.548 viviendas)",
-     "Frente a octubre de 2025: un 22,4 % menos (67.222 viviendas)"
-    ],
-    "comunidades": {
-     "periodo": "octubre de 2026",
-     "mas_alta": "Andalucía, 10.755 viviendas",
-     "mas_baja": "Melilla, 52 viviendas"
-    },
-    "cita": "Compraventas de vivienda: 52.172 viviendas (octubre de 2026). Dato provisional. Fuente: INE, Estadística de Transmisiones de Derechos de la Propiedad, vía ¿Cómo va España? (https://comovaespana.es/indicador/compraventas-vivienda/).",
-    "codigo_para_insertar": "<iframe src=\"https://comovaespana.es/insertar/compraventas-vivienda/\" title=\"Compraventas de vivienda. ¿Cómo va España?\" width=\"100%\" height=\"500\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>",
-    "imagen": "https://comovaespana.es/grafica/compraventas-vivienda.png",
-    "csv": "https://comovaespana.es/datos/compraventas-vivienda.csv",
-    "csv_comunidades": "https://comovaespana.es/datos/compraventas-vivienda.ccaa.csv",
-    "siguiente": "Siguiente dato (noviembre de 2026): 18 de enero de 2027, a las 09:00"
-   },
-   "otros_indicadores": [
-    "fincas-transmitidas",
-    "fincas-rusticas-transmitidas",
-    "fincas-urbanas-transmitidas",
-    "solares-transmitidos",
-    "otras-urbanas-transmitidas",
-    "viviendas-transmitidas",
-    "permutas-viviendas",
-    "compraventas-vivienda-libre",
-    "compraventas-vivienda-protegida",
-    "compraventas-vivienda-nueva",
-    "compraventas-vivienda-usada",
-    "herencias-viviendas"
-   ]
   }
  ],
+ "nota": "Hubo 17 publicaciones: se muestran las 15 más recientes.",
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-23T05:27:13Z",
+ "datos_actualizados": "2026-12-23T09:16:53.800Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."

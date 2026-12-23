@@ -2,98 +2,66 @@
  "desde_hoy_hasta": "14 días",
  "publicaciones": [
   {
-   "fecha": "2026-12-23",
-   "hora": "09:00",
-   "que_se_publica": "Defunciones",
-   "periodo": "octubre de 2026",
-   "organismo": "INE",
-   "indicadores": [
-    {
-     "id": "defunciones",
-     "nombre": "Defunciones"
-    }
-   ],
-   "la_web_lo_recoge": "a los pocos minutos de publicarse",
-   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
-   "avisame": "https://comovaespana.es/avisos/?tema=defunciones"
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "09:00",
-   "que_se_publica": "Nacimientos",
-   "periodo": "octubre de 2026",
-   "organismo": "INE",
-   "indicadores": [
-    {
-     "id": "nacimientos",
-     "nombre": "Nacimientos"
-    }
-   ],
-   "la_web_lo_recoge": "a los pocos minutos de publicarse",
-   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
-   "avisame": "https://comovaespana.es/avisos/?tema=nacimientos"
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "09:00",
-   "que_se_publica": "PIB",
+   "fecha": "2026-12-28",
+   "hora": "10:15",
+   "que_se_publica": "Crédito por actividades y oficinas bancarias",
    "periodo": "tercer trimestre de 2026",
-   "organismo": "INE",
+   "organismo": "Banco de España",
    "indicadores": [
     {
-     "id": "pib-variacion-anual",
-     "nombre": "Crecimiento del PIB"
+     "id": "credito-actividades-productivas",
+     "nombre": "Crédito de los bancos a las empresas y los autónomos"
     },
     {
-     "id": "pib-euros",
-     "nombre": "PIB en euros (últimos cuatro trimestres)"
+     "id": "credito-hogares-empresas",
+     "nombre": "Crédito de los bancos a familias y empresas"
     },
     {
-     "id": "pib-consumo-hogares",
-     "nombre": "Consumo de los hogares, variación anual"
+     "id": "depositos-hogares-empresas",
+     "nombre": "Depósitos de familias y empresas en los bancos"
     },
     {
-     "id": "pib-consumo-publico",
-     "nombre": "Consumo público, variación anual"
+     "id": "oficinas-bancarias",
+     "nombre": "Oficinas bancarias"
     },
     {
-     "id": "pib-inversion",
-     "nombre": "Inversión, variación anual"
+     "id": "morosidad-actividades-productivas",
+     "nombre": "Morosidad del crédito a las empresas y los autónomos"
     },
     {
-     "id": "pib-exportaciones",
-     "nombre": "Exportaciones, variación anual"
+     "id": "credito-agricultura",
+     "nombre": "Crédito de los bancos a la agricultura, la ganadería y la pesca"
     },
     {
-     "id": "pib-importaciones",
-     "nombre": "Importaciones, variación anual"
+     "id": "credito-industria",
+     "nombre": "Crédito de los bancos a la industria"
     },
     {
-     "id": "vab-agricultura",
-     "nombre": "Valor añadido de la agricultura, variación anual"
+     "id": "credito-energia",
+     "nombre": "Crédito de los bancos a las empresas de electricidad, gas y agua"
     },
     {
-     "id": "vab-industria",
-     "nombre": "Valor añadido de la industria, variación anual"
+     "id": "credito-construccion",
+     "nombre": "Crédito de los bancos a la construcción"
     },
     {
-     "id": "vab-industria-manufacturera",
-     "nombre": "Valor añadido de la industria manufacturera, variación anual"
+     "id": "morosidad-construccion",
+     "nombre": "Morosidad del crédito a la construcción"
     },
     {
-     "id": "vab-construccion",
-     "nombre": "Valor añadido de la construcción, variación anual"
+     "id": "credito-servicios",
+     "nombre": "Crédito de los bancos a las empresas de servicios"
     },
     {
-     "id": "vab-servicios",
-     "nombre": "Valor añadido de los servicios, variación anual"
+     "id": "credito-comercio",
+     "nombre": "Crédito de los bancos al comercio"
     }
    ],
-   "indicadores_en_total": 105,
-   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"PIB\" })",
+   "indicadores_en_total": 24,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Crédito por actividades y oficinas bancarias\" })",
    "la_web_lo_recoge": "a los pocos minutos de publicarse",
-   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
-   "avisame": "https://comovaespana.es/avisos/?tema=pib"
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=credito-por-actividades-y-oficinas-bancarias"
   },
   {
    "fecha": "2026-12-28",

@@ -20,7 +20,7 @@
     "nota": "Serie de contexto actualizada con la fuente. Puede incluir datos posteriores a la publicación del informe. Sus magnitudes y periodos deben leerse por separado de las cifras y previsiones del informe.",
     "ultimo": {
      "periodo": "2026-Q3",
-     "valor": 2.6632,
+     "valor": 2.7451,
      "estado": "provisional",
      "periodo_texto": "tercer trimestre de 2026"
     }
@@ -299,29 +299,29 @@
   }
  ],
  "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
- "datos_actualizados": "2026-12-23T05:27:13Z",
+ "datos_actualizados": "2026-12-23T09:16:53.800Z",
  "enlace": "https://comovaespana.es",
  "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
  "lo_ultimo": {
-  "titular": "Tasa de cobertura del comercio exterior: 80,8 % en octubre de 2026 (provisional)",
+  "titular": "Defunciones: 35.149 personas en octubre de 2026 (estimado)",
   "metodo": "plantillas",
   "version_editorial": 3,
-  "generado": "2026-12-23T06:17:30.421Z",
+  "generado": "2026-12-23T09:43:03.335Z",
   "puntos": [
    {
-    "texto": "Tasa de cobertura del comercio exterior: 80,8 % en octubre de 2026 (provisional). El dato anterior (septiembre de 2026, provisional) era del 82,4 %. Exportaciones de mercancías entre importaciones, en porcentaje: por encima de 100, se vende fuera más de lo que se compra.",
-    "indicador": "cobertura-comercial",
+    "texto": "Defunciones: 35.149 personas en octubre de 2026 (estimado). El dato anterior (septiembre de 2026, estimado) era de 33.349 personas. Personas fallecidas cada mes en España.",
+    "indicador": "defunciones",
     "periodo": "2026-10",
     "texto_periodo": "octubre de 2026",
     "fuente": {
-     "name": "Agencia Tributaria (Departamento de Aduanas), estadísticas de comercio exterior",
-     "url": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/estadisticas-comercio-exterior.html"
+     "name": "INE, Estimación de defunciones",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=62277"
     },
-    "estado": "provisional",
+    "estado": "estimado",
     "publicado_fuente": null,
-    "observado_en_web": "2026-12-23T05:33:12.000Z",
-    "recogido": "2026-12-23T04:30:45.000Z",
-    "valido_hasta": "2026-12-24T05:33:12.000Z"
+    "observado_en_web": "2026-12-23T08:26:32.000Z",
+    "recogido": "2026-12-23T08:26:08.556Z",
+    "valido_hasta": "2026-12-24T08:26:32.000Z"
    },
    {
     "texto": "Se registraron 41.626 hipotecas sobre viviendas en octubre de 2026 (provisional). En octubre de 2025, el dato era de 51.801 hipotecas. Cuenta hipotecas inscritas en el Registro de la Propiedad; no mide el importe de una cuota.",
