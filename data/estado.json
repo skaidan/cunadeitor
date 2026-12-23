@@ -315,23 +315,9 @@
   "luz": {
    "recogida": {
     "ultima_ejecucion": "2026-12-23",
-    "ultima_sin_fallos": null,
-    "n_fallos": 13,
-    "fallos": {
-     "2026-12-21 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-20 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-19 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-18 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-17 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-16 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-15 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-14 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-13 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-12 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-11 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-10 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta.",
-     "2026-12-08 pvpc": "Red Eléctrica no ha respondido a tiempo. Inténtalo dentro de un momento o acota más la consulta."
-    }
+    "ultima_sin_fallos": "2026-12-23",
+    "n_fallos": 0,
+    "fallos": {}
    }
   }
  },

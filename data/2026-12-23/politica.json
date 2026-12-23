@@ -355,5 +355,250 @@
     "en_primer_lugar_pct": 3.3
    }
   ]
+ },
+ "comunidades": {
+  "comprobado_el": "2026-12-01",
+  "fuente": {
+   "nombre": "Elaboración propia a partir de las webs de los gobiernos autonómicos y del BOE"
+  },
+  "gobiernos": [
+   {
+    "comunidad": "Andalucía",
+    "presidente": "Juan Manuel Moreno Bonilla",
+    "partido": "PP",
+    "preside_desde": "2019-01-18",
+    "partidos_en_el_gobierno": [
+     "PP",
+     "Vox"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2026-05-17",
+    "fuente_toma_de_posesion": "https://www.juntadeandalucia.es/presidencia/portavoz/gobiernoaldia/217395/JuanmaMorenoPresidentedelaJuntadeAndalucia"
+   },
+   {
+    "comunidad": "Aragón",
+    "presidente": "Jorge Azcón Navarro",
+    "partido": "PP",
+    "preside_desde": "2023-08-11",
+    "partidos_en_el_gobierno": [
+     "PP",
+     "Vox"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2026-02-08",
+    "fuente_toma_de_posesion": "https://www.aragonhoy.es/amp/presidencia-de-gobierno/jorge-azcon-toma-posesion-nuevo-presidente-aragon-92734"
+   },
+   {
+    "comunidad": "Principado de Asturias",
+    "presidente": "Adrián Barbón Rodríguez",
+    "partido": "PSOE",
+    "preside_desde": "2019-07-20",
+    "partidos_en_el_gobierno": [
+     "PSOE",
+     "IU"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://transparencia.asturias.es/documents/2213862/2403821/AdrianBarbonRodriguez2019.pdf/1464f10f-bf28-2022-cde4-07e979c1b3c5?t=1686571522754"
+   },
+   {
+    "comunidad": "Illes Balears",
+    "presidente": "Margarita Prohens Rigo",
+    "partido": "PP",
+    "preside_desde": "2023-07-07",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://www.caib.es/pidip2front/ficha_convocatoria.xhtml?lang=es&urlSemantica=10082683"
+   },
+   {
+    "comunidad": "Canarias",
+    "presidente": "Fernando Clavijo Batlle",
+    "partido": "CC",
+    "preside_desde": "2023-07-14",
+    "partidos_en_el_gobierno": [
+     "CC",
+     "PP"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://www3.gobiernodecanarias.org/noticias/fernando-clavijo-aboga-por-construir-un-futuro-mejor-para-canarias/"
+   },
+   {
+    "comunidad": "Cantabria",
+    "presidente": "María José Sáenz de Buruaga Gómez",
+    "partido": "PP",
+    "preside_desde": "2023-07-05",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://efe.com/cantabria/2023-07-05/buruaga-jura-el-cargo-de-presidenta-de-cantabria/"
+   },
+   {
+    "comunidad": "Castilla y León",
+    "presidente": "Alfonso Fernández Mañueco",
+    "partido": "PP",
+    "preside_desde": "2019-07-12",
+    "partidos_en_el_gobierno": [
+     "PP",
+     "Vox"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2026-03-15",
+    "fuente_toma_de_posesion": "https://www.ppcyl.es/wp-content/uploads/2020/07/Discurso-Toma-de-Posesi%C3%B3n-AFM-12-7-19.pdf"
+   },
+   {
+    "comunidad": "Castilla-La Mancha",
+    "presidente": "Emiliano García-Page Sánchez",
+    "partido": "PSOE",
+    "preside_desde": "2015-07-04",
+    "partidos_en_el_gobierno": [
+     "PSOE"
+    ],
+    "tipo_de_gobierno": "mayoría absoluta",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://compromisos.castillalamancha.es/legislatura/0/area/5/subarea/26"
+   },
+   {
+    "comunidad": "Cataluña",
+    "presidente": "Salvador Illa Roca",
+    "partido": "PSC",
+    "preside_desde": "2024-08-10",
+    "partidos_en_el_gobierno": [
+     "PSC"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2024-05-12",
+    "fuente_toma_de_posesion": "https://govern.cat/govern/docs/2024/08/10/14/49/1440128b-adbe-4ccd-a7e4-45638e2d4a30.pdf"
+   },
+   {
+    "comunidad": "Comunitat Valenciana",
+    "presidente": "Juan Francisco Pérez Llorca",
+    "partido": "PP",
+    "preside_desde": "2025-12-02",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://www.cortsvalencianes.es/es/actividad/actualidad/noticia/juanfran-perez-llorca-nuevo-presidente-de-generalitat"
+   },
+   {
+    "comunidad": "Extremadura",
+    "presidente": "María Guardiola Martín",
+    "partido": "PP",
+    "preside_desde": "2023-07-17",
+    "partidos_en_el_gobierno": [
+     "PP",
+     "Vox"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2025-12-21",
+    "fuente_toma_de_posesion": "https://www.juntaex.es/w/maria-guardiola-toma-posesion-como-presidenta-de-la-junta-de-extremadura"
+   },
+   {
+    "comunidad": "Galicia",
+    "presidente": "Alfonso Rueda Valenzuela",
+    "partido": "PP",
+    "preside_desde": "2022-05-14",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "mayoría absoluta",
+    "ultimas_elecciones": "2024-02-18",
+    "fuente_toma_de_posesion": "https://www.xunta.gal/documents/35297/40363/140522%2BIntervencionTomaPosesionRueda.pdf?version=1.0"
+   },
+   {
+    "comunidad": "Comunidad de Madrid",
+    "presidente": "Isabel Díaz Ayuso",
+    "partido": "PP",
+    "preside_desde": "2019-08-19",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "mayoría absoluta",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://www.comunidad.madrid/agenda-gobierno/2019/08/19/diaz-ayuso-toma-posesion-presidenta-comunidad-madrid"
+   },
+   {
+    "comunidad": "Región de Murcia",
+    "presidente": "Fernando López Miras",
+    "partido": "PP",
+    "preside_desde": "2017-05-03",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://archivogeneral.carm.es/archivoGeneral/arg.detalle_documento?idDetalle=6101036"
+   },
+   {
+    "comunidad": "Comunidad Foral de Navarra",
+    "presidente": "María Chivite Navascués",
+    "partido": "PSOE",
+    "preside_desde": "2019-08-06",
+    "partidos_en_el_gobierno": [
+     "PSOE",
+     "Geroa Bai",
+     "Contigo Navarra"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://gobiernoabierto.navarra.es/sites/default/files/assets/files/miembro-gobierno/organos-colegiados/transparencia/chivite_navascues_maria_oc.pdf"
+   },
+   {
+    "comunidad": "País Vasco",
+    "presidente": "Imanol Pradales Gil",
+    "partido": "PNV",
+    "preside_desde": "2024-06-22",
+    "partidos_en_el_gobierno": [
+     "PNV",
+     "PSOE"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2024-04-21",
+    "fuente_toma_de_posesion": "https://www.euskadi.eus/contenidos/informacion/catalogo_cargos_publicos/es_def/adjuntos/20241009_CPA_ES.pdf"
+   },
+   {
+    "comunidad": "La Rioja",
+    "presidente": "Gonzalo Capellán de Miguel",
+    "partido": "PP",
+    "preside_desde": "2023-06-30",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "mayoría absoluta",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://actualidad.larioja.org/noticia?n=not-gonzalo-capellan-augura-un-2025-espectacular-para-una-comunidad-que-ha-adquirido-un-ritmo-impa"
+   },
+   {
+    "comunidad": "Ceuta",
+    "presidente": "Juan Jesús Vivas Lara",
+    "partido": "PP",
+    "preside_desde": "2001-02-10",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://elpais.com/diario/2001/02/11/espana/981846014_850215.html"
+   },
+   {
+    "comunidad": "Melilla",
+    "presidente": "Juan José Imbroda Ortiz",
+    "partido": "PP",
+    "preside_desde": "2023-07-08",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "mayoría absoluta",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://www.melilla.es/melillaPortal/RecursosWeb/DOCUMENTOS/1/0_28585_1.pdf"
+   }
+  ]
  }
 }
