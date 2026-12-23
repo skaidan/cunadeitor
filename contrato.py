@@ -23,6 +23,7 @@ from contextlib import contextmanager
 import afondo
 import bolsillo
 import cunadeitor
+import legislatura
 import desgloses
 import oficial
 import contratos
@@ -261,14 +262,14 @@ CONTRATO = [
     E("legislatura", "buscar_votaciones", {"desde": BASE_DIA, "limite": 50},
       formas("encontradas:int", "votaciones:list", "votaciones[].asunto:str", "votaciones[].fecha:str", "votaciones[].resultado:str", "votaciones[].votos")),
     E("legislatura", "presupuestos_del_estado", {"ano": 2026, "limite": 1}, formas("situacion:str", "total_texto:str")),
-    E("legislatura", "seguimiento_del_gobierno", {}, formas("situacion:str", "pasos_hasta_el_gobierno[].paso:str", "pasos_hasta_el_gobierno[].estado:str",
-                                                              "pasos_hasta_el_gobierno[].fecha:str?")),
+    E("legislatura", "seguimiento_del_gobierno", {}, formas(*legislatura.CLAVES_SEGUIMIENTO)),  # las claves que exige legislatura.seguimiento
     E("legislatura", "barometro_cis", {"ver": "lista"}, formas("barometros[].fecha:str", "barometros[].titulo:str", "barometros[].estudio"), id="cis"),
     E("legislatura", "barometro_cis", _estudio, formas("barometro", "principales_problemas_de_espana")),
     E("legislatura", "congreso_de_los_diputados", {}, formas("reparto[].partido:str", "reparto[].escanos:num", "reparto[].voto_pct:num", "reparto[].cambio_de_escanos:num?",
                                                               "legislatura", "escanos", "mayoria_absoluta", "participacion", "fuente", "estado!", "nota!")),
     E("legislatura", "gobierno", {}, formas("situacion:str", "legislatura:dict", "legislatura.presidente_nombrado!", "presidente!", "vicepresidentes_y_ministros[].nombre:str",
                                             "vicepresidentes_y_ministros[].cargo:str", "vicepresidentes_y_ministros[].partido:str")),
+    E("legislatura", "gobierno", {"ver": "comunidades"}, formas(*legislatura.CLAVES_COMUNIDADES), id="comunidades"),  # las claves que exige legislatura.comunidades
     # votaciones.py
     E("votaciones", "congreso_de_los_diputados", {},
       formas("votaciones_del_pleno.legislatura:str", "votaciones_del_pleno.periodo:str", "votaciones_del_pleno.total:int", "votaciones_del_pleno.aprobadas:int",

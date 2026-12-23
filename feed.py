@@ -27,7 +27,7 @@ import pathlib
 from collections import Counter
 from html import escape
 
-from legislatura import cargar_copias, leer, novedades, slug, valoracion
+from legislatura import cargar_copias, comunidad_de_pagina, leer, novedades, slug, valoracion
 from memoria import revisiones
 from erratas import cargar as cargar_erratas, cuando
 from afondo import TEMAS, novedades as novedades_afondo
@@ -329,7 +329,27 @@ def entradas_erratas(root):
     return out
 
 
+def entradas_autonomicos(root, tope=MAX_LISTA):
+    """Cambios de presidente o de partido en una comunidad entre copias consecutivas que tengan el bloque `comunidades`: una copia sin él no es un cambio."""
+    copias = [(p.parent.name, (leer(p).get("comunidades") or {}).get("gobiernos")) for p in sorted((root / "data").glob("????-??-??/politica.json"))]
+    copias = [(f, {(comunidad_de_pagina(g["comunidad"]) or g["comunidad"]): g for g in gs}) for f, gs in copias if gs]  # por nuestro nombre: la fuente puede cambiar el suyo
+    out = []
+    for (_, a), (fecha, b) in zip(copias, copias[1:]):
+        items = [f"<li>{escape(c)}: {escape(a[c]['presidente'])} ({escape(a[c]['partido'])}) → {escape(g['presidente'])} ({escape(g['partido'])})</li>"
+                 for c, g in b.items() if c in a and (a[c]["presidente"], a[c]["partido"]) != (g["presidente"], g["partido"])]
+        if not items:
+            continue
+        html = "<p>Cambios de presidente o de partido en gobiernos autonómicos entre dos copias diarias. No se valora.</p>" + lista(items, len(items), tope)
+        out.append(entrada("gobierno", fecha, "autonomicos", f"Gobiernos autonómicos el {fecha_es(fecha)}: {len(items)} cambios", f"{BASE_URL}legislatura/territorios/", html))
+    return out
+
+
 def entradas_gobierno(root, tope=MAX_LISTA):
+    """Cambios en el Gobierno de España y, aparte, en los gobiernos autonómicos."""
+    return entradas_ministros(root, tope) + entradas_autonomicos(root, tope)
+
+
+def entradas_ministros(root, tope=MAX_LISTA):
     """Compara el bloque `gobierno` de copias consecutivas que lo tengan: una copia sin él no es un cambio."""
     copias = [(p.parent.name, leer(p).get("gobierno")) for p in sorted((root / "data").glob("????-??-??/politica.json"))]
     copias = [(f, g) for f, g in copias if g]

@@ -4,6 +4,7 @@ import datetime
 import io
 import json
 import pathlib
+import re
 import tempfile
 import unittest
 from unittest import mock
@@ -1074,3 +1075,137 @@ class CargarCopias(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GobiernoXvi(unittest.TestCase):
+    """Días hasta tener Gobierno, marcador y quién gobierna cada comunidad."""
+
+    def resp_seg(self, **cambios):
+        r = {"situacion": "En funciones", "pasos_hasta_el_gobierno": [{"paso": "A", "fecha": None, "estado": "hecho"}], "dias_en_funciones": 25,
+             "dias_hasta_tener_gobierno": {"ahora": {"elecciones": "2026", "dias": 25, "terminado": False},
+                                           "antes": [{"elecciones": "2019 (nov)", "dias": 70, "nota": "<nota>"}, {"elecciones": "2015-16", "dias": 315, "nota": "bloqueo"},
+                                                     {"elecciones": "2023", "dias": 68}],  # el orden de la fuente: de más a menos días
+                                           "como_se_cuenta": "Desde las elecciones <hasta> la investidura.", "fuente": {"nombre": "Congreso", "url": "https://x/c"}},
+             "marcador": {"que_es": "Empieza a contar cuando tome posesión el presidente.",
+                          "datos": [{"id": "tasa-paro", "nombre": "Tasa de paro", "texto": "10,18 %", "valor": 10.18, "unidad": "%", "periodo": "2026-Q3", "fuente": "INE"},
+                                    {"id": "otro-dato", "nombre": "Otro <dato>", "texto": "5 personas", "valor": 5, "unidad": "personas", "periodo": "2026", "fuente": "X"}]},
+             "aviso": "Aviso <fuente>"}
+        r.update(cambios)
+        return r
+
+    def seg(self, r):
+        with mock.patch("legislatura.call_tool", return_value=r):
+            return L.seguimiento()
+
+    def test_seguimiento_guarda_lo_nuevo_y_valida(self):
+        s = self.seg(self.resp_seg())
+        self.assertEqual(s["dias_en_funciones"], 25)
+        self.assertEqual(s["dias_hasta_tener_gobierno"]["antes"][0], {"elecciones": "2019 (nov)", "dias": 70, "nota": "<nota>"})
+        self.assertEqual(s["dias_hasta_tener_gobierno"]["fuente"], {"nombre": "Congreso", "url": "https://x/c"})
+        self.assertEqual(s["marcador"]["datos"][0]["id"], "tasa-paro")
+        self.assertEqual(s["aviso"], "Aviso <fuente>")
+        for roto in ({"dias_en_funciones": "25"}, {"dias_hasta_tener_gobierno": None}, {"marcador": {"que_es": "x", "datos": [{"id": "a"}]}},
+                     {"dias_hasta_tener_gobierno": {**self.resp_seg()["dias_hasta_tener_gobierno"], "antes": [{"elecciones": "2019", "dias": "70"}]}}):
+            with self.assertRaises(ValueError):
+                self.seg(self.resp_seg(**roto))
+
+    def hoy(self, investido=False, terminado=False):
+        s = self.seg(self.resp_seg())
+        s["dias_hasta_tener_gobierno"]["ahora"]["terminado"] = terminado
+        return {"seguimiento": s, "gobierno": {"situacion": "s", "investido": investido, "presidente": {"nombre": "P"}, "ministros": []}}
+
+    def test_dias_en_orden_cronologico_y_en_curso(self):
+        html = L.render_xvi(self.hoy(), "2026-12-10")
+        anios = re.findall(r"<td>(\d{4}[^<]*)</td><td>\d+</td>", html)
+        self.assertEqual(anios, ["2015-16", "2019 (nov)", "2023", "2026 (en curso)"])
+        self.assertIn("<td>25</td>", html)
+        self.assertIn("&lt;nota&gt;", html)
+        self.assertIn("Desde las elecciones &lt;hasta&gt; la investidura.", html)
+        self.assertIn('href="https://x/c"', html)
+        self.assertNotIn("2026 (en curso)", L.render_xvi(self.hoy(True, True), "2026-12-10"))
+
+    def test_clave_cronologica(self):
+        k = L.clave_cronologica
+        self.assertEqual(k("2015-16"), (2015, 0))
+        for orden in (["2019 (nov)", "2019 (abr)"], ["2019 (abr)", "2019 (nov)"]):
+            self.assertEqual(sorted(orden, key=k), ["2019 (abr)", "2019 (nov)"])
+        self.assertEqual(sorted(["abril de 2019", "1979"], key=k), ["1979", "abril de 2019"])
+        self.assertEqual(sorted(["2019 (sept)", "2019 (Mar)", "2019"], key=k), ["2019", "2019 (Mar)", "2019 (sept)"])
+        self.assertEqual(sorted(["sin año", "2023", "1979"], key=k), ["1979", "2023", "sin año"])  # sin año, al final
+
+    def test_marcador_con_datos_incompletos_no_lanza_keyerror(self):
+        r = self.resp_seg(marcador={"que_es": "x", "datos": [{"id": "a", "nombre": "A"}]})
+        with self.assertRaises(ValueError):
+            self.seg(r)
+
+    def test_marcador_con_ids_dentro_y_fuera_de_la_base(self):
+        base = {"tasa-paro": {"texto": "10,18 % (tercer trimestre de 2026)"}}
+        actual = {"tasa-paro": {"texto": "10,3 % (cuarto trimestre de 2026)"}}
+        html = L.render_xvi(self.hoy(), "2026-12-10", base, actual)
+        self.assertIn("Marcador: punto de partida provisional", html)
+        self.assertIn("Aviso &lt;fuente&gt;", html)
+        self.assertIn("<td>10,18 % (2026-Q3)</td><td>10,18 % (tercer trimestre de 2026)</td><td>10,3 % (cuarto trimestre de 2026)</td>", html)
+        self.assertIn("Otro &lt;dato&gt;</td><td>5 personas (2026)</td><td>no está en la línea base</td><td>sin dato</td>", html)
+        self.assertNotIn('class="mejor"', html)
+        final = L.render_xvi(self.hoy(True, True), "2026-12-10", base, actual)
+        self.assertIn("<h3>Marcador desde la toma de posesión</h3>", final)
+        self.assertNotIn("provisional", final)
+
+    def test_copia_antigua_sin_los_campos_nuevos_sigue_pintando(self):
+        html = L.render_xvi({"seguimiento": {"situacion": "s", "pasos": []}}, "2026-12-10")
+        self.assertNotIn("Días hasta tener Gobierno", html)
+
+    GOB = [{"comunidad": "Principado de Asturias", "presidente": "Ana <P>", "partido": "PSOE", "preside_desde": "2023-07-20", "partidos_en_el_gobierno": ["PSOE", "IU"],
+            "tipo_de_gobierno": "coalición", "ultimas_elecciones": "2023", "fuente_toma_de_posesion": "https://x/toma", "como_gobierna": "texto libre"}]
+
+    def com(self, gobiernos=None):
+        r = {"gobiernos_autonomicos": self.GOB if gobiernos is None else gobiernos, "presidencias_por_partido": {}, "comprobado_el": "2026-12-20", "fuente": {"nombre": "Fuente", "url": "https://x/f"}, "como_citar": "c"}
+        with mock.patch("legislatura.call_tool", return_value=r) as m:
+            out = L.comunidades()
+        self.assertEqual(m.call_args[0], ("gobierno", {"ver": "comunidades"}))
+        return out
+
+    def test_comunidades_guarda_la_lista_blanca(self):
+        c = self.com()
+        self.assertNotIn("como_gobierna", c["gobiernos"][0])
+        self.assertEqual(c["gobiernos"][0]["partidos_en_el_gobierno"], ["PSOE", "IU"])
+        self.assertEqual((c["comprobado_el"], c["fuente"]["url"]), ("2026-12-20", "https://x/f"))
+        with self.assertRaises(ValueError):
+            self.com([{"comunidad": "X", "presidente": "Y"}])
+        with self.assertRaises(ValueError):
+            self.com([])
+
+    # Los nombres con que la fuente llama a las comunidades (no verificados contra la respuesta real) y las 19 páginas.
+    FUENTE = ["Andalucía", "Aragón", "Principado de Asturias", "Illes Balears", "Canarias", "Cantabria", "Castilla y León", "Castilla-La Mancha", "Cataluña",
+              "Comunitat Valenciana", "Extremadura", "Galicia", "La Rioja", "Comunidad de Madrid", "Región de Murcia", "Comunidad Foral de Navarra", "País Vasco",
+              "Ciudad de Ceuta", "Ciudad de Melilla"]
+    PAGINAS = ["Andalucía", "Aragón", "Asturias", "Baleares", "Canarias", "Cantabria", "Castilla y León", "Castilla-La Mancha", "Cataluña", "Ceuta", "Comunidad Valenciana",
+               "Extremadura", "Galicia", "La Rioja", "Madrid", "Melilla", "Murcia", "Navarra", "País Vasco"]
+
+    def test_mapeo_de_comunidades_completo(self):
+        casadas = [L.comunidad_de_pagina(n) for n in self.FUENTE]
+        self.assertNotIn(None, casadas, [n for n, c in zip(self.FUENTE, casadas) if c is None])  # ninguna de la fuente se queda sin página
+        self.assertEqual(sorted(casadas), sorted(self.PAGINAS))  # y ninguna página se queda sin fuente
+        self.assertEqual(L.comunidad_de_pagina("  CASTILLA - LA   MANCHA "), "Castilla-La Mancha")
+        self.assertIsNone(L.comunidad_de_pagina("Atlantis"))
+        real = pathlib.Path("data/legislatura/territorios-balance-base.json")
+        if real.exists():
+            nombres = set()
+            for d in json.loads(real.read_text(encoding="utf-8")).values():
+                nombres |= set(((d or {}).get("comunidades") or {}).get("territorios", {}))
+            self.assertEqual(nombres, set(self.PAGINAS))  # las páginas que generamos son estas
+
+    def test_bloque_en_la_pagina_de_la_comunidad(self):
+        quien = L.quien_gobierna(self.com())
+        self.assertEqual(quien[3], [])
+        html = L.render_territorio("comunidades", "Asturias", [], {}, "aviso", quien=quien)
+        h1 = html.index("</h1>")
+        self.assertLess(h1, html.index("Quién gobierna"))
+        self.assertLess(html.index("Quién gobierna"), html.index("Todos los territorios"))  # justo debajo del h1
+        for t in ("Ana &lt;P&gt; (PSOE)", "desde el 20-7-2023", "coalición", "PSOE, IU", "Últimas elecciones: 2023", 'href="https://x/toma"', 'href="https://x/f"',
+                  "Contexto: no se relaciona con los datos de esta página"):
+            self.assertIn(t, html)
+        self.assertNotIn("Ana <P>", html)
+        self.assertIn("La fuente no incluye el gobierno de Ceuta", L.render_territorio("comunidades", "Ceuta", [], {}, "a", quien=quien))
+        self.assertNotIn("Quién gobierna", L.render_territorio("provincias", "Madrid", [], {}, "a", quien=quien))
+        self.assertNotIn("Quién gobierna", L.render_territorio("comunidades", "Asturias", [], {}, "a"))  # sin datos, sin bloque

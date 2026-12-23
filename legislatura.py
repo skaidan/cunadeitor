@@ -457,9 +457,64 @@ def normas_desde_29n():
     return {"encontradas": r["encontradas"], "normas": [{k: n.get(k) for k in ("titulo", "fecha", "enlace")} for n in r["leyes"]]}
 
 
+CLAVES_SEGUIMIENTO = ("situacion:str", "pasos_hasta_el_gobierno[].paso:str", "pasos_hasta_el_gobierno[].estado:str", "pasos_hasta_el_gobierno[].fecha:str?",
+                      "dias_en_funciones:int", "dias_hasta_tener_gobierno.ahora.elecciones:str", "dias_hasta_tener_gobierno.ahora.dias:int",
+                      "dias_hasta_tener_gobierno.ahora.terminado:bool", "dias_hasta_tener_gobierno.antes[].elecciones:str", "dias_hasta_tener_gobierno.antes[].dias:int",
+                      "dias_hasta_tener_gobierno.antes[].nota:str?", "dias_hasta_tener_gobierno.como_se_cuenta:str", "dias_hasta_tener_gobierno.fuente",
+                      "marcador.que_es:str", "marcador.datos[].id:str", "marcador.datos[].nombre:str", "marcador.datos[].texto:str", "marcador.datos[].valor:num?",
+                      "marcador.datos[].unidad:str?", "marcador.datos[].periodo:str?", "marcador.datos[].fuente?", "aviso:str?")
+
+
+def es_texto(x):
+    return isinstance(x, str) and bool(x.strip())
+
+
+def es_entero(x):
+    return isinstance(x, int) and not isinstance(x, bool)
+
+
+def es_numero(x):
+    return isinstance(x, (int, float)) and not isinstance(x, bool) and x == x and abs(x) != float("inf")
+
+
+def texto_o_nada(x):
+    return x if isinstance(x, str) else None
+
+
+def fuente_de(x):
+    """Una fuente que puede venir como texto o como {nombre, url}: se guarda con solo esas dos claves."""
+    if isinstance(x, dict):
+        return {k: x[k] for k in ("nombre", "url") if isinstance(x.get(k), str)}
+    return {"nombre": x} if isinstance(x, str) else {}
+
+
+def exige(condicion, mensaje):
+    if not condicion:
+        raise ValueError(mensaje)
+
+
 def seguimiento():
     r = call_tool("seguimiento_del_gobierno", {})
-    return {"situacion": r["situacion"], "pasos": [{k: p.get(k) for k in ("paso", "fecha", "estado")} for p in r["pasos_hasta_el_gobierno"]]}
+    d = r.get("dias_hasta_tener_gobierno")
+    m = r.get("marcador")
+    exige(es_entero(r.get("dias_en_funciones")), "dias_en_funciones no es un entero")
+    exige(isinstance(d, dict) and isinstance(d.get("ahora"), dict), "falta dias_hasta_tener_gobierno.ahora")
+    a = d["ahora"]
+    exige(es_texto(a.get("elecciones")) and es_entero(a.get("dias")) and isinstance(a.get("terminado"), bool), "dias_hasta_tener_gobierno.ahora incompleto")
+    exige(isinstance(d.get("antes"), list) and all(isinstance(x, dict) and es_texto(x.get("elecciones")) and es_entero(x.get("dias")) for x in d["antes"]), "dias_hasta_tener_gobierno.antes incompleto")
+    exige(es_texto(d.get("como_se_cuenta")), "falta como_se_cuenta")
+    exige(isinstance(m, dict) and es_texto(m.get("que_es")) and isinstance(m.get("datos"), list), "falta marcador")
+    exige(all(isinstance(x, dict) and es_texto(x.get("id")) and es_texto(x.get("nombre")) and es_texto(x.get("texto")) and (x.get("valor") is None or es_numero(x["valor"]))
+              for x in m["datos"]), "un dato del marcador está incompleto")
+    return {"situacion": r["situacion"], "pasos": [{k: p.get(k) for k in ("paso", "fecha", "estado")} for p in r["pasos_hasta_el_gobierno"]],
+            "dias_en_funciones": r["dias_en_funciones"],
+            "dias_hasta_tener_gobierno": {"ahora": {k: a[k] for k in ("elecciones", "dias", "terminado")},
+                                          "antes": [{"elecciones": x["elecciones"], "dias": x["dias"], "nota": texto_o_nada(x.get("nota"))} for x in d["antes"]],
+                                          "como_se_cuenta": d["como_se_cuenta"], "fuente": fuente_de(d.get("fuente"))},
+            "marcador": {"que_es": m["que_es"],
+                         "datos": [{**{k: x.get(k) for k in ("id", "nombre", "texto", "valor")}, "unidad": texto_o_nada(x.get("unidad")), "periodo": texto_o_nada(x.get("periodo")),
+                                    "fuente": texto_o_nada(x.get("fuente"))} for x in m["datos"]]},
+            "aviso": texto_o_nada(r.get("aviso"))}
 
 
 def cis(**args):
@@ -486,6 +541,89 @@ def gobierno():
             "ministros": [{k: m.get(k) for k in ("nombre", "cargo", "partido")} for m in r["vicepresidentes_y_ministros"]]}
 
 
+CLAVES_COMUNIDADES = ("gobiernos_autonomicos:list", "gobiernos_autonomicos[].comunidad:str", "gobiernos_autonomicos[].presidente:str", "gobiernos_autonomicos[].partido:str",
+                      "gobiernos_autonomicos[].preside_desde?", "gobiernos_autonomicos[].partidos_en_el_gobierno:list?", "gobiernos_autonomicos[].tipo_de_gobierno:str?",
+                      "gobiernos_autonomicos[].ultimas_elecciones?", "gobiernos_autonomicos[].fuente_toma_de_posesion:str?", "comprobado_el:str?", "fuente?")
+
+
+def comunidades():
+    """Quién gobierna cada comunidad autónoma (`gobierno` con ver=comunidades). No se guarda `como_gobierna`: es texto libre."""
+    r = call_tool("gobierno", {"ver": "comunidades"})
+    lista = r.get("gobiernos_autonomicos")
+    exige(isinstance(lista, list) and lista, "falta la lista gobiernos_autonomicos")
+    exige(all(isinstance(g, dict) and es_texto(g.get("comunidad")) and es_texto(g.get("presidente")) and es_texto(g.get("partido")) for g in lista),
+          "un gobierno autonómico no trae comunidad, presidente o partido")
+    cuando = lambda x: x if isinstance(x, (str, int)) and not isinstance(x, bool) else None
+    return {"comprobado_el": texto_o_nada(r.get("comprobado_el")), "fuente": fuente_de(r.get("fuente")),
+            "gobiernos": [{"comunidad": g["comunidad"], "presidente": g["presidente"], "partido": g["partido"], "preside_desde": texto_o_nada(g.get("preside_desde")),
+                           "partidos_en_el_gobierno": [p for p in g.get("partidos_en_el_gobierno") or [] if isinstance(p, str)],
+                           "tipo_de_gobierno": texto_o_nada(g.get("tipo_de_gobierno")), "ultimas_elecciones": cuando(g.get("ultimas_elecciones")),
+                           "fuente_toma_de_posesion": texto_o_nada(g.get("fuente_toma_de_posesion"))} for g in lista]}
+
+
+# Cómo llama la fuente a cada comunidad (sin tildes ni mayúsculas, con los guiones sin espacios) y cómo la llamamos nosotros, que es el nombre de su página.
+NOMBRES_COMUNIDAD = {
+    "andalucia": "Andalucía", "aragon": "Aragón", "asturias": "Asturias", "principado de asturias": "Asturias", "asturias, principado de": "Asturias",
+    "baleares": "Baleares", "illes balears": "Baleares", "islas baleares": "Baleares", "balears, illes": "Baleares",
+    "canarias": "Canarias", "cantabria": "Cantabria", "castilla y leon": "Castilla y León", "castilla-la mancha": "Castilla-La Mancha",
+    "cataluna": "Cataluña", "catalunya": "Cataluña", "comunidad valenciana": "Comunidad Valenciana", "comunitat valenciana": "Comunidad Valenciana",
+    "extremadura": "Extremadura", "galicia": "Galicia", "la rioja": "La Rioja", "rioja, la": "La Rioja", "madrid": "Madrid", "comunidad de madrid": "Madrid",
+    "madrid, comunidad de": "Madrid", "murcia": "Murcia", "region de murcia": "Murcia", "murcia, region de": "Murcia",
+    "navarra": "Navarra", "comunidad foral de navarra": "Navarra", "navarra, comunidad foral de": "Navarra",
+    "pais vasco": "País Vasco", "euskadi": "País Vasco", "pais vasco/euskadi": "País Vasco",
+    "ceuta": "Ceuta", "ciudad de ceuta": "Ceuta", "ciudad autonoma de ceuta": "Ceuta", "melilla": "Melilla", "ciudad de melilla": "Melilla", "ciudad autonoma de melilla": "Melilla",
+}
+
+
+def comunidad_de_pagina(nombre):
+    """El nombre de nuestra página de comunidad para un nombre de la fuente; None si no casa."""
+    n = unicodedata.normalize("NFKD", nombre or "").encode("ascii", "ignore").decode().lower()
+    return NOMBRES_COMUNIDAD.get(re.sub(r"\s*-\s*", "-", re.sub(r"\s+", " ", n)).strip())
+
+
+def quien_gobierna(bloque):
+    """({nombre de nuestra página: gobierno}, comprobado_el, fuente, [nombres de la fuente que no casan]); None si no hay bloque."""
+    if not bloque or not bloque.get("gobiernos"):
+        return None
+    por_pagina, sin_casar = {}, []
+    for g in bloque["gobiernos"]:
+        n = comunidad_de_pagina(g["comunidad"])
+        if n:
+            por_pagina[n] = g
+        else:
+            sin_casar.append(g["comunidad"])
+    if sin_casar:
+        print("comunidades de la fuente sin página:", ", ".join(sin_casar))
+    return por_pagina, bloque.get("comprobado_el"), bloque.get("fuente") or {}, sin_casar
+
+
+def fecha_o_texto(x):
+    return fecha_corta(x) if isinstance(x, str) and RE_FECHA.fullmatch(x) else (x or "")
+
+
+def render_quien_gobierna(nombre, quien):
+    """Bloque «Quién gobierna» de la página de una comunidad; "" si no hay datos de ninguna."""
+    if not quien:
+        return ""
+    por_pagina, comprobado, fuente, _ = quien
+    g = por_pagina.get(nombre)
+    cuerpo = '<h2 id="quien-gobierna">Quién gobierna</h2>'
+    if not g:
+        return cuerpo + f"<p>La fuente no incluye el gobierno de {escape(nombre)}. Contexto: no se relaciona con los datos de esta página.</p>"
+    partidos = ", ".join(escape(p) for p in g["partidos_en_el_gobierno"])
+    toma = g.get("fuente_toma_de_posesion") or ""
+    enlace_toma = f' <a href="{escape(toma)}">Toma de posesión</a>.' if toma.startswith(("http://", "https://")) else ""
+    origen = f' Fuente: <a href="{escape(fuente["url"])}">{escape(fuente.get("nombre") or fuente["url"])}</a>' if fuente.get("url") else (f" Fuente: {escape(fuente['nombre'])}" if fuente.get("nombre") else "")
+    cuerpo += (f"<p>Presidente: {escape(g['presidente'])} ({escape(g['partido'])})"
+               + (f", desde el {escape(fecha_o_texto(g['preside_desde']))}" if g.get("preside_desde") else "") + "."
+               + (f" Tipo de gobierno: {escape(g['tipo_de_gobierno'])}." if g.get("tipo_de_gobierno") else "")
+               + (f" Partidos en el gobierno: {partidos}." if partidos else "")
+               + (f" Últimas elecciones: {escape(str(g['ultimas_elecciones']))}." if g.get("ultimas_elecciones") else "")
+               + f"{enlace_toma}{origen}{(' (comprobado el ' + escape(fecha_o_texto(comprobado)) + ')') if comprobado else ''}.</p>"
+               "<p>Contexto: no se relaciona con los datos de esta página.</p>")
+    return cuerpo
+
+
 def votaciones_xvi():
     r = call_tool("buscar_votaciones", {"desde": BASE_DIA, "limite": 50})
     return {"encontradas": r["encontradas"], "votaciones": [{k: v.get(k) for k in ("fecha", "asunto", "resultado", "votos")} for v in r["votaciones"]]}
@@ -497,7 +635,7 @@ POLITICA_XV = {
     "votaciones_decretos_ley": lambda: {r: votaciones_decretos(r) for r in ("aprobada", "rechazada")},
     "presupuestos": lambda: [presupuesto(a) for a in range(2023, 2027)],
 }
-POLITICA_HOY = {"seguimiento": seguimiento, "escanos": escanos, "gobierno": gobierno, "normas": normas_desde_29n,
+POLITICA_HOY = {"seguimiento": seguimiento, "escanos": escanos, "gobierno": gobierno, "comunidades": comunidades, "normas": normas_desde_29n,
                 "votaciones_xvi": votaciones_xvi, "cis_actual": cis}
 
 
@@ -776,7 +914,57 @@ def recorte(devueltas, total):
     return f". Se muestran {n} de {total}" if total > n else ""
 
 
-def render_xvi(hoy, dia):
+MESES_CORTOS = {m: i for i, nombres in enumerate(
+    (("enero", "ene"), ("febrero", "feb"), ("marzo", "mar"), ("abril", "abr"), ("mayo", "may"), ("junio", "jun"), ("julio", "jul"), ("agosto", "ago"),
+     ("septiembre", "sep", "sept", "setiembre"), ("octubre", "oct"), ("noviembre", "nov"), ("diciembre", "dic")), 1) for m in nombres}
+
+
+def clave_cronologica(elecciones):
+    """(año, mes o 0) de un texto como «2015-16», «2019 (abr)» o «abril de 2019»: el año es el primer grupo de 4 dígitos y el mes, el primer nombre o abreviatura de mes.
+    Sin año, al final."""
+    m = re.search(r"\d{4}", elecciones)
+    if not m:
+        return (10 ** 9, 0)
+    palabras = re.findall(r"[a-z]+", unicodedata.normalize("NFKD", elecciones).encode("ascii", "ignore").decode().lower())
+    return (int(m[0]), next((MESES_CORTOS[p] for p in palabras if p in MESES_CORTOS), 0))
+
+
+def render_dias_gobierno(s):
+    """Tabla de días hasta tener Gobierno en orden cronológico (no el de la fuente), con las elecciones en curso marcadas. "" si la copia no lo trae."""
+    d = s.get("dias_hasta_tener_gobierno")
+    if not d:
+        return ""
+    ahora = {**d["ahora"], "nota": None, "en_curso": not d["ahora"]["terminado"]}
+    filas_ = sorted([*d["antes"], ahora], key=lambda x: clave_cronologica(x["elecciones"]))
+    celdas = "".join(f"<tr><td>{escape(x['elecciones'])}{' (en curso)' if x.get('en_curso') else ''}</td><td>{x['dias']}</td><td>{escape(x.get('nota') or '')}</td></tr>" for x in filas_)
+    f = d.get("fuente") or {}
+    fuente = (f' Fuente: <a href="{escape(f["url"])}">{escape(f.get("nombre") or f["url"])}</a>.' if f.get("url") else (f" Fuente: {escape(f['nombre'])}." if f.get("nombre") else ""))
+    en_funciones = f"<p>Días en funciones: {s['dias_en_funciones']}.</p>" if isinstance(s.get("dias_en_funciones"), int) else ""
+    return (f"<h3>Días hasta tener Gobierno</h3>{en_funciones}<table><tr><th>Elecciones</th><th>Días</th><th>Nota</th></tr>{celdas}</table>"
+            f"<p>{escape(d['como_se_cuenta'])}{fuente}</p>")
+
+
+def render_marcador(s, investido, base, actual):
+    """Los datos del marcador desde la toma de posesión junto a nuestra línea base y el último dato; sin valorar. "" si la copia no lo trae."""
+    m = s.get("marcador")
+    if not m or not m.get("datos"):
+        return ""
+    d = s.get("dias_hasta_tener_gobierno") or {}
+    provisional = not (investido and (d.get("ahora") or {}).get("terminado"))
+    con_periodo = lambda texto, periodo: f"{texto} ({periodo})" if periodo and periodo not in texto else texto
+    filas_ = ""
+    for x in m["datos"]:
+        b, a = (base or {}).get(x["id"]), (actual or {}).get(x["id"])
+        filas_ += (f"<tr><td>{escape(x['nombre'])}</td><td>{escape(con_periodo(x['texto'], x.get('periodo')))}</td>"
+                   f"<td>{escape(b['texto']) if b else 'no está en la línea base'}</td><td>{escape(a['texto']) if a else 'sin dato'}</td></tr>")
+    titulo = "Marcador: punto de partida provisional" if provisional else "Marcador desde la toma de posesión"
+    aviso = f'<p class="aviso">{escape(s["aviso"])}</p>' if s.get("aviso") else ""
+    return (f"<h3>{titulo}</h3>{aviso}<p>{escape(m['que_es'])}"
+            + (" Todavía no hay toma de posesión: lo que sigue es un punto de partida provisional." if provisional else "") + " No se valora.</p>"
+            f"<table><tr><th>Dato</th><th>Punto de partida del marcador</th><th>Nuestra línea base 29-N</th><th>Último dato</th></tr>{filas_}</table>")
+
+
+def render_xvi(hoy, dia, base=None, actual=None):
     dias = (datetime.date.fromisoformat(dia) - datetime.date.fromisoformat(BASE_DIA)).days
     out = (f"<h2>Legislatura XVI (desde el 29-N)</h2><p>Días transcurridos desde las elecciones del {BASE_DIA}: {dias}. "
            f"<a href=\"../boe.html\">BOE diario</a> · <a href=\"../parametros.html\">Parámetros oficiales</a>.</p>")
@@ -784,6 +972,7 @@ def render_xvi(hoy, dia):
         s = hoy["seguimiento"]
         pasos = "".join(f"<li>{escape(p['paso'])}{(' (' + escape(p['fecha']) + ')') if p['fecha'] else ''}: {escape(p['estado'])}</li>" for p in s["pasos"])
         out += f"<h3>Estado del Gobierno</h3><p>{escape(s['situacion'])}</p><ol>{pasos}</ol>"
+        out += render_dias_gobierno(s) + render_marcador(s, bool((hoy.get("gobierno") or {}).get("investido")), base, actual)
     g = hoy.get("gobierno")
     if g and g["investido"]:
         p = g["presidente"] or {}
@@ -991,8 +1180,9 @@ def render_csv_filas(filas_, extra=()):
     return buf.getvalue()
 
 
-def render_territorio(nivel, nombre, filas_, por_id, aviso, duplicados=frozenset()):
+def render_territorio(nivel, nombre, filas_, por_id, aviso, duplicados=frozenset(), quien=None):
     body = (f"<h1>{escape(nombre)} ({'comunidad autónoma' if nivel == 'comunidades' else 'provincia'})</h1>"
+            f"{render_quien_gobierna(nombre, quien) if nivel == 'comunidades' else ''}"
             f"<p><a href=\"index.html\">Todos los territorios</a> · "
             f"<a href=\"{comparar.enlace(nombre, comparar.clave(nombre, comparar.GRUPO_NIVEL[nivel], duplicados))}\">Comparar con otro</a></p><p class=\"aviso\">{escape(aviso)}</p>"
             f"<p>{escape(NOTA_BASE)}</p><p>{texto_recuento(f['val'] for f in filas_)}</p>"
@@ -1019,7 +1209,7 @@ def render_territorios_index(tablas, aviso):
     return TERR_PAGE.format(title="Por territorio · Legislatura", body=body)
 
 
-def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso, estac=frozenset()):
+def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso, estac=frozenset(), quien=None):
     """Escribe out/territorios/index.html y una página por comunidad y provincia. Devuelve cuántas páginas."""
     carpeta = out / "territorios"
     carpeta.mkdir(parents=True, exist_ok=True)
@@ -1031,7 +1221,7 @@ def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso, estac=fr
         tablas[nivel] = []
         for nombre in nombres_territorios(nivel, terr_base, terr_hoy):
             filas_ = balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy, estac)
-            (carpeta / pagina_territorio(nivel, nombre)).write_text(render_territorio(nivel, nombre, filas_, por_id, aviso, duplicados))
+            (carpeta / pagina_territorio(nivel, nombre)).write_text(render_territorio(nivel, nombre, filas_, por_id, aviso, duplicados, quien))
             tablas[nivel].append((nombre, filas_))
             datos = filas_csv_territorio(filas_, por_id)
             (carpeta / pagina_territorio(nivel, nombre).replace(".html", ".csv")).write_text(render_csv_filas(datos))
@@ -1243,7 +1433,7 @@ def main(root=pathlib.Path(".")):
     aviso, consulta = primero.get("aviso_de_contexto", ""), primero.get("consulta", "")
     out = root / "site" / "legislatura"
     out.mkdir(parents=True, exist_ok=True)
-    (out / "index.html").write_text(render_index(fs, principales, base, aviso, consulta, render_xvi(pol_hoy, day) + render_politica(pol_xv, pol_hoy, cis_b),
+    (out / "index.html").write_text(render_index(fs, principales, base, aviso, consulta, render_xvi(pol_hoy, day, base, actual) + render_politica(pol_xv, pol_hoy, cis_b),
                                                  terr_base, terr_hoy, render_novedades(novedades(anterior, actual) if anterior else None, fs, day), f_base, n_sin_base))
     guardar(leg / "sin-linea-base.json", f_base)  # no es un fichero fijado: se reescribe cada vez
     areas = {}
@@ -1251,7 +1441,7 @@ def main(root=pathlib.Path(".")):
         areas.setdefault(f["c"]["seccion"], []).append(f)
     for area, v in areas.items():
         (out / f"{slug(area)}.html").write_text(render_area(area, v, aviso, consulta))
-    n_terr = generar_territorios(out, ids_t, base, fs, bal_base, bal_hoy, aviso, estac)
+    n_terr = generar_territorios(out, ids_t, base, fs, bal_base, bal_hoy, aviso, estac, quien_gobierna(pol_hoy.get("comunidades")))
     por_id = {f["c"]["id"]: f for f in fs}
     (out / "europa.html").write_text(render_europa(ids_ue, por_id, base, actual, ue_base, ue_hoy, aviso))
     (out / "desgloses.html").write_text(render_desgloses(d_base, d_hoy, aviso))

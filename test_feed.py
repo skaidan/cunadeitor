@@ -176,6 +176,31 @@ class Feed(unittest.TestCase):
         self.assertIn("Sale: Pedro &lt;S&gt;", html)
         self.assertIn("Cambia de cargo: Ana (Hacienda → Economía)", html)
 
+    def test_gobiernos_autonomicos_cambio_de_presidente_o_partido(self):
+        def c(*gs):
+            return {"comunidades": {"gobiernos": [{"comunidad": n, "presidente": p, "partido": pt} for n, p, pt in gs]}}
+        escribir(self.root, "data/2026-12-08/politica.json", c(("Asturias", "Ana", "PSOE"), ("Galicia", "Luis", "PP")))
+        escribir(self.root, "data/2026-12-09/politica.json", {"escanos": {}})  # sin el bloque: no cuenta como cambio
+        escribir(self.root, "data/2026-12-10/politica.json", c(("Asturias", "Ana", "PSOE"), ("Galicia", "Luis", "PP")))  # igual: sin entrada
+        escribir(self.root, "data/2026-12-11/politica.json", c(("Asturias", "Eva <X>", "PSOE"), ("Galicia", "Luis", "BNG"), ("Murcia", "Pepe", "PP")))
+        es = [e for e in F.entradas(self.root, HOY) if "/gobierno/" in e["id"]]
+        self.assertEqual([(e["fecha"], e["id"].rsplit("/", 1)[1]) for e in es], [("2026-12-11", "autonomicos")])
+        html = es[0]["html"]
+        self.assertIn("Asturias: Ana (PSOE) → Eva &lt;X&gt; (PSOE)", html)
+        self.assertIn("Galicia: Luis (PP) → Luis (BNG)", html)
+        self.assertNotIn("Murcia", html)  # una comunidad nueva en la lista no es un cambio de presidente
+        self.assertIn("2 cambios", es[0]["titulo"])
+
+    def test_gobiernos_autonomicos_el_nombre_de_la_fuente_cambia(self):
+        def c(nombre, presidente):
+            return {"comunidades": {"gobiernos": [{"comunidad": nombre, "presidente": presidente, "partido": "PSOE"}]}}
+        escribir(self.root, "data/2026-12-10/politica.json", c("Asturias", "Ana"))
+        escribir(self.root, "data/2026-12-11/politica.json", c("Principado de Asturias", "Eva"))
+        escribir(self.root, "data/2026-12-12/politica.json", c("Asturias", "Eva"))  # solo cambia el nombre: no es un cambio
+        es = [e for e in F.entradas(self.root, HOY) if e["id"].endswith("/autonomicos")]
+        self.assertEqual([e["fecha"] for e in es], ["2026-12-11"])
+        self.assertIn("Asturias: Ana (PSOE) → Eva (PSOE)", es[0]["html"])
+
     def test_dia_con_solo_parametros_no_rompe_las_demas_entradas(self):
         montar(self.root, {"2026-12-10": {"x": dato("2026-Q2", 10.0)}, "2026-12-11": {"x": dato("2026-Q3", 9.0)}})
         escribir(self.root, "data/2026-12-12/parametros.json", {"grupos": []})
