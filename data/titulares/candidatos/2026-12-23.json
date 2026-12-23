@@ -1,0 +1,62 @@
+[
+ {
+  "id": "0347b5782162",
+  "medio": "Diario de Sevilla",
+  "orientacion": null,
+  "titular": "PP y Vox aprueban su primer Presupuesto: 54.716 millones para gastar en 2027",
+  "url": "https://www.diariodesevilla.es/andalucia/pp-vox-aprueban-primer-presupuesto_0_2008802106.html",
+  "hora": "22 de diciembre a las 19:26",
+  "noticia": "Moreno Bonillo aprueba su mayor presupuesto y el primero en coalición con Vox en Andalucía: 54.716 millones para gastar",
+  "tema": "Actualidad",
+  "fecha": "2026-12-23",
+  "consulta": "millones"
+ },
+ {
+  "id": "e7a4447e8060",
+  "medio": "Faro de Vigo",
+  "orientacion": 6.11,
+  "titular": "Lidia, la barcelonesa que abrió en 1970 la administración de Aranda que ha repartido 800 millones del Gordo: \"Estoy muy feliz\"",
+  "url": "https://www.farodevigo.es/sociedad/2026/12/22/lidia-barcelonesa-administracion-arandadeduero-vende-gordo-primer-premio-loteria-navidad-137760208.html",
+  "hora": "22 de diciembre a las 16:54",
+  "noticia": "Lidia, la barcelonesa que abrió en 1970 la administración de Aranda que ha repartido 800 millones del Gordo: \"Estoy muy feliz\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-23",
+  "consulta": "millones"
+ },
+ {
+  "id": "72985b33e044",
+  "medio": "Onda Cero",
+  "orientacion": 6.16,
+  "titular": "Aranda de Duero se convierte en el gran epicentro del Gordo: más de 800 millones de euros repartidos en una sola administración",
+  "url": "https://www.ondacero.es/loteria-navidad/aranda-duero-convierte-gran-epicentro-gordo-mas-800-millones-euros-repartidos-sola-administracion_202612226b2a5c96182d56027db6b091.html",
+  "hora": "22 de diciembre a las 12:18",
+  "noticia": "Lidia, la barcelonesa que abrió en 1970 la administración de Aranda que ha repartido 800 millones del Gordo: \"Estoy muy feliz\"",
+  "tema": "Actualidad",
+  "fecha": "2026-12-23",
+  "consulta": "millones"
+ },
+ {
+  "id": "f029ff36b07d",
+  "medio": "20 Minutos",
+  "orientacion": 4.83,
+  "titular": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone por 190 euros",
+  "url": "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html",
+  "hora": "22 de diciembre a las 20:27",
+  "noticia": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone por 190 euros",
+  "tema": "Actualidad",
+  "fecha": "2026-12-23",
+  "consulta": "euros"
+ },
+ {
+  "id": "9d96ab7e41b3",
+  "medio": "Diario de Sevilla",
+  "orientacion": null,
+  "titular": "Los diputados que dejan el Congreso podrán quedarse con sus iPad por 550 euros y sus iPhone por 190",
+  "url": "https://www.diariodesevilla.es/espana/diputados-dejan-congreso-podran-quedarse_0_2008802163.html",
+  "hora": "22 de diciembre a las 19:31",
+  "noticia": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone por 190 euros",
+  "tema": "Actualidad",
+  "fecha": "2026-12-23",
+  "consulta": "euros"
+ }
+]

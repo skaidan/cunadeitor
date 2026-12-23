@@ -1,0 +1,697 @@
+{
+ "desde_hoy_hasta": "14 días",
+ "publicaciones": [
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publica": "Defunciones",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "defunciones",
+     "nombre": "Defunciones"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=defunciones"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publica": "Nacimientos",
+   "periodo": "octubre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "nacimientos",
+     "nombre": "Nacimientos"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=nacimientos"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:00",
+   "que_se_publica": "PIB",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "pib-variacion-anual",
+     "nombre": "Crecimiento del PIB"
+    },
+    {
+     "id": "pib-euros",
+     "nombre": "PIB en euros (últimos cuatro trimestres)"
+    },
+    {
+     "id": "pib-consumo-hogares",
+     "nombre": "Consumo de los hogares, variación anual"
+    },
+    {
+     "id": "pib-consumo-publico",
+     "nombre": "Consumo público, variación anual"
+    },
+    {
+     "id": "pib-inversion",
+     "nombre": "Inversión, variación anual"
+    },
+    {
+     "id": "pib-exportaciones",
+     "nombre": "Exportaciones, variación anual"
+    },
+    {
+     "id": "pib-importaciones",
+     "nombre": "Importaciones, variación anual"
+    },
+    {
+     "id": "vab-agricultura",
+     "nombre": "Valor añadido de la agricultura, variación anual"
+    },
+    {
+     "id": "vab-industria",
+     "nombre": "Valor añadido de la industria, variación anual"
+    },
+    {
+     "id": "vab-industria-manufacturera",
+     "nombre": "Valor añadido de la industria manufacturera, variación anual"
+    },
+    {
+     "id": "vab-construccion",
+     "nombre": "Valor añadido de la construcción, variación anual"
+    },
+    {
+     "id": "vab-servicios",
+     "nombre": "Valor añadido de los servicios, variación anual"
+    }
+   ],
+   "indicadores_en_total": 105,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"PIB\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=pib"
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "10:15",
+   "que_se_publica": "Morosidad del crédito",
+   "periodo": "octubre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "morosidad-credito",
+     "nombre": "Morosidad del crédito"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=morosidad-del-credito"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "09:00",
+   "que_se_publica": "Ahorro de los hogares y cuentas de las empresas",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ahorro-hogares",
+     "nombre": "Ahorro de los hogares"
+    },
+    {
+     "id": "inversion-empresas",
+     "nombre": "Inversión de las empresas"
+    },
+    {
+     "id": "margen-empresas",
+     "nombre": "Margen de las empresas"
+    },
+    {
+     "id": "renta-disponible-hogares-variacion",
+     "nombre": "Renta disponible de los hogares, variación anual"
+    },
+    {
+     "id": "ahorro-bruto-hogares-variacion",
+     "nombre": "Ahorro bruto de los hogares, variación anual"
+    },
+    {
+     "id": "renta-nacional-variacion",
+     "nombre": "Renta nacional bruta, variación anual"
+    },
+    {
+     "id": "renta-disponible-nacional-variacion",
+     "nombre": "Renta disponible nacional, variación anual"
+    },
+    {
+     "id": "ahorro-nacional-variacion",
+     "nombre": "Ahorro bruto del país, variación anual"
+    },
+    {
+     "id": "valor-anadido-empresas-variacion",
+     "nombre": "Valor añadido de las empresas no financieras, variación anual"
+    },
+    {
+     "id": "excedente-empresas-variacion",
+     "nombre": "Excedente de las empresas no financieras, variación anual"
+    },
+    {
+     "id": "capacidad-financiacion-espana",
+     "nombre": "Capacidad o necesidad de financiación de España"
+    },
+    {
+     "id": "deficit-trimestral-pib",
+     "nombre": "Saldo público de cada trimestre"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=ahorro-de-los-hogares-y-cuentas-de-las-empresas"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "09:00",
+   "que_se_publica": "Comercio minorista",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "comercio-minorista",
+     "nombre": "Ventas del comercio minorista"
+    },
+    {
+     "id": "ventas-comercio-alimentacion",
+     "nombre": "Ventas de las tiendas de alimentación"
+    },
+    {
+     "id": "ventas-comercio-no-alimentacion",
+     "nombre": "Ventas de las tiendas que no son de alimentación"
+    },
+    {
+     "id": "ventas-comercio-equipo-personal",
+     "nombre": "Ventas de las tiendas de ropa y calzado"
+    },
+    {
+     "id": "ventas-comercio-equipo-hogar",
+     "nombre": "Ventas de las tiendas de equipamiento del hogar"
+    },
+    {
+     "id": "ventas-comercio-salud",
+     "nombre": "Ventas de farmacias y perfumerías"
+    },
+    {
+     "id": "ventas-comercio-estaciones-servicio",
+     "nombre": "Ventas de las gasolineras"
+    },
+    {
+     "id": "ventas-comercio-internet",
+     "nombre": "Ventas del comercio por Internet y por correo"
+    },
+    {
+     "id": "ventas-comercio-grandes-superficies",
+     "nombre": "Ventas de las grandes superficies"
+    },
+    {
+     "id": "ventas-comercio-grandes-cadenas",
+     "nombre": "Ventas de las grandes cadenas de tiendas"
+    },
+    {
+     "id": "ventas-comercio-pequenas-cadenas",
+     "nombre": "Ventas de las pequeñas cadenas de tiendas"
+    },
+    {
+     "id": "ventas-comercio-unilocalizadas",
+     "nombre": "Ventas de las tiendas de un solo local"
+    }
+   ],
+   "indicadores_en_total": 13,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Comercio minorista\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=comercio-minorista"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "09:00",
+   "que_se_publica": "IPC armonizado (IPCA)",
+   "periodo": "diciembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ipca-general",
+     "nombre": "Inflación armonizada (IPCA)"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=ipc-armonizado-ipca"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "09:00",
+   "que_se_publica": "IPC, dato adelantado",
+   "periodo": "diciembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ipc-general",
+     "nombre": "Inflación (IPC)"
+    },
+    {
+     "id": "ipc-subyacente",
+     "nombre": "Inflación subyacente"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=ipc-dato-adelantado"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "10:15",
+   "que_se_publica": "Balanza de pagos",
+   "periodo": "octubre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "balanza-cuenta-corriente",
+     "nombre": "Saldo de la balanza por cuenta corriente (últimos 12 meses)"
+    },
+    {
+     "id": "inversion-extranjera-directa",
+     "nombre": "Inversión extranjera directa en España (últimos 12 meses)"
+    },
+    {
+     "id": "balanza-bienes-servicios",
+     "nombre": "Saldo de bienes y servicios con el exterior (últimos 12 meses)"
+    },
+    {
+     "id": "balanza-ingresos-bienes-servicios",
+     "nombre": "Ventas de bienes y servicios al exterior según la balanza de pagos (últimos 12 meses)"
+    },
+    {
+     "id": "balanza-pagos-bienes-servicios",
+     "nombre": "Compras de bienes y servicios al exterior según la balanza de pagos (últimos 12 meses)"
+    },
+    {
+     "id": "balanza-ingresos-turismo",
+     "nombre": "Ingresos por turismo en la balanza de pagos (últimos 12 meses)"
+    },
+    {
+     "id": "balanza-pagos-turismo",
+     "nombre": "Gasto de los españoles en viajes al extranjero (últimos 12 meses)"
+    },
+    {
+     "id": "balanza-rentas",
+     "nombre": "Saldo de rentas y transferencias con el exterior (últimos 12 meses)"
+    },
+    {
+     "id": "balanza-cuenta-capital",
+     "nombre": "Saldo de la cuenta de capital con el exterior (últimos 12 meses)"
+    },
+    {
+     "id": "balanza-cuenta-financiera",
+     "nombre": "Saldo de la cuenta financiera con el exterior (últimos 12 meses)"
+    },
+    {
+     "id": "balanza-flujos-ue",
+     "nombre": "Saldo del dinero que va y viene de la UE (últimos 12 meses)"
+    },
+    {
+     "id": "balanza-ingresos-ue",
+     "nombre": "Dinero que España recibe de la UE (últimos 12 meses)"
+    }
+   ],
+   "indicadores_en_total": 16,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Balanza de pagos\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=balanza-de-pagos"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "09:00",
+   "que_se_publica": "Apartamentos, campings y casas rurales",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "viajeros-apartamentos",
+     "nombre": "Viajeros en apartamentos turísticos"
+    },
+    {
+     "id": "ocupacion-apartamentos",
+     "nombre": "Ocupación de apartamentos turísticos"
+    },
+    {
+     "id": "personal-apartamentos",
+     "nombre": "Empleados en apartamentos turísticos"
+    },
+    {
+     "id": "viajeros-campings",
+     "nombre": "Viajeros en campings"
+    },
+    {
+     "id": "ocupacion-campings",
+     "nombre": "Ocupación de campings"
+    },
+    {
+     "id": "personal-campings",
+     "nombre": "Empleados en campings"
+    },
+    {
+     "id": "viajeros-turismo-rural",
+     "nombre": "Viajeros en casas rurales"
+    },
+    {
+     "id": "ocupacion-turismo-rural",
+     "nombre": "Ocupación de casas rurales"
+    },
+    {
+     "id": "personal-turismo-rural",
+     "nombre": "Empleados en casas rurales"
+    },
+    {
+     "id": "pernoctaciones-apartamentos",
+     "nombre": "Noches en apartamentos turísticos"
+    },
+    {
+     "id": "pernoctaciones-campings",
+     "nombre": "Noches en campings"
+    },
+    {
+     "id": "pernoctaciones-turismo-rural",
+     "nombre": "Noches en casas rurales"
+    }
+   ],
+   "indicadores_en_total": 44,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Apartamentos, campings y casas rurales\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=apartamentos-campings-y-casas-rurales"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "09:00",
+   "que_se_publica": "Gasto de los turistas (EGATUR)",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "gasto-turistico",
+     "nombre": "Gasto de los turistas extranjeros"
+    },
+    {
+     "id": "gasto-turistas-britanicos",
+     "nombre": "Gasto de los turistas británicos"
+    },
+    {
+     "id": "gasto-medio-turistas-britanicos",
+     "nombre": "Gasto medio de los turistas británicos por viaje"
+    },
+    {
+     "id": "gasto-turistas-alemanes",
+     "nombre": "Gasto de los turistas alemanes"
+    },
+    {
+     "id": "gasto-medio-turistas-alemanes",
+     "nombre": "Gasto medio de los turistas alemanes por viaje"
+    },
+    {
+     "id": "gasto-turistas-franceses",
+     "nombre": "Gasto de los turistas franceses"
+    },
+    {
+     "id": "gasto-medio-turistas-franceses",
+     "nombre": "Gasto medio de los turistas franceses por viaje"
+    },
+    {
+     "id": "gasto-turistas-italianos",
+     "nombre": "Gasto de los turistas italianos"
+    },
+    {
+     "id": "gasto-medio-turistas-italianos",
+     "nombre": "Gasto medio de los turistas italianos por viaje"
+    },
+    {
+     "id": "gasto-turistas-nordicos",
+     "nombre": "Gasto de los turistas nórdicos"
+    },
+    {
+     "id": "gasto-medio-turistas-nordicos",
+     "nombre": "Gasto medio de los turistas nórdicos por viaje"
+    },
+    {
+     "id": "gasto-turistas-paquete",
+     "nombre": "Gasto de los turistas extranjeros en paquetes turísticos"
+    }
+   ],
+   "indicadores_en_total": 20,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Gasto de los turistas (EGATUR)\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=gasto-de-los-turistas-egatur"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "09:00",
+   "que_se_publica": "Turistas internacionales (FRONTUR)",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "turistas-internacionales",
+     "nombre": "Visitantes internacionales"
+    },
+    {
+     "id": "turistas-extranjeros",
+     "nombre": "Turistas internacionales"
+    },
+    {
+     "id": "turistas-britanicos",
+     "nombre": "Turistas británicos llegados a España"
+    },
+    {
+     "id": "turistas-alemanes",
+     "nombre": "Turistas alemanes llegados a España"
+    },
+    {
+     "id": "turistas-franceses",
+     "nombre": "Turistas franceses llegados a España"
+    },
+    {
+     "id": "turistas-italianos",
+     "nombre": "Turistas italianos llegados a España"
+    },
+    {
+     "id": "turistas-nordicos",
+     "nombre": "Turistas nórdicos llegados a España"
+    },
+    {
+     "id": "turistas-neerlandeses",
+     "nombre": "Turistas neerlandeses llegados a España"
+    },
+    {
+     "id": "turistas-belgas",
+     "nombre": "Turistas belgas llegados a España"
+    },
+    {
+     "id": "turistas-irlandeses",
+     "nombre": "Turistas irlandeses llegados a España"
+    },
+    {
+     "id": "turistas-portugueses",
+     "nombre": "Turistas portugueses llegados a España"
+    },
+    {
+     "id": "turistas-suizos",
+     "nombre": "Turistas suizos llegados a España"
+    }
+   ],
+   "indicadores_en_total": 32,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Turistas internacionales (FRONTUR)\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=turistas-internacionales-frontur"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "10:15",
+   "que_se_publica": "Balance del Banco de España",
+   "periodo": "noviembre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "banco-espana-balance",
+     "nombre": "Balance del Banco de España"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=balance-del-banco-de-espana"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "10:15",
+   "que_se_publica": "Crédito y depósitos de los bancos",
+   "periodo": "noviembre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "credito-hogares-saldo",
+     "nombre": "Crédito de los bancos a los hogares"
+    },
+    {
+     "id": "credito-empresas-saldo",
+     "nombre": "Crédito de los bancos a las empresas"
+    },
+    {
+     "id": "depositos-hogares-saldo",
+     "nombre": "Depósitos de los hogares en los bancos"
+    },
+    {
+     "id": "depositos-empresas-saldo",
+     "nombre": "Depósitos de las empresas en los bancos"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=credito-y-depositos-de-los-bancos"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "09:00",
+   "que_se_publica": "Paro registrado",
+   "periodo": "diciembre de 2026",
+   "organismo": "SEPE",
+   "indicadores": [
+    {
+     "id": "paro-registrado",
+     "nombre": "Paro registrado"
+    },
+    {
+     "id": "paro-registrado-mujeres",
+     "nombre": "Paro registrado, mujeres"
+    },
+    {
+     "id": "paro-registrado-hombres",
+     "nombre": "Paro registrado, hombres"
+    },
+    {
+     "id": "paro-registrado-menores-25",
+     "nombre": "Paro registrado de menores de 25 años"
+    },
+    {
+     "id": "paro-registrado-servicios",
+     "nombre": "Paro registrado en los servicios"
+    },
+    {
+     "id": "paro-registrado-industria",
+     "nombre": "Paro registrado en la industria"
+    },
+    {
+     "id": "paro-registrado-construccion",
+     "nombre": "Paro registrado en la construcción"
+    },
+    {
+     "id": "paro-registrado-agricultura",
+     "nombre": "Paro registrado en la agricultura"
+    },
+    {
+     "id": "paro-registrado-sin-empleo-anterior",
+     "nombre": "Parados registrados sin empleo anterior"
+    }
+   ],
+   "fecha_estimada": true,
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "nota": "El SEPE cuelga sus tablas unas horas después de la nota de prensa; la web lo recoge en cuanto están.",
+   "calendario_oficial": "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=paro-registrado"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "09:00",
+   "que_se_publica": "Afiliación a la Seguridad Social",
+   "periodo": "diciembre de 2026",
+   "organismo": "Seguridad Social",
+   "indicadores": [
+    {
+     "id": "afiliados-ss",
+     "nombre": "Afiliados a la Seguridad Social"
+    },
+    {
+     "id": "afiliados-mujeres",
+     "nombre": "Mujeres afiliadas a la Seguridad Social"
+    },
+    {
+     "id": "afiliados-extranjeros",
+     "nombre": "Afiliados extranjeros a la Seguridad Social"
+    },
+    {
+     "id": "afiliados-temporales",
+     "nombre": "Afiliados con contrato temporal"
+    },
+    {
+     "id": "afiliados-temporales-pct",
+     "nombre": "Afiliados con contrato temporal (% del Régimen General)"
+    },
+    {
+     "id": "afiliados-empleados-hogar",
+     "nombre": "Empleados de hogar afiliados a la Seguridad Social"
+    },
+    {
+     "id": "afiliados-agrario",
+     "nombre": "Asalariados del campo afiliados a la Seguridad Social"
+    },
+    {
+     "id": "cuidadores-no-profesionales",
+     "nombre": "Cuidadores familiares de dependientes que cotizan a la Seguridad Social"
+    }
+   ],
+   "fecha_estimada": true,
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8",
+   "avisame": "https://comovaespana.es/avisos/?tema=afiliacion-a-la-seguridad-social"
+  }
+ ],
+ "avisos": "Cualquiera puede pedir que se le avise cuando salga una publicación (por correo, en el navegador, por RSS o en su calendario) en https://comovaespana.es/avisos/; el enlace `avisame` de cada una lleva directo a la suya. Allí también se puede seguir un tema entero (empleo, vivienda, sanidad…) o cualquier dato suelto, tenga o no fecha en el calendario (`seguir_este_dato` en `consultar_indicador`), y elegir si llega al momento, en un resumen diario o con el boletín de los lunes.",
+ "hora": "Hora peninsular española.",
+ "calendarios_oficiales": [
+  {
+   "organismo": "Instituto Nacional de Estadística",
+   "url": "https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+  },
+  {
+   "organismo": "Banco de España",
+   "url": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html"
+  },
+  {
+   "organismo": "Servicio Público de Empleo Estatal, datos de avance",
+   "url": "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html"
+  },
+  {
+   "organismo": "Seguridad Social, estadísticas de afiliación",
+   "url": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8"
+  }
+ ],
+ "enlace": "https://comovaespana.es/calendario/",
+ "en_ingles": {
+  "enlace": "https://comovaespana.es/en/calendar/"
+ },
+ "otras_lenguas": {
+  "ca": {
+   "enlace": "https://comovaespana.es/ca/calendari/"
+  },
+  "gl": {
+   "enlace": "https://comovaespana.es/gl/calendario/"
+  },
+  "eu": {
+   "enlace": "https://comovaespana.es/eu/egutegia/"
+  }
+ },
+ "como_citar": "Calendario de publicaciones de los organismos oficiales, vía ¿Cómo va España? (https://comovaespana.es/calendario/).",
+ "nota_fechas_estimadas": "Las marcadas con `fecha_estimada` no salen de un calendario oficial: se calculan con la regla habitual de ese organismo."
+}

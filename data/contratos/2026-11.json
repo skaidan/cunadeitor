@@ -32,13 +32,13 @@
    },
    {
     "ano": 2026,
-    "total": 69899,
+    "total": 69934,
     "estatales": 2051,
-    "autonomicas": 14537,
-    "locales": 50927
+    "autonomicas": 14552,
+    "locales": 50946
    }
   ],
-  "recogido": "2026-12-22"
+  "recogido": "2026-12-23"
  },
  "doce_meses": {
   "periodo": "de diciembre de 2025 a noviembre de 2026",
@@ -254,7 +254,7 @@
    "enlace": "https://comovaespana.es/contratos-subvenciones/#doce-meses",
    "como_citar": "Contratación pública, de diciembre de 2025 a noviembre de 2026. Fuente: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos), vía ¿Cómo va España? (https://comovaespana.es/contratos-subvenciones/#doce-meses)."
   },
-  "recogido": "2026-12-22"
+  "recogido": "2026-12-23"
  },
  "mayores": {
   "periodo": "de diciembre de 2025 a noviembre de 2026",
@@ -447,7 +447,7 @@
     "url": "https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx"
    }
   },
-  "recogido": "2026-12-22"
+  "recogido": "2026-12-23"
  },
  "concesiones": {
   "concesiones": [
@@ -659,7 +659,7 @@
    },
    "aviso_legal": "https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal"
   },
-  "recogido": "2026-12-22"
+  "recogido": "2026-12-23"
  },
  "beneficiarios": {
   "ano": 2026,
@@ -773,6 +773,6 @@
    "aviso_legal": "https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal",
    "como_citar": "Subvenciones públicas. Fuente: Ministerio de Hacienda, Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas, vía ¿Cómo va España? (https://comovaespana.es/contratos-subvenciones/)."
   },
-  "recogido": "2026-12-22"
+  "recogido": "2026-12-23"
  }
 }
