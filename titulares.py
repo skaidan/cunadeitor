@@ -4,7 +4,8 @@
   python3 titulares.py              recoge titulares_de_prensa por tema y por palabra (CONSULTAS), guarda los candidatos con cifras y regenera la página
   python3 titulares.py --pendientes lista los candidatos sin extracción (lo que lee la sesión)
   python3 titulares.py --extraer F  fusiona en data/titulares/extraccion/ un mapa id -> {cifras, motivo} (sin pisar ids ya extraídos)
-  python3 titulares.py --verificar  pasa por comprobar_cifras las extracciones sin verificar (fijado por id)
+  python3 titulares.py --verificar  pasa por comprobar_cifras las extracciones sin verificar (fijado por id) y anota los fallos en el bloque «verificacion» de estado.json;
+                                    lo hace el workflow diario (la tarea en la nube no llega a comovaespana.es: su proxy da un 403)
 Código de salida 1 si fallan las peticiones. Ver «Verificar titulares» en CLAUDE.md.
 """
 import datetime
@@ -35,10 +36,46 @@ MESES = "enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|
 RE_HORA = re.compile(r"\b\d{1,2}:\d{2}\b")
 RE_FECHA = re.compile(rf"\b\d{{1,2}}\s+de\s+(?:{MESES})(?:\s+de\s+\d{{4}})?|\b(?:{MESES})\s+de\s+\d{{4}}|\b\d{{1,4}}/\d{{1,4}}(?:/\d{{2,4}})?\b", re.I)
 RE_ELECCION = re.compile(r"\b\d{1,2}-?N\b")  # «29N», «29-N»
-RE_NO_CIFRA = re.compile(rf"\b\d+\s+años\b|\b(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)\s+\d{{1,2}}\b|\b\d{{1,2}}-\d{{1,2}}\b(?!\s*%)"
-                         r"|\b\d+\s+(?:minutos|segundos)\b|\ba las \d{1,2}\b", re.I)  # edades, «lunes 14», marcadores «2-1», duraciones, horas
+RE_NO_CIFRA = re.compile(rf"\b\d+\s+años\b|\b(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)\s+\d{{1,2}}\b"
+                         r"|\b\d{1,2}\s*[-–—]\s*\d{1,2}\b(?!\s*(?:%|por ciento|millon|euro|€|miles|puntos?\b|mil\b))"
+                         r"|\b\d+\s+(?:minutos|segundos)\b|\ba las \d{1,2}\b", re.I)  # edades, «lunes 14», marcadores «2-1» o «1 – 0» (no «3-4 %»), duraciones, horas
 RE_NUM = re.compile(r"\d[\d.,]*")
 RE_UNIDAD = re.compile(r"%|por ciento|millon|mil millones|miles de|euros?\b|€|\bpuntos?\b|dólares|toneladas|kilómetros|\bbillon", re.I)
+RE_UNIDAD_SIN_PUNTOS = re.compile(RE_UNIDAD.pattern.replace("|\\bpuntos?\\b", ""), re.I)
+# «puntos» de un partido, una clasificación o la bolsa no son una unidad: con este contexto «20 puntos» no cuenta
+RE_DEPORTE = re.compile(r"\b(?:partido|liga|jornada|victoria|derrota|Barça|Real Madrid|Atlético|canastas?|triples|rebotes|ACB|NBA|Euroliga|Champions|Mundial|goles?|clasificación|colista|temporada|equipo|entrenador|Ibex)\b", re.I)
+RE_PUNTOS = re.compile(r"\b\d+(?:[.,]\d+)?\s+puntos?\b", re.I)
+# Cifras con palabras: números sueltos (un, dos… noventa, cien, ciento, doscientos…, medio) y «mil»
+PAL_NUM = (r"(?:un|una|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieciséis|diecisiete|dieciocho|diecinueve|veinte|veinti\w+|treinta|cuarenta|"
+           r"cincuenta|sesenta|setenta|ochenta|noventa|cien|ciento|doscientos|trescientos|cuatrocientos|quinientos|seiscientos|setecientos|ochocientos|novecientos|medio|media)")
+PAL_SECUENCIA = rf"(?:{PAL_NUM}\s+(?:y\s+)?)*"
+# número en palabras con unidad: «un millón», «mil millones», «medio millón», «veinte por ciento»: número con unidad
+RE_PAL_UNIDAD = re.compile(rf"\b{PAL_SECUENCIA}(?:{PAL_NUM}|mil)\s+(?:millón|millones|billón|billones|por\s+ciento)\b", re.I)
+# número en palabras seguido solo de «mil» («dos mil personas»): número sin unidad
+RE_PAL_MIL = re.compile(rf"\b{PAL_SECUENCIA}mil\b", re.I)
+# fracciones: «la mitad de», «un tercio», «dos tercios», «un cuarto», «tres cuartos», «el doble», «el triple», «una de cada cuatro»
+RE_FRACCION = re.compile(rf"\bla\s+mitad\s+de\b|\b(?:un|dos)\s+tercios?\b|\b(?:un|tres)\s+cuartos?\b(?!\s+de\s+(?:hora|final|finales)\b)|\bel\s+(?:doble|triple)\b"
+                         rf"|\b(?:uno|una|1)\s+de\s+cada\s+(?:\d+|{PAL_NUM})\b", re.I)
+
+# Por qué un titular extraído no tiene ninguna cifra comprobable (clave -> texto); el orden es el de la tabla de la página
+CATEGORIAS = {"deporte": "Deporte", "suceso": "Sucesos y tribunales", "empresa": "Empresas y mercados", "gasto_publico": "Presupuestos, ayudas e inversiones públicas",
+              "decision": "Decisiones del Gobierno o de un organismo (tipos, revalorizaciones, plazas)", "encuesta_prevision": "Encuestas, previsiones y promesas",
+              "extranjero": "Fuera de España", "sin_indicador": "Otra cifra sin indicador oficial", "sin_cifra": "Sin cifra (fechas, edades, nombres)"}
+CATEGORIA_DESDE = "23-12-2026"  # fecha desde la que `--extraer` exige `categoria` en las entradas sin cifras; la usa la nota de «Sin clasificar» de la página
+SIN_CLASIFICAR = "sin_clasificar"  # lo extraído antes de existir `categoria`, con un motivo que no encaja en una sola categoría
+PALABRAS_CATEGORIA = {"deporte": ("deport", "resultado deportivo", "liga"),
+                      "suceso": ("suceso", "detenid", "víctim", "herid", "fallec", "judicial", "sentencia", "juicio", "condena", "multa", "tribunal", "fiscalía", "fiscal general"),
+                      "empresa": ("empresa", "bursátil", "bolsa", "ibex", "subasta", "privad"),
+                      "gasto_publico": ("presupuesto", "inversi", "ayuda", "subvenci", "gasto", "licitaci", "contrato"),
+                      "decision": ("tipos del bce", "revaloriz", "decidida por", "plazas"),
+                      "encuesta_prevision": ("encuesta", "previsi", "sondeo", "promesa"),
+                      "extranjero": ("extranjero", "internacional", "en china"),
+                      "sin_cifra": ("sin cifra", "edad", "fecha")}
+
+# Se busca con límite de palabra al principio (las raíces valen como prefijo: «detenid», «inversi») y, en estas palabras completas, también al final
+# (con plural: «edades», «fechas»)
+PALABRAS_COMPLETAS = {"liga", "edad", "fecha", "bolsa", "ibex", "plazas"}
+RE_CATEGORIA = {c: re.compile("|".join(rf"\b{re.escape(p)}" + (r"(?:e?s)?\b" if p in PALABRAS_COMPLETAS else "") for p in palabras)) for c, palabras in PALABRAS_CATEGORIA.items()}
 
 PAGE = pagina.Plantilla(pagina.plantilla('../', 'Titulares', 'Titulares con cifras', '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0). {cita} <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p>',
                                       css='.coincide{color:#060}.no_coincide{color:#a00}.no_comprobable{color:#666}'))
@@ -49,14 +86,22 @@ def id_titular(medio, titular, url):
 
 
 def puntuacion_cifras(titular):
-    """0: sin cifra comprobable (solo años, fechas u horas); 1: algún número; 2: número con unidad (%, millones, euros, puntos…)."""
-    # shortcut: las cifras en letras («dos millones») no cuentan; subir a un reconocedor de números en palabras si hace falta
+    """0: sin cifra comprobable (solo años, fechas, horas, marcadores o puntos deportivos); 1: algún número; 2: número con unidad (%, millones, euros, puntos…).
+    Reconoce también cifras con palabras: «un millón», «mil millones», «medio millón» o «veinte por ciento» son número con unidad (2); «dos mil personas», una fracción
+    («la mitad de», «un tercio», «tres cuartos», «el doble», «el triple», «una de cada cuatro») o «mil» suelto son un número (1), o 2 si hay unidad en otra parte.
+    Si el titular habla de deporte o de bolsa (RE_DEPORTE), «N puntos» se quita y «puntos» no cuenta como unidad."""
+    deporte = bool(RE_DEPORTE.search(titular))
     t = RE_NO_CIFRA.sub(" ", RE_ELECCION.sub(" ", RE_FECHA.sub(" ", RE_HORA.sub(" ", titular))))
+    if deporte:
+        t = RE_PUNTOS.sub(" ", t)
+    unidad = RE_UNIDAD_SIN_PUNTOS if deporte else RE_UNIDAD
     nums = [n.strip(".,") for n in RE_NUM.findall(t)]
     nums = [n for n in nums if n and not (re.fullmatch(r"(19|20)\d{2}", n))]
-    if not nums:
-        return 0
-    return 2 if RE_UNIDAD.search(t) else 1
+    if RE_PAL_UNIDAD.search(t):
+        return 2
+    if nums or RE_PAL_MIL.search(t) or RE_FRACCION.search(t):
+        return 2 if unidad.search(t) else 1
+    return 0
 
 
 def aplanar(r, fecha, consulta=None):
@@ -153,13 +198,33 @@ def validar_entrada(e):
     if "ids" in e and (not isinstance(e["ids"], list) or not all(isinstance(i, str) for i in e["ids"])):
         return "`ids` debe ser una lista de ids"
     if not e["cifras"]:
-        return None if isinstance(e.get("motivo"), str) and e["motivo"].strip() else "sin cifras hace falta `motivo`"
+        if not (isinstance(e.get("motivo"), str) and e["motivo"].strip()):
+            return "sin cifras hace falta `motivo`"
+        if e.get("categoria") not in CATEGORIAS:
+            return f"sin cifras hace falta `categoria`, una de: {', '.join(CATEGORIAS)}"
+        return None
     if len(e["cifras"]) > MAX_CIFRAS_TITULAR:
         return f"hay {len(e['cifras'])} cifras y el máximo es {MAX_CIFRAS_TITULAR} por titular"
     for n, c in enumerate(e["cifras"], 1):
         if p := validar_cifra(c):
             return f"cifra {n}: {p}"
     return None
+
+
+def categoria_de(e):
+    """La categoría de una extracción sin cifras: la explícita; en lo antiguo, la que case con las palabras del `motivo` si es una sola; si no, «sin_indicador»
+    cuando el motivo dice «sin indicador» o «no oficial», y «sin_clasificar» en otro caso (ninguna palabra clave que case, o varias categorías a la vez)."""
+    if e.get("categoria") in CATEGORIAS:
+        return e["categoria"]
+    m = (e.get("motivo") or "").lower()
+    casan = [c for c, r in RE_CATEGORIA.items() if r.search(m)]
+    if len(casan) == 1:
+        return casan[0]
+    if len(casan) == 2 and "extranjero" in casan:  # un suceso o una empresa de fuera: lo que importa es que no es de España
+        return "extranjero"
+    if not casan and ("sin indicador" in m or "no oficial" in m):
+        return "sin_indicador"
+    return SIN_CLASIFICAR
 
 
 def validar_extraccion(m):
@@ -206,9 +271,9 @@ def resumen_cifra(r):
             "explicacion": r.get("explicacion"), "dato": d.get("texto"), "enlace": r.get("enlace")}
 
 
-def verificar(root):
+def verificar(root, motivos=None):
     """comprobar_cifras para cada id extraído con cifras y sin verificar, de 20 en 20 cifras (sin recortar nunca).
-    Un id solo se da por verificado cuando tiene el resultado de todas sus cifras. Devuelve el número de fallos."""
+    Un id solo se da por verificado cuando tiene el resultado de todas sus cifras. Devuelve el número de fallos y, en `motivos` (si se pasa), {«fecha, lote N»: motivo}."""
     fallos = 0
     for f in ficheros(root, "extraccion"):
         fecha = f.stem
@@ -231,6 +296,8 @@ def verificar(root):
                 guardar(ver_path, ver)
             except Exception as e:  # los ids incompletos se reintentan en la siguiente ejecución
                 fallos += 1
+                if motivos is not None:
+                    motivos[f"{fecha}, lote {k // MAX_CIFRAS + 1}"] = motivo(e)
                 print("fallo", fecha, sorted({i for i, _ in lote}), motivo(e), file=sys.stderr)
     return fallos
 
@@ -247,6 +314,46 @@ def recuento_por_medio(cands, verif):
         m["titulares"] += 1
         for x in v["cifras"]:
             m[x["veredicto"] if x["veredicto"] in ("coincide", "no_coincide", "no_comprobable") else "otros"] += 1
+    return out
+
+
+def seccion_no_comprobable(cands, extr, verif):
+    """Por qué no se puede comprobar un titular extraído: recuento por categoría (en el orden de CATEGORIAS y al final «Sin clasificar») con el titular más reciente de ejemplo,
+    y las cifras cotejadas por veredicto. Sin colores ni valorar a los medios."""
+    if not extr:
+        return ""
+    por_id = {c["id"]: c for c in cands}
+    sin = {i: e for i, e in extr.items() if not e["cifras"]}
+    cuenta, ejemplo = defaultdict(int), {}
+    for i, e in sin.items():
+        cat = categoria_de(e)
+        cuenta[cat] += 1
+        c = por_id.get(i)
+        if c and (cat not in ejemplo or (c["fecha"], c["id"]) > (ejemplo[cat]["fecha"], ejemplo[cat]["id"])):
+            ejemplo[cat] = c
+    pct = f"{100 * len(sin) / len(extr):.1f}".replace(".", ",")
+    out = (f'<h2 id="no-comprobable">Lo que no se puede comprobar</h2><p>De {len(extr)} titulares extraídos, {len(sin)} ({pct} %) no tienen ninguna cifra que se pueda cotejar con un indicador oficial.</p>')
+    filas = ""
+    for cat, nombre in [*CATEGORIAS.items(), (SIN_CLASIFICAR, "Sin clasificar")]:
+        if not cuenta[cat]:
+            continue
+        c = ejemplo.get(cat)
+        ej = "—"
+        if c:
+            ej = (f'<a href="{escape(c["url"])}">{escape(c["titular"])}</a>' if (c.get("url") or "").startswith(("http://", "https://")) else escape(c["titular"]))
+        filas += f"<tr><td>{escape(nombre)}</td><td>{cuenta[cat]}</td><td>{ej}</td></tr>"
+    if filas:
+        out += f"<table><tr><th>Categoría</th><th>Titulares</th><th>Ejemplo</th></tr>{filas}</table>"
+    if cuenta[SIN_CLASIFICAR]:
+        out += f"<p>Sin clasificar: extraídos antes de que la categoría fuera obligatoria ({CATEGORIA_DESDE}), con un motivo que mezcla varias razones. Se mantienen así porque el motivo no dice cuál de esas razones corresponde a cada titular.</p>"
+    out += "<p>Sirve para ajustar el filtro que elige los candidatos.</p>"
+    veredictos = defaultdict(int)
+    for v in verif.values():
+        for x in v["cifras"]:
+            veredictos[x.get("veredicto_texto") or x.get("veredicto") or "—"] += 1
+    if veredictos:
+        out += ("<h3>Cifras cotejadas por veredicto</h3><table><tr><th>Veredicto</th><th>Cifras</th></tr>"
+                + "".join(f"<tr><td>{escape(str(k))}</td><td>{n}</td></tr>" for k, n in sorted(veredictos.items(), key=lambda t: (-t[1], str(t[0])))) + "</table>")
     return out
 
 
@@ -271,6 +378,7 @@ def render(cands, extr, verif, cita_medios=""):
             pend[c["fecha"]] += 1
     sin_cifra = sum(1 for e in extr.values() if not e["cifras"])
     por_verificar = sum(1 for i, e in extr.items() if e["cifras"] and i not in verif)
+    no_comp = seccion_no_comprobable(cands, extr, verif)
     texto_pend = ", ".join(f"{escape(f)}: {n}" for f, n in sorted(pend.items(), reverse=True)) or "ninguno"
     body = (f"<h1>Titulares con cifras</h1><p class=\"aviso\">{escape(AVISO)}</p>"
             f"<h2>Recuento por medio</h2>"
@@ -279,6 +387,7 @@ def render(cands, extr, verif, cita_medios=""):
                if rec else "<p>Todavía no hay titulares verificados.</p>")
             + f"<h2>Pendientes</h2><p>Candidatos sin extraer: {sum(pend.values())} (por fecha: {texto_pend}). Extraídos pendientes de verificar: {por_verificar}. "
               f"Titulares sin cifra comprobable: {sin_cifra}.</p>"
+            + no_comp
             + (f"<h2>Titulares verificados</h2><table><tr><th>Fecha</th><th>Titular</th><th>Medio</th><th>Cifra</th><th>Veredicto</th><th>Dato oficial</th><th>Explicación</th></tr>{filas}</table>"
                if filas else ""))
     return PAGE.format(body=body, cita=escape(f"{CITA} {cita_medios}".strip()))
@@ -364,7 +473,9 @@ def main(argv, root=pathlib.Path(".")):
         print(f"{nuevos} extracciones añadidas; rechazadas: {len(rechazadas)}; ids desconocidos: {desconocidos or 'ninguno'}")
         return 1 if rechazadas or desconocidos else 0
     if argv[:1] == ["--verificar"]:
-        fallos = verificar(root)
+        motivos = {}
+        fallos = verificar(root, motivos)
+        anotar(root, "titulares", {"verificacion": motivos})  # sin tocar «recogida»: anotar solo cambia los bloques que recibe
         generar(root)
         return 1 if fallos else 0
     _, fallos = recoger(root, datetime.date.today().isoformat())

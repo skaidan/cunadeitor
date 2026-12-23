@@ -44,6 +44,37 @@ class Filtro(unittest.TestCase):
         self.assertEqual(p("Sin números aquí"), 0)
         self.assertEqual(p("En 2026 se pierden 3 millones de euros"), 2)
 
+    def test_cifras_con_palabras(self):
+        for titular in ("Un millón de personas en paro", "Mil millones para vivienda", "Veinte por ciento más caro", "Medio millón de afiliados"):
+            self.assertEqual(T.puntuacion_cifras(titular), 2, titular)
+        for titular in ("La mitad de los jóvenes no puede emanciparse", "Uno de cada cuatro hogares", "Los precios suben el doble que los salarios",
+                        "Dos mil personas cobran la ayuda", "Un tercio de los hogares", "Tres cuartos de los españoles", "Una de cada 5 viviendas"):
+            self.assertEqual(T.puntuacion_cifras(titular), 1, titular)
+        for titular in ("A mitad de temporada", "Un doble crimen", "Una de las mejores", "Medio ambiente y turismo", "Un cuarto de hora"):
+            self.assertEqual(T.puntuacion_cifras(titular), 0, titular)
+        self.assertEqual(T.puntuacion_cifras("La mitad de los hogares paga el 30 % más"), 2)  # fracción con unidad en otra parte
+        self.assertEqual(T.puntuacion_cifras("Dos mil millones de euros"), 2)
+
+    def test_rangos_con_puntos_y_gana(self):
+        self.assertEqual(T.puntuacion_cifras("La inflación sube 2-3 puntos en un año"), 2)
+        self.assertEqual(T.puntuacion_cifras("El equipo gana 2-1 en casa"), 0)
+        self.assertEqual(T.puntuacion_cifras("La tasa de paro gana 1,5 puntos en el trimestre"), 2)
+        self.assertEqual(T.puntuacion_cifras("El Madrid gana por 20 puntos al Barça"), 0)
+
+    def test_la_bolsa_sola_no_es_deporte(self):
+        self.assertEqual(T.puntuacion_cifras("La Bolsa de Madrid cierra y el IPC sube 3 puntos"), 2)
+        self.assertEqual(T.puntuacion_cifras("El Ibex sube 120 puntos"), 0)
+
+    def test_puntos_deportivos_y_de_bolsa(self):
+        self.assertEqual(T.puntuacion_cifras("El Madrid gana por 20 puntos al Barça"), 0)
+        self.assertEqual(T.puntuacion_cifras("El Ibex sube 120 puntos"), 0)
+        self.assertEqual(T.puntuacion_cifras("Peña Deportiva 1 – 0 CD Alcoyano"), 0)
+        self.assertEqual(T.puntuacion_cifras("El paro baja 2 puntos"), 2)
+        self.assertEqual(T.puntuacion_cifras("El PIB crece 2,5 puntos"), 2)
+        self.assertEqual(T.puntuacion_cifras("Sube un 3-4 % el paro"), 2)
+        self.assertEqual(T.puntuacion_cifras("Entre 5 – 10 millones de euros"), 2)
+        self.assertEqual(T.puntuacion_cifras("El equipo gana 3-1 y marca un 5 % más de goles"), 2)  # otra cifra con unidad sigue contando
+
     def test_id_estable(self):
         self.assertEqual(T.id_titular("M", "t", "https://u"), T.id_titular("Otro", "otro", "https://u"))
         self.assertEqual(T.id_titular("M", "t", None), T.id_titular("M", "t", ""))
@@ -231,25 +262,27 @@ class Datos(unittest.TestCase):
 
     def test_validar_extraccion(self):
         ok = {"cita": "c", "dato": "paro", "valor": 2.5, "unidad": "%", "tipo": "nivel", "matiz": "mas_de"}
-        self.assertEqual(T.validar_extraccion({"a": {"cifras": [ok]}, "b": {"cifras": [], "motivo": "m"}, "c": {"cifras": [{**ok, "tipo": "otra", "valor": None}]}}), {})
+        self.assertEqual(T.validar_extraccion({"a": {"cifras": [ok]}, "b": {"cifras": [], "motivo": "m", "categoria": "deporte"}, "c": {"cifras": [{**ok, "tipo": "otra", "valor": None}]}}), {})
         malas = {"sin_lista": {}, "sin_motivo": {"cifras": []}, "max": {"cifras": [ok] * 6}, "sin_cita": {"cifras": [{**ok, "cita": ""}]},
                  "tipo": {"cifras": [{**ok, "tipo": "x"}]}, "matiz": {"cifras": [{**ok, "matiz": "casi"}]},
                  "valor": {"cifras": [{**ok, "valor": "2"}]}, "bool": {"cifras": [{**ok, "valor": True}]}, "unidad": {"cifras": [{**ok, "unidad": 3}]},
-                 "ids": {"cifras": [], "motivo": "m", "ids": "x"}, "dato": {"cifras": [{**ok, "dato": 5}]}}
+                 "ids": {"cifras": [], "motivo": "m", "categoria": "deporte", "ids": "x"}, "sin_categoria": {"cifras": [], "motivo": "m"}, "categoria_mala": {"cifras": [], "motivo": "m", "categoria": "otra"}, "dato": {"cifras": [{**ok, "dato": 5}]}}
         r = T.validar_extraccion(malas)
         self.assertEqual(set(r), set(malas))
         self.assertIn("máximo es 5", r["max"])
+        self.assertIn("deporte", r["sin_categoria"])  # el error lista las categorías válidas
+        self.assertIn("sin_cifra", r["categoria_mala"])
         self.assertIn("cifra 1", r["valor"])
         self.assertEqual(list(T.validar_extraccion([1])), ["(fichero)"])
 
     def test_extraer_guarda_las_validas_y_sale_con_1(self):
         T.guardar(self.root / "data/titulares/candidatos/2026-12-10.json", [cand("a", "Sube un 5 %"), cand("b", "Sube 5 %", medio="N"), cand("c", "x 3 %")])
         tanda = self.root / "t.json"
-        tanda.write_text(json.dumps({"a": {"cifras": [], "motivo": "m", "ids": ["b"]}, "c": {"cifras": [{"cita": "x"}]}}))
+        tanda.write_text(json.dumps({"a": {"cifras": [], "motivo": "m", "categoria": "deporte", "ids": ["b"]}, "c": {"cifras": [{"cita": "x"}]}}))
         with mock.patch("sys.stderr"), mock.patch("builtins.print"):
             self.assertEqual(T.main(["--extraer", str(tanda)], self.root), 1)
         guardado = T.cargar_mapa(self.root, "extraccion")
-        self.assertEqual(guardado, {"a": {"cifras": [], "motivo": "m"}, "b": {"cifras": [], "motivo": "m"}})  # `ids` aplicado y quitado
+        self.assertEqual(guardado, {"a": {"cifras": [], "motivo": "m", "categoria": "deporte"}, "b": {"cifras": [], "motivo": "m", "categoria": "deporte"}})  # `ids` aplicado y quitado
 
     def test_pendientes_agrupa_por_noticia(self):
         cs = [cand("a", "T1 5 %", medio="A"), cand("b", "T2 5 %", medio="B"), cand("c", "Otra 4 %")]
@@ -313,7 +346,93 @@ class Datos(unittest.TestCase):
         self.assertEqual(T.cargar_mapa(self.root, "verificados"), {})
 
 
+    def test_verificar_anota_los_fallos_sin_borrar_la_recogida(self):
+        T.guardar(self.root / "data/titulares/extraccion/2026-12-10.json", {"a": {"cifras": [cifra()]}})
+        T.anotar(self.root, "titulares", {"recogida": {"consulta x": "fallo viejo"}}, T.datetime.date(2026, 12, 10))
+        with mock.patch("titulares.call_tool", side_effect=RuntimeError("HTTP Error 403: Forbidden")), mock.patch("sys.stderr"):
+            self.assertEqual(T.main(["--verificar"], self.root), 1)
+        b = T.leer(self.root / "data" / "estado.json")["scripts"]["titulares"]
+        self.assertEqual(b["recogida"]["fallos"], {"consulta x": "fallo viejo"})
+        self.assertEqual(b["verificacion"]["n_fallos"], 1)
+        self.assertIn("403", b["verificacion"]["fallos"]["2026-12-10, lote 1"])
+        with mock.patch("titulares.call_tool", return_value=respuesta(["coincide"])):
+            self.assertEqual(T.main(["--verificar"], self.root), 0)
+        self.assertEqual(T.leer(self.root / "data" / "estado.json")["scripts"]["titulares"]["verificacion"]["n_fallos"], 0)
+
+    def test_estado_muestra_el_bloque_de_verificacion(self):
+        import estado
+        self.assertIn("verificacion", estado.BLOQUES["titulares"])
+
+    def test_lo_ya_guardado_sin_categoria_no_se_revalida(self):
+        T.guardar(self.root / "data/titulares/candidatos/2026-12-10.json", [cand("a", "Sube un 5 %"), cand("b", "Sube 6 %")])
+        T.guardar(self.root / "data/titulares/extraccion/2026-12-10.json", {"a": {"cifras": [], "motivo": "antiguo"}})
+        self.assertEqual(T.extraer(self.root, {"b": {"cifras": [], "motivo": "m", "categoria": "suceso"}}), (1, []))
+        self.assertEqual(T.cargar_mapa(self.root, "extraccion")["a"], {"cifras": [], "motivo": "antiguo"})
+
+
+class Categorias(unittest.TestCase):
+    def test_explicita(self):
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "resultado deportivo", "categoria": "empresa"}), "empresa")
+
+    def test_un_solo_match(self):
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "Resultado deportivo"}), "deporte")
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "Detenidos en una operación"}), "suceso")
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "encuesta de un medio"}), "encuesta_prevision")
+
+    def test_limite_de_palabra(self):
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "sociedad de consumo sin indicador"}), "sin_indicador")
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "obligación fiscal de la empresa"}), "empresa")
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "edad de una persona"}), "sin_cifra")
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "en la ciudad"}), "sin_clasificar")
+
+    def test_extranjero_gana_a_otra_categoria(self):
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "suceso (víctimas de un terremoto en China)"}), "extranjero")
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "suceso y empresa en China"}), "sin_clasificar")  # extranjero y dos más: no se decide
+
+    def test_palabras_completas_con_plural(self):
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "edades de la población"}), "sin_cifra")
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "fechas"}), "sin_cifra")
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "sociedades y ciudades"}), "sin_clasificar")
+
+    def test_varios_matches_sin_clasificar(self):
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "encuesta y resultado deportivo"}), "sin_clasificar")
+
+    def test_sin_indicador_y_sin_nada(self):
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "cifra sin indicador oficial"}), "sin_indicador")
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "dato no oficial"}), "sin_indicador")
+        self.assertEqual(T.categoria_de({"cifras": [], "motivo": "porque sí"}), "sin_clasificar")
+        self.assertEqual(T.categoria_de({"cifras": []}), "sin_clasificar")
+
+    def test_categorias_en_orden(self):
+        self.assertEqual(list(T.CATEGORIAS)[:3], ["deporte", "suceso", "empresa"])
+        self.assertEqual(T.CATEGORIAS["deporte"], "Deporte")
+
+
 class Pagina(unittest.TestCase):
+    def test_seccion_no_comprobable(self):
+        cands = [cand("a", "Gana el equipo", fecha="2026-12-09", url="https://x/a"), cand("b", "Otro partido <b>", fecha="2026-12-11", url="javascript:x"),
+                 cand("c", "Multa a una empresa", fecha="2026-12-10"), cand("d", "Cifra rara", fecha="2026-12-10"), cand("e", "Sube un 5 %", fecha="2026-12-10")]
+        extr = {"a": {"cifras": [], "motivo": "x", "categoria": "deporte"}, "b": {"cifras": [], "motivo": "x", "categoria": "deporte"},
+                "c": {"cifras": [], "motivo": "multa y empresa"}, "d": {"cifras": [], "motivo": "cifra sin indicador oficial"}, "e": {"cifras": [cifra()]}}
+        html = T.render(cands, extr, {"e": {"cifras": [resumen("coincide"), resumen("coincide"), resumen("no_coincide")]}})
+        self.assertIn('<h2 id="no-comprobable">Lo que no se puede comprobar</h2>', html)
+        self.assertIn("De 5 titulares extraídos, 4 (80,0 %) no tienen ninguna cifra que se pueda cotejar con un indicador oficial.", html)
+        self.assertLess(html.index("Pendientes"), html.index("no-comprobable"))
+        self.assertLess(html.index("<td>Deporte</td>"), html.index("<td>Otra cifra sin indicador oficial</td>"))
+        self.assertLess(html.index("<td>Otra cifra sin indicador oficial</td>"), html.index("<td>Sin clasificar</td>"))
+        self.assertIn("<td>Deporte</td><td>2</td><td>Otro partido &lt;b&gt;</td>", html)  # el ejemplo es el más reciente y no se enlaza si no es http(s)
+        self.assertNotIn("Sucesos y tribunales</td>", html)  # sin filas a cero
+        self.assertIn("Sin clasificar: extraídos antes de que la categoría fuera obligatoria (23-12-2026), con un motivo que mezcla varias razones. Se mantienen así porque el motivo no dice cuál de esas razones corresponde a cada titular.", html)
+        self.assertIn("Sirve para ajustar el filtro que elige los candidatos.", html)
+        self.assertIn("<td>coincide</td><td>2</td></tr><tr><td>no_coincide</td><td>1</td>", html)  # por orden de número
+
+    def test_ejemplo_con_enlace(self):
+        html = T.render([cand("a", "Gana el equipo", url="https://x/a")], {"a": {"cifras": [], "motivo": "m", "categoria": "deporte"}}, {})
+        self.assertIn('<a href="https://x/a">Gana el equipo</a>', html)
+
+    def test_sin_extracciones_no_hay_seccion(self):
+        self.assertNotIn("no-comprobable", T.render([], {}, {}))
+
     def test_recuento_y_escapado(self):
         cands = [cand("a", "Sube <b>5 %", medio="A<"), cand("b", "Baja 3 %", medio="A<"), cand("c", "Otro 2 %", medio="B", orient=None), cand("d", "Pend 1 %")]
         extr = {"a": {"cifras": [cifra()]}, "b": {"cifras": [cifra()]}, "c": {"cifras": [cifra()]}}

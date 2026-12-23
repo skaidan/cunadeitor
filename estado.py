@@ -31,7 +31,7 @@ BLOQUES = {
                     "balance_base": "Balance por territorio: base", "balance_hoy": "Balance por territorio: hoy",
                     "politica_xv": "Política XV", "politica_hoy": "Política: hoy", "contexto": "Contexto de la XV legislatura"},
     "memoria": {"series_base": "Series de la base", "encuestas": "Encuestas", "previsiones": "Previsiones"},
-    "titulares": {"recogida": "Recogida de titulares"},
+    "titulares": {"recogida": "Recogida de titulares", "verificacion": "Verificación de titulares"},
     "oficial": {"boe": "BOE diario", "parametros_base": "Parámetros oficiales: base", "parametros": "Parámetros oficiales: copia diaria"},
     "bolsillo": {"hogares": "Inflación por tipo de hogar", "comunidades": "Inflación por comunidad", "vida": "Lo que ha subido la vida",
                  "sueldo": "Salario mínimo frente a precios", "vivienda": "Vivienda (cotejo con la calculadora)"},

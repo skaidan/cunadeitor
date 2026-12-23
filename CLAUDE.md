@@ -76,17 +76,26 @@ La recogida diaria (`titulares.py` en el workflow) deja candidatos con cifras en
    ]}
    ```
 
-   Entrada sin nada comprobable: `"f6e5d4c3b2a1": {"cifras": [], "motivo": "resultado deportivo"}`.
+   Entrada sin nada comprobable: `"f6e5d4c3b2a1": {"cifras": [], "motivo": "resultado deportivo", "categoria": "deporte"}`. Sin cifras, `motivo` y `categoria` son obligatorios y `categoria` es una de estas claves:
+   - `deporte`: resultados, fichajes, clasificaciones.
+   - `suceso`: sucesos y tribunales (detenidos, víctimas, sentencias, multas).
+   - `empresa`: empresas y mercados (cifras de una empresa, bolsa, subastas).
+   - `gasto_publico`: presupuestos, ayudas e inversiones públicas.
+   - `decision`: decisiones del Gobierno o de un organismo (tipos, revalorizaciones, plazas).
+   - `encuesta_prevision`: encuestas, previsiones y promesas.
+   - `extranjero`: cifras de fuera de España.
+   - `sin_indicador`: otra cifra sin indicador oficial.
+   - `sin_cifra`: sin cifra (fechas, edades, nombres).
 
    Reglas de la entrada:
    - Cada cifra: `cita` (literal del titular) y `dato` (indicador) en texto; `tipo` es `nivel`, `variacion` u `otra`; `valor` numérico (solo con `otra` puede faltar); `unidad` en texto; `matiz` opcional (`exacta`, `mas_de`, `menos_de`, `aproximada`). Si aplican, `sentido` (`sube`/`baja`), `desde` («hace un año», «2019»), `lugar` y `tipo_lugar` (`municipio`, `comunidad`…). Máximo 5 cifras por titular.
    - Si dudas de cuál es el indicador, búscalo con `buscar_indicadores` y usa su nombre en `dato`; si no hay ninguno, la cifra no es comprobable.
    - Comprobable: una cifra sobre España (o una comunidad, provincia o municipio) que corresponda a un indicador oficial: paro, inflación, PIB, deuda, precios, población, pensiones, salarios…
    - No comprobable (`cifras: []` y un `motivo` corto): resultados deportivos, cifras de una empresa o de un suceso (detenidos, víctimas, aforos), encuestas, previsiones, opiniones, comarcas.
-   - Copia la cifra tal como se dice; no la corrijas ni la completes.
+   - Copia la cifra tal como se dice; no la corrijas ni la completes. **Una cifra dicha con palabras se pasa a número en `valor` y la `cita` queda literal**: «un millón» → `valor: 1`, `unidad: "millones"`; «la mitad» → `valor: 50`, `unidad: "%"`.
    - Los titulares de un grupo suelen decir lo mismo: añade `"ids": ["id2", "id3"]` a la entrada para aplicar la misma extracción a esos titulares. **Si los titulares de un grupo dicen cifras distintas, extráelos por separado.**
    - Si `--extraer` sale con 1, lee el error de stderr, corrige **solo las entradas rechazadas** (las válidas ya están guardadas) y vuelve a ejecutarlo con un JSON que contenga solo esas.
-4. `python3 titulares.py --verificar`. Pide `comprobar_cifras` solo para lo que no está verificado y regenera `site/titulares/`. Si sale con 1, anota los fallos de stderr: los ids fallidos se reintentan en la siguiente ejecución, pero **lo ya verificado se sube igualmente**.
+4. `python3 titulares.py --verificar`. Pide `comprobar_cifras` solo para lo que no está verificado, regenera `site/titulares/` y anota los fallos en el bloque «verificacion» de `data/estado.json`. **En la tarea en la nube falla con un 403 o sin red (su proxy bloquea comovaespana.es): es lo esperado.** Actions verifica al recibir el push (paso `titulares.py --verificar` del workflow). Sigue con los tests y el commit. Si sale con 1 en otro entorno, anota los fallos de stderr: los ids fallidos se reintentan en la siguiente ejecución, pero **lo ya verificado se sube igualmente**.
 5. Ejecuta los tests: `python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial test_semanal test_buscador test_feed_territorios test_bolsillo test_afondo test_contrato test_erratas test_pagina test_votaciones test_calendario test_informes test_presupuestos test_contratos test_presidentes test_europeo`. Si fallan, **no hagas commit ni push**: informa y termina.
 6. Commit solo si `git status --porcelain data/titulares` muestra cambios. Primero la identidad: `git config user.name skaidan` y `git config user.email 12232701+skaidan@users.noreply.github.com` (ya es la identidad pública de los commits del repo); después `git add data/titulares` (explícito) y `git commit -m "Titulares AAAA-MM-DD"`, sin mencionar a Claude ni poner `Co-Authored-By`.
 7. `git push` a main. Si falla, `git pull --rebase` y otro push, **como máximo 2 reintentos**. Si hay conflicto: `git rebase --abort`, termina sin push e informa del problema (los datos quedan para la siguiente ejecución).

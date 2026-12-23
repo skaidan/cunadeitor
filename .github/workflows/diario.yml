@@ -74,6 +74,11 @@ jobs:
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 titulares.py
 
+      - name: titulares.py --verificar
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        continue-on-error: true
+        run: python3 titulares.py --verificar
+
       - name: erratas.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 erratas.py
