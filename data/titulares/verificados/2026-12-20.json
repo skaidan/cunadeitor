@@ -1,0 +1,15 @@
+{
+ "baf7a49ea653": {
+  "cifras": [
+   {
+    "cita": "la comida un 8,7% más cara que hace un año",
+    "veredicto": "no_coincide",
+    "veredicto_texto": "No coincide",
+    "explicacion": "Edición archivada al 20 de diciembre de 2026. «IPC por subgrupos: alimentos»: el último dato publicado es 2,2 % (noviembre de 2026) y el texto dice 8,7 %. La diferencia es de 6,5 puntos. Tampoco es la cifra de los periodos inmediatamente anteriores ni la de un año antes.",
+    "dato": "2,2 % (noviembre de 2026)",
+    "enlace": "https://comovaespana.es/indicador/ipc-subgrupo-alimentos/"
+   }
+  ],
+  "verificado_el": "2026-12-23"
+ }
+}

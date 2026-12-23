@@ -89,5 +89,15 @@
    "https://comovaespana.es/indicador/precio-vivienda/",
    "https://comovaespana.es/indicador/euribor-12m/"
   ]
+ },
+ "https://www.airef.es/es/noticias/la-airef-preve-que-la-reduccion-de-la-deuda-publica-pierda-impulso-ante-la-moderacion-del-crecimiento-y-el-encarecimiento-de-la-financiacion/": {
+  "organismo": "AIReF",
+  "informe": "La AIReF prevé que la reducción de la deuda pública pierda impulso ante la moderación del crecimiento y el encarecimiento de la financiación",
+  "visto": "2026-12-23T10:51:51Z",
+  "datos_relacionados": [
+   "https://comovaespana.es/indicador/deuda-pib/",
+   "https://comovaespana.es/indicador/intereses-deuda-pib/",
+   "https://comovaespana.es/indicador/deuda-comunidades-pib/"
+  ]
  }
 }

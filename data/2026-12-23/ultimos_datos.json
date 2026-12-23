@@ -1,17 +1,74 @@
 {
  "ultimos_dias": 7,
  "informe_de_ultima_hora": {
-  "titulo": "La AIReF evalúa sus previsiones: el PIB creció un 2,8 % en 2025 y el déficit fue menor de lo previsto",
+  "titulo": "La AIReF prevé que la deuda pública baje al 95,4 % del PIB en 2031, aunque cada vez más despacio",
   "organismo": "AIReF",
-  "publicado": "2026-12-22T10:31:12Z",
-  "entradilla": "La Autoridad Independiente de Responsabilidad Fiscal (AIReF) ha publicado la quinta evaluación de sus propias previsiones macroeconómicas y fiscales. El documento compara lo que previó con los datos reales y ahora incluye el año 2025.",
-  "enlace": "https://comovaespana.es/informes/2026-12-22-la-airef-evalua-sus-previsiones-el-pib-crecio-un-2-8-en-2025-y-el/",
-  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-22-la-airef-evalua-sus-previsiones-el-pib-crecio-un-2-8-en-2025-y-el\"` da el texto entero, sus gráficas y las series oficiales de contexto.",
+  "publicado": "2026-12-23T10:51:51Z",
+  "entradilla": "La Autoridad Independiente de Responsabilidad Fiscal (AIReF) ha publicado una nueva edición de su Observatorio de Deuda. El informe repasa cómo ha evolucionado la deuda pública, cómo están los mercados donde se financia el Estado y qué puede pasar con la deuda del país y de las comunidades autónomas en los próximos años.",
+  "enlace": "https://comovaespana.es/informes/2026-12-23-la-airef-preve-que-la-deuda-publica-baje-al-95-4-del-pib-en-2031/",
+  "como_seguir": "`informes_de_organismos` con `articulo: \"2026-12-23-la-airef-preve-que-la-deuda-publica-baje-al-95-4-del-pib-en-2031\"` da el texto entero, sus gráficas y las series oficiales de contexto.",
   "nota": "Resumen propio del informe de su organismo; sus conclusiones no son estadísticas oficiales de la web."
  },
  "lo_nuevo_en_la_web": {
   "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
   "publicaciones": [
+   {
+    "que_se_publico": "INE",
+    "periodo": "noviembre de 2026",
+    "llego_a_la_web": "2026-12-23, 11:33 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "precios-industriales",
+      "nombre": "Precios industriales, variación anual",
+      "ultimo_dato": "19,6 % (noviembre de 2026, provisional)",
+      "en_un_anio": "Sube 22,1 puntos en un año",
+      "fuente": "INE, Índices de Precios Industriales",
+      "enlace": "https://comovaespana.es/indicador/precios-industriales/"
+     },
+     {
+      "id": "precios-industriales-consumo",
+      "nombre": "Precios industriales de los bienes de consumo, variación anual",
+      "ultimo_dato": "-0,2 % (noviembre de 2026, provisional)",
+      "unidad": "%",
+      "que_mide": "Cuánto han cambiado en un año los precios a los que la industria vende en España de los bienes de consumo, en fábrica y sin impuestos, según el Índice de Precios Industriales del INE: alimentos, bebidas, ropa, medicamentos, muebles o electrodomésticos.",
+      "fuente": "INE, Índices de Precios Industriales",
+      "enlace": "https://comovaespana.es/indicador/precios-industriales-consumo/"
+     },
+     {
+      "id": "precios-industriales-alimentacion",
+      "nombre": "Precios industriales: alimentación, variación anual",
+      "ultimo_dato": "-0,2 % (noviembre de 2026, provisional)",
+      "unidad": "%",
+      "que_mide": "Cuánto han cambiado en un año los precios a los que vende en España la rama «alimentación», en fábrica y sin impuestos, según los Índices de Precios Industriales del INE (mercado interior).",
+      "fuente": "INE, Índices de Precios Industriales",
+      "enlace": "https://comovaespana.es/indicador/precios-industriales-alimentacion/"
+     },
+     {
+      "id": "precios-industriales-bebidas",
+      "nombre": "Precios industriales: bebidas, variación anual",
+      "ultimo_dato": "1,3 % (noviembre de 2026, provisional)",
+      "unidad": "%",
+      "que_mide": "Cuánto han cambiado en un año los precios a los que vende en España la rama «bebidas», en fábrica y sin impuestos, según los Índices de Precios Industriales del INE (mercado interior).",
+      "contexto_historico": "Es el dato más bajo desde diciembre de 2021, cuando fue de 0,9 %.",
+      "fuente": "INE, Índices de Precios Industriales",
+      "enlace": "https://comovaespana.es/indicador/precios-industriales-bebidas/"
+     }
+    ],
+    "otros_indicadores": [
+     "precios-industriales-textil",
+     "precios-industriales-confeccion",
+     "precios-industriales-cuero-calzado",
+     "precios-industriales-papel",
+     "precios-industriales-artes-graficas",
+     "precios-industriales-refino",
+     "precios-industriales-quimica",
+     "precios-industriales-farmaceutica",
+     "precios-industriales-caucho-plasticos",
+     "precios-industriales-metalurgia",
+     "precios-industriales-productos-metalicos",
+     "precios-industriales-informatica-electronica"
+    ]
+   },
    {
     "que_se_publico": "Deuda externa",
     "periodo": "tercer trimestre de 2026",
@@ -1034,7 +1091,7 @@
  ],
  "nota": "Hubo 17 publicaciones: se muestran las 15 más recientes.",
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-23T09:16:53.800Z",
+ "datos_actualizados": "2026-12-23T10:31:26.875Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."

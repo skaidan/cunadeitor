@@ -1,0 +1,54 @@
+{
+ "730ecbe506a6": {
+  "cifras": [
+   {
+    "cita": "Las hipotecas se desploman un 19,6% en octubre",
+    "veredicto": "coincide",
+    "veredicto_texto": "Coincide",
+    "explicacion": "Edición archivada al 18 de diciembre de 2026. «Hipotecas sobre viviendas»: de 51.801 hipotecas (octubre de 2025) a 41.626 hipotecas (octubre de 2026) hay −19,6 %, que es lo que dice el texto (19,6 %).",
+    "dato": "41.626 hipotecas (octubre de 2026)",
+    "enlace": "https://comovaespana.es/indicador/hipotecas-vivienda/"
+   }
+  ],
+  "verificado_el": "2026-12-23"
+ },
+ "62547122d3fa": {
+  "cifras": [
+   {
+    "cita": "Las hipotecas se desploman un 19,6% en octubre",
+    "veredicto": "coincide",
+    "veredicto_texto": "Coincide",
+    "explicacion": "Edición archivada al 18 de diciembre de 2026. «Hipotecas sobre viviendas»: de 51.801 hipotecas (octubre de 2025) a 41.626 hipotecas (octubre de 2026) hay −19,6 %, que es lo que dice el texto (19,6 %).",
+    "dato": "41.626 hipotecas (octubre de 2026)",
+    "enlace": "https://comovaespana.es/indicador/hipotecas-vivienda/"
+   }
+  ],
+  "verificado_el": "2026-12-23"
+ },
+ "072532073bfe": {
+  "cifras": [
+   {
+    "cita": "La deuda se modera en octubre al 98,9% del PIB",
+    "veredicto": "no_coincide",
+    "veredicto_texto": "No coincide",
+    "explicacion": "Edición archivada al 18 de diciembre de 2026. «Deuda pública»: el último dato publicado es 100,3 % del PIB (tercer trimestre de 2026) y el texto dice 98,9 % del PIB. La diferencia es de 1,4 puntos. Tampoco es la cifra de los periodos inmediatamente anteriores ni la de un año antes.",
+    "dato": "100,3 % del PIB (tercer trimestre de 2026)",
+    "enlace": "https://comovaespana.es/indicador/deuda-pib/"
+   }
+  ],
+  "verificado_el": "2026-12-23"
+ },
+ "ce9a8d90b118": {
+  "cifras": [
+   {
+    "cita": "La deuda se modera en octubre al 98,9% del PIB",
+    "veredicto": "no_coincide",
+    "veredicto_texto": "No coincide",
+    "explicacion": "Edición archivada al 18 de diciembre de 2026. «Deuda pública»: el último dato publicado es 100,3 % del PIB (tercer trimestre de 2026) y el texto dice 98,9 % del PIB. La diferencia es de 1,4 puntos. Tampoco es la cifra de los periodos inmediatamente anteriores ni la de un año antes.",
+    "dato": "100,3 % del PIB (tercer trimestre de 2026)",
+    "enlace": "https://comovaespana.es/indicador/deuda-pib/"
+   }
+  ],
+  "verificado_el": "2026-12-23"
+ }
+}

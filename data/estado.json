@@ -153,11 +153,15 @@
   "titulares": {
    "recogida": {
     "ultima_ejecucion": "2026-12-23",
-    "ultima_sin_fallos": "2026-12-22",
-    "n_fallos": 1,
-    "fallos": {
-     "consulta PIB": "No se ha podido validar el contenido. Consulta un dato concreto, sin incluir claves ni instrucciones para el asistente."
-    }
+    "ultima_sin_fallos": "2026-12-23",
+    "n_fallos": 0,
+    "fallos": {}
+   },
+   "verificacion": {
+    "ultima_ejecucion": "2026-12-23",
+    "ultima_sin_fallos": "2026-12-23",
+    "n_fallos": 0,
+    "fallos": {}
    }
   },
   "bolsillo": {

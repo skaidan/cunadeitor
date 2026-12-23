@@ -1,0 +1,54 @@
+{
+ "eeac75b80d0a": {
+  "cifras": [
+   {
+    "cita": "subida de las pensiones al 3,5%",
+    "veredicto": "no_comparable",
+    "veredicto_texto": "No comparable",
+    "explicacion": "Edición archivada al 22 de diciembre de 2026. «Pensión media»: el texto no dice respecto a cuándo cambia. Con el último dato, 1.379,05 €/mes (noviembre de 2026): respecto a un año antes (noviembre de 2025), +4,74 %; respecto a el periodo anterior (octubre de 2026), +0,21 %. Ninguna de las dos lecturas da 3,5 %; pasa `desde` si el texto lo dice.",
+    "dato": "1.379,05 €/mes (noviembre de 2026)",
+    "enlace": "https://comovaespana.es/indicador/pension-media/"
+   }
+  ],
+  "verificado_el": "2026-12-23"
+ },
+ "b84d948651bc": {
+  "cifras": [
+   {
+    "cita": "subida del 3,5% de pensiones",
+    "veredicto": "no_comparable",
+    "veredicto_texto": "No comparable",
+    "explicacion": "Edición archivada al 22 de diciembre de 2026. «Pensión media»: el texto no dice respecto a cuándo cambia. Con el último dato, 1.379,05 €/mes (noviembre de 2026): respecto a un año antes (noviembre de 2025), +4,74 %; respecto a el periodo anterior (octubre de 2026), +0,21 %. Ninguna de las dos lecturas da 3,5 %; pasa `desde` si el texto lo dice.",
+    "dato": "1.379,05 €/mes (noviembre de 2026)",
+    "enlace": "https://comovaespana.es/indicador/pension-media/"
+   }
+  ],
+  "verificado_el": "2026-12-23"
+ },
+ "c376fb1f471f": {
+  "cifras": [
+   {
+    "cita": "Las pernoctaciones hoteleras bajan un 4,1% en noviembre",
+    "veredicto": "coincide",
+    "veredicto_texto": "Coincide",
+    "explicacion": "Edición archivada al 22 de diciembre de 2026. «Noches en hoteles»: de 20.220.436 pernoctaciones (noviembre de 2025) a 19.395.488 pernoctaciones (noviembre de 2026) hay −4,08 %, que es lo que dice el texto (4,1 %).",
+    "dato": "19.395.488 pernoctaciones (noviembre de 2026)",
+    "enlace": "https://comovaespana.es/indicador/pernoctaciones-hoteleras/"
+   }
+  ],
+  "verificado_el": "2026-12-23"
+ },
+ "897dff6f69b2": {
+  "cifras": [
+   {
+    "cita": "Las pernoctaciones hoteleras bajan un 4,1% en noviembre",
+    "veredicto": "coincide",
+    "veredicto_texto": "Coincide",
+    "explicacion": "Edición archivada al 22 de diciembre de 2026. «Noches en hoteles»: de 20.220.436 pernoctaciones (noviembre de 2025) a 19.395.488 pernoctaciones (noviembre de 2026) hay −4,08 %, que es lo que dice el texto (4,1 %).",
+    "dato": "19.395.488 pernoctaciones (noviembre de 2026)",
+    "enlace": "https://comovaespana.es/indicador/pernoctaciones-hoteleras/"
+   }
+  ],
+  "verificado_el": "2026-12-23"
+ }
+}
