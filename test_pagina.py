@@ -208,6 +208,14 @@ class Paginas(unittest.TestCase):
         cls.root = pathlib.Path(cls.tmp.name)
         for d in ("data", "declaraciones", "resultados", "promesas"):
             shutil.copytree(RAIZ / d, cls.root / d)
+        import elecciones, test_elecciones
+        ine = json.loads((cls.root / "data/legislatura/municipios.json").read_text(encoding="utf-8"))[0]["codigo_ine"]
+        cls.ine = ine
+        (cls.root / "data/elecciones").mkdir()
+        (cls.root / "data/elecciones/2026-11-29.json").write_text(json.dumps({"escrutinio": "provisional", "recogido_el": "2026-12-23", "territorios": {
+            "comunidades/Madrid": elecciones.validar(test_elecciones.resp("Madrid"), "comunidades", "Madrid"),
+            "provincias/Madrid": elecciones.validar(test_elecciones.resp("Madrid", "provincia"), "provincias", "Madrid"),
+            f"municipios/{ine}": elecciones.validar(test_elecciones.resp("Pueblo", "municipio", codigo=ine), "municipios", ine)}}), encoding="utf-8")
         base = json.loads((cls.root / "data/legislatura/linea-base.json").read_text(encoding="utf-8"))
         catalogo = {"indicadores": [{"id": i, "nombre": v["nombre"], "seccion": v["seccion"], "unidad": v["unidad"], "enlace": f"https://comovaespana.es/indicador/{i}/"}
                                     for i, v in base.items()]}
@@ -261,6 +269,15 @@ class Paginas(unittest.TestCase):
         self.assertTrue(any(r.startswith("semanal/20") for r in rutas))
         self.assertTrue(any(r.startswith("legislatura/territorios/") for r in rutas))
         self.assertTrue(any(r.startswith("legislatura/municipios/") for r in rutas))
+
+    def test_seccion_de_elecciones_en_comunidad_provincia_y_municipio(self):
+        carpeta = self.site / "legislatura"
+        municipio = next((carpeta / "municipios").glob(f"muni-*-{self.ine}.html"))
+        for pagina_ in (carpeta / "territorios/ccaa-madrid.html", carpeta / "territorios/prov-madrid.html", municipio):
+            html = pagina_.read_text(encoding="utf-8")
+            self.assertEqual(html.count('id="elecciones"'), 1, pagina_.name)
+            self.assertIn("Elecciones generales del 29-11-2026", html)
+        self.assertNotIn('id="elecciones"', (carpeta / "territorios/ccaa-andalucia.html").read_text(encoding="utf-8"))  # sin dato, no sale
 
     def test_estructura_de_todas_las_paginas(self):
         fallos = []

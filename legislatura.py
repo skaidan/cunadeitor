@@ -23,6 +23,7 @@ from html import escape
 from cunadeitor import call_tool, read_resource
 from desgloses import POR_ID, recoger, render_desgloses
 import comparar
+import elecciones
 import municipios as M
 import pagina
 
@@ -1180,9 +1181,9 @@ def render_csv_filas(filas_, extra=()):
     return buf.getvalue()
 
 
-def render_territorio(nivel, nombre, filas_, por_id, aviso, duplicados=frozenset(), quien=None):
+def render_territorio(nivel, nombre, filas_, por_id, aviso, duplicados=frozenset(), quien=None, resultado=None):
     body = (f"<h1>{escape(nombre)} ({'comunidad autónoma' if nivel == 'comunidades' else 'provincia'})</h1>"
-            f"{render_quien_gobierna(nombre, quien) if nivel == 'comunidades' else ''}"
+            f"{render_quien_gobierna(nombre, quien) if nivel == 'comunidades' else ''}{elecciones.render_seccion(resultado)}"
             f"<p><a href=\"index.html\">Todos los territorios</a> · "
             f"<a href=\"{comparar.enlace(nombre, comparar.clave(nombre, comparar.GRUPO_NIVEL[nivel], duplicados))}\">Comparar con otro</a></p><p class=\"aviso\">{escape(aviso)}</p>"
             f"<p>{escape(NOTA_BASE)}</p><p>{texto_recuento(f['val'] for f in filas_)}</p>"
@@ -1209,7 +1210,7 @@ def render_territorios_index(tablas, aviso):
     return TERR_PAGE.format(title="Por territorio · Legislatura", body=body)
 
 
-def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso, estac=frozenset(), quien=None):
+def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso, estac=frozenset(), quien=None, resultados=None):
     """Escribe out/territorios/index.html y una página por comunidad y provincia. Devuelve cuántas páginas."""
     carpeta = out / "territorios"
     carpeta.mkdir(parents=True, exist_ok=True)
@@ -1221,7 +1222,7 @@ def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso, estac=fr
         tablas[nivel] = []
         for nombre in nombres_territorios(nivel, terr_base, terr_hoy):
             filas_ = balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy, estac)
-            (carpeta / pagina_territorio(nivel, nombre)).write_text(render_territorio(nivel, nombre, filas_, por_id, aviso, duplicados, quien))
+            (carpeta / pagina_territorio(nivel, nombre)).write_text(render_territorio(nivel, nombre, filas_, por_id, aviso, duplicados, quien, (resultados or {}).get(f"{nivel}/{nombre}")))
             tablas[nivel].append((nombre, filas_))
             datos = filas_csv_territorio(filas_, por_id)
             (carpeta / pagina_territorio(nivel, nombre).replace(".html", ".csv")).write_text(render_csv_filas(datos))
@@ -1441,11 +1442,11 @@ def main(root=pathlib.Path(".")):
         areas.setdefault(f["c"]["seccion"], []).append(f)
     for area, v in areas.items():
         (out / f"{slug(area)}.html").write_text(render_area(area, v, aviso, consulta))
-    n_terr = generar_territorios(out, ids_t, base, fs, bal_base, bal_hoy, aviso, estac, quien_gobierna(pol_hoy.get("comunidades")))
+    n_terr = generar_territorios(out, ids_t, base, fs, bal_base, bal_hoy, aviso, estac, quien_gobierna(pol_hoy.get("comunidades")), elecciones.cargar(root))
     por_id = {f["c"]["id"]: f for f in fs}
     (out / "europa.html").write_text(render_europa(ids_ue, por_id, base, actual, ue_base, ue_hoy, aviso))
     (out / "desgloses.html").write_text(render_desgloses(d_base, d_hoy, aviso))
-    n_muni = M.generar(out, muni, muni_base, muni_hoy, base, aviso, estac)
+    n_muni = M.generar(out, muni, muni_base, muni_hoy, base, aviso, estac, elecciones.cargar(root))
     (out / "datos.csv").write_text(render_csv(fs))
     (out / "historico.csv").write_text(render_historico_csv(hist))
     fallos = {"linea_base": f_base, "actual": f_act, "territorios_base": f_tb, "territorios_hoy": f_th,

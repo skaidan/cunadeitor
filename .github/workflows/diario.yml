@@ -32,11 +32,15 @@ jobs:
 
       - name: Tests
         id: tests
-        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial test_semanal test_buscador test_feed_territorios test_bolsillo test_afondo test_contrato test_erratas test_pagina test_votaciones test_calendario test_informes test_presupuestos test_contratos test_presidentes test_europeo test_luz
+        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial test_semanal test_buscador test_feed_territorios test_bolsillo test_afondo test_contrato test_erratas test_pagina test_votaciones test_calendario test_informes test_presupuestos test_contratos test_presidentes test_europeo test_luz test_elecciones
 
       - name: cunadeitor.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 cunadeitor.py
+
+      - name: elecciones.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 elecciones.py
 
       - name: legislatura.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}

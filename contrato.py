@@ -25,6 +25,7 @@ import bolsillo
 import cunadeitor
 import legislatura
 import desgloses
+import elecciones
 import oficial
 import contratos
 import europeo
@@ -294,6 +295,11 @@ CONTRATO = [
     # europeo.py (las claves salen de europeo.CLAVES_*, las mismas que exigen sus funciones de validación)
     E("europeo", "parlamento_europeo", europeo.LLAMADA_RESUMEN, formas(*europeo.CLAVES_RESUMEN)),
     E("europeo", "parlamento_europeo", {**europeo.LLAMADA_VOTACIONES, "desde": "2026-11", "hasta": "2026-12"}, formas(*europeo.CLAVES_VOTACIONES), id="votaciones"),
+    # elecciones.py (las claves salen de elecciones.CLAVES, las mismas que exige elecciones.validar)
+    E("elecciones", "resultados_elecciones", {}, formas(*elecciones.CLAVES_NACIONAL)),
+    E("elecciones", "resultados_elecciones", {"lugar": "Madrid", "tipo": "comunidad"}, formas(*elecciones.CLAVES), id="comunidad"),
+    E("elecciones", "resultados_elecciones", {"lugar": "Sevilla", "tipo": "provincia"}, formas(*elecciones.CLAVES), id="provincia"),
+    E("elecciones", "resultados_elecciones", {"lugar": "41004", "tipo": "municipio"}, formas(*elecciones.CLAVES), id="municipio"),
     # luz.py (las claves salen de luz.claves, las mismas que exige luz.validar)
     *[E("luz", "en_directo", {"tipo": luz.TIPOS[t], "fecha": BASE_DIA}, formas(*luz.claves(t)), id=t) for t in luz.TIPOS],
     E("presupuestos", "presupuestos_del_estado", {"ver": "ministerios"}, formas(*presupuestos.claves(presupuestos.LISTA_MINISTERIOS)), id="ministerios"),

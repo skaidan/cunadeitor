@@ -11,6 +11,7 @@ import re
 from html import escape
 
 import comparar
+import elecciones
 from cunadeitor import call_tool
 
 UMBRAL = 50000
@@ -147,7 +148,7 @@ def render_csv(filas_, cabecera_extra=(), extra=()):
     return buf.getvalue()
 
 
-def render_municipio(m, filas_, enlace, recogido, aviso):
+def render_municipio(m, filas_, enlace, recogido, aviso, resultado=None):
     from legislatura import CITA_CSV, SUSCRIBETE, TERR_PAGE, con_atom, texto_recuento
     marca = '<p class="aviso">Serie estacional con otro mes o trimestre que la línea base: sin serie por municipio, no se valora.</p>'
     cuerpo = "".join(
@@ -159,7 +160,7 @@ def render_municipio(m, filas_, enlace, recogido, aviso):
         f"{marca if f.get('ritmo') else ''}"
         f"{('<p>' + escape((f['a'] or f['b']).get('en_espana') or '') + '</p>') if (f['a'] or f['b']).get('en_espana') else ''}</article>"
         for f in filas_)
-    body = (f"<h1>{escape(m['nombre'])} ({escape(m['provincia'])})</h1><p><a href=\"index.html\">Todos los municipios</a> · "
+    body = (f"<h1>{escape(m['nombre'])} ({escape(m['provincia'])})</h1>{elecciones.render_seccion(resultado)}<p><a href=\"index.html\">Todos los municipios</a> · "
             f"<a href=\"{escape(enlace)}\">Ficha en ¿Cómo va España?</a> · <a href=\"{comparar.enlace(m['nombre'], m['codigo_ine'])}\">Comparar con otro</a></p><p class=\"aviso\">{escape(aviso)}</p>"
             f"<p>{escape(NOTA.format(recogido=recogido))}</p><p>{texto_recuento(f['val'] for f in filas_)}</p>"
             f"<p><a href=\"{pagina(m)[:-5]}.csv\">Descargar CSV</a>. {escape(CITA_CSV)} "
@@ -189,7 +190,7 @@ def render_indice(tablas, recogido, aviso):
     return TERR_PAGE.format(title="Municipios · Legislatura", body=body)
 
 
-def generar(out, lista, base_m, hoy_m, catalogo, aviso, estac=frozenset()):
+def generar(out, lista, base_m, hoy_m, catalogo, aviso, estac=frozenset(), resultados=None):
     """Escribe out/municipios/: índice, una página y un CSV por municipio con base, y datos.csv. Devuelve cuántas páginas."""
     carpeta = out / "municipios"
     carpeta.mkdir(parents=True, exist_ok=True)
@@ -200,7 +201,7 @@ def generar(out, lista, base_m, hoy_m, catalogo, aviso, estac=frozenset()):
             continue
         filas_ = filas_municipio(m["codigo_ine"], base_m, hoy_m, catalogo, estac)
         enlace = base_m[m["codigo_ine"]]["enlace"]
-        (carpeta / pagina(m)).write_text(render_municipio(m, filas_, enlace, base_m[m["codigo_ine"]]["recogido_el"], aviso))
+        (carpeta / pagina(m)).write_text(render_municipio(m, filas_, enlace, base_m[m["codigo_ine"]]["recogido_el"], aviso, (resultados or {}).get(f"municipios/{m['codigo_ine']}")))
         (carpeta / pagina(m).replace(".html", ".csv")).write_text(render_csv(filas_csv(filas_)))
         todo += [[m["codigo_ine"], m["nombre"], m["provincia"], m["comunidad"], *r] for r in filas_csv(filas_)]
         por_com.setdefault(m["comunidad"], []).append((m, filas_))
