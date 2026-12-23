@@ -1,0 +1,164 @@
+[
+ {
+  "fecha": "2025-10-22",
+  "asunto": "Presupuesto general de la Unión Europea para el ejercicio 2026: todas las secciones",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0192/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 384,
+   "no": 202,
+   "abstenciones": 58
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-10-22",
+  "asunto": "Consecuencias institucionales de las negociaciones sobre la ampliación de la Unión",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0177/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 310,
+   "no": 277,
+   "abstenciones": 53
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-10-22",
+  "asunto": "Aprobación de la gestión 2023: presupuesto general de la UE - Consejo Europeo y Consejo",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0167/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 441,
+   "no": 125,
+   "abstenciones": 73
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-10-22",
+  "asunto": "Polarización y aumento de la represión en Serbia un año después de la tragedia de Novi Sad",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0459/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 457,
+   "no": 103,
+   "abstenciones": 72
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "SALF": "abstención",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-10-22",
+  "asunto": "Situación en Bielorrusia cinco años después de las elecciones presidenciales fraudulentas",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0451/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 458,
+   "no": 18,
+   "abstenciones": 84
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "SALF": "abstención",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-10-22",
+  "asunto": "Aprobación de la gestión 2023: agencias",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0169/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 476,
+   "no": 99,
+   "abstenciones": 72
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-22-RCV_ES.html"
+ }
+]

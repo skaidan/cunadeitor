@@ -1,0 +1,28 @@
+[
+ {
+  "fecha": "2024-07-17",
+  "asunto": "Necesidad de apoyo continuo de la Unión a Ucrania",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "B10-0007/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 495,
+   "no": 137,
+   "abstenciones": 47
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "abstención",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-07-17-RCV_ES.html"
+ }
+]

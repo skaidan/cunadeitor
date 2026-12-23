@@ -1,0 +1,56 @@
+[
+ {
+  "fecha": "2024-10-24",
+  "asunto": "Situación en Azerbaiyán, violación de los derechos humanos y del Derecho internacional y relaciones con Armenia",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0133/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 453,
+   "no": 31,
+   "abstenciones": 89
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-24-RCV_ES.html"
+ },
+ {
+  "fecha": "2024-10-24",
+  "asunto": "Interpretación errónea de la Resolución 2758 de la Asamblea General de las Naciones Unidas por parte de la República Popular China y sus continuas provocaciones militares en torno a Taiwán",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0134/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 432,
+   "no": 60,
+   "abstenciones": 71
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "abstención",
+   "Compromís": "abstención",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-24-RCV_ES.html"
+ }
+]

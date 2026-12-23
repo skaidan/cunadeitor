@@ -205,7 +205,7 @@ class Informes(Base):
         orden = [h.index(x) for x in ("Pronto", "Dia", "Mensual", "Feb")]
         self.assertEqual(orden, sorted(orden))
         self.assertIn("enero de 2027 (por confirmar)", h)
-        self.assertIn("martes 05-01-2027", h)
+        self.assertIn("martes 5-1-2027", h)
         self.assertIn("MesPasado?", h)  # el mes en curso aún cuenta
         self.assertNotIn("MesPasado?", self.seccion(D(2027, 1, 2)))
 

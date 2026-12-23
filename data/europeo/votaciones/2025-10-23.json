@@ -1,0 +1,137 @@
+[
+ {
+  "fecha": "2025-10-23",
+  "asunto": "Renovación de la Asociación UE-África: definición de prioridades comunes con vistas a la cumbre de Angola",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0471/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 367,
+   "no": 98,
+   "abstenciones": 113
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-23-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-10-23",
+  "asunto": "Objeciones con arreglo al artículo 114, apartado 3, del Reglamento interno: especificación de una metodología para analizar la reducción de las emisiones de gases de efecto invernadero derivada del uso de combustibles hipocarbónicos",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0464/2025",
+  "resultado": "rechazada",
+  "votos_de_todo_el_parlamento": {
+   "si": 175,
+   "no": 374,
+   "abstenciones": 25
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-23-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-10-23",
+  "asunto": "Fechas de aplicación y disposiciones transitorias para los productos químicos ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": null,
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 441,
+   "no": 108,
+   "abstenciones": 11
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-23-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-10-23",
+  "asunto": "Objeción con arreglo al artículo 114, apartado 3, del Reglamento interno: inversiones estratégicas del Fondo InvestEU en el ámbito de la defensa",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0456/2025",
+  "resultado": "rechazada",
+  "votos_de_todo_el_parlamento": {
+   "si": 124,
+   "no": 401,
+   "abstenciones": 41
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "no",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "no",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-23-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-10-23",
+  "asunto": "Objeciones con arreglo al artículo 114, apartado 3, del Reglamento interno: especificación de una metodología para analizar la reducción de las emisiones de gases de efecto invernadero derivada del uso de combustibles hipocarbónicos",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0457/2025",
+  "resultado": "rechazada",
+  "votos_de_todo_el_parlamento": {
+   "si": 180,
+   "no": 373,
+   "abstenciones": 20
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "no",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-23-RCV_ES.html"
+ }
+]

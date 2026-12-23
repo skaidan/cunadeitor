@@ -1,0 +1,110 @@
+[
+ {
+  "fecha": "2025-01-23",
+  "asunto": "Situación en Venezuela tras la usurpación de la presidencia el 10 de enero de 2025",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0064/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 374,
+   "no": 53,
+   "abstenciones": 163
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "dividido",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-01-23-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-01-23",
+  "asunto": "Desinformación y falsificación de la historia por parte de Rusia para justificar su guerra de agresión contra Ucrania",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0074/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 480,
+   "no": 58,
+   "abstenciones": 48
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-01-23-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-01-23",
+  "asunto": "Represión sistemática de los derechos humanos en Irán, en particular los casos de Pajshan Azizi y Wrisha Moradi, y la captura de ciudadanos de la Unión como rehenes",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0066/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 556,
+   "no": 6,
+   "abstenciones": 42
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-01-23-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-01-23",
+  "asunto": "Caso de Boualem Sansal en Argelia",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0087/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 533,
+   "no": 24,
+   "abstenciones": 48
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-01-23-RCV_ES.html"
+ }
+]

@@ -32,7 +32,7 @@ jobs:
 
       - name: Tests
         id: tests
-        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial test_semanal test_buscador test_feed_territorios test_bolsillo test_afondo test_contrato test_erratas test_pagina test_votaciones test_calendario test_informes test_presupuestos test_contratos test_presidentes
+        run: python3 -m unittest test_cunadeitor test_verificar test_legislatura test_promesas test_memoria test_titulares test_feed test_estado test_metodologia test_oficial test_semanal test_buscador test_feed_territorios test_bolsillo test_afondo test_contrato test_erratas test_pagina test_votaciones test_calendario test_informes test_presupuestos test_contratos test_presidentes test_europeo
 
       - name: cunadeitor.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
@@ -89,6 +89,10 @@ jobs:
       - name: presidentes.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 presidentes.py
+
+      - name: europeo.py
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 europeo.py
 
       - name: informes.py
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}

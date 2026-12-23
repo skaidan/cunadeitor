@@ -26,6 +26,7 @@ import cunadeitor
 import desgloses
 import oficial
 import contratos
+import europeo
 import presidentes
 import presupuestos
 
@@ -288,6 +289,9 @@ CONTRATO = [
     # presidentes.py (las claves salen de presidentes.CLAVES y CLAVES_DETALLE, las mismas que exigen sus funciones de validación)
     E("presidentes", "comparar_presidentes", {}, formas(*presidentes.CLAVES)),
     E("presidentes", "comparar_presidentes", {"indicador": "tasa-paro"}, formas(*presidentes.CLAVES_DETALLE), id="detalle"),
+    # europeo.py (las claves salen de europeo.CLAVES_*, las mismas que exigen sus funciones de validación)
+    E("europeo", "parlamento_europeo", europeo.LLAMADA_RESUMEN, formas(*europeo.CLAVES_RESUMEN)),
+    E("europeo", "parlamento_europeo", {**europeo.LLAMADA_VOTACIONES, "desde": "2026-11", "hasta": "2026-12"}, formas(*europeo.CLAVES_VOTACIONES), id="votaciones"),
     E("presupuestos", "presupuestos_del_estado", {"ver": "ministerios"}, formas(*presupuestos.claves(presupuestos.LISTA_MINISTERIOS)), id="ministerios"),
     # informes.py
     E("informes", "informes_de_organismos", {"dias": 120},

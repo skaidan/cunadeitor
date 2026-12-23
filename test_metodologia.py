@@ -27,7 +27,7 @@ class Metodologia(unittest.TestCase):
     def test_sin_data_genera_las_diez_secciones_con_las_constantes(self):
         with tempfile.TemporaryDirectory() as t:
             html = self.generar(pathlib.Path(t))
-        for ancla in ("linea-base", "valoracion", "verificacion", "ia", "datos-guardados", "limitaciones", "bolsillo", "afondo", "presupuestos", "contratos", "presidentes", "calendario", "accesibilidad", "fuentes"):
+        for ancla in ("linea-base", "valoracion", "verificacion", "ia", "datos-guardados", "limitaciones", "bolsillo", "afondo", "presupuestos", "contratos", "presidentes", "europeo", "calendario", "accesibilidad", "fuentes"):
             self.assertIn(f'id="{ancla}"', html)
             self.assertIn(f'href="#{ancla}"', html)
         for texto in (oficial.fecha_es(L.BASE_DIA), oficial.fecha_es(L.BASE_LIMITE), oficial.fecha_es(oficial.BOE_DESDE),
@@ -52,7 +52,7 @@ class Metodologia(unittest.TestCase):
             L.guardar(root / "data/legislatura/sin-linea-base.json", {"c": "fallo pasajero"})
             L.guardar(root / "data/legislatura/sin-base.json", {"d": "2026-12-20", "e": "2026-12-21"})
             html = self.generar(root)
-        self.assertIn("Hoy 2 indicadores tienen línea base, con ediciones del 30-11-2026 al 05-12-2026", html)
+        self.assertIn("Hoy 2 indicadores tienen línea base, con ediciones del 30-11-2026 al 5-12-2026", html)
         self.assertIn("2 indicadores tienen un historial que empieza después del 6-12-2026: se muestran con su dato actual, sin línea base ni valoración.", html)
         self.assertIn("Otros 1 no se han podido pedir por un fallo pasajero del MCP", html)
 

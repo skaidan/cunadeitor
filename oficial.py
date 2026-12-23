@@ -15,7 +15,7 @@ import re
 from html import escape
 
 from cunadeitor import call_tool
-from legislatura import anotar, guardar, leer, motivo
+from legislatura import anotar, fecha_corta as fecha_es, guardar, leer, motivo
 import pagina
 
 BOE_DESDE = "2026-11-30"
@@ -165,10 +165,6 @@ def recoger_parametros(root, hoy, fallos_base, fallos):
 
 def enlace(url, texto):
     return f'<a href="{escape(url)}">{escape(texto)}</a>' if str(url or "").startswith(("http://", "https://")) else escape(texto)
-
-
-def fecha_es(iso):
-    return "-".join(reversed(iso.split("-")))
 
 
 def item(d, fecha=None, prefijo="", autonomica=False):

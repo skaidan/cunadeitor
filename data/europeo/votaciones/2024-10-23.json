@@ -1,0 +1,56 @@
+[
+ {
+  "fecha": "2024-10-23",
+  "asunto": "Presupuesto general de la Unión Europea para el ejercicio 2025: todas las secciones",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0008/2024",
+  "resultado": "rechazada",
+  "votos_de_todo_el_parlamento": {
+   "si": 233,
+   "no": 360,
+   "abstenciones": 59
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "no",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "no",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-23-RCV_ES.html"
+ },
+ {
+  "fecha": "2024-10-23",
+  "asunto": "Orientaciones para las políticas de empleo de los Estados miembros *",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0004/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 444,
+   "no": 179,
+   "abstenciones": 20
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-23-RCV_ES.html"
+ }
+]

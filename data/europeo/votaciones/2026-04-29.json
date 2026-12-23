@@ -1,0 +1,702 @@
+[
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Situación de los derechos fundamentales en la Unión Europea en 2024 y 2025",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0042/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 328,
+   "no": 199,
+   "abstenciones": 98
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "abstención",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: agencias",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0087/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 475,
+   "no": 107,
+   "abstenciones": 71
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: presupuesto general de la UE – Comisión",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0085/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 418,
+   "no": 207,
+   "abstenciones": 14
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: presupuesto general de la UE – Parlamento Europeo",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0081/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 441,
+   "no": 131,
+   "abstenciones": 81
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Simplificación de determinados requisitos y procedimientos para los productos químicos ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0104/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 540,
+   "no": 60,
+   "abstenciones": 45
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Informe de la Comisión sobre el Estado de Derecho en 2025",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0091/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 387,
+   "no": 191,
+   "abstenciones": 46
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "dividido",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "abstención",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Control de la aplicación del Derecho de la Unión Europea en los años 2023, 2024 y 2025",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0037/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 416,
+   "no": 190,
+   "abstenciones": 15
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: presupuesto general de la UE – Servicio Europeo de Acción Exterior",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0053/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 429,
+   "no": 145,
+   "abstenciones": 76
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Reserva de estabilidad del mercado para los edificios, el transporte por carretera y otros sectores ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0098/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 433,
+   "no": 120,
+   "abstenciones": 91
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "abstención",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: empresas comunes",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "A10-0046/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 525,
+   "no": 104,
+   "abstenciones": 16
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: presupuesto general de la UE – Tribunal de Cuentas",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0052/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 343,
+   "no": 160,
+   "abstenciones": 150
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "abstención",
+   "Indep.": "dividido",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "abstención",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: presupuesto general de la UE – Consejo Europeo y Consejo",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0051/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 432,
+   "no": 160,
+   "abstenciones": 65
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: Fiscalía Europea",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0050/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 454,
+   "no": 161,
+   "abstenciones": 29
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: presupuesto general de la UE – Tribunal de Justicia de la Unión Europea",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0055/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 526,
+   "no": 79,
+   "abstenciones": 47
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: presupuesto general de la UE – Comité Económico y Social Europeo",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0059/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 478,
+   "no": 146,
+   "abstenciones": 27
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: presupuesto general de la UE – Supervisor Europeo de Protección de Datos",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0057/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 528,
+   "no": 59,
+   "abstenciones": 62
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: presupuesto general de la UE – Comité de las Regiones",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0056/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 567,
+   "no": 70,
+   "abstenciones": 13
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Aprobación de la gestión 2024: presupuesto general de la UE – Defensor del Pueblo Europeo",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "A10-0054/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 593,
+   "no": 14,
+   "abstenciones": 45
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3, del Reglamento interno: soja modificada genéticamente MON 94637",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0186/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 412,
+   "no": 145,
+   "abstenciones": 11
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Movilización del Fondo Europeo de Adaptación a la Globalización: solicitud EGF/2025/008 BE/Liberty (Bélgica)",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0084/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 586,
+   "no": 48,
+   "abstenciones": 16
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Agencia Europea de Sustancias y Mezclas Químicas y modificación de Reglamentos ***I",
+  "que_se_vota": "Propuesta de la Comisión y enmiendas",
+  "documento": "A10-0093/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 526,
+   "no": 56,
+   "abstenciones": 69
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Acuerdo entre la Unión e Islandia sobre la transferencia de datos del registro de nombres de los pasajeros (PNR) con fines de prevención, detección, investigación y enjuiciamiento de los delitos de terrorismo y de los delitos graves ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0072/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 532,
+   "no": 75,
+   "abstenciones": 28
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Convenio Internacional del Cacao ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0074/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 601,
+   "no": 13,
+   "abstenciones": 34
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Modificación del Acta Electoral Europea por la que se permite a las diputadas votar en el Pleno por delegación durante el embarazo y después del parto ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0123/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 616,
+   "no": 24,
+   "abstenciones": 8
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Acuerdo de transporte aéreo entre los Estados Unidos, la Unión, Islandia y Noruega y Acuerdo Subsidiario entre la Unión, Islandia y Noruega sobre su aplicación ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0068/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 631,
+   "no": 6,
+   "abstenciones": 10
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-04-29",
+  "asunto": "Acuerdo entre la Unión y Noruega sobre la transferencia de datos del registro de nombres de los pasajeros (PNR) con fines de prevención, detección, investigación y enjuiciamiento de los delitos de terrorismo y de los delitos graves ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0071/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 532,
+   "no": 72,
+   "abstenciones": 26
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-29-RCV_ES.html"
+ }
+]

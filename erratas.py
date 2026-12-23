@@ -13,15 +13,12 @@ import re
 import sys
 from html import escape
 import pagina
+from legislatura import fecha_corta as fecha_es
 
 ISSUES = "https://github.com/skaidan/cunadeitor/issues"
 PAGINA = "erratas.html"
 TEXTOS = ("id", "titulo", "que", "correcto", "como")
 RE_ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
-
-
-def fecha_es(iso):
-    return "-".join(reversed(iso.split("-")))
 
 
 def validar(datos):

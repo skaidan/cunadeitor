@@ -1,0 +1,56 @@
+[
+ {
+  "fecha": "2024-09-18",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3 y apartado 4, letra c), del Reglamento interno: límites máximos de residuos de ciproconazol",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0021/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 522,
+   "no": 127,
+   "abstenciones": 28
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-09-18-RCV_ES.html"
+ },
+ {
+  "fecha": "2024-09-18",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3 y apartado 4, letra c), del Reglamento interno: límites máximos de residuos de carbendazima y tiofanato-metilo",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0020/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 516,
+   "no": 129,
+   "abstenciones": 27
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-09-18-RCV_ES.html"
+ }
+]

@@ -1,0 +1,113 @@
+[
+ {
+  "fecha": "2025-03-11",
+  "asunto": "Fondo Social Europeo Plus después de 2027",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0014/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 432,
+   "no": 155,
+   "abstenciones": 82
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "abstención",
+   "Bildu": "sí",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-03-11",
+  "asunto": "Evaluación de la ejecución de Horizonte Europa con vistas a su evaluación intermedia y recomendaciones para el 10.º Programa Marco de Investigación",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0021/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 472,
+   "no": 75,
+   "abstenciones": 92
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-03-11",
+  "asunto": "Establecimiento del Mecanismo de Reforma y Crecimiento para la República de Moldavia ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0006/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 499,
+   "no": 117,
+   "abstenciones": 44
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "sí",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-03-11",
+  "asunto": "Comprobación de credenciales",
+  "que_se_vota": "Propuesta de Decisión",
+  "documento": "A10-0016/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 643,
+   "no": 10,
+   "abstenciones": 15
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-11-RCV_ES.html"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "fecha": "2025-02-11",
+  "asunto": "Banco Central Europeo: informe anual 2024",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0003/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 378,
+   "no": 233,
+   "abstenciones": 26
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-02-11",
+  "asunto": "Renovación del Acuerdo de Cooperación científica y tecnológica entre la Comunidad Europea y Ucrania ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0007/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 591,
+   "no": 9,
+   "abstenciones": 9
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-02-11",
+  "asunto": "Celebración, en nombre de la Unión, del Protocolo (2024-2029) de aplicación del Acuerdo de asociación en el sector pesquero entre la Comunidad Europea y la República de Cabo Verde ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0004/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 507,
+   "no": 76,
+   "abstenciones": 16
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-02-11",
+  "asunto": "Celebración del Acuerdo entre la Unión Europea y la República Popular de Bangladesh sobre determinados aspectos de los servicios aéreos ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0005/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 562,
+   "no": 17,
+   "abstenciones": 3
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-02-11-RCV_ES.html"
+ }
+]

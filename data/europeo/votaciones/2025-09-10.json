@@ -1,0 +1,407 @@
+[
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Refuerzo de la resiliencia de Moldavia frente a las amenazas híbridas y las injerencias malintencionadas de Rusia",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0355/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 490,
+   "no": 65,
+   "abstenciones": 86
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Futuro de la agricultura y política agrícola común después de 2027",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0143/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 393,
+   "no": 145,
+   "abstenciones": 123
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "no",
+   "Bildu": "abstención",
+   "Compromís": "no",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Papel de la inversión de la política de cohesión en la resolución de la actual crisis de la vivienda",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0139/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 462,
+   "no": 142,
+   "abstenciones": 63
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Modificación del FEDER, del Fondo de Cohesión y del Fondo de Transición Justa en lo que respecta a medidas específicas para hacer frente a retos estratégicos en el contexto de la revisión intermedia ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0129/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 440,
+   "no": 168,
+   "abstenciones": 52
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Fondo Social Europeo Plus (FSE+): medidas específicas para hacer frente a retos estratégicos ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0122/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 453,
+   "no": 149,
+   "abstenciones": 59
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Inversiones y reformas para impulsar la competitividad europea y creación de una unión de los mercados de capitales",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0124/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 407,
+   "no": 161,
+   "abstenciones": 97
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Mecanismo de Ajuste en Frontera por Carbono: simplificación y afianzamiento ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0085/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 617,
+   "no": 18,
+   "abstenciones": 19
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Papel de la política de cohesión en el apoyo a la transición justa",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0137/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 519,
+   "no": 99,
+   "abstenciones": 48
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Liquidación de valores y depositarios centrales de valores: acortamiento del ciclo de liquidación en la Unión ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0095/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 612,
+   "no": 7,
+   "abstenciones": 45
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Acuerdo de Asociación Interino CE-Estados del Pacífico: adhesión de Vanuatu ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0141/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 528,
+   "no": 89,
+   "abstenciones": 48
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "sí",
+   "Compromís": "no",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Procedimientos de insolvencia: sustitución de los anexos A y B ***I",
+  "que_se_vota": "Propuesta de la Comisión y enmiendas",
+  "documento": "A10-0127/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 662,
+   "no": 3,
+   "abstenciones": 2
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Prórroga del plazo para el establecimiento del sistema de gestión de casos de Eurojust ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0152/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 634,
+   "no": 4,
+   "abstenciones": 29
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Posibilidades de simplificación de los fondos de cohesión",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "A10-0138/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 513,
+   "no": 111,
+   "abstenciones": 40
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Acuerdo de Cooperación UE-Suiza: programas europeos de navegación por satélite ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0146/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 627,
+   "no": 4,
+   "abstenciones": 33
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-10",
+  "asunto": "Acuerdo sobre cooperación científica y tecnológica CE-India: renovación del Acuerdo ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0145/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 624,
+   "no": 9,
+   "abstenciones": 32
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-10-RCV_ES.html"
+ }
+]

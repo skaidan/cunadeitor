@@ -1,0 +1,107 @@
+[
+ {
+  "fecha": "2026-11-26",
+  "asunto": "Caso de Paata Burchuladze y de los presos políticos bajo el régimen de Sueño Georgiano",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0518/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 441,
+   "no": 47,
+   "abstenciones": 86
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-26",
+  "asunto": "Reducción de las emisiones de metano en el sector energético: aplazamiento de determinadas obligaciones ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "C10-0258/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 341,
+   "no": 224,
+   "abstenciones": 31
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "Junts": "abstención",
+   "PNV": "abstención",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-26",
+  "asunto": "Caso del periodista sueco-eritreo Dawit Isaak, detenido arbitrariamente en Eritrea",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0515/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 529,
+   "no": 2,
+   "abstenciones": 25
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-26",
+  "asunto": "Condena del activista en favor de la democracia y antiguo parlamentario Au Kam San en Macao",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0521/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 469,
+   "no": 9,
+   "abstenciones": 87
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_ES.html"
+ }
+]

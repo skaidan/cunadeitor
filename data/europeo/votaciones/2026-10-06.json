@@ -1,0 +1,225 @@
+[
+ {
+  "fecha": "2026-10-06",
+  "asunto": "Riesgos psicosociales, estrés y salud mental en el trabajo",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0225/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 413,
+   "no": 210,
+   "abstenciones": 29
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "dividido",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-06-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-06",
+  "asunto": "Programa para una Innovación Ágil y Rápida en materia de Defensa (AGILE) ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0188/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 536,
+   "no": 101,
+   "abstenciones": 16
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-06-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-06",
+  "asunto": "Armonización con el marco de gobernanza económica de la UE y mayor simplificación de dicho marco ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0099/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 450,
+   "no": 135,
+   "abstenciones": 75
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "abstención",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-06-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-06",
+  "asunto": "Supervisión económica y presupuestaria de los Estados miembros de la zona del euro cuya estabilidad financiera experimenta o corre el riesgo de experimentar graves dificultades ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0097/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 458,
+   "no": 138,
+   "abstenciones": 61
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "no",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-06-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-06",
+  "asunto": "Simplificación de determinados requisitos para la infraestructura de información espacial en la Unión (Inspire) (paquete ómnibus VIII sobre legislación medioambiental) ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0233/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 515,
+   "no": 108,
+   "abstenciones": 35
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-06-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-06",
+  "asunto": "Enfoque de la Unión sobre la política en materia de impuesto de sociedades en un entorno internacional cambiante",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0238/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 364,
+   "no": 69,
+   "abstenciones": 162
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-06-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-06",
+  "asunto": "Protección de los trabajadores contra los riesgos relacionados con la exposición a agentes carcinógenos, mutágenos o reprotóxicos durante el trabajo ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0100/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 499,
+   "no": 49,
+   "abstenciones": 104
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-06-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-06",
+  "asunto": "Modalidades de financiación y uso de una estrategia de financiación diversificada ***I",
+  "que_se_vota": "Proyecto de Reglamento del Consejo",
+  "documento": "A10-0206/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 462,
+   "no": 121,
+   "abstenciones": 75
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "dividido",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-06-RCV_ES.html"
+ }
+]

@@ -15,7 +15,7 @@ from html import escape
 import bolsillo
 import informes
 import pagina
-from legislatura import leer, slug
+from legislatura import fecha_corta as fecha_es, leer, slug
 
 PAGINA = "calendario.html"
 LEG = "legislatura/"
@@ -27,10 +27,6 @@ SIN_PAGINAS = "—"
 PIE = ('<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0), a partir de los calendarios de los organismos oficiales. '
        '<a href="metodologia.html#calendario">Metodología</a> · <a href="erratas.html">Erratas</a></p>')
 PAGE = pagina.Plantilla(pagina.plantilla("", "Calendario", "Calendario de publicaciones", PIE))
-
-
-def fecha_es(iso):
-    return "-".join(reversed(iso.split("-")))
 
 
 def dia_mes(d):

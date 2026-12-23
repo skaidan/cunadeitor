@@ -1,0 +1,158 @@
+[
+ {
+  "fecha": "2026-10-22",
+  "asunto": "Programa Erasmus+ 2028-2034 ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0257/2026 – Bogdan Andrzej Zdrojewski – Propuesta de la Comisión",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 454,
+   "no": 34,
+   "abstenciones": 93
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-22",
+  "asunto": "Escalada de los ataques rusos en la Unión, en particular al transporte marítimo del mar Negro, que amenaza la vida humana, la estabilidad regional y la seguridad alimentaria",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0476/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 432,
+   "no": 52,
+   "abstenciones": 88
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "abstención",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "abstención",
+   "PNV": "sí",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-22",
+  "asunto": "Reducción de las emisiones de metano en el sector energético: aplazamiento de determinadas obligaciones ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "C10-0258/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 341,
+   "no": 225,
+   "abstenciones": 6
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "PNV": "abstención",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-22",
+  "asunto": "Valores revisados de los parámetros de referencia de calor y combustible para el período 2026-2030 ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0276/2026 – Adam Jarubas – Propuesta de la Comisión",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 474,
+   "no": 82,
+   "abstenciones": 28
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "Comuns": "no",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-22",
+  "asunto": "Simplificación de determinados requisitos y procedimientos para los productos químicos ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0104/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 477,
+   "no": 59,
+   "abstenciones": 41
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-10-22",
+  "asunto": "Política de cohesión en las regiones fronterizas orientales de la Unión: fortalecimiento de la resiliencia territorial y la cooperación transfronteriza",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "A10-0264/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 414,
+   "no": 79,
+   "abstenciones": 90
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-22-RCV_ES.html"
+ }
+]

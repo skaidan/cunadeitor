@@ -1,0 +1,326 @@
+[
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Iniciativa ciudadana europea «Mi voz, mi decisión: por un aborto seguro y accesible»",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "B10-0558/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 358,
+   "no": 202,
+   "abstenciones": 79
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Digitalización, inteligencia artificial y gestión algorítmica en el lugar de trabajo: configuración del futuro del trabajo",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0244/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 451,
+   "no": 45,
+   "abstenciones": 153
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Eliminación gradual de las importaciones de gas natural ruso y mejora del seguimiento de las posibles dependencias energéticas ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0195/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 500,
+   "no": 120,
+   "abstenciones": 32
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "abstención",
+   "Bildu": "abstención",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Preparación en materia de defensa europea 2030: evaluación de las necesidades",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0243/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 425,
+   "no": 120,
+   "abstenciones": 96
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Reglamento sobre deforestación: determinadas obligaciones de los operadores y comerciantes ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "C10-0263/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 405,
+   "no": 242,
+   "abstenciones": 8
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Iniciativa ciudadana europea «Mi voz, mi decisión: por un aborto seguro y accesible»",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0557/2025",
+  "resultado": "rechazada",
+  "votos_de_todo_el_parlamento": {
+   "si": 241,
+   "no": 356,
+   "abstenciones": 48
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "dividido",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "ERC": "no",
+   "PNV": "no",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Objeción con arreglo al artículo 114, apartado 3, del Reglamento interno: simplificación del contenido y de la presentación de la información que debe divulgarse sobre las actividades medioambientalmente sostenibles y simplificación de determinados criterios técnicos de selección para determinar si las actividades económicas no causan un perjuicio significativo a los objetivos medioambientales",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0566/2025",
+  "resultado": "rechazada",
+  "votos_de_todo_el_parlamento": {
+   "si": 230,
+   "no": 402,
+   "abstenciones": 28
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "ERC": "sí",
+   "PNV": "no",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Movilidad militar",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "A10-0242/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 493,
+   "no": 127,
+   "abstenciones": 38
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Empresa Común de Informática de Alto Rendimiento Europea (EuroHPC) *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0241/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 604,
+   "no": 37,
+   "abstenciones": 18
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "no",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Acuerdo de cooperación científica y tecnológica UE-Jordania: condiciones de la participación de Jordania en la Asociación para la Investigación e Innovación en la Región del Mediterráneo (PRIMA) ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0228/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 627,
+   "no": 13,
+   "abstenciones": 5
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Establecimiento de una lista de países de origen seguros al nivel de la Unión ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0259/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 396,
+   "no": 202,
+   "abstenciones": 56
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "ERC": "no",
+   "PNV": "no",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-17",
+  "asunto": "Aplicación del concepto de «tercer país seguro» ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0255/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 384,
+   "no": 237,
+   "abstenciones": 31
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "ERC": "no",
+   "PNV": "no",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_ES.html"
+ }
+]

@@ -1,0 +1,353 @@
+[
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Nueva estrategia para la alfabetización mediática y el aprendizaje digital",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0173/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 447,
+   "no": 128,
+   "abstenciones": 78
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Marco fiscal coherente para el sector financiero de la Unión",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0169/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 418,
+   "no": 152,
+   "abstenciones": 85
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Actividades financieras del Grupo del Banco Europeo de Inversiones: informe anual 2025",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0170/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 316,
+   "no": 281,
+   "abstenciones": 39
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Política de competencia: informe anual 2025",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0171/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 501,
+   "no": 61,
+   "abstenciones": 95
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Recomendación sobre la situación geopolítica cambiante en Asia Oriental y la necesidad de una cooperación más estrecha con socios afines de la región",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0189/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 542,
+   "no": 37,
+   "abstenciones": 79
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Proyecto de presupuesto rectificativo n.º 1/2026: consignación del excedente del ejercicio presupuestario 2025",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0180/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 492,
+   "no": 101,
+   "abstenciones": 60
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Aplicación y cumplimiento de los Objetivos de Desarrollo Sostenible en vista del Foro Político de Alto Nivel de 2026",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0187/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 374,
+   "no": 185,
+   "abstenciones": 74
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "abstención",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Activos digitales: retos para la competitividad y la integridad del sistema financiero de la Unión Europea",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0186/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 390,
+   "no": 86,
+   "abstenciones": 134
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Coordinación de los sistemas de seguridad social ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A8-0386/2018",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 511,
+   "no": 87,
+   "abstenciones": 61
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Ayuda temporal y pago de anticipos en respuesta al aumento de los precios de los fertilizantes a consecuencia de la crisis de Oriente Próximo ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "C10-0139/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 576,
+   "no": 62,
+   "abstenciones": 15
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "abstención",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Movilización del Fondo de Solidaridad de la Unión Europea: asistencia a Rumanía, Chipre y España en relación con catástrofes naturales acaecidas en 2025",
+  "que_se_vota": "Propuesta de Decisión",
+  "documento": "A10-0178/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 642,
+   "no": 13,
+   "abstenciones": 1
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Movilización del Fondo Europeo de Adaptación a la Globalización: solicitud EGF/2026/000 TA 2026 (asistencia técnica a iniciativa de la Comisión)",
+  "que_se_vota": "Propuesta de Decisión",
+  "documento": "A10-0179/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 532,
+   "no": 64,
+   "abstenciones": 62
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-07-07",
+  "asunto": "Servicios de transporte internacional de viajeros por carretera en autocar y autobús en las regiones fronterizas: operaciones de cabotaje entre Austria y Suiza ***I",
+  "que_se_vota": "Propuesta de la Comisión y enmiendas",
+  "documento": "A10-0174/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 654,
+   "no": 4,
+   "abstenciones": 1
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_ES.html"
+ }
+]

@@ -1,0 +1,440 @@
+[
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Informe de 2025 de la Comisión sobre Turquía",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0106/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 381,
+   "no": 107,
+   "abstenciones": 171
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "no",
+   "SALF": "abstención",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Informe de 2025 de la Comisión sobre Macedonia del Norte",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0162/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 411,
+   "no": 120,
+   "abstenciones": 120
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Informe de 2025 de la Comisión sobre Albania",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0141/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 483,
+   "no": 103,
+   "abstenciones": 70
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Estructura y tipos del impuesto especial que grava el tabaco y los productos relacionados con el tabaco (refundición) *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0161/2026",
+  "resultado": "rechazada",
+  "votos_de_todo_el_parlamento": {
+   "si": 181,
+   "no": 439,
+   "abstenciones": 38
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "PNV": "no",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Informe de 2025 de la Comisión sobre Georgia",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0140/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 436,
+   "no": 145,
+   "abstenciones": 47
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "abstención",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Informe de 2025 de la Comisión sobre Bosnia y Herzegovina",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0165/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 478,
+   "no": 116,
+   "abstenciones": 54
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Informe de 2025 de la Comisión sobre Montenegro",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0143/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 486,
+   "no": 101,
+   "abstenciones": 75
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Recomendación sobre la promoción de la gobernanza transnacional del agua en aras de la prevención de conflictos y de la paz",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0150/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 431,
+   "no": 111,
+   "abstenciones": 103
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Sistema común para el retorno de los nacionales de terceros países en situación irregular en la Unión (Reglamento sobre el Retorno) ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0048/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 418,
+   "no": 218,
+   "abstenciones": 30
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "PNV": "no",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Informe de 2025 de la Comisión sobre Kosovo",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0166/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 412,
+   "no": 174,
+   "abstenciones": 58
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "dividido",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "abstención",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Régimen general del impuesto especial que grava el tabaco y los productos relacionados con el tabaco *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0160/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 325,
+   "no": 304,
+   "abstenciones": 29
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "PNV": "no",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Acuerdo UE-Pakistán: modificación de las concesiones en todos los contingentes arancelarios de la lista CLXXV de la Unión Europea ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0134/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 276,
+   "no": 13,
+   "abstenciones": 9
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Fiscalía Europea y Oficina Europea de Lucha contra el Fraude (OLAF): acceso a la información relativa al IVA a escala de la Unión *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0159/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 549,
+   "no": 33,
+   "abstenciones": 84
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Acuerdo de asociación voluntaria UE-Liberia sobre la aplicación de las leyes forestales, la gobernanza y el comercio de los productos de la madera: denuncia ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0133/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 608,
+   "no": 38,
+   "abstenciones": 15
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Convenio de La Haya de 1980 sobre los aspectos civiles de la sustracción internacional de menores: adhesión de Cabo Verde *",
+  "que_se_vota": "Propuesta de Decisión del Consejo",
+  "documento": "A10-0157/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 659,
+   "no": 1,
+   "abstenciones": 1
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-06-17",
+  "asunto": "Acuerdo de asociación voluntaria UE-Liberia sobre la aplicación de las leyes forestales, la gobernanza y el comercio de los productos de la madera: denuncia (Resolución)",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "A10-0146/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 542,
+   "no": 52,
+   "abstenciones": 70
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "dividido",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-06-17-RCV_ES.html"
+ }
+]

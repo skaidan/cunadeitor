@@ -1,0 +1,334 @@
+[
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Plan Europeo de Lucha contra el Cáncer",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0261/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 447,
+   "no": 66,
+   "abstenciones": 91
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Mecanismo de Protección Civil de la Unión y apoyo de la Unión a la preparación y respuesta ante emergencias sanitarias ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0271/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 424,
+   "no": 105,
+   "abstenciones": 83
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Aspectos institucionales de la inteligencia artificial en el contexto de la integración europea",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0280/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 405,
+   "no": 133,
+   "abstenciones": 60
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Asociación de los países y territorios de ultramar con la Unión, incluidas las relaciones entre la Unión, Groenlandia y Dinamarca *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0275/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 460,
+   "no": 76,
+   "abstenciones": 81
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Política de promoción agroalimentaria de la Unión",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0269/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 476,
+   "no": 83,
+   "abstenciones": 42
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "Bildu": "abstención",
+   "Comuns": "no",
+   "ERC": "abstención",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Modificaciones del Estatuto de los diputados al Parlamento Europeo relativas al voto por delegación",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0270/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 578,
+   "no": 25,
+   "abstenciones": 4
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Niños ucranianos deportados a la fuerza a Rusia o que viven en los territorios ocupados por Rusia en Ucrania",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0497/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 536,
+   "no": 8,
+   "abstenciones": 37
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Agencia Europea de Sustancias y Mezclas Químicas y modificación de Reglamentos ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0093/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 561,
+   "no": 13,
+   "abstenciones": 39
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Modernización del documento de datos fundamentales ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A9-0160/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 311,
+   "no": 261,
+   "abstenciones": 38
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "ERC": "no",
+   "Junts": "abstención",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Indicaciones geográficas: adaptación de las normas de la Unión a las modificaciones en las disposiciones del Arreglo de Lisboa ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0211/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 613,
+   "no": 3,
+   "abstenciones": 0
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "Normas de protección de los inversores minoristas en la Unión ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A9-0162/2024",
+  "resultado": "rechazada",
+  "votos_de_todo_el_parlamento": {
+   "si": 286,
+   "no": 300,
+   "abstenciones": 23
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "ERC": "no",
+   "Junts": "abstención",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-12",
+  "asunto": "De los prototipos a las capacidades: permitir la expansión de los nuevos agentes de defensa",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "A10-0268/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 411,
+   "no": 133,
+   "abstenciones": 41
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Comuns": "no",
+   "ERC": "abstención",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_ES.html"
+ }
+]

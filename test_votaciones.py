@@ -309,7 +309,7 @@ class FeedYSemanal(Base):
         es = feed.entradas_votaciones(self.root)
         self.assertEqual(len(es), 1)
         self.assertEqual(es[0]["fecha"], "2026-12-02")
-        self.assertEqual(es[0]["titulo"], "Votaciones del Pleno del 02-12-2026: 2, aprobadas 1, ajustadas 1")
+        self.assertEqual(es[0]["titulo"], "Votaciones del Pleno del 2-12-2026: 2, aprobadas 1, ajustadas 1")
         self.assertIn("Asunto a: rechazada", es[0]["html"])
 
     def test_sin_votaciones_no_hay_entradas(self):

@@ -39,6 +39,7 @@ BLOQUES = {
     "presupuestos": {"recogida": "Presupuestos del Estado"},
     "contratos": {"recogida": "Contratos y subvenciones"},
     "presidentes": {"recogida": "Presidentes (comparar_presidentes)"},
+    "europeo": {"resumen": "Parlamento Europeo: resumen", "votaciones": "Parlamento Europeo: votaciones"},
     "informes": {"recogida": "Informes de organismos", "organismos": "Organismos desconocidos"},
     "votaciones": {"xv": "Votaciones: cierre de la XV", "xvi": "Votaciones de la XVI"},
 }

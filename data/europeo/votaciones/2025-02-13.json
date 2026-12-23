@@ -1,0 +1,56 @@
+[
+ {
+  "fecha": "2025-02-13",
+  "asunto": "Nuevo deterioro de la situación política en Georgia",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0106/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 400,
+   "no": 63,
+   "abstenciones": 81
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "abstención",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-02-13-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-02-13",
+  "asunto": "Escalada de la violencia en el este de la República Democrática del Congo",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0102/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 443,
+   "no": 4,
+   "abstenciones": 48
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-02-13-RCV_ES.html"
+ }
+]

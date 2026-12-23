@@ -1,0 +1,80 @@
+[
+ {
+  "fecha": "2025-05-06",
+  "asunto": "Protección de los intereses financieros de la Unión Europea – Lucha contra el fraude: informe anual 2023",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0049/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 473,
+   "no": 59,
+   "abstenciones": 114
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "dividido",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-05-06-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-05-06",
+  "asunto": "Control de las actividades financieras del Banco Europeo de Inversiones: informe anual 2023",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0068/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 340,
+   "no": 162,
+   "abstenciones": 150
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "PNV": "abstención",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-05-06-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-05-06",
+  "asunto": "Movilización del Fondo Europeo de Adaptación a la Globalización: solicitud EGF/2024/003 BE/Van Hool (Bélgica)",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0080/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 598,
+   "no": 48,
+   "abstenciones": 5
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-05-06-RCV_ES.html"
+ }
+]

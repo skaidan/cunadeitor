@@ -1,0 +1,136 @@
+[
+ {
+  "fecha": "2025-04-03",
+  "asunto": "Estado de previsiones de ingresos y gastos para el ejercicio 2026 – Sección I – Parlamento Europeo",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0048/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 432,
+   "no": 127,
+   "abstenciones": 54
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-03-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-04-03",
+  "asunto": "Modificación de las Directivas (UE) 2022/2464 y (UE) 2024/1760 en lo que respecta a las fechas a partir de las cuales los Estados miembros deben aplicar determinados requisitos de presentación de información corporativa y de diligencia debida de las empresas en materia de sostenibilidad ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "C10-0038/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 531,
+   "no": 69,
+   "abstenciones": 17
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-03-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-04-03",
+  "asunto": "Riesgo inminente de una mayor represión por parte del régimen de Lukashenka en Bielorrusia: amenazas procedentes de la Comisión de Investigación",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0219/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 535,
+   "no": 19,
+   "abstenciones": 55
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-03-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-04-03",
+  "asunto": "Establecimiento de una Reserva de Talentos de la UE ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0045/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 327,
+   "no": 229,
+   "abstenciones": 50
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "abstención",
+   "Bildu": "sí",
+   "Compromís": "abstención",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-03-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-04-03",
+  "asunto": "Concesión a Moldavia y Ucrania de equivalencia con los requisitos de la Unión en lo que respecta a las inspecciones sobre el terreno y la producción de semillas ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0043/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 411,
+   "no": 191,
+   "abstenciones": 13
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-03-RCV_ES.html"
+ }
+]

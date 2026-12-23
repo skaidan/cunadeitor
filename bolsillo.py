@@ -20,7 +20,7 @@ import re
 from html import escape
 
 from cunadeitor import call_tool
-from legislatura import anotar, guardar, leer, motivo
+from legislatura import anotar, fecha_corta as fecha_es, guardar, leer, motivo
 import pagina
 
 DESDE = (2019, 2023)  # años de partida de «lo que ha subido la vida»; el último sirve también para el salario mínimo
@@ -61,10 +61,6 @@ def pct(x):
 
 def puntos(x):
     return f"{'+' if x > 0 else '−' if x < 0 else ''}{num(abs(x))}"
-
-
-def fecha_es(iso):
-    return "-".join(reversed(iso.split("-")))
 
 
 def periodo_es(p):

@@ -1,0 +1,54 @@
+[
+ {
+  "fecha": "2024-10-09",
+  "asunto": "Retroceso democrático y amenazas al pluralismo político en Georgia",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0070/2024 – Propuesta de Resolución (conjunto del texto)",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 495,
+   "no": 73,
+   "abstenciones": 86
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "PNV": "abstención",
+   "SALF": "sí",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-09-RCV_ES.html"
+ },
+ {
+  "fecha": "2024-10-09",
+  "asunto": "Refuerzo de la resiliencia de Moldavia frente a la injerencia rusa ante la perspectiva de las próximas elecciones presidenciales y referéndum constitucional sobre la integración en la Unión",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0072/2024 – Propuesta de Resolución (conjunto del texto)",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 508,
+   "no": 53,
+   "abstenciones": 104
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-09-RCV_ES.html"
+ }
+]

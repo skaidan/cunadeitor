@@ -248,8 +248,21 @@ def seccion_presidentes():
             "<li><strong>Feed.</strong> Solo un cambio en la lista de presidentes o de mandatos genera una entrada; un cambio de cifra, no. El semanal no lo recoge.</li></ul>")
 
 
+def seccion_europeo():
+    return ("<h2 id=\"europeo\">13. Parlamento Europeo</h2>"
+            "<p>La página de <a href=\"europeo.html\">Parlamento Europeo</a> usa <code>parlamento_europeo</code> del MCP (datos abiertos del Parlamento Europeo): qué votó cada partido español en las votaciones finales del Pleno.</p><ul>"
+            "<li><strong>La regla de la fuente.</strong> El voto de un partido es «sí», «no» o «abstención» cuando al menos el 80 % de sus eurodiputados que votaron lo hicieron igual; si no llegaron a ese acuerdo, es «dividido»; "
+            "y «no votó» si ninguno votó. La página copia ese texto tal cual.</li>"
+            "<li><strong>Solo votaciones finales.</strong> Solo se cuentan las votaciones nominales finales de cada punto (el conjunto del texto, el acuerdo provisional con el Consejo, la votación única o la resolución legislativa), no las enmiendas.</li>"
+            "<li><strong>Recogida.</strong> Las votaciones se piden por meses la primera vez y después desde el último día guardado. Si lo guardado no suma las votaciones finales de la fuente, se repite la recogida completa una sola vez por cada cifra distinta de la fuente (<code>data/europeo/revision.json</code>); si sigue sin sumar, se anota la diferencia en el estado.</li>"
+            "<li><strong>Nuestro recuento.</strong> Con las votaciones que guardamos (un fichero por día de Pleno en <code>data/europeo/votaciones/</code>) contamos los síes, noes, abstenciones y divididos de cada partido, "
+            "y cuántas veces votó lo mismo que el resultado final. Si sale distinto del porcentaje de la fuente, la página muestra los dos y lo dice.</li>"
+            "<li><strong>Sin tasas individuales.</strong> La fuente da el porcentaje de votaciones de cada eurodiputado; no lo guardamos ni lo publicamos: la página cuenta por partido y no ordena por resultado.</li>"
+            "<li><strong>Feed y semanal.</strong> Cada día de Pleno genera una entrada con su número de votaciones finales; el feed solo recoge los últimos 30 días, así que la primera recogida masiva no lo inunda. El resumen semanal, en cambio, muestra los Plenos de cada semana, también los anteriores a la primera recogida.</li></ul>")
+
+
 def seccion_calendario():
-    return ("<h2 id=\"calendario\">13. Calendario</h2>"
+    return ("<h2 id=\"calendario\">14. Calendario</h2>"
             "<p>La página de <a href=\"calendario.html\">calendario</a> usa la última copia de <code>proximas_publicaciones</code> del MCP, que guardamos cada día y que cubre los 14 días siguientes. "
             "Sin red: no pide nada. Agrupa por semana ISO (lunes a domingo) desde hoy; lo de días pasados no sale, y si la última copia no es de hoy la página lo dice.</p><ul>"
             "<li><strong>Páginas que cambiarán.</strong> Se ligan por el id de cada indicador de la publicación, sin suponer nada más: el área del informe de la legislatura si el indicador tiene línea base, "
@@ -264,7 +277,7 @@ def seccion_calendario():
 
 
 def seccion_accesibilidad():
-    return ("<h2 id=\"accesibilidad\">14. Accesibilidad</h2>"
+    return ("<h2 id=\"accesibilidad\">15. Accesibilidad</h2>"
             "<p>Lo que se ha comprobado:</p><ul>"
             "<li>Que ninguna página se sale de la pantalla a 375 píxeles de ancho: el 15-12-2026 se midieron en Edge las 280 páginas generadas con los datos del 14-12-2026 "
             "y ninguna se sale. Es una medición hecha a mano con el navegador, no un test automático. Las tablas anchas se desplazan dentro de su caja.</li>"
@@ -282,7 +295,7 @@ def seccion_accesibilidad():
 
 
 def seccion_fuentes():
-    return (f"<h2 id=\"fuentes\">15. Fuentes y licencia</h2>"
+    return (f"<h2 id=\"fuentes\">16. Fuentes y licencia</h2>"
             f"<p>Los datos vienen de <a href=\"https://comovaespana.es/\">¿Cómo va España?</a> a través de su MCP "
             f"(<a href=\"https://comovaespana.es/mcp\">comovaespana.es/mcp</a>), que a su vez cita cada fuente oficial (INE, Eurostat, Banco de España, "
             f"BOE, Congreso y otras). Se reutilizan con la licencia <strong>CC BY 4.0</strong>: se puede copiar y reutilizar citando la fuente. "
@@ -294,10 +307,10 @@ def render(base, sin_base, ing=None, cierre_votaciones=None, sin_def=None, base_
     indice = "".join(f"<li><a href=\"#{a}\">{t}</a></li>" for a, t in (
         ("linea-base", "Qué es la línea base"), ("valoracion", "Cómo se valora"), ("verificacion", "Verificación de declaraciones, titulares y promesas"),
         ("ia", "Qué hace una IA y qué no"), ("datos-guardados", "Qué guardamos y las revisiones"), ("limitaciones", "Limitaciones conocidas"),
-        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("presupuestos", "Presupuestos"), ("contratos", "Contratos"), ("presidentes", "Presidentes"), ("calendario", "Calendario"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
+        ("bolsillo", "El bolsillo"), ("afondo", "A fondo"), ("votaciones", "Votaciones del Pleno"), ("presupuestos", "Presupuestos"), ("contratos", "Contratos"), ("presidentes", "Presidentes"), ("europeo", "Parlamento Europeo"), ("calendario", "Calendario"), ("accesibilidad", "Accesibilidad"), ("fuentes", "Fuentes y licencia")))
     body = ("<h1>Metodología</h1><p>Cómo se calculan las cifras de esta web y qué parte hace una IA.</p>"
             f"<ol>{indice}</ol>" + seccion_base(base, sin_base, sin_def) + seccion_valoracion() + seccion_verificacion() + seccion_ia()
-            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_presupuestos(base_presupuestos) + seccion_contratos(base_contratos) + seccion_presidentes() + seccion_calendario() + seccion_accesibilidad() + seccion_fuentes())
+            + seccion_datos() + seccion_limitaciones() + seccion_bolsillo(ing) + seccion_afondo() + seccion_votaciones(cierre_votaciones) + seccion_presupuestos(base_presupuestos) + seccion_contratos(base_contratos) + seccion_presidentes() + seccion_europeo() + seccion_calendario() + seccion_accesibilidad() + seccion_fuentes())
     return PAGE.format(body=body, repo=escape(REPO))
 
 

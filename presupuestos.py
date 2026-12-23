@@ -103,7 +103,7 @@ def mostrado(d):
 
 def sin_comillas_de_campo(t):
     """El aviso de la fuente nombra campos entre comillas invertidas: se dice con palabras."""
-    return t.replace("`total_sin_seguridad_social`", "el total sin la Seguridad Social").replace("`total`", "el total").replace("`", "")
+    return pagina.sin_comillas(t, (("total_sin_seguridad_social", "el total sin la Seguridad Social"), ("total", "el total")))
 
 
 def fecha_es(iso):

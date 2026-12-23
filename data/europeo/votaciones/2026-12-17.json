@@ -1,0 +1,262 @@
+[
+ {
+  "fecha": "2026-12-17",
+  "asunto": "Deliberaciones de la Comisión de Peticiones durante el año 2025",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0328/2026",
+  "resultado": "rechazada",
+  "votos_de_todo_el_parlamento": {
+   "si": 194,
+   "no": 264,
+   "abstenciones": 111
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "ERC": "no",
+   "PNV": "abstención",
+   "SALF": "abstención",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-12-17",
+  "asunto": "Ataques contra iglesias en Cisjordania y violaciones de la libertad de religión por parte de colonos israelíes",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0579/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 462,
+   "no": 24,
+   "abstenciones": 84
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-12-17",
+  "asunto": "Futura revisión del Reglamento sobre la Fiscalía Europea",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0317/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 427,
+   "no": 108,
+   "abstenciones": 45
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-12-17",
+  "asunto": "Persistencia de la restricción de los derechos de las mujeres e institucionalización del matrimonio infantil en Afganistán mediante la aplicación del Decreto n.º 18",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0585/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 510,
+   "no": 1,
+   "abstenciones": 64
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "dividido",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-12-17",
+  "asunto": "Relaciones políticas estratégicas con Australia: potencial para unos vínculos más estrechos ante un orden internacional volátil",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0307/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 438,
+   "no": 48,
+   "abstenciones": 65
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-12-17",
+  "asunto": "Acuerdo sobre Comercio Digital entre la Unión Europea y la República de Corea (Resolución)",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0324/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 510,
+   "no": 50,
+   "abstenciones": 24
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-12-17",
+  "asunto": "Represión de la libertad de prensa y la libertad de expresión en Túnez, en particular los casos de Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies y Mohamed Yousfi",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0570/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 461,
+   "no": 17,
+   "abstenciones": 97
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-12-17",
+  "asunto": "Aceleración de la capacidad industrial y la descarbonización en sectores estratégicos (Ley de Aceleración Industrial) ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0349/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 318,
+   "no": 185,
+   "abstenciones": 20
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "no",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-12-17",
+  "asunto": "Acuerdo sobre Comercio Digital entre la Unión Europea y la República de Corea ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0319/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 473,
+   "no": 85,
+   "abstenciones": 25
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_ES.html"
+ }
+]

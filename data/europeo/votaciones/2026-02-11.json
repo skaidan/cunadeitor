@@ -1,0 +1,270 @@
+[
+ {
+  "fecha": "2026-02-11",
+  "asunto": "Informe provisional con vistas al procedimiento de aprobación del Acuerdo por el que se establece una asociación entre la Unión Europea y el Principado de Andorra y la República de San Marino",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0003/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 552,
+   "no": 24,
+   "abstenciones": 75
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-02-11",
+  "asunto": "Movilización del Fondo Europeo de Adaptación a la Globalización: solicitud EGF/2025/006 BE/Audi (Bélgica)",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0006/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 593,
+   "no": 55,
+   "abstenciones": 9
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-02-11",
+  "asunto": "Reglamento por el que se establece una cooperación reforzada para la creación del préstamo de ayuda a Ucrania para 2026 y 2027 ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "C10-0005/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 458,
+   "no": 140,
+   "abstenciones": 44
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Comuns": "abstención",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-02-11",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3, del Reglamento interno: algodón modificado genéticamente T304-40",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0108/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 428,
+   "no": 156,
+   "abstenciones": 22
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-02-11",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3, del Reglamento interno: algodón modificado genéticamente GHB614 × LLCotton25",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0109/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 463,
+   "no": 164,
+   "abstenciones": 21
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-02-11",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3, del Reglamento interno: maíz modificado genéticamente T25 (ACS-ZMØØ3-2)",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0106/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 462,
+   "no": 169,
+   "abstenciones": 22
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-02-11",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3, del Reglamento interno: soja modificada genéticamente DBN-09004-6",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0107/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 461,
+   "no": 169,
+   "abstenciones": 22
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-02-11",
+  "asunto": "Asociaciones estratégicas de seguridad y defensa de la Unión",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0005/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 440,
+   "no": 119,
+   "abstenciones": 85
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Compromís": "abstención",
+   "Comuns": "no",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-02-11",
+  "asunto": "Modificación del marco financiero plurianual para el período 2021-2027 ***",
+  "que_se_vota": "Proyecto de Reglamento del Consejo",
+  "documento": "C10-0023/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 490,
+   "no": 130,
+   "abstenciones": 32
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-02-11",
+  "asunto": "Modificación del Reglamento (UE) 2024/792 por el que se establece el Mecanismo para Ucrania ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "C10-0006/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 473,
+   "no": 140,
+   "abstenciones": 32
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Podemos": "no",
+   "BNG": "no",
+   "Compromís": "abstención",
+   "Comuns": "abstención",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_ES.html"
+ }
+]

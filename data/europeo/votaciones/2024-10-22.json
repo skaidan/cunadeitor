@@ -1,0 +1,136 @@
+[
+ {
+  "fecha": "2024-10-22",
+  "asunto": "Aprobación de la gestión 2022: presupuesto general de la UE – Consejo Europeo y Consejo",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0003/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 431,
+   "no": 131,
+   "abstenciones": 83
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2024-10-22",
+  "asunto": "Proyecto de presupuesto rectificativo n.º 4/2024: actualización de los ingresos (recursos propios) y ajustes a algunas agencias descentralizadas",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0007/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 522,
+   "no": 115,
+   "abstenciones": 25
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2024-10-22",
+  "asunto": "Movilización del Fondo Europeo de Adaptación a la Globalización: solicitud EGF/2024/001 BE/Match-Smatch",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0009/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 601,
+   "no": 47,
+   "abstenciones": 17
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2024-10-22",
+  "asunto": "Proyecto de presupuesto rectificativo n.º 2/2024: consignación del excedente del ejercicio financiero 2023",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0005/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 531,
+   "no": 91,
+   "abstenciones": 35
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2024-10-22",
+  "asunto": "Establecimiento del Mecanismo de cooperación con Ucrania en materia de préstamos y concesión de una ayuda macrofinanciera excepcional a Ucrania ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0006/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 518,
+   "no": 56,
+   "abstenciones": 61
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-22-RCV_ES.html"
+ }
+]

@@ -1,0 +1,520 @@
+[
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Agilización de las evaluaciones ambientales (paquete ómnibus VIII sobre legislación ambiental) ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0290/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 367,
+   "no": 268,
+   "abstenciones": 25
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "Junts": "sí",
+   "PNV": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Comercialización de microorganismos modificados genéticamente y procesamiento de órganos ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0304/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 351,
+   "no": 176,
+   "abstenciones": 132
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "dividido",
+   "PSC": "sí",
+   "Bildu": "no",
+   "Compromís": "no",
+   "Comuns": "no",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Relaciones políticas entre la Unión y Siria",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0278/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 416,
+   "no": 126,
+   "abstenciones": 101
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Proyecto de presupuesto rectificativo n.º 3/2026: ajustes en los gastos, actualización de los ingresos y otros ajustes técnicos",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0310/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 441,
+   "no": 97,
+   "abstenciones": 120
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Libertad de los medios de comunicación y Estado de Derecho en la República Checa: amenazas a la independencia de los organismos públicos de radiodifusión",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0508/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 442,
+   "no": 158,
+   "abstenciones": 47
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Mecanismo de inversión del sujeto pasivo del IVA",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0300/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 409,
+   "no": 185,
+   "abstenciones": 30
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Modificación del Reglamento interno del Parlamento en lo que se refiere al voto por delegación durante el embarazo e inmediatamente después del parto",
+  "que_se_vota": "Propuesta de Decisión",
+  "documento": "A10-0298/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 627,
+   "no": 25,
+   "abstenciones": 5
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Marco para reforzar la disponibilidad y la seguridad del suministro de medicamentos esenciales, así como la disponibilidad y accesibilidad de los medicamentos de interés común ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0272/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 592,
+   "no": 35,
+   "abstenciones": 30
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3, del Reglamento interno: lista europea de instalaciones de reciclado de buques",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0505/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 377,
+   "no": 214,
+   "abstenciones": 24
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Programa de Investigación y Formación de Euratom para el período 2028-2032 *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0293/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 512,
+   "no": 96,
+   "abstenciones": 48
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Bildu": "abstención",
+   "Compromís": "no",
+   "Comuns": "no",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Hacia una estrategia de la Unión para proteger y reforzar el sistema de justicia internacional y sus instituciones, mecanismos y socios",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0281/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 438,
+   "no": 168,
+   "abstenciones": 38
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Amplio paquete de acuerdos entre la Unión y Suiza para consolidar, profundizar y ampliar sus relaciones bilaterales: informe provisional",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0235/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 554,
+   "no": 22,
+   "abstenciones": 79
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Creación del Fondo Social Europeo como parte de los planes de colaboración nacional y regional establecidos en el Reglamento (UE) [planes CNR], por el que se establecen las condiciones para la ejecución de la ayuda de la Unión destinada al empleo de calidad, las capacidades y la inclusión social para el período 2028-2034 ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0291/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 457,
+   "no": 199,
+   "abstenciones": 6
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Establecimiento del Mecanismo «Conectar Europa» para el período 2028-2034, modificación del Reglamento (UE) 2024/1679 y derogación del Reglamento (UE) 2021/1153 ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0301/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 451,
+   "no": 173,
+   "abstenciones": 38
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Creación del Programa Marco de Investigación e Innovación «Horizonte Europa» para el período 2028-2034, establecimiento de sus normas de participación y difusión, y derogación del Reglamento (UE) 2021/695 ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0299/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 458,
+   "no": 190,
+   "abstenciones": 14
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Establecimiento del apoyo de la Unión al asilo, la migración y la integración para el período 2028-2034 ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0312/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 445,
+   "no": 208,
+   "abstenciones": 10
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Establecimiento del programa «AgoraEU» para el período 2028-2034 y derogación de los Reglamentos (UE) 2021/692 y (UE) 2021/818 ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0313/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 448,
+   "no": 206,
+   "abstenciones": 10
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Establecimiento de Europa Global ***I",
+  "que_se_vota": "Decisión de entablar negociaciones interinstitucionales",
+  "documento": "A10-0277/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 416,
+   "no": 233,
+   "abstenciones": 9
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Fraude en el ámbito del IVA: prórroga del período de aplicación del mecanismo opcional de inversión del sujeto pasivo y del mecanismo de reacción rápida *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0282/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 629,
+   "no": 2,
+   "abstenciones": 26
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ },
+ {
+  "fecha": "2026-11-25",
+  "asunto": "Amplio paquete de acuerdos entre la Unión y Suiza para consolidar, profundizar y ampliar sus relaciones bilaterales ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0236/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 584,
+   "no": 13,
+   "abstenciones": 60
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "Junts": "sí",
+   "PNV": "sí",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_ES.html"
+ }
+]

@@ -1,0 +1,151 @@
+[
+ {
+  "fecha": "2025-09-09",
+  "asunto": "Contratación pública",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0147/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 432,
+   "no": 95,
+   "abstenciones": 124
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "abstención",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "abstención",
+   "BNG": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-09-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-09",
+  "asunto": "Informes de 2023 y 2024 sobre Ucrania",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0154/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 418,
+   "no": 135,
+   "abstenciones": 41
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "BNG": "abstención",
+   "Compromís": "abstención",
+   "PNV": "sí",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-09-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-09",
+  "asunto": "Requisitos de circularidad aplicables al diseño de los vehículos y a la gestión de los vehículos al final de su vida útil ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0158/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 431,
+   "no": 145,
+   "abstenciones": 76
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "BNG": "abstención",
+   "Compromís": "abstención",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-09-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-09",
+  "asunto": "Acuerdo de Colaboración y Cooperación Reforzadas UE-República Kirguisa (Resolución)",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0111/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 434,
+   "no": 49,
+   "abstenciones": 168
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "BNG": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-09-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-09",
+  "asunto": "Acuerdo UE-Brasil: cooperación con y a través de Europol y la Policía Federal de Brasil ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0142/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 606,
+   "no": 5,
+   "abstenciones": 19
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "BNG": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-09-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-09-09",
+  "asunto": "Acuerdo de Colaboración y Cooperación Reforzadas UE-República Kirguisa ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0105/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 473,
+   "no": 114,
+   "abstenciones": 58
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "BNG": "no",
+   "Compromís": "no",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-09-RCV_ES.html"
+ }
+]

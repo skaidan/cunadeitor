@@ -1,0 +1,29 @@
+[
+ {
+  "fecha": "2026-02-24",
+  "asunto": "Cuatro años de guerra de agresión de Rusia contra Ucrania y contribuciones europeas a una paz justa y una seguridad duradera para Ucrania",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0143/2026",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 437,
+   "no": 82,
+   "abstenciones": 70
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "Compromís": "sí",
+   "Comuns": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-24-RCV_ES.html"
+ }
+]

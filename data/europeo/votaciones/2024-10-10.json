@@ -1,0 +1,28 @@
+[
+ {
+  "fecha": "2024-10-10",
+  "asunto": "Casos de uigures encarcelados injustamente en China, en particular Ilham Tohti y Gulshan Abbas",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "B10-0101/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 540,
+   "no": 23,
+   "abstenciones": 47
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-10-RCV_ES.html"
+ }
+]

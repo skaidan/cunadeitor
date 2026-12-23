@@ -13,6 +13,7 @@ import pathlib
 import municipios as M
 import erratas
 from afondo import TEMAS
+import europeo
 import presidentes
 import presupuestos
 import votaciones
@@ -38,6 +39,7 @@ PAGINAS = [  # (título, URL, contexto)
     ("BOE diario", "boe.html", "Disposiciones generales publicadas"),
     ("Parámetros oficiales", "parametros.html", "Salario mínimo, IPREM, pensiones, impuestos y más"),
     ("Presupuestos del Estado", "presupuestos.html", "Situación, gasto por políticas y por ministerios"),
+    ("Parlamento Europeo", "europeo.html", "Qué votó cada partido español en las votaciones finales del Pleno"),
     ("Presidentes", "presidentes.html", "Cómo se movió cada indicador principal en cada mandato, sin valorar"),
     ("Contratos y subvenciones", "contratos.html", "Contratación pública de los últimos 12 meses, mayores contratos y subvenciones"),
     ("Votaciones del Pleno", "votaciones.html", "Balance por grupo: derrotas, votaciones ajustadas y coincidencia"),
@@ -193,6 +195,14 @@ def indice_presidentes(root):
     return [{"t": f"Presidentes: {f['dato']}", "g": "Presidentes", "u": f"{presidentes.PAGINA}#{f['indicador']}", "d": "Indicador por mandato"} for f in c[1].get("tabla") or []]
 
 
+def indice_europeo(root):
+    r = europeo.ultimo_resumen(root)
+    if not r:
+        return []
+    return [{"t": f"Parlamento Europeo: {p['partido']}", "g": "Parlamento Europeo", "u": f"{europeo.PAGINA}#{europeo.ancla(p['partido'])}", "d": f"{p['nombre']}, {p['escanos']} escaños"}
+            for p in r[1].get("partidos") or []]
+
+
 def construir(root):
     leg = root / "data" / "legislatura"
     base = leer(leg / "linea-base.json")
@@ -206,6 +216,7 @@ def construir(root):
            *indice_votaciones(root),
            *indice_presupuestos(root),
            *indice_presidentes(root),
+           *indice_europeo(root),
            *({"t": t, "g": "Página", "u": u, "d": d} for t, u, d in paginas)]
     return sorted(out, key=lambda e: (e["g"], e["t"], e["u"]))
 

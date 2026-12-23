@@ -226,7 +226,7 @@ def votaciones_xvi(root):
 # --- página ------------------------------------------------------------------------------------------------------------
 
 def fecha_es(iso):
-    return "-".join(reversed(iso.split("-")))
+    return fecha_corta(iso)
 
 
 def periodo_es(periodo):

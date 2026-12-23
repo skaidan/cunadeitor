@@ -1,0 +1,86 @@
+[
+ {
+  "fecha": "2025-02-12",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3, del Reglamento interno: maíz modificado genéticamente MON 95275",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "B10-0060/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 467,
+   "no": 156,
+   "abstenciones": 18
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-02-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-02-12",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3, del Reglamento interno: maíz modificado genéticamente DP910521",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "B10-0061/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 477,
+   "no": 152,
+   "abstenciones": 20
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-02-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-02-12",
+  "asunto": "Cooperación administrativa en el ámbito de la fiscalidad *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0002/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 608,
+   "no": 33,
+   "abstenciones": 8
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-02-12-RCV_ES.html"
+ }
+]

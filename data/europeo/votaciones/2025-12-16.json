@@ -1,0 +1,271 @@
+[
+ {
+  "fecha": "2025-12-16",
+  "asunto": "Cláusula bilateral de salvaguardia del Acuerdo de Asociación UE-Mercosur y del Acuerdo Interino de Comercio UE-Mercosur para los productos agrícolas ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0254/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 431,
+   "no": 161,
+   "abstenciones": 70
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "no",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-16-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-16",
+  "asunto": "Relaciones entre la Unión y Arabia Saudí",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0230/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 417,
+   "no": 131,
+   "abstenciones": 108
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-16-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-16",
+  "asunto": "Movilización del Fondo Europeo de Adaptación a la Globalización para Trabajadores Despedidos: solicitud EGF/2025/003 SE/Northvolt (Suecia)",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0239/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 578,
+   "no": 54,
+   "abstenciones": 30
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-16-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-16",
+  "asunto": "Requisitos de presentación de información corporativa y de diligencia debida de las empresas en materia de sostenibilidad ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0197/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 428,
+   "no": 218,
+   "abstenciones": 17
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "ERC": "no",
+   "PNV": "no",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-16-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-16",
+  "asunto": "Incentivación de las inversiones relacionadas con la defensa en el presupuesto de la UE para la ejecución del Plan ReArmar Europa ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0172/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 519,
+   "no": 119,
+   "abstenciones": 25
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-16-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-16",
+  "asunto": "Modificación de determinados Reglamentos de la PAC en lo que respecta al sistema de condicionalidad, los tipos de intervenciones en forma de pagos directos, los tipos de intervenciones en determinados sectores y el desarrollo rural y los informes anuales del rendimiento, la gobernanza en materia de datos e interoperabilidad, las suspensiones de los pagos, la liquidación anual del rendimiento y los controles y sanciones ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0164/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 629,
+   "no": 17,
+   "abstenciones": 16
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-16-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-16",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3, del Reglamento interno: remolacha azucarera modificada genéticamente KWS20-1",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0559/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 455,
+   "no": 169,
+   "abstenciones": 8
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-16-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-16",
+  "asunto": "Oposición con arreglo al artículo 115, apartados 2 y 3, del Reglamento interno: maíz modificado genéticamente NK603",
+  "que_se_vota": "Propuesta de Resolución",
+  "documento": "B10-0562/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 479,
+   "no": 173,
+   "abstenciones": 8
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "no",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-16-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-16",
+  "asunto": "Reserva de Adaptación al Brexit ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0233/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 619,
+   "no": 6,
+   "abstenciones": 37
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-16-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-12-16",
+  "asunto": "Concesión de una ayuda macrofinanciera a Jordania ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0245/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 585,
+   "no": 34,
+   "abstenciones": 45
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-16-RCV_ES.html"
+ }
+]

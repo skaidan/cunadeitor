@@ -1,0 +1,168 @@
+[
+ {
+  "fecha": "2025-05-22",
+  "asunto": "Deliberaciones de la Comisión de Peticiones durante el año 2023",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0063/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 260,
+   "no": 194,
+   "abstenciones": 110
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "no",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "no",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "no",
+   "SALF": "abstención",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-05-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-05-22",
+  "asunto": "Modificación del Reglamento (UE) 2023/956 en lo que respecta a la simplificación y el afianzamiento del Mecanismo de Ajuste en Frontera por Carbono ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0085/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 564,
+   "no": 20,
+   "abstenciones": 12
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-05-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-05-22",
+  "asunto": "Modificación del Reglamento sobre Requisitos de Capital en lo que respecta a las operaciones de financiación de valores con arreglo a la ratio de financiación estable neta ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "C10-0059/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 436,
+   "no": 149,
+   "abstenciones": 11
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-05-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-05-22",
+  "asunto": "Concesión a Moldavia y Ucrania de equivalencia para las inspecciones sobre el terreno y la producción de semillas ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0043/2025 – Veronika Vrecionová – Propuesta de la Comisión",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 374,
+   "no": 176,
+   "abstenciones": 36
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-05-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-05-22",
+  "asunto": "Modificación de los derechos de aduana aplicables a las importaciones de determinadas mercancías originarias de la Federación de Rusia y de la República de Bielorrusia o exportadas desde estos países ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0087/2025 – Inese Vaidere – Propuesta de la Comisión",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 411,
+   "no": 100,
+   "abstenciones": 78
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "Bildu": "abstención",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-05-22-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-05-22",
+  "asunto": "Programa de Investigación y Formación de Euratom para el período 2026-2027 que complementa el Programa «Horizonte Europa» *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0083/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 489,
+   "no": 55,
+   "abstenciones": 38
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "sí",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-05-22-RCV_ES.html"
+ }
+]

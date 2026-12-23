@@ -8,7 +8,7 @@ import re
 import zoneinfo
 
 SECCIONES = [("Inicio", ""), ("Legislatura", "legislatura/"), ("Verificaciones", "verificaciones/"), ("Promesas", "promesas/"), ("Memoria", "memoria/"),
-             ("Titulares", "titulares/"), ("Semanal", "semanal/"), ("Calendario", "calendario.html"), ("Bolsillo", "bolsillo.html"), ("Votaciones", "votaciones.html"), ("Presupuestos", "presupuestos.html"), ("Contratos", "contratos.html"), ("Presidentes", "presidentes.html"), ("A fondo", "fondo/"), ("Buscar", "buscar.html"),
+             ("Titulares", "titulares/"), ("Semanal", "semanal/"), ("Calendario", "calendario.html"), ("Bolsillo", "bolsillo.html"), ("Votaciones", "votaciones.html"), ("Presupuestos", "presupuestos.html"), ("Contratos", "contratos.html"), ("Presidentes", "presidentes.html"), ("Europa", "europeo.html"), ("A fondo", "fondo/"), ("Buscar", "buscar.html"),
              ("BOE", "boe.html"), ("Parámetros", "parametros.html"), ("Estado", "estado.html"), ("Informes anteriores", "informes/"), ("Metodología", "metodologia.html")]
 
 # (descripción, texto o línea, fondo, mínimo): el test calcula el ratio de contraste de cada par
@@ -88,6 +88,13 @@ def hoy_madrid(ahora=None):
     """El día en Madrid (el runner de Actions está en UTC). `ahora` (un datetime con zona) se pasa en los tests."""
     ahora = ahora or datetime.datetime.now(datetime.timezone.utc)
     return ahora.astimezone(zoneinfo.ZoneInfo("Europe/Madrid")).date()
+
+
+def sin_comillas(texto, reemplazos=()):
+    """Un texto de la fuente que nombra campos entre comillas invertidas: se dice con palabras (reemplazos: pares campo, texto) y se quitan las que queden."""
+    for campo, palabras in reemplazos:
+        texto = texto.replace(f"`{campo}`", palabras)
+    return texto.replace("`", "")
 
 
 def semana_de(dia):

@@ -170,7 +170,7 @@ class Boe(unittest.TestCase):
         self.assertIn("&amp; más", html)
         self.assertIn("recortada", html)  # 9 en el BOE, 2 guardadas
         self.assertIn("No hubo BOE", html)
-        self.assertIn("03-12-2026", html)
+        self.assertIn("3-12-2026", html)
         self.assertIn("Ley: ", html)  # la ley estatal va en la lista acumulada
         self.assertEqual(html.count("Ley 3/2026 &lt;b&gt;x&lt;/b&gt;"), 1)  # va en la lista acumulada y no se repite en «lo demás»
 
@@ -227,7 +227,7 @@ class Parametros(unittest.TestCase):
     def test_render_base_actual_y_escape(self):
         base = {"recogido": "2026-12-03", **O.normalizar_parametros(parametros())}
         html = O.render_parametros(base, [])
-        self.assertIn("primer dato recogido el 03-12-2026", html)
+        self.assertIn("primer dato recogido el 3-12-2026", html)
         self.assertNotIn("ha cambiado", html)
         nuevo = O.normalizar_parametros(parametros(1250, "1.250 € <i>", "RD <b>2</b>"))
         html = O.render_parametros(base, [("2026-12-05", nuevo)])

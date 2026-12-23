@@ -334,7 +334,7 @@ class Paginas(unittest.TestCase):
         self.assertEqual(len(paginas), 9)
         for p in paginas:
             h = (self.root / "site" / "fondo" / p).read_text(encoding="utf-8")
-            self.assertIn('<a href="../presupuestos.html">Presupuestos</a><a href="../contratos.html">Contratos</a><a href="../presidentes.html">Presidentes</a><a href="../fondo/" aria-current="page">A fondo</a>', h)
+            self.assertIn('<a href="../presupuestos.html">Presupuestos</a><a href="../contratos.html">Contratos</a><a href="../presidentes.html">Presidentes</a><a href="../europeo.html">Europa</a><a href="../fondo/" aria-current="page">A fondo</a>', h)
             self.assertNotIn("<th>", h)
             self.assertIn("Datos de ¿Cómo va España?" if p != "electricidad.html" else "Red Eléctrica", h)
 
@@ -352,7 +352,7 @@ class Paginas(unittest.TestCase):
         self.correr(7, {"embalses": lambda: embalses(agua_por_cuenca=90, fecha="2026-12-15")})
         h = self.pagina("embalses")
         self.assertNotIn("Todavía no hay un dato nuevo", h)
-        self.assertIn("50,0 % (08-12-2026)", h)
+        self.assertIn("50,0 % (8-12-2026)", h)
         self.assertIn("45,0 % (15-12-2026)", h)
         self.assertIn("estacional", h)
 
@@ -367,8 +367,8 @@ class Paginas(unittest.TestCase):
         self.correr(0)
         h = self.pagina("precios-alimentos")
         self.assertIn("no se calculan márgenes", h)
-        self.assertIn("08-11-2026", h)
-        self.assertIn("06-12-2026", h)
+        self.assertIn("8-11-2026", h)
+        self.assertIn("6-12-2026", h)
         self.assertIn("sin dato", h)  # la carne no tiene precio en Mercas
 
     def test_zonas_entran_y_salen_frente_a_la_copia_anterior_y_a_la_base(self):
@@ -419,7 +419,7 @@ class Paginas(unittest.TestCase):
         self.assertTrue({"fondo/"} | {f"fondo/{t['slug']}.html" for t in A.TEMAS} <= urls)
         self.assertEqual(len([u for u in urls if u.startswith("fondo/")]), 9)
         self.assertIn('id="afondo"', M.seccion_afondo())
-        self.assertIn("15. Fuentes y licencia", M.seccion_fuentes())
+        self.assertIn("16. Fuentes y licencia", M.seccion_fuentes())
 
     def test_estado_semanal_solo_avisa_pasados_ocho_dias(self):
         def marca(hoy, ult):
@@ -445,7 +445,7 @@ class Feed(unittest.TestCase):
         es = F.entradas_afondo(self.root)
         embal = [e for e in es if e["id"].split("/afondo/")[1].endswith("/embalses")]
         self.assertEqual([e["fecha"] for e in embal], ["2026-12-21", "2026-12-28"])
-        self.assertIn("50,0 % (08-12-2026) → 45,0 % (15-12-2026)", embal[0]["html"])
+        self.assertIn("50,0 % (8-12-2026) → 45,0 % (15-12-2026)", embal[0]["html"])
         self.assertIn("45,0 % (15-12-2026) → 40,0 % (22-12-2026)", embal[1]["html"])
         self.assertEqual(embal[0]["id"], f"{F.TAG}/afondo/2026-12-21/embalses")
         self.assertEqual(embal[0]["enlace"], f"{F.BASE_URL}fondo/embalses.html")

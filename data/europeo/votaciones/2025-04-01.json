@@ -1,0 +1,170 @@
+[
+ {
+  "fecha": "2025-04-01",
+  "asunto": "Ayuda macrofinanciera a Egipto ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0037/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 452,
+   "no": 182,
+   "abstenciones": 40
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-01-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-04-01",
+  "asunto": "Derechos de aduana sobre las importaciones de determinados productos originarios de los Estados Unidos ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0034/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 593,
+   "no": 7,
+   "abstenciones": 35
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-01-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-04-01",
+  "asunto": "Plataforma común de datos sobre las sustancias químicas y establecimiento de un marco de seguimiento y perspectivas para las sustancias químicas ***I",
+  "que_se_vota": "Propuesta de la Comisión y enmiendas",
+  "documento": "A10-0018/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 481,
+   "no": 170,
+   "abstenciones": 22
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-01-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-04-01",
+  "asunto": "Reasignación de tareas científicas y técnicas y mejora de la cooperación entre las agencias de la Unión en el ámbito de las sustancias químicas ***I",
+  "que_se_vota": "Propuesta de la Comisión y enmiendas",
+  "documento": "A10-0020/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 486,
+   "no": 171,
+   "abstenciones": 18
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-01-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-04-01",
+  "asunto": "Reasignación de tareas científicas y técnicas a la Agencia Europea de Sustancias y Mezclas Químicas ***I",
+  "que_se_vota": "Propuesta de la Comisión y enmiendas",
+  "documento": "A10-0019/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 482,
+   "no": 110,
+   "abstenciones": 81
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-01-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-04-01",
+  "asunto": "Ayuda macrofinanciera a Jordania ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0038/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 571,
+   "no": 59,
+   "abstenciones": 46
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-04-01-RCV_ES.html"
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "fecha": "2025-01-21",
+  "asunto": "Acuerdo entre la Unión Europea y la República de Serbia en lo que respecta a las actividades operativas llevadas a cabo por la Agencia Europea de la Guardia de Fronteras y Costas en la República de Serbia ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0027/2024",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 505,
+   "no": 90,
+   "abstenciones": 43
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-01-21-RCV_ES.html"
+ }
+]

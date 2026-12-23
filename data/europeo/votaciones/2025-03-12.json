@@ -1,0 +1,195 @@
+[
+ {
+  "fecha": "2025-03-12",
+  "asunto": "Libro Blanco sobre el futuro de la defensa europea",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0146/2025/REV1",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 419,
+   "no": 204,
+   "abstenciones": 46
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-03-12",
+  "asunto": "Semestre Europeo para la coordinación de las políticas económicas: prioridades sociales y en materia de empleo para 2025",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0023/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 351,
+   "no": 260,
+   "abstenciones": 70
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-03-12",
+  "asunto": "Mantenimiento del apoyo inquebrantable de la Unión a Ucrania tras tres años de la guerra de agresión de Rusia",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0156/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 442,
+   "no": 98,
+   "abstenciones": 126
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-03-12",
+  "asunto": "Necesidad de apoyo de la Unión para una reconstrucción y transición justa en Siria",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "RC-B10-0157/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 462,
+   "no": 76,
+   "abstenciones": 106
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-03-12",
+  "asunto": "Semestre Europeo para la coordinación de políticas económicas 2025",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0022/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 469,
+   "no": 162,
+   "abstenciones": 54
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-03-12",
+  "asunto": "Acuerdo entre la Unión Europea y Noruega: modificación de las concesiones de todos los contingentes arancelarios de la lista CLXXV de la Unión Europea como consecuencia de la retirada del Reino Unido de la Unión Europea ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0017/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 525,
+   "no": 5,
+   "abstenciones": 34
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-12-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-03-12",
+  "asunto": "Acuerdo entre Canadá y la Unión Europea sobre la transferencia y el tratamiento de datos del registro de nombres de los pasajeros (PNR) ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0013/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 521,
+   "no": 90,
+   "abstenciones": 45
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí",
+   "Sumar": "no"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-12-RCV_ES.html"
+ }
+]

@@ -1,0 +1,190 @@
+[
+ {
+  "fecha": "2025-06-18",
+  "asunto": "Informe de ejecución sobre el Mecanismo de Recuperación y Resiliencia",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0098/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 421,
+   "no": 180,
+   "abstenciones": 55
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "no",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-06-18",
+  "asunto": "Informe de la Comisión sobre el Estado de Derecho en 2024",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0100/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 405,
+   "no": 210,
+   "abstenciones": 36
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "no",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "abstención",
+   "Bildu": "abstención",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "abstención",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-06-18",
+  "asunto": "Informes de 2023 y 2024 sobre Moldavia",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0096/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 456,
+   "no": 118,
+   "abstenciones": 51
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-06-18",
+  "asunto": "Informes de 2023 y 2024 sobre Montenegro",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0093/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 470,
+   "no": 102,
+   "abstenciones": 77
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "abstención",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "abstención"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-06-18",
+  "asunto": "Adopción por parte de la Unión del Acuerdo sobre la interpretación y aplicación del Tratado sobre la Carta de la Energía ***I",
+  "que_se_vota": "Propuesta de la Comisión",
+  "documento": "A10-0009/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 554,
+   "no": 53,
+   "abstenciones": 37
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-06-18",
+  "asunto": "Ayuda macrofinanciera a Egipto ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0037/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 386,
+   "no": 132,
+   "abstenciones": 49
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "no",
+   "Bildu": "no",
+   "Compromís": "no",
+   "ERC": "no",
+   "PNV": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-06-18",
+  "asunto": "Acuerdo UE-Euratom sobre la interpretación y aplicación del Tratado sobre la Carta de la Energía: adopción por parte de Euratom *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0008/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 557,
+   "no": 47,
+   "abstenciones": 46
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_ES.html"
+ }
+]

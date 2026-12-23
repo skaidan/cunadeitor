@@ -1,0 +1,198 @@
+[
+ {
+  "fecha": "2025-07-08",
+  "asunto": "Seguridad del abastecimiento energético en la Unión",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0121/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 459,
+   "no": 170,
+   "abstenciones": 30
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "sí",
+   "Bildu": "no",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-08-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-07-08",
+  "asunto": "Actividades financieras del Banco Europeo de Inversiones: informe anual 2024",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0112/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 417,
+   "no": 188,
+   "abstenciones": 75
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "abstención",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-08-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-07-08",
+  "asunto": "Acuerdo de Colaboración de Pesca Sostenible UE-Groenlandia y Dinamarca: Protocolo de aplicación (2025-2030) (Resolución)",
+  "que_se_vota": "Propuesta de Resolución (conjunto del texto)",
+  "documento": "A10-0103/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 561,
+   "no": 109,
+   "abstenciones": 11
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-08-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-07-08",
+  "asunto": "Papel del almacenamiento de gas a la hora de garantizar el suministro de gas antes de la temporada de invierno ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0079/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 542,
+   "no": 109,
+   "abstenciones": 30
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "abstención",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-08-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-07-08",
+  "asunto": "Adopción del euro por Bulgaria el 1 de enero de 2026 *",
+  "que_se_vota": "Propuesta de la Comisión al Consejo",
+  "documento": "A10-0113/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 531,
+   "no": 69,
+   "abstenciones": 79
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "abstención",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-08-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-07-08",
+  "asunto": "Excepción temporal a determinadas disposiciones del Reglamento (UE) 2017/2226 y del Reglamento (UE) 2016/399 ***I",
+  "que_se_vota": "Acuerdo provisional",
+  "documento": "A10-0082/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 572,
+   "no": 42,
+   "abstenciones": 67
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "no",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "no",
+   "BNG": "abstención",
+   "Bildu": "no",
+   "Compromís": "abstención",
+   "ERC": "abstención",
+   "PNV": "sí",
+   "SALF": "no",
+   "Sumar": "dividido"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-08-RCV_ES.html"
+ },
+ {
+  "fecha": "2025-07-08",
+  "asunto": "Acuerdo de Colaboración de Pesca Sostenible UE-Groenlandia y Dinamarca: Protocolo de aplicación (2025-2030) ***",
+  "que_se_vota": "Proyecto de Decisión del Consejo",
+  "documento": "A10-0099/2025",
+  "resultado": "aprobada",
+  "votos_de_todo_el_parlamento": {
+   "si": 616,
+   "no": 29,
+   "abstenciones": 36
+  },
+  "voto_de_cada_partido_espanol": {
+   "PP": "sí",
+   "PSOE": "sí",
+   "VOX": "sí",
+   "Indep.": "sí",
+   "PSC": "sí",
+   "Podemos": "sí",
+   "BNG": "sí",
+   "Bildu": "sí",
+   "Compromís": "sí",
+   "ERC": "sí",
+   "PNV": "sí",
+   "SALF": "abstención",
+   "Sumar": "sí"
+  },
+  "votaciones_nominales": "https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-08-RCV_ES.html"
+ }
+]
