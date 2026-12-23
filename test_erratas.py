@@ -69,7 +69,7 @@ class Validar(unittest.TestCase):
 
     def test_los_datos_reales_son_validos(self):
         r = E.cargar(RAIZ)
-        self.assertEqual({e["id"] for e in r}, {"records-falsos", "estacionales", "esperanza-vida", "legislatura-xv"})
+        self.assertEqual({e["id"] for e in r}, {"records-falsos", "estacionales", "esperanza-vida", "legislatura-xv", "cambio-redondeado"})
 
 
 class Pagina(Base):

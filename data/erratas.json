@@ -38,5 +38,15 @@
   "correcto": "«Desde el inicio del Gobierno, 17-11-2023». No cambió ninguna cifra.",
   "como": "Se cambió el nombre del periodo.",
   "paginas": [["Informe de la legislatura", "legislatura/"]]
+ },
+ {
+  "id": "cambio-redondeado",
+  "titulo": "«Cambio» que no coincidía con la resta de los valores mostrados",
+  "publicado": "2026-12-10",
+  "corregido": "2026-12-23",
+  "que": "El cambio frente a la línea base se calculaba con los valores sin redondear y luego se redondeaba, así que a veces difería en una unidad de la resta de los dos valores que se ven (por ejemplo, pasajeros en puertos: -969 en vez de -970). Pasaba en seis indicadores del informe nacional y en 59 filas de comunidades y provincias; en los municipios, solo en el signo de dos ceros. En un caso (esperanza de vida en Andalucía) salía «+0,0 años» con una valoración distinta de «sin cambio». Los ceros salían con signo («+0,0», «-0,0»).",
+  "correcto": "El cambio es la resta de los dos valores ya redondeados, tal como se muestran; el cero sale sin signo. Ninguna valoración ha cambiado.",
+  "como": "Ahora se restan los valores ya redondeados a los decimales de cada indicador.",
+  "paginas": [["Informe de la legislatura", "legislatura/"], ["Balance por territorio", "legislatura/territorios/"], ["Municipios", "legislatura/municipios/"]]
  }
 ]

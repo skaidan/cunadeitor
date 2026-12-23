@@ -41,8 +41,10 @@ CATEGORIAS = [("mejor", "mejor"), ("peor", "peor"), ("sin_cambio", "sin cambio")
               ("sin_dato_nuevo", "sin dato nuevo"), ("sin_valorar", "sin valorar"), ("sin_datos", "sin datos")]
 HIST_COLS = ["fecha_vista", "id", "periodo", "valor", "revisado"]
 CSV_COLS = ["id", "nombre", "seccion", "unidad", "base_periodo", "base_valor", "edicion_base", "actual_periodo",
-            "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion", "interanual_base", "interanual_ahora"]
+            "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion", "interanual_base", "interanual_ahora",
+            "valor_base_revisado", "parte_revision", "tipo_revision"]
 
+TIPOS_REVISION = {"solo_revision": "solo revisión", "sobre_todo_revision": "sobre todo revisión", "en_parte": "en parte"}
 CSS_PAGE = ".mejor{color:#060}.peor{color:#a00}.sin_cambio,.sin_dato_nuevo,.sin_valorar,.sin_datos{color:#666}"
 PIE_PAGE = '<p>Datos: <a href="https://comovaespana.es/">¿Cómo va España?</a> (CC BY 4.0); cada indicador cita su fuente.\n<a href="index.html">Informe de la legislatura</a> · <a href="datos.csv">datos.csv</a> · <a href="../metodologia.html">Metodología</a> · <a href="../erratas.html">Erratas</a></p>'
 PAGE = pagina.Plantilla(pagina.plantilla("../", "Legislatura", "{title}", PIE_PAGE, css=CSS_PAGE))
@@ -520,8 +522,63 @@ def anotar(root, script, fallos, hoy=None):
 def cambio(b, a):
     if b["periodo"] == a["periodo"] or b["valor"] is None or a["valor"] is None:
         return ""
-    d = redondear(Decimal(str(a["valor"])) - Decimal(str(b["valor"])), b["decimales"])
-    return f"{d:+f} {b['unidad']}".replace(".", ",")
+    return f"{diferencia(a['valor'], b['valor'], b.get('decimales'))} {b['unidad']}"
+
+
+def diferencia(ahora, antes, decimales=None):
+    """Texto «+1,5» de ahora - antes con los dos valores ya redondeados a `decimales` (lo que ve el lector; sin decimales, tal cual) y el cero sin signo."""
+    r = (lambda x: redondear(x, decimales)) if decimales is not None else (lambda x: Decimal(str(x)))
+    d = r(ahora) - r(antes)
+    return (str(d) if d == 0 else format(d, "+f")).replace(".", ",")
+
+
+def revision_base(base, actual):
+    """Si el valor que la serie actual da hoy al periodo de la línea base es otro (al redondear a `decimales`), la revisión del pasado:
+    {periodo, antes, revisado, parte_revision, parte_dato_nuevo, tipo} con Decimals redondeados. None si el periodo no está en la serie,
+    si no cambia o si falta algún valor. tipo: «solo_revision» (mismo periodo que la base), «sobre_todo_revision» (la revisión pesa al menos
+    lo que el dato nuevo) o «en_parte». La valoración no usa esto."""
+    dec = base["decimales"]
+    revisado = next((p[1] for p in actual.get("serie") or [] if p and str(p[0]) == str(base["periodo"])), None)
+    if revisado is None or base["valor"] is None or actual["valor"] is None:
+        return None
+    antes, rev = Decimal(str(base["valor"])), Decimal(str(revisado))
+    if redondear(antes, dec) == redondear(rev, dec):
+        return None
+    # todo sale de los valores ya redondeados, los que se ven: las partes cuadran con ellos y suman el total
+    antes, rev, ahora = redondear(antes, dec), redondear(rev, dec), redondear(actual["valor"], dec)
+    parte_rev, parte_nuevo = rev - antes, ahora - rev
+    tipo = ("solo_revision" if actual["periodo"] == base["periodo"]
+            else "sobre_todo_revision" if abs(parte_rev) >= abs(parte_nuevo) else "en_parte")
+    return {"periodo": base["periodo"], "antes": antes, "revisado": rev,
+            "parte_revision": parte_rev, "parte_dato_nuevo": parte_nuevo, "tipo": tipo}
+
+
+def num_es(d, signo=False):
+    """Con punto de miles y coma decimal, como `miles` de municipios.py pero con decimales. El cero no lleva signo (nunca «-0,0» ni «+0,00»)."""
+    if d == 0:
+        d, signo = abs(d), False
+    return (f"{d:+,f}" if signo else f"{d:,f}").replace(",", "\0").replace(".", ",").replace("\0", ".")
+
+
+def num_u(d, unidad, signo=False):
+    """Como `cambio`: el número y la unidad del indicador tras un espacio."""
+    return f"{num_es(d, signo)} {unidad}"
+
+
+def nota_revision(f):
+    """Frase para la ficha de un indicador con la base revisada; "" si no hay revisión."""
+    r = f.get("rev")
+    if not r:
+        return ""
+    u = f["b"]["unidad"]
+    txt = (f"Revisión del dato de la base: el de {r['periodo']} era {num_u(r['antes'], u)} y ahora es {num_u(r['revisado'], u)} "
+           f"({num_u(r['parte_revision'], u, True)}). ")
+    if r["tipo"] == "solo_revision":
+        txt += "No hay dato nuevo: todo el cambio es una revisión del mismo periodo."
+    else:
+        txt += (f"Del cambio total ({num_u(r['parte_revision'] + r['parte_dato_nuevo'], u, True)}), "
+                f"{num_u(r['parte_revision'], u, True)} viene de esa revisión y {num_u(r['parte_dato_nuevo'], u, True)} del dato nuevo.")
+    return txt
 
 
 def historico(snapshots):
@@ -586,7 +643,7 @@ def filas(catalogo, base, actual, xv, hist=None, estac=frozenset()):
         val, ritmo = valoracion(b, a, est) if b and a else ("sin_datos", None)
         unidad = c["unidad"] + (" índice" if "ndice" in c["nombre"] else "")
         out.append({"c": c, "b": b, "a": a, "xv": xv.get(c["id"]), "val": val, "cambio": cambio(b, a) if b and a else "",
-                    "hist": (hist or {}).get(c["id"], []), "est": est, "ritmo": ritmo, "ya_va": bool(a and a.get("ya_variacion_anual")),
+                    "rev": revision_base(b, a) if b and a else None, "hist": (hist or {}).get(c["id"], []), "est": est, "ritmo": ritmo, "ya_va": bool(a and a.get("ya_variacion_anual")),
                     "ia_ahora": interanual(a["serie"], a["periodo"], unidad) if a and not a.get("ya_variacion_anual") else None,
                     "ia_base": interanual(a["serie"], b["periodo"], unidad) if a and b and not a.get("ya_variacion_anual") else None})
     return out
@@ -658,6 +715,8 @@ def render_indicador(f, terr=None, nivel=3):
             cuerpo += "</p>"
         if f["ritmo"]:
             cuerpo += f"<p class=\"aviso\">{escape(MARCA_ESTACIONAL)}</p>"
+        if f.get("rev"):
+            cuerpo += f'<p class="aviso">{escape(nota_revision(f))} <a href="../memoria/revisiones.html">Revisiones de los datos</a>.</p>'
     else:
         cuerpo += f"<p class=\"sin_datos\">Sin datos suficientes (línea base: {'sí' if b else 'no'}, dato actual: {'sí' if a else 'no'}).</p>"
     if x:
@@ -789,8 +848,30 @@ def render_csv(fs):
         w.writerow([c["id"], c["nombre"], c["seccion"], c["unidad"], b.get("periodo"), b.get("valor"), b.get("edicion"),
                     a.get("periodo"), a.get("valor"), f["val"], x.get("al_empezar"), x.get("al_acabar"), x.get("valoracion"),
                     "ya es una variación anual" if f["ya_va"] else (texto_interanual(f["ia_base"], b.get("decimales")) if f["ia_base"] else None),
-                    "ya es una variación anual" if f["ya_va"] else (texto_interanual(f["ia_ahora"], b.get("decimales", c.get("decimales"))) if f["ia_ahora"] else None)])
+                    "ya es una variación anual" if f["ya_va"] else (texto_interanual(f["ia_ahora"], b.get("decimales", c.get("decimales"))) if f["ia_ahora"] else None),
+                    *([r["revisado"], r["parte_revision"], r["tipo"]] if (r := f.get("rev")) else [None, None, None])])
     return buf.getvalue()
+
+
+def render_revisiones_base(fs):
+    """(línea del recuento, sección con la tabla) de los indicadores cuya base se ha revisado; ("", "") si ninguno."""
+    con = sorted((f for f in fs if f.get("rev")), key=lambda f: (f["c"]["seccion"], f["c"]["nombre"]))
+    if not con:
+        return "", ""
+    sobre = [f for f in con if f["rev"]["tipo"] in ("solo_revision", "sobre_todo_revision")]
+    sin_nuevo = sum(f["rev"]["tipo"] == "solo_revision" for f in con)
+    linea = (f"<p>En {len(sobre)} indicadores el cambio viene sobre todo de una revisión del dato de la base ({sin_nuevo} sin dato nuevo). "
+             f'<a href="#revisiones">Ver la lista</a>.</p>')
+    fila = lambda f: (f"<tr><td><a href=\"{slug(f['c']['seccion'])}.html#{escape(f['c']['id'])}\">{escape(f['c']['nombre'])}</a></td><td>{escape(str(f['rev']['periodo']))}</td>"
+                      f"<td>{escape(num_u(f['rev']['antes'], f['b']['unidad']))}</td><td>{escape(num_u(f['rev']['revisado'], f['b']['unidad']))}</td>"
+                      f"<td>{escape(num_u(f['rev']['parte_revision'], f['b']['unidad'], True))}</td>"
+                      f"<td>{escape(num_u(f['rev']['parte_revision'] + f['rev']['parte_dato_nuevo'], f['b']['unidad'], True)) if f['cambio'] else 'sin dato nuevo'}</td><td>{escape(TIPOS_REVISION[f['rev']['tipo']])}</td></tr>")
+    tabla = (f'<h2 id="revisiones">Indicadores con la base revisada</h2><p>El dato del periodo de la línea base es hoy otro que el fijado el 29-N. '
+             f'La valoración sigue siendo el último dato frente al valor fijado; aquí se separa cuánto del cambio es esa revisión. '
+             f'Incluye también los de «en parte», donde la revisión pesa menos que el dato nuevo. Solo informe nacional: los territorios no tienen serie. <a href="../memoria/revisiones.html">Revisiones de los datos</a>.</p>'
+             f"<table><tr><th>Indicador</th><th>Periodo</th><th>Antes</th><th>Revisado</th><th>Parte de la revisión</th><th>Cambio total</th><th>Tipo</th></tr>"
+             f"{''.join(fila(f) for f in con)}</table>")
+    return linea, tabla
 
 
 def render_sin_base(sin_base, fs):
@@ -1084,6 +1165,7 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
     ediciones = ", ".join(f"{escape(e)}: {n} indicadores" for e, n in sorted(Counter(b["edicion"] for b in base.values()).items()))
     por_area = "".join(f"<tr><td><a href=\"{slug(a)}.html\">{escape(a)}</a></td><td>{texto_recuento(f['val'] for f in v)}</td></tr>"
                        for a, v in sorted(areas.items()))
+    linea_rev, tabla_rev = render_revisiones_base(fs)
     ids = [i["indicador"] for i in (principales or {}).get("indicadores", [])]
     por_id = {f["c"]["id"]: f for f in fs}
     prin = "".join(render_indicador(por_id[i], bloque_territorios(terr_base.get(i), terr_hoy.get(i), (por_id[i]["b"] or {}).get("mejor_si")))
@@ -1107,8 +1189,8 @@ def render_index(fs, principales, base, aviso, consulta, politica, terr_base, te
             f"interanual de la base con el de ahora: dice cómo ha cambiado el ritmo, no el nivel. «Interanual» es la variación frente al mismo periodo "
             f"un año antes, calculada con la serie actual (que puede haber sido revisada).</p>"
             f"<h2>Recuento desde el 29-N</h2><p>Total: {texto_recuento(f['val'] for f in fs)}</p>"
-            f"<table><tr><th>Área</th><th>Recuento</th></tr>{por_area}</table>"
-            f"{render_sin_base(sin_base or {}, fs)}{render_sin_base_definitiva(n_sin_base)}"
+            f"<table><tr><th>Área</th><th>Recuento</th></tr>{por_area}</table>{linea_rev}"
+            f"{render_sin_base(sin_base or {}, fs)}{render_sin_base_definitiva(n_sin_base)}{tabla_rev}"
             f"<h2>Indicadores principales</h2><p>Gráficas: España (línea continua), media UE (discontinua) y línea base (vertical).</p>{prin}{politica}")
     return con_atom(PAGE.format(title="Informe de la legislatura", body=body), "../feed.xml", "Cuñadeitor: novedades")
 

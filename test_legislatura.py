@@ -1,4 +1,5 @@
 import csv
+from decimal import Decimal
 import datetime
 import io
 import json
@@ -189,7 +190,8 @@ class T(unittest.TestCase):
     def test_csv_cabecera(self):
         rows = list(csv.reader(io.StringIO(L.render_csv(self.ficha()))))
         self.assertEqual(rows[0], ["id", "nombre", "seccion", "unidad", "base_periodo", "base_valor", "edicion_base",
-                                   "actual_periodo", "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion", "interanual_base", "interanual_ahora"])  # columnas nuevas de interanual
+                                   "actual_periodo", "actual_valor", "valoracion", "xv_al_empezar", "xv_al_acabar", "xv_valoracion", "interanual_base", "interanual_ahora",
+                                   "valor_base_revisado", "parte_revision", "tipo_revision"])  # columnas nuevas de interanual
         self.assertEqual(rows[1][9], "mejor")
 
     def test_historico(self):
@@ -878,6 +880,114 @@ class Estacionalidad(unittest.TestCase):
         cat = {"x": {"mejor_si": "baja", "decimales": 1, "nombre": "X"}}
         self.assertEqual(M.filas_municipio("00001", base, hoy, cat, frozenset({"x"}))[0]["val"], "sin_valorar")
         self.assertEqual(M.filas_municipio("00001", base, hoy, cat)[0]["val"], "mejor")
+
+
+class RevisionBase(unittest.TestCase):
+    B = {"periodo": "2026-Q2", "valor": 1.23, "decimales": 2, "unidad": "%", "mejor_si": "baja", "nombre": "X", "edicion": "2026-11-30", "texto": "1,23 %"}
+
+    def a(self, periodo, valor, serie):
+        return {"periodo": periodo, "valor": valor, "texto": f"{valor} %", "serie": serie}
+
+    def test_periodo_ausente_o_igual_al_redondear(self):
+        self.assertIsNone(L.revision_base(self.B, self.a("2026-Q3", 1.5, [["2026-Q3", 1.5]])))  # el periodo de la base no está
+        self.assertIsNone(L.revision_base(self.B, self.a("2026-Q3", 1.5, [["2026-Q2", 1.2300001], ["2026-Q3", 1.5]])))
+        self.assertIsNone(L.revision_base(self.B, self.a("2026-Q3", 1.5, [["2026-Q2", None], ["2026-Q3", 1.5]])))
+
+    def test_tipos(self):
+        r = L.revision_base(self.B, self.a("2026-Q2", 1.30, [["2026-Q2", 1.30]]))
+        self.assertEqual((r["tipo"], r["antes"], r["revisado"], r["parte_revision"], r["parte_dato_nuevo"]),
+                         ("solo_revision", Decimal("1.23"), Decimal("1.30"), Decimal("0.07"), Decimal("0.00")))
+        r = L.revision_base(self.B, self.a("2026-Q3", 1.40, [["2026-Q2", 1.30], ["2026-Q3", 1.40]]))
+        self.assertEqual((r["tipo"], r["parte_revision"], r["parte_dato_nuevo"]), ("en_parte", Decimal("0.07"), Decimal("0.10")))
+        r = L.revision_base(self.B, self.a("2026-Q3", 1.36, [["2026-Q2", 1.30], ["2026-Q3", 1.36]]))
+        self.assertEqual((r["tipo"], r["parte_revision"], r["parte_dato_nuevo"]), ("sobre_todo_revision", Decimal("0.07"), Decimal("0.06")))
+        r = L.revision_base(self.B, self.a("2026-Q3", 1.37, [["2026-Q2", 1.30], ["2026-Q3", 1.37]]))
+        self.assertEqual(r["tipo"], "sobre_todo_revision")  # empate: la revisión pesa al menos lo mismo
+
+    def test_negativos(self):
+        b = {**self.B, "valor": -2.0, "decimales": 1}
+        r = L.revision_base(b, self.a("2026-Q3", -3.5, [["2026-Q2", -2.6], ["2026-Q3", -3.5]]))
+        self.assertEqual((r["parte_revision"], r["parte_dato_nuevo"], r["tipo"]), (Decimal("-0.6"), Decimal("-0.9"), "en_parte"))
+
+    def fila(self, ahora):
+        c = {"id": "x", "nombre": "X", "seccion": "S", "unidad": "%", "enlace": "https://c/x", "fuente": "f"}
+        return L.filas([c], {"x": self.B}, {"x": ahora}, {})[0]
+
+    def test_nota_html_y_csv(self):
+        f = self.fila(self.a("2026-Q3", 1.43, [["2026-Q2", 1.30], ["2026-Q3", 1.43]]))
+        nota = L.nota_revision(f)
+        self.assertIn("el de 2026-Q2 era 1,23 % y ahora es 1,30 % (+0,07 %)", nota)
+        self.assertIn("Del cambio total (+0,20 %), +0,07 % viene de esa revisión y +0,13 % del dato nuevo.", nota)
+        html = L.render_indicador(f)
+        self.assertIn("Revisión del dato de la base", html)
+        self.assertIn('href="../memoria/revisiones.html"', html)
+        fila = list(csv.DictReader(io.StringIO(L.render_csv([f]))))[0]
+        self.assertEqual((fila["valor_base_revisado"], fila["parte_revision"], fila["tipo_revision"]), ("1.30", "0.07", "en_parte"))
+        s = self.fila(self.a("2026-Q2", 1.30, [["2026-Q2", 1.30]]))
+        self.assertIn("No hay dato nuevo: todo el cambio es una revisión del mismo periodo.", L.nota_revision(s))
+        self.assertEqual(s["val"], "sin_dato_nuevo")  # la valoración no cambia
+        sin = self.fila(self.a("2026-Q3", 1.5, [["2026-Q2", 1.23], ["2026-Q3", 1.5]]))
+        self.assertNotIn("Revisión del dato", L.render_indicador(sin))
+        fila = list(csv.DictReader(io.StringIO(L.render_csv([sin]))))[0]
+        self.assertEqual((fila["valor_base_revisado"], fila["parte_revision"], fila["tipo_revision"]), ("", "", ""))
+
+    def test_partes_suman_el_total_redondeado(self):
+        # cruceristas: 1655,32 → 1189,882 con la base revisada a 1657,6: se ve 1.655 → 1.658 y la parte es +3, no +2; todo sale de lo redondeado
+        b = {**self.B, "periodo": "2026-10", "valor": 1655.32, "decimales": 0, "unidad": "personas"}
+        r = L.revision_base(b, self.a("2026-11", 1189.882, [["2026-10", 1657.6], ["2026-11", 1189.882]]))
+        self.assertEqual((r["antes"], r["revisado"]), (Decimal("1655"), Decimal("1658")))
+        self.assertEqual((r["parte_revision"], r["parte_dato_nuevo"]), (Decimal("3"), Decimal("-468")))
+        self.assertEqual(r["parte_revision"] + r["parte_dato_nuevo"], Decimal("1190") - Decimal("1655"))
+        # el empate exacto cae en sobre_todo_revision
+        r = L.revision_base(self.B, self.a("2026-Q3", 1.37, [["2026-Q2", 1.30], ["2026-Q3", 1.37]]))
+        self.assertEqual((r["parte_revision"], r["parte_dato_nuevo"], r["tipo"]), (Decimal("0.07"), Decimal("0.07"), "sobre_todo_revision"))
+
+    def test_unidad_en_nota_y_tabla(self):
+        c = {"id": "x", "nombre": "X", "seccion": "S", "unidad": "personas", "enlace": "https://c/x", "fuente": "f"}
+        b = {**self.B, "unidad": "personas", "valor": 22598276, "decimales": 0}
+        f = L.filas([c], {"x": b}, {"x": self.a("2026-Q3", 22613129, [["2026-Q2", 22624165], ["2026-Q3", 22613129]])}, {})[0]
+        nota = L.nota_revision(f)
+        self.assertIn("era 22.598.276 personas y ahora es 22.624.165 personas (+25.889 personas)", nota)
+        self.assertIn("Del cambio total (+14.853 personas), +25.889 personas viene de esa revisión y -11.036 personas del dato nuevo.", nota)
+        _, tabla = L.render_revisiones_base([f])
+        for t in ("<td>22.598.276 personas</td>", "<td>+25.889 personas</td>", "<td>+14.853 personas</td>"):
+            self.assertIn(t, tabla)
+
+    def test_cero_sin_signo(self):
+        for d in (Decimal("0"), Decimal("0.00"), Decimal("-0.0")):
+            self.assertEqual(L.num_es(d, True), L.num_es(d))
+            self.assertNotIn("-", L.num_es(d, True))
+            self.assertNotIn("+", L.num_es(d, True))
+        self.assertEqual(L.num_es(Decimal("0.00"), True), "0,00")
+
+    def test_cambio_resta_lo_redondeado(self):
+        b = {**self.B, "unidad": "u", "decimales": 0, "valor": 1655.32}
+        a = {"periodo": "2026-11", "valor": 1189.882}
+        self.assertEqual(L.cambio(b, a), "-465 u")  # 1190 - 1655, no -465,438 redondeado
+        self.assertEqual(L.cambio({**b, "valor": 10.4}, {"periodo": "x", "valor": 10.6}), "+1 u")  # 11 - 10; con la resta en bruto salía +0
+        self.assertEqual(L.cambio({**b, "valor": 10.1}, {"periodo": "x", "valor": 9.9}), "0 u")  # el cero no lleva signo
+
+    def test_cambio_sin_decimales_no_falla(self):
+        b = {k: v for k, v in self.B.items() if k != "decimales"}
+        self.assertEqual(L.cambio({**b, "unidad": "u", "valor": 1.25}, {"periodo": "x", "valor": 1.5}), "+0,25 u")
+        self.assertEqual(L.diferencia(2.0, 2.0), "0.0".replace(".", ","))
+        self.assertEqual(L.diferencia(10.6, 10.4, 0), "+1")
+        self.assertEqual(L.diferencia(9.9, 10.1, 0), "0")
+
+    def test_miles(self):
+        self.assertEqual(L.num_es(Decimal("22598276")), "22.598.276")
+        self.assertEqual(L.num_es(Decimal("25889"), True), "+25.889")
+        self.assertEqual(L.num_es(Decimal("-1234.50"), True), "-1.234,50")
+        self.assertEqual(L.num_es(Decimal("0.07")), "0,07")
+
+    def test_portada(self):
+        fs = [self.fila(self.a("2026-Q2", 1.30, [["2026-Q2", 1.30]])), self.fila(self.a("2026-Q3", 1.36, [["2026-Q2", 1.30], ["2026-Q3", 1.36]]))]
+        linea, tabla = L.render_revisiones_base(fs)
+        self.assertIn("En 2 indicadores el cambio viene sobre todo de una revisión del dato de la base (1 sin dato nuevo)", linea)
+        self.assertIn('href="#revisiones"', linea)
+        self.assertIn('<h2 id="revisiones">', tabla)
+        self.assertIn("Parte de la revisión", tabla)
+        self.assertEqual(L.render_revisiones_base([self.fila(self.a("2026-Q3", 1.5, [["2026-Q2", 1.23]]))]), ("", ""))
 
 
 class Enlaces(unittest.TestCase):

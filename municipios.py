@@ -106,7 +106,7 @@ def sin_nombres(f):
 
 def filas_municipio(codigo, base_m, hoy_m, catalogo, estac=frozenset()):
     """Una fila por indicador con dato en la base: {id, nombre, b, a, val, cambio}."""
-    from legislatura import subperiodo, valorar
+    from legislatura import diferencia, subperiodo, valorar
     out = []
     hd = (hoy_m or {}).get(codigo, {}).get("datos", {})
     for i, b in ((i, dato(x)) for i, x in base_m.get(codigo, {}).get("datos", {}).items()):
@@ -121,7 +121,7 @@ def filas_municipio(codigo, base_m, hoy_m, catalogo, estac=frozenset()):
             val, cambio, ritmo = "sin_valorar", "", True
         elif cat and b["valor"] is not None and a["valor"] is not None:
             val = valorar(b, a, cat["mejor_si"], cat["decimales"])
-            cambio = f"{a['valor'] - b['valor']:+.{cat['decimales']}f}".replace(".", ",")
+            cambio = diferencia(a["valor"], b["valor"], cat["decimales"])
         else:
             val, cambio = "sin_valorar", ""
         out.append({"id": i, "nombre": (cat or {}).get("nombre") or b.get("nombre") or i, "b": b, "a": a, "val": val, "cambio": cambio, "ritmo": ritmo})

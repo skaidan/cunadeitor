@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "PLAN.md": {
-    "mtime": 1798034881.2496176,
-    "seen": 1798035150.462955,
-    "ast_hash": "4eb272a437ca9fbf8b0523fca5bdea62",
+    "mtime": 1798037028.3317575,
+    "seen": 1798037070.3793314,
+    "ast_hash": "b9ded073fd7537fb04939d4f9deba723",
     "semantic_hash": ""
   },
   "README.md": {
@@ -78,15 +78,15 @@
     "semantic_hash": ""
   },
   "legislatura.py": {
-    "mtime": 1798035739.9548266,
-    "seen": 1798035844.2142107,
-    "ast_hash": "72795bdc0ce0c39e30bf2cbf3c24ce66",
+    "mtime": 1798036992.9860704,
+    "seen": 1798037070.3793314,
+    "ast_hash": "626cc0c5720fd7a27571054427e95791",
     "semantic_hash": ""
   },
   "test_legislatura.py": {
-    "mtime": 1798035758.8620858,
-    "seen": 1798035844.2142107,
-    "ast_hash": "98d687c51ee6e45203630fa3bdec29be",
+    "mtime": 1798037018.615352,
+    "seen": 1798037070.3793314,
+    "ast_hash": "0b14effa09b508b111d94b76890a3847",
     "semantic_hash": ""
   },
   ".github/workflows/diario.yml": {
@@ -162,9 +162,9 @@
     "semantic_hash": ""
   },
   "metodologia.py": {
-    "mtime": 1798034886.5819397,
-    "seen": 1798035150.462955,
-    "ast_hash": "6d994cf1af76d4671e8334a8daf0b3e5",
+    "mtime": 1798037028.3317575,
+    "seen": 1798037070.3793314,
+    "ast_hash": "a82542ca0486d0a4bfc98ec047534c71",
     "semantic_hash": ""
   },
   "municipios.py": {
@@ -372,9 +372,9 @@
     "semantic_hash": ""
   },
   "comparar.py": {
-    "mtime": 1798035793.3644207,
-    "seen": 1798035844.2142107,
-    "ast_hash": "72d7b18c794863d94f73e76a92b8a97e",
+    "mtime": 1798036029.771889,
+    "seen": 1798037070.3793314,
+    "ast_hash": "82655697a87492d5366ff62287ef88da",
     "semantic_hash": ""
   },
   "europeo.py": {
@@ -387,18 +387,6 @@
     "mtime": 1798003959.832616,
     "seen": 1798035150.462955,
     "ast_hash": "9046ec56d820ba8bba8ae53baf5dac7a",
-    "semantic_hash": ""
-  },
-  "scr_m.html": {
-    "mtime": 1798035207.6417732,
-    "seen": 1798035844.2142107,
-    "ast_hash": "4d7b359c8356aba9bbd85fe157825c88",
-    "semantic_hash": ""
-  },
-  "scr_t.html": {
-    "mtime": 1798035196.3447542,
-    "seen": 1798035844.2142107,
-    "ast_hash": "08e52fd1d154e2608e920a0e77771956",
     "semantic_hash": ""
   }
 }
