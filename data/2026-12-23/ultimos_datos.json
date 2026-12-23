@@ -13,6 +13,53 @@
   "regla": "Lo mismo que la banda de la portada de la web: lo que ha llegado a la web en las últimas 24 horas, recogido a la hora de su publicación o con la descarga de la noche, sin series diarias ni semanales. Si en 24 horas no ha llegado nada, lo del último día con publicaciones (`dia`).",
   "publicaciones": [
    {
+    "que_se_publico": "Ministerio de Transportes y Movilidad Sostenible",
+    "periodo": "octubre de 2026",
+    "llego_a_la_web": "2026-12-23, 17:00 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "licitacion-publica",
+      "nombre": "Licitación de obra pública",
+      "ultimo_dato": "2.596 millones de euros (octubre de 2026)",
+      "en_un_anio": "Sube 39,3 % en un año",
+      "fuente": "Ministerio de Transportes y Movilidad Sostenible, Licitación oficial en construcción",
+      "enlace": "https://comovaespana.es/indicador/licitacion-publica/"
+     },
+     {
+      "id": "adjudicaciones-obras-transportes",
+      "nombre": "Obras adjudicadas por el Ministerio de Transportes",
+      "ultimo_dato": "423 millones de euros (octubre de 2026)",
+      "en_un_anio": "Sube 27,2 % en un año",
+      "fuente": "Ministerio de Transportes y Movilidad Sostenible, Adjudicaciones de obras del Ministerio y sus organismos",
+      "enlace": "https://comovaespana.es/indicador/adjudicaciones-obras-transportes/"
+     }
+    ]
+   },
+   {
+    "que_se_publico": "IGAE",
+    "periodo": "noviembre de 2026",
+    "llego_a_la_web": "2026-12-23, 17:00 (hora peninsular)",
+    "indicadores": [
+     {
+      "id": "deficit-estado-mes",
+      "nombre": "Déficit del Estado en lo que va de año",
+      "ultimo_dato": "-40.391 millones € (noviembre de 2026)",
+      "en_un_anio": "El déficit aumenta 35,6 % en un año",
+      "contexto_historico": "Es el dato más bajo en un mes de noviembre desde 2021, cuando fue de -69.646 millones €.",
+      "fuente": "IGAE, Estado: operaciones no financieras en contabilidad nacional (SEC 2010), datos mensuales acumulados (fila B.9)",
+      "enlace": "https://comovaespana.es/indicador/deficit-estado-mes/"
+     },
+     {
+      "id": "deficit-estado-mes-pib",
+      "nombre": "Déficit del Estado en lo que va de año (% del PIB)",
+      "ultimo_dato": "-2,27 % del PIB (noviembre de 2026)",
+      "en_un_anio": "El déficit aumenta 0,51 puntos en un año",
+      "fuente": "IGAE, Estado: operaciones no financieras en contabilidad nacional (SEC 2010), datos mensuales acumulados (fila B.9)",
+      "enlace": "https://comovaespana.es/indicador/deficit-estado-mes-pib/"
+     }
+    ]
+   },
+   {
     "que_se_publico": "INE",
     "periodo": "noviembre de 2026",
     "llego_a_la_web": "2026-12-23, 11:33 (hora peninsular)",
@@ -1091,7 +1138,7 @@
  ],
  "nota": "Hubo 17 publicaciones: se muestran las 15 más recientes.",
  "aviso": "El dato de cada indicador es el último que tiene la web. Si una publicación es de hace unos minutos, puede no estar recogida todavía: compara el periodo del dato con el de la publicación.",
- "datos_actualizados": "2026-12-23T14:31:43.102Z",
+ "datos_actualizados": "2026-12-23T15:57:00.000Z",
  "hora": "Hora peninsular española.",
  "enlace": "https://comovaespana.es/novedades/",
  "como_citar": "Últimos datos oficiales publicados, vía ¿Cómo va España? (https://comovaespana.es/novedades/)."
