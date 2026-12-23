@@ -22,6 +22,7 @@ from html import escape
 
 from cunadeitor import call_tool, read_resource
 from desgloses import POR_ID, recoger, render_desgloses
+import comparar
 import municipios as M
 import pagina
 
@@ -909,9 +910,10 @@ def render_csv_filas(filas_, extra=()):
     return buf.getvalue()
 
 
-def render_territorio(nivel, nombre, filas_, por_id, aviso):
+def render_territorio(nivel, nombre, filas_, por_id, aviso, duplicados=frozenset()):
     body = (f"<h1>{escape(nombre)} ({'comunidad autónoma' if nivel == 'comunidades' else 'provincia'})</h1>"
-            f"<p><a href=\"index.html\">Todos los territorios</a></p><p class=\"aviso\">{escape(aviso)}</p>"
+            f"<p><a href=\"index.html\">Todos los territorios</a> · "
+            f"<a href=\"{comparar.enlace(nombre, comparar.clave(nombre, comparar.GRUPO_NIVEL[nivel], duplicados))}\">Comparar con otro</a></p><p class=\"aviso\">{escape(aviso)}</p>"
             f"<p>{escape(NOTA_BASE)}</p><p>{texto_recuento(f['val'] for f in filas_)}</p>"
             f"<p><a href=\"{pagina_territorio(nivel, nombre)[:-5]}.csv\">Descargar CSV</a>. {escape(CITA_CSV)} "
             f"<a href=\"{pagina_territorio(nivel, nombre)[:-5]}.xml\">{SUSCRIBETE}</a>.</p>"
@@ -929,7 +931,7 @@ def render_territorios_index(tablas, aviso):
         secciones += (f"<h2>{'Comunidades autónomas' if nivel == 'comunidades' else 'Provincias'} ({len(lista)})</h2>"
                       + (f"<table><tr><th>Territorio</th><th>Recuento de indicadores</th></tr>{filas_}</table>" if filas_
                          else "<p>Todavía no hay datos de este nivel.</p>"))
-    body = (f"<h1>Balance de la legislatura por territorio</h1><p><a href=\"../index.html\">Informe de la legislatura</a> · <a href=\"diferencias.html\">Diferencias entre territorios</a></p>"
+    body = (f"<h1>Balance de la legislatura por territorio</h1><p><a href=\"../index.html\">Informe de la legislatura</a> · <a href=\"diferencias.html\">Diferencias entre territorios</a> · <a href=\"comparar.html\">Comparar dos territorios</a></p>"
             f"<p class=\"aviso\">{escape(aviso)}</p><p>{escape(NOTA_BASE)}</p>"
             f"<p><a href=\"datos.csv\">Descargar CSV de todos los territorios</a>. {escape(CITA_CSV)}</p>"
             f"<p>Cada comunidad y cada provincia tiene su propio feed Atom ({SUSCRIBETE}) en su página, con los indicadores que cambian.</p>{secciones}")
@@ -942,18 +944,22 @@ def generar_territorios(out, ids, base, fs, terr_base, terr_hoy, aviso, estac=fr
     carpeta.mkdir(parents=True, exist_ok=True)
     por_id = {f["c"]["id"]: f for f in fs}
     ids = [i for i in ids if i in por_id and i in base]
-    tablas, n, todo = {}, 0, []
+    tablas, n, todo, textos = {}, 0, [], []
+    duplicados = comparar.duplicados_de((nom, comparar.GRUPO_NIVEL[nv]) for nv in NIVELES_BALANCE for nom in nombres_territorios(nv, terr_base, terr_hoy))
     for nivel in NIVELES_BALANCE:
         tablas[nivel] = []
         for nombre in nombres_territorios(nivel, terr_base, terr_hoy):
             filas_ = balance_territorio(nivel, nombre, ids, base, terr_base, terr_hoy, estac)
-            (carpeta / pagina_territorio(nivel, nombre)).write_text(render_territorio(nivel, nombre, filas_, por_id, aviso))
+            (carpeta / pagina_territorio(nivel, nombre)).write_text(render_territorio(nivel, nombre, filas_, por_id, aviso, duplicados))
             tablas[nivel].append((nombre, filas_))
             datos = filas_csv_territorio(filas_, por_id)
             (carpeta / pagina_territorio(nivel, nombre).replace(".html", ".csv")).write_text(render_csv_filas(datos))
             todo += [[nivel, nombre, *r] for r in datos]
+            textos += [(f["b"]["texto"] if f["b"] else None, f["a"]["texto"] if f["a"] else None) for f in filas_]  # como las páginas
             n += 1
     (carpeta / "datos.csv").write_text(render_csv_filas(todo, ("nivel", "territorio")))
+    comparar.escribir_json(carpeta, comparar.datos_territorios(todo, textos))  # las mismas filas que el CSV
+    (carpeta / comparar.PAGINA).write_text(comparar.render(TERR_PAGE, "territorios", "Comparar dos territorios", "Territorio", "Todos los territorios", "datos.csv de todos los territorios"))
     (carpeta / "index.html").write_text(render_territorios_index(tablas, aviso))
     (carpeta / "diferencias.html").write_text(render_diferencias(ids, por_id, terr_base, terr_hoy, aviso))
     return n

@@ -7,6 +7,7 @@ import tempfile
 import unittest
 from unittest import mock
 
+import comparar
 import desgloses as D
 import legislatura as L
 import municipios as M
@@ -402,7 +403,7 @@ class Territorios(unittest.TestCase):
             self.assertEqual(L.generar_territorios(out, ["x"], base, fs, tb, th, "Aviso <MCP>"), 3)
             carpeta = out / "territorios"
             self.assertEqual(sorted(p.name for p in carpeta.glob("*.html")),
-                             ["ccaa-madrid.html", "diferencias.html", "index.html", "prov-alava.html", "prov-madrid.html"])
+                             ["ccaa-madrid.html", "comparar.html", "diferencias.html", "index.html", "prov-alava.html", "prov-madrid.html"])
             self.assertEqual(sorted(p.name for p in carpeta.glob("*.csv")), ["ccaa-madrid.csv", "datos.csv", "prov-alava.csv", "prov-madrid.csv"])
             self.assertIn("Descargar CSV", (carpeta / "prov-madrid.html").read_text())
             self.assertIn("nivel,territorio,id", (carpeta / "datos.csv").read_text())
@@ -637,6 +638,7 @@ class Municipios(unittest.TestCase):
         for t in ("Pueblo &lt;b&gt;", "Nombre &lt;x&gt;", "1 &lt;i&gt;", "Aviso &lt;MCP&gt;", "a=1&amp;b=2", "primer dato recogido el 2026-12-10",
                   "Por encima del 9 % de los 8.132", "Descargar CSV"):
             self.assertIn(t, html)
+        self.assertIn('href="comparar.html?a=00001"', html)  # por código INE
         self.assertNotIn('href="/', html)
         with tempfile.TemporaryDirectory() as d:
             self.assertEqual(M.generar(pathlib.Path(d), [m], base, base, {}, "a"), 1)
@@ -646,6 +648,86 @@ class Municipios(unittest.TestCase):
             self.assertNotIn('href="/', idx)
             self.assertTrue((pathlib.Path(d) / "municipios" / "datos.csv").exists())
             self.assertTrue((pathlib.Path(d) / "municipios" / "muni-pueblo-b-00001.csv").exists())
+
+
+class Comparar(unittest.TestCase):
+    """«Comparar dos territorios/municipios»: el JSON sale de las mismas filas que el CSV y la página no usa innerHTML."""
+
+    FILAS = [["comunidades", 'Madrid "<x>"', "a", "Paro", "Empleo", "%", "p0", "1.0", "p1", "2.0", 5, 3, 17, "de mayor a menor", "mejor"],
+             ["provincias", 'Madrid "<x>"', "a", "Paro", "Empleo", "%", "p0", "1.5", "p1", "2.5", 9, 7, 52, "de mayor a menor", "peor"],
+             ["provincias", "Álava", "a", "Paro", "Empleo", "%", "p0", "1.0", "p1", "1.1", 50, 50, 52, "de mayor a menor", "igual"],
+             ["provincias", "Álava", "b", "Renta", "Vivienda", "€", "q0", "10", "q1", "11", 2, 1, 52, "de mayor a menor", "mejor"]]
+
+    TEXTOS = [("1 %", "2 %"), ("1,5 %", "2,5 %"), ("1 %", "1,1 %"), ("10 €", None)]
+
+    def test_territorios_mismas_filas(self):
+        d = comparar.datos_territorios(self.FILAS, self.TEXTOS)
+        self.assertEqual(sorted(d["indicadores"]), ["a", "b"])
+        self.assertEqual(d["indicadores"]["a"], {"nombre": "Paro", "seccion": "Empleo", "unidad": "%", "orden": "de mayor a menor"})
+        self.assertEqual([(t["t"], t["g"]) for t in d["territorios"]],
+                         [('Madrid "<x>"', "Comunidad autónoma"), ('Madrid "<x>"', "Provincia"), ("Álava", "Provincia")])
+        # el texto es el de las páginas (unidad y decimales), no el valor sin redondear
+        self.assertEqual(d["territorios"][0]["v"]["a"], ["p0", "1 %", "p1", "2 %", 3, 17])
+        self.assertEqual(d["territorios"][2]["v"]["b"], ["q0", "10 €", "q1", None, 1, 52])
+        # `k` solo si el mismo nombre está en dos niveles; el que no se repite no lleva clave
+        self.assertEqual([t.get("k") for t in d["territorios"]], ['Madrid "<x>" (Comunidad autónoma)', 'Madrid "<x>" (Provincia)', None])
+        self.assertEqual(json.loads(json.dumps(d, ensure_ascii=False)), d)
+
+    def test_indicadores_agrupados_por_seccion(self):
+        f = lambda i, sec: ["comunidades", "X", i, i, sec, "%", "p", "1", "p", "1", 1, 1, 2, "o", "igual"]
+        todo = [f("a", "Empleo"), f("b", "Precios"), f("c", "Empleo"), f("d", "Vivienda"), f("e", "Precios")]
+        d = comparar.datos_territorios(todo, [("1", "1")] * 5)
+        self.assertEqual(list(d["indicadores"]), ["a", "c", "b", "e", "d"])  # secciones por primera aparición, orden propio dentro
+        m = comparar.datos_municipios([["1", "P", "Pr", "C", i, i, "p", 1, "1", "p", 1, "1", "x", "e"] for i in "abc"], {"a": "S2", "b": "S1", "c": "S2"})
+        self.assertEqual(list(m["indicadores"]), ["a", "c", "b"])
+
+    def test_municipios_con_en_espana(self):
+        todo = [["00001", "Pueblo", "Prov", "Com", "x", "Paro", "p0", 1.0, "1 %", "p1", 2.0, "2 %", "mejor", "por encima del 9 %"],
+                ["00001", "Pueblo", "Prov", "Com", "y", "Otro", "p1", 2.0, "2 hab. (p1)", "p1", 2.0, "2 hab. (p1)", "igual", "sin dato"]]
+        d = comparar.datos_municipios(todo, {"x": "Empleo"})
+        self.assertEqual(d["indicadores"]["x"]["seccion"], "Empleo")
+        # k es el código INE; la base igual que ahora no se repite
+        self.assertEqual(d["territorios"], [{"t": "Pueblo", "g": "Prov", "c": "Com", "k": "00001",
+                                             "v": {"x": ["p0", "1 %", "p1", "2 %", "por encima del 9 %"],
+                                                   "y": ["=", None, "p1", "2 hab. (p1)", "sin dato"]}}])
+        self.assertEqual(comparar.datos_municipios(todo, {})["indicadores"]["x"]["seccion"], "Indicadores")
+
+    def test_enlace_codificado_y_escapado(self):
+        self.assertEqual(comparar.enlace('A&"B'), "comparar.html?a=A%26%22B")
+        self.assertEqual(comparar.enlace("Madrid", "Madrid (Provincia)"), "comparar.html?a=Madrid%20%28Provincia%29")
+        self.assertEqual(comparar.enlace("Pueblo", "00001"), "comparar.html?a=00001")
+
+    def test_pagina_sin_innerhtml(self):
+        for modo in ("territorios", "municipios"):
+            html = comparar.render(L.TERR_PAGE, modo, "Comparar <dos>", "Territorio", "Índice", "datos.csv de todos")
+            self.assertNotIn("innerHTML", html)
+            self.assertEqual(html.count("<h1"), 1)
+            self.assertIn("Comparar &lt;dos&gt;", html)
+            self.assertIn('<label for="a"', html)
+            self.assertIn('href="datos.csv"', html)  # el <noscript>
+            self.assertIn("no dice cuál es mejor", html)
+            self.assertIn('"modo": "%s"' % modo, html)
+
+    def test_generar_escribe_json_y_pagina(self):
+        base, fs, tb, th = Territorios.montar(Territorios())
+        del th["x"]["provincias"]["territorios"]["Álava"]
+        with tempfile.TemporaryDirectory() as d:
+            out = pathlib.Path(d)
+            L.generar_territorios(out, ["x"], base, fs, tb, th, "Aviso")
+            c = out / "territorios"
+            datos = json.loads((c / "comparar.json").read_text(encoding="utf-8"))
+            with open(c / "datos.csv", encoding="utf-8", newline="") as f:
+                filas = list(csv.reader(f))[1:]
+            self.assertEqual({(t["g"], t["t"]) for t in datos["territorios"]},
+                             {("Comunidad autónoma" if r[0] == "comunidades" else "Provincia", r[1]) for r in filas})
+            self.assertEqual(set(datos["indicadores"]), {r[2] for r in filas})
+            self.assertEqual({t.get("k") for t in datos["territorios"]}, {"Madrid (Comunidad autónoma)", "Madrid (Provincia)", None})
+            self.assertEqual(datos["territorios"][0]["v"]["x"][1], "9.0 %")  # el texto de las páginas
+            self.assertTrue((c / "comparar.html").exists())
+            for pg in ("index.html", "prov-madrid.html", "ccaa-madrid.html"):
+                self.assertIn('href="comparar.html', (c / pg).read_text(encoding="utf-8"))
+            self.assertIn("comparar.html?a=Madrid%20%28Provincia%29", (c / "prov-madrid.html").read_text(encoding="utf-8"))
+            self.assertNotIn("innerHTML", (c / "comparar.html").read_text(encoding="utf-8"))
 
 
 class Estacionalidad(unittest.TestCase):

@@ -10,6 +10,7 @@ import io
 import re
 from html import escape
 
+import comparar
 from cunadeitor import call_tool
 
 UMBRAL = 50000
@@ -159,7 +160,7 @@ def render_municipio(m, filas_, enlace, recogido, aviso):
         f"{('<p>' + escape((f['a'] or f['b']).get('en_espana') or '') + '</p>') if (f['a'] or f['b']).get('en_espana') else ''}</article>"
         for f in filas_)
     body = (f"<h1>{escape(m['nombre'])} ({escape(m['provincia'])})</h1><p><a href=\"index.html\">Todos los municipios</a> · "
-            f"<a href=\"{escape(enlace)}\">Ficha en ¿Cómo va España?</a></p><p class=\"aviso\">{escape(aviso)}</p>"
+            f"<a href=\"{escape(enlace)}\">Ficha en ¿Cómo va España?</a> · <a href=\"{comparar.enlace(m['nombre'], m['codigo_ine'])}\">Comparar con otro</a></p><p class=\"aviso\">{escape(aviso)}</p>"
             f"<p>{escape(NOTA.format(recogido=recogido))}</p><p>{texto_recuento(f['val'] for f in filas_)}</p>"
             f"<p><a href=\"{pagina(m)[:-5]}.csv\">Descargar CSV</a>. {escape(CITA_CSV)} "
             f"<a href=\"{pagina(m)[:-5]}.xml\">{SUSCRIBETE}</a>.</p>{cuerpo}")
@@ -182,7 +183,7 @@ def render_indice(tablas, recogido, aviso):
                       f"<th>Recuento de indicadores</th></tr>{filas_}</table>")
     body = (f"<h1>Municipios grandes y capitales</h1><p><a href=\"../index.html\">Informe de la legislatura</a></p>"
             f"<p class=\"aviso\">{escape(aviso)}</p><p>{escape(NOTA.format(recogido=recogido))}</p>"
-            f"<p><a href=\"datos.csv\">Descargar CSV de todos los municipios</a>. {escape(CITA_CSV)}</p>"
+            f"<p><a href=\"comparar.html\">Comparar dos municipios</a></p><p><a href=\"datos.csv\">Descargar CSV de todos los municipios</a>. {escape(CITA_CSV)}</p>"
             f"<p>Cada municipio tiene su propio feed Atom ({SUSCRIBETE}) en su página, con los indicadores que cambian.</p>"
             f"{secciones or '<p>Todavía no hay datos.</p>'}")
     return TERR_PAGE.format(title="Municipios · Legislatura", body=body)
@@ -205,5 +206,8 @@ def generar(out, lista, base_m, hoy_m, catalogo, aviso, estac=frozenset()):
         por_com.setdefault(m["comunidad"], []).append((m, filas_))
         n += 1
     (carpeta / "datos.csv").write_text(render_csv(todo, ("codigo_ine", "municipio", "provincia", "comunidad")))
+    from legislatura import TERR_PAGE
+    comparar.escribir_json(carpeta, comparar.datos_municipios(todo, {i: c.get("seccion") for i, c in catalogo.items()}))  # las mismas filas que el CSV
+    (carpeta / comparar.PAGINA).write_text(comparar.render(TERR_PAGE, "municipios", "Comparar dos municipios", "Municipio", "Todos los municipios", "datos.csv de todos los municipios"))
     (carpeta / "index.html").write_text(render_indice(sorted(por_com.items()), recogido, aviso))
     return n

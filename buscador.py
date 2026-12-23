@@ -13,6 +13,7 @@ import pathlib
 import municipios as M
 import erratas
 from afondo import TEMAS
+import comparar
 import europeo
 import presidentes
 import presupuestos
@@ -30,6 +31,8 @@ PAGINAS = [  # (título, URL, contexto)
     ("Balance por territorio", LEG + "territorios/", "Comunidades autónomas y provincias"),
     ("Diferencias entre territorios", LEG + "territorios/diferencias.html", "Cuánto se separan entre sí"),
     ("Municipios grandes y capitales", LEG + "municipios/", "Legislatura"),
+    ("Comparar dos territorios", LEG + "territorios/" + comparar.PAGINA, "Comunidades y provincias, lado a lado"),
+    ("Comparar dos municipios", LEG + "municipios/" + comparar.PAGINA, "Municipio contra municipio"),
     ("Verificaciones", "verificaciones/", "Declaraciones cotejadas con los datos"),
     ("Promesas", "promesas/", "Programas y promesas frente a los datos"),
     ("Memoria", "memoria/", "Revisiones, previsiones y encuestas"),

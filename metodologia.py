@@ -145,6 +145,7 @@ def seccion_limitaciones():
             f"<li>Las ediciones archivadas vienen redondeadas, y las bases de territorios, UE, desgloses y municipios son el primer dato recogido, "
             f"no el del 29-N.</li>"
             f"<li>Un cambio puede deberse a una revisión del pasado y no a un dato nuevo.</li>"
+            f"<li>Las páginas «Comparar dos territorios» y «Comparar dos municipios» muestran los dos valores de cada indicador (con su periodo y, entre comunidades y provincias, su puesto) y salen de las mismas filas que el <code>datos.csv</code> de cada carpeta. No dicen cuál es mejor, y no mezclan municipios con comunidades porque tienen indicadores distintos.</li>"
             f"<li>Los indicadores cuyo historial archivado empieza después del límite de la línea base no la tienen y no se valoran. Las series con saltos anuales (pensiones, salario mínimo) "
             f"salen como estacionales.</li>"
             f"<li>La extracción de titulares no corre en el proceso diario: la hace una sesión o una tarea programada aparte, y puede haber retraso, que se ve en la página de estado. La verificación sí la hace el workflow diario, con un paso aparte cuyos fallos se anotan en el estado. La página de titulares publica además por qué no se puede comprobar cada titular extraído sin cifras (deporte, sucesos, empresas, ayudas, decisiones, encuestas, extranjero, otra cifra sin indicador oficial o sin cifra), para ajustar el filtro.</li>"
