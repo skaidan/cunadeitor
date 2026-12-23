@@ -1,0 +1,5395 @@
+{
+ "escrutinio": "provisional",
+ "recogido_el": "2026-12-23",
+ "territorios": {
+  "comunidades/Andalucía": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Andalucía",
+    "tipo": "comunidad autónoma",
+    "codigo": "01"
+   },
+   "participacion": "78,89 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 6534492,
+   "votantes": 5155004,
+   "votos_validos": 5098227,
+   "votos_en_blanco": 56814,
+   "votos_nulos": 56777,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 1754442,
+     "voto_pct": 34.41,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -2.04
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 1424446,
+     "voto_pct": 27.94,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -5.55
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 1015717,
+     "voto_pct": 19.92,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.59
+    },
+    {
+     "candidatura": "Adelante Andalucía",
+     "nombre": null,
+     "votos": 541427,
+     "voto_pct": 10.62,
+     "en_espana_pct": 1.91,
+     "cambio_desde_anterior_puntos": 10.41
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 128288,
+     "voto_pct": 2.52,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 123201,
+     "voto_pct": 2.42,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 13872,
+     "voto_pct": 0.27,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 40020,
+     "voto_pct": 0.78,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "69,02 %",
+    "cambio_participacion_puntos": 9.87,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Aragón": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Aragón",
+    "tipo": "comunidad autónoma",
+    "codigo": "02"
+   },
+   "participacion": "80,44 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 996578,
+   "votantes": 801695,
+   "votos_validos": 793601,
+   "votos_en_blanco": 13713,
+   "votos_nulos": 8094,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 290580,
+     "voto_pct": 36.62,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 0.28
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 227049,
+     "voto_pct": 28.61,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -2.49
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 147859,
+     "voto_pct": 18.63,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.99
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 84927,
+     "voto_pct": 10.7,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 11215,
+     "voto_pct": 1.41,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Existe",
+     "nombre": "Teruel Existe",
+     "votos": 6865,
+     "voto_pct": 0.87,
+     "en_espana_pct": 0.02,
+     "cambio_desde_anterior_puntos": -2
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 3156,
+     "voto_pct": 0.4,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 8237,
+     "voto_pct": 1.04,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,02 %",
+    "cambio_participacion_puntos": 7.42,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Asturias": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Asturias",
+    "tipo": "comunidad autónoma",
+    "codigo": "03"
+   },
+   "participacion": "78,91 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 835417,
+   "votantes": 659247,
+   "votos_validos": 652181,
+   "votos_en_blanco": 10844,
+   "votos_nulos": 7066,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 220870,
+     "voto_pct": 33.87,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -1.76
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 214851,
+     "voto_pct": 32.94,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -1.44
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 115804,
+     "voto_pct": 17.76,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 5.28
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 71496,
+     "voto_pct": 10.96,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 6208,
+     "voto_pct": 0.95,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 3931,
+     "voto_pct": 0.6,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 8177,
+     "voto_pct": 1.25,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "71,14 %",
+    "cambio_participacion_puntos": 7.78,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Baleares": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Baleares",
+    "tipo": "comunidad autónoma",
+    "codigo": "04"
+   },
+   "participacion": "72,67 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 828558,
+   "votantes": 602136,
+   "votos_validos": 595456,
+   "votos_en_blanco": 9181,
+   "votos_nulos": 6680,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 205728,
+     "voto_pct": 34.55,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -1.1
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 163370,
+     "voto_pct": 27.44,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -2.7
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 120627,
+     "voto_pct": 20.26,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 5.04
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 76139,
+     "voto_pct": 12.79,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 16065,
+     "voto_pct": 2.7,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 4346,
+     "voto_pct": 0.73,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "63,56 %",
+    "cambio_participacion_puntos": 9.12,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Canarias": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Canarias",
+    "tipo": "comunidad autónoma",
+    "codigo": "05"
+   },
+   "participacion": "73,70 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 1675406,
+   "votantes": 1234716,
+   "votos_validos": 1222541,
+   "votos_en_blanco": 9894,
+   "votos_nulos": 12175,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 359938,
+     "voto_pct": 29.44,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -3.94
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 353210,
+     "voto_pct": 28.89,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -1.54
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 235740,
+     "voto_pct": 19.28,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 11.71
+    },
+    {
+     "candidatura": "CCa",
+     "nombre": "Coalición Canaria-Municipalistas Primero Canarias",
+     "votos": 129066,
+     "voto_pct": 10.56,
+     "en_espana_pct": 0.46,
+     "cambio_desde_anterior_puntos": -0.73
+    },
+    {
+     "candidatura": "UPC",
+     "nombre": "Unidad del Pueblo Canario (NC-BC, Podemos, IU, Sumar)",
+     "votos": 77357,
+     "voto_pct": 6.33,
+     "en_espana_pct": 0.27,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 34239,
+     "voto_pct": 2.8,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 23097,
+     "voto_pct": 1.89,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "63,59 %",
+    "cambio_participacion_puntos": 10.11,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Cantabria": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Cantabria",
+    "tipo": "comunidad autónoma",
+    "codigo": "06"
+   },
+   "participacion": "81,20 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 473214,
+   "votantes": 384233,
+   "votos_validos": 378554,
+   "votos_en_blanco": 6295,
+   "votos_nulos": 5679,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 164195,
+     "voto_pct": 43.37,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 1.27
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 131289,
+     "voto_pct": 34.68,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 1.35
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 62788,
+     "voto_pct": 16.59,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 2.52
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 9612,
+     "voto_pct": 2.54,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1754,
+     "voto_pct": 0.46,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2621,
+     "voto_pct": 0.69,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "75,38 %",
+    "cambio_participacion_puntos": 5.82,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Castilla-La Mancha": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Castilla-La Mancha",
+    "tipo": "comunidad autónoma",
+    "codigo": "08"
+   },
+   "participacion": "81,57 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 1589358,
+   "votantes": 1296516,
+   "votos_validos": 1275871,
+   "votos_en_blanco": 19733,
+   "votos_nulos": 20645,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 502442,
+     "voto_pct": 39.38,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 0.41
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 413495,
+     "voto_pct": 32.41,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -1.73
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 276871,
+     "voto_pct": 21.7,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.91
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 33367,
+     "voto_pct": 2.62,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 16475,
+     "voto_pct": 1.29,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 4655,
+     "voto_pct": 0.36,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 8833,
+     "voto_pct": 0.69,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "74,43 %",
+    "cambio_participacion_puntos": 7.14,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Castilla y León": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Castilla y León",
+    "tipo": "comunidad autónoma",
+    "codigo": "07"
+   },
+   "participacion": "80,95 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 1919291,
+   "votantes": 1553723,
+   "votos_validos": 1534765,
+   "votos_en_blanco": 24759,
+   "votos_nulos": 18958,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 659668,
+     "voto_pct": 42.98,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 1.35
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 509690,
+     "voto_pct": 33.21,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 0.89
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 259953,
+     "voto_pct": 16.94,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.14
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 35363,
+     "voto_pct": 2.3,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 16713,
+     "voto_pct": 1.09,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 5727,
+     "voto_pct": 0.37,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SY",
+     "nombre": "Soria ¡Ya!",
+     "votos": 4248,
+     "voto_pct": 0.28,
+     "en_espana_pct": 0.02,
+     "cambio_desde_anterior_puntos": -0.4
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 18644,
+     "voto_pct": 1.21,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "74,44 %",
+    "cambio_participacion_puntos": 6.51,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Cataluña": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Cataluña",
+    "tipo": "comunidad autónoma",
+    "codigo": "09"
+   },
+   "participacion": "77,25 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 5582310,
+   "votantes": 4312094,
+   "votos_validos": 4271960,
+   "votos_en_blanco": 52065,
+   "votos_nulos": 40134,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 1256735,
+     "voto_pct": 29.42,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -5.08
+    },
+    {
+     "candidatura": "ERC",
+     "nombre": "Esquerra Republicana de Catalunya",
+     "votos": 849520,
+     "voto_pct": 19.89,
+     "en_espana_pct": 3,
+     "cambio_desde_anterior_puntos": 6.72
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 708228,
+     "voto_pct": 16.58,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 3.24
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 465627,
+     "voto_pct": 10.9,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.13
+    },
+    {
+     "candidatura": "Junts",
+     "nombre": "Junts per Catalunya",
+     "votos": 428895,
+     "voto_pct": 10.04,
+     "en_espana_pct": 1.52,
+     "cambio_desde_anterior_puntos": -1.13
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 354099,
+     "voto_pct": 8.29,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 62744,
+     "voto_pct": 1.47,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Alhora",
+     "nombre": null,
+     "votos": 54128,
+     "voto_pct": 1.27,
+     "en_espana_pct": 0.19,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "D21",
+     "nombre": "Democracia para el Siglo 21",
+     "votos": 11384,
+     "voto_pct": 0.27,
+     "en_espana_pct": 0.19,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 28535,
+     "voto_pct": 0.67,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "65,43 %",
+    "cambio_participacion_puntos": 11.82,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Ceuta": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Ceuta",
+    "tipo": "ciudad autónoma",
+    "codigo": "18"
+   },
+   "participacion": "74,03 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 62253,
+   "votantes": 46088,
+   "votos_validos": 45701,
+   "votos_en_blanco": 467,
+   "votos_nulos": 387,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 20407,
+     "voto_pct": 44.65,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 5.88
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 17221,
+     "voto_pct": 37.68,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 3.68
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 6921,
+     "voto_pct": 15.14,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": -8.15
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 301,
+     "voto_pct": 0.66,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 220,
+     "voto_pct": 0.48,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 164,
+     "voto_pct": 0.36,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "55,66 %",
+    "cambio_participacion_puntos": 18.37,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Comunidad Valenciana": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Comunidad Valenciana",
+    "tipo": "comunidad autónoma",
+    "codigo": "10"
+   },
+   "participacion": "81,06 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 3723813,
+   "votantes": 3018338,
+   "votos_validos": 2985007,
+   "votos_en_blanco": 38245,
+   "votos_nulos": 33331,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 1021785,
+     "voto_pct": 34.23,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.68
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 812437,
+     "voto_pct": 27.22,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -4.91
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 603590,
+     "voto_pct": 20.22,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.56
+    },
+    {
+     "candidatura": "Compromís-EUPV-Podem",
+     "nombre": null,
+     "votos": 395727,
+     "voto_pct": 13.26,
+     "en_espana_pct": 1.4,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 63972,
+     "voto_pct": 2.14,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 49251,
+     "voto_pct": 1.65,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,64 %",
+    "cambio_participacion_puntos": 7.42,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Extremadura": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Extremadura",
+    "tipo": "comunidad autónoma",
+    "codigo": "11"
+   },
+   "participacion": "79,75 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 860064,
+   "votantes": 685889,
+   "votos_validos": 673204,
+   "votos_en_blanco": 9214,
+   "votos_nulos": 12685,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 260437,
+     "voto_pct": 38.69,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 0.74
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 254950,
+     "voto_pct": 37.87,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -1.21
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 114578,
+     "voto_pct": 17.02,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.38
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 14741,
+     "voto_pct": 2.19,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 9335,
+     "voto_pct": 1.39,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 2842,
+     "voto_pct": 0.42,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 7107,
+     "voto_pct": 1.06,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,71 %",
+    "cambio_participacion_puntos": 6.03,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Galicia": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Galicia",
+    "tipo": "comunidad autónoma",
+    "codigo": "12"
+   },
+   "participacion": "79,62 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 2217505,
+   "votantes": 1765504,
+   "votos_validos": 1746646,
+   "votos_en_blanco": 21694,
+   "votos_nulos": 18858,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 744962,
+     "voto_pct": 42.65,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.9
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 515028,
+     "voto_pct": 29.49,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -0.37
+    },
+    {
+     "candidatura": "BNG",
+     "nombre": "Bloque Nacionalista Galego",
+     "votos": 287072,
+     "voto_pct": 16.44,
+     "en_espana_pct": 1.01,
+     "cambio_desde_anterior_puntos": 6.95
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 124914,
+     "voto_pct": 7.15,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 2.36
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 28530,
+     "voto_pct": 1.63,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 14409,
+     "voto_pct": 0.82,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 3852,
+     "voto_pct": 0.22,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 6185,
+     "voto_pct": 0.35,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,15 %",
+    "cambio_participacion_puntos": 6.47,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/La Rioja": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "La Rioja",
+    "tipo": "comunidad autónoma",
+    "codigo": "17"
+   },
+   "participacion": "82,00 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 238501,
+   "votantes": 195570,
+   "votos_validos": 193011,
+   "votos_en_blanco": 2939,
+   "votos_nulos": 2559,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 75654,
+     "voto_pct": 39.2,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -6.48
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 71070,
+     "voto_pct": 36.82,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 1.1
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 34072,
+     "voto_pct": 17.65,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 7.91
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 4387,
+     "voto_pct": 2.27,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 1901,
+     "voto_pct": 0.98,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 602,
+     "voto_pct": 0.31,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2386,
+     "voto_pct": 1.24,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "74,86 %",
+    "cambio_participacion_puntos": 7.14,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Madrid": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Madrid",
+    "tipo": "comunidad autónoma",
+    "codigo": "13"
+   },
+   "participacion": "83,04 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 5036939,
+   "votantes": 4182646,
+   "votos_validos": 4146288,
+   "votos_en_blanco": 55898,
+   "votos_nulos": 36358,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 1660453,
+     "voto_pct": 40.05,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.47
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 1044641,
+     "voto_pct": 25.19,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -2.7
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 669480,
+     "voto_pct": 16.15,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 2.12
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 513897,
+     "voto_pct": 12.39,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 62033,
+     "voto_pct": 1.5,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "D21",
+     "nombre": "Democracia para el Siglo 21",
+     "votos": 41878,
+     "voto_pct": 1.01,
+     "en_espana_pct": 0.19,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 41526,
+     "voto_pct": 1,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 56482,
+     "voto_pct": 1.36,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "74,15 %",
+    "cambio_participacion_puntos": 8.89,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Melilla": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Melilla",
+    "tipo": "ciudad autónoma",
+    "codigo": "19"
+   },
+   "participacion": "70,61 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 57120,
+   "votantes": 40335,
+   "votos_validos": 39972,
+   "votos_en_blanco": 439,
+   "votos_nulos": 363,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 19990,
+     "voto_pct": 50.01,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 24.65
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 15308,
+     "voto_pct": 38.3,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -10.9
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 3681,
+     "voto_pct": 9.21,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": -6.78
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 423,
+     "voto_pct": 1.06,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 131,
+     "voto_pct": 0.33,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "49,81 %",
+    "cambio_participacion_puntos": 20.8,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Murcia": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Murcia",
+    "tipo": "comunidad autónoma",
+    "codigo": "14"
+   },
+   "participacion": "80,23 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 1099642,
+   "votantes": 882247,
+   "votos_validos": 872788,
+   "votos_en_blanco": 9653,
+   "votos_nulos": 9459,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 352523,
+     "voto_pct": 40.39,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.86
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 229612,
+     "voto_pct": 26.31,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 1.05
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 217539,
+     "voto_pct": 24.92,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.08
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 32263,
+     "voto_pct": 3.7,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 18881,
+     "voto_pct": 2.16,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 3228,
+     "voto_pct": 0.37,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 9089,
+     "voto_pct": 1.04,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "70,79 %",
+    "cambio_participacion_puntos": 9.44,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/Navarra": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Navarra",
+    "tipo": "comunidad autónoma",
+    "codigo": "15"
+   },
+   "participacion": "79,97 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 500309,
+   "votantes": 400084,
+   "votos_validos": 396061,
+   "votos_en_blanco": 5841,
+   "votos_nulos": 4023,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 125518,
+     "voto_pct": 31.69,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 4.3
+    },
+    {
+     "candidatura": "UPN-PP",
+     "nombre": "Unión del Pueblo Navarro-Partido Popular",
+     "votos": 118540,
+     "voto_pct": 29.93,
+     "en_espana_pct": 0.42,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "EH Bildu",
+     "nombre": "Euskal Herria Bildu",
+     "votos": 85558,
+     "voto_pct": 21.6,
+     "en_espana_pct": 1.82,
+     "cambio_desde_anterior_puntos": 4.29
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 32022,
+     "voto_pct": 8.09,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 2.41
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 13789,
+     "voto_pct": 3.48,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "GBAI",
+     "nombre": "Geroa Bai",
+     "votos": 6090,
+     "voto_pct": 1.54,
+     "en_espana_pct": 0.02,
+     "cambio_desde_anterior_puntos": -1.36
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 3019,
+     "voto_pct": 0.76,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1457,
+     "voto_pct": 0.37,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 4227,
+     "voto_pct": 1.07,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "69,86 %",
+    "cambio_participacion_puntos": 10.11,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "comunidades/País Vasco": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "País Vasco",
+    "tipo": "comunidad autónoma",
+    "codigo": "16"
+   },
+   "participacion": "79,72 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 1728195,
+   "votantes": 1377783,
+   "votos_validos": 1368705,
+   "votos_en_blanco": 11544,
+   "votos_nulos": 9078,
+   "resultados": [
+    {
+     "candidatura": "EH Bildu",
+     "nombre": "Euskal Herria Bildu",
+     "votos": 428723,
+     "voto_pct": 31.32,
+     "en_espana_pct": 1.82,
+     "cambio_desde_anterior_puntos": 7.37
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 377611,
+     "voto_pct": 27.59,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 2.31
+    },
+    {
+     "candidatura": "EAJ-PNV",
+     "nombre": "Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco",
+     "votos": 257067,
+     "voto_pct": 18.78,
+     "en_espana_pct": 0.91,
+     "cambio_desde_anterior_puntos": -5.28
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 192659,
+     "voto_pct": 14.08,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 2.58
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 47442,
+     "voto_pct": 3.47,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 0.85
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 33869,
+     "voto_pct": 2.47,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 5069,
+     "voto_pct": 0.37,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 1484,
+     "voto_pct": 0.11,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 13237,
+     "voto_pct": 0.97,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "67,62 %",
+    "cambio_participacion_puntos": 12.1,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/A Coruña": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "A Coruña",
+    "tipo": "provincia",
+    "codigo": "15"
+   },
+   "participacion": "79,73 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 928107,
+   "votantes": 740016,
+   "votos_validos": 733009,
+   "votos_en_blanco": 9758,
+   "votos_nulos": 7007,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 304829,
+     "voto_pct": 41.59,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -1.57
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 201429,
+     "voto_pct": 27.48,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -0.71
+    },
+    {
+     "candidatura": "BNG",
+     "nombre": "Bloque Nacionalista Galego",
+     "votos": 135365,
+     "voto_pct": 18.47,
+     "en_espana_pct": 1.01,
+     "cambio_desde_anterior_puntos": 8.43
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 59774,
+     "voto_pct": 8.15,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.12
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 12507,
+     "voto_pct": 1.71,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 5735,
+     "voto_pct": 0.78,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1651,
+     "voto_pct": 0.23,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 1961,
+     "voto_pct": 0.27,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "72,95 %",
+    "cambio_participacion_puntos": 6.79,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Álava": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Álava",
+    "tipo": "provincia",
+    "codigo": "01"
+   },
+   "participacion": "79,98 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 256972,
+   "votantes": 205528,
+   "votos_validos": 203852,
+   "votos_en_blanco": 1777,
+   "votos_nulos": 1676,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 59970,
+     "voto_pct": 29.42,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 1.76
+    },
+    {
+     "candidatura": "EH Bildu",
+     "nombre": "Euskal Herria Bildu",
+     "votos": 54179,
+     "voto_pct": 26.58,
+     "en_espana_pct": 1.82,
+     "cambio_desde_anterior_puntos": 7.04
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 40739,
+     "voto_pct": 19.98,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 2.15
+    },
+    {
+     "candidatura": "EAJ-PNV",
+     "nombre": "Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco",
+     "votos": 26726,
+     "voto_pct": 13.11,
+     "en_espana_pct": 0.91,
+     "cambio_desde_anterior_puntos": -3.53
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 10632,
+     "voto_pct": 5.22,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 1.34
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 5062,
+     "voto_pct": 2.48,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 1484,
+     "voto_pct": 0.73,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 676,
+     "voto_pct": 0.33,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2607,
+     "voto_pct": 1.28,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "67,22 %",
+    "cambio_participacion_puntos": 12.76,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Albacete": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Albacete",
+    "tipo": "provincia",
+    "codigo": "02"
+   },
+   "participacion": "82,13 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 299574,
+   "votantes": 246034,
+   "votos_validos": 242635,
+   "votos_en_blanco": 3935,
+   "votos_nulos": 3399,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 98758,
+     "voto_pct": 40.7,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 0.73
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 77440,
+     "voto_pct": 31.92,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -2.57
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 50556,
+     "voto_pct": 20.84,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.21
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 5808,
+     "voto_pct": 2.39,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 3318,
+     "voto_pct": 1.37,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 705,
+     "voto_pct": 0.29,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2115,
+     "voto_pct": 0.87,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "74,37 %",
+    "cambio_participacion_puntos": 7.76,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Alicante": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Alicante",
+    "tipo": "provincia",
+    "codigo": "03"
+   },
+   "participacion": "79,56 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 1303600,
+   "votantes": 1037170,
+   "votos_validos": 1025774,
+   "votos_en_blanco": 12501,
+   "votos_nulos": 11396,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 372744,
+     "voto_pct": 36.34,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.43
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 283722,
+     "voto_pct": 27.66,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -4.34
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 215610,
+     "voto_pct": 21.02,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.76
+    },
+    {
+     "candidatura": "Compromís-EUPV-Podem",
+     "nombre": null,
+     "votos": 101615,
+     "voto_pct": 9.91,
+     "en_espana_pct": 1.4,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 23405,
+     "voto_pct": 2.28,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 16177,
+     "voto_pct": 1.58,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "71,72 %",
+    "cambio_participacion_puntos": 7.84,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Almería": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Almería",
+    "tipo": "provincia",
+    "codigo": "04"
+   },
+   "participacion": "77,85 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 487818,
+   "votantes": 379787,
+   "votos_validos": 376992,
+   "votos_en_blanco": 3158,
+   "votos_nulos": 2795,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 146997,
+     "voto_pct": 38.99,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -2.06
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 103836,
+     "voto_pct": 27.54,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -1.42
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 98326,
+     "voto_pct": 26.08,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.73
+    },
+    {
+     "candidatura": "Adelante Andalucía",
+     "nombre": null,
+     "votos": 8007,
+     "voto_pct": 2.12,
+     "en_espana_pct": 1.91,
+     "cambio_desde_anterior_puntos": 2.12
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 7914,
+     "voto_pct": 2.1,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 5128,
+     "voto_pct": 1.36,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 747,
+     "voto_pct": 0.2,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2879,
+     "voto_pct": 0.76,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "68,18 %",
+    "cambio_participacion_puntos": 9.67,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Asturias": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Asturias",
+    "tipo": "comunidad autónoma",
+    "codigo": "03"
+   },
+   "participacion": "78,91 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 835417,
+   "votantes": 659247,
+   "votos_validos": 652181,
+   "votos_en_blanco": 10844,
+   "votos_nulos": 7066,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 220870,
+     "voto_pct": 33.87,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -1.76
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 214851,
+     "voto_pct": 32.94,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -1.44
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 115804,
+     "voto_pct": 17.76,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 5.28
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 71496,
+     "voto_pct": 10.96,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 6208,
+     "voto_pct": 0.95,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 3931,
+     "voto_pct": 0.6,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 8177,
+     "voto_pct": 1.25,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "71,14 %",
+    "cambio_participacion_puntos": 7.78,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Ávila": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Ávila",
+    "tipo": "provincia",
+    "codigo": "05"
+   },
+   "participacion": "81,76 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 127005,
+   "votantes": 103841,
+   "votos_validos": 102388,
+   "votos_en_blanco": 1531,
+   "votos_nulos": 1453,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 46088,
+     "voto_pct": 45.01,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 1.65
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 29989,
+     "voto_pct": 29.29,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 2.01
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 20561,
+     "voto_pct": 20.08,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.65
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 1892,
+     "voto_pct": 1.85,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 1213,
+     "voto_pct": 1.18,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 408,
+     "voto_pct": 0.4,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 706,
+     "voto_pct": 0.69,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "76,57 %",
+    "cambio_participacion_puntos": 5.19,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Badajoz": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Badajoz",
+    "tipo": "provincia",
+    "codigo": "06"
+   },
+   "participacion": "79,79 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 538978,
+   "votantes": 430052,
+   "votos_validos": 421943,
+   "votos_en_blanco": 5894,
+   "votos_nulos": 8109,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 164729,
+     "voto_pct": 39.04,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 1.18
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 158903,
+     "voto_pct": 37.66,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -1.55
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 70863,
+     "voto_pct": 16.79,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.13
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 9473,
+     "voto_pct": 2.25,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 6159,
+     "voto_pct": 1.46,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1671,
+     "voto_pct": 0.4,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 4251,
+     "voto_pct": 1.01,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,66 %",
+    "cambio_participacion_puntos": 6.13,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Baleares": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Baleares",
+    "tipo": "comunidad autónoma",
+    "codigo": "04"
+   },
+   "participacion": "72,67 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 828558,
+   "votantes": 602136,
+   "votos_validos": 595456,
+   "votos_en_blanco": 9181,
+   "votos_nulos": 6680,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 205728,
+     "voto_pct": 34.55,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -1.1
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 163370,
+     "voto_pct": 27.44,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -2.7
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 120627,
+     "voto_pct": 20.26,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 5.04
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 76139,
+     "voto_pct": 12.79,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 16065,
+     "voto_pct": 2.7,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 4346,
+     "voto_pct": 0.73,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "63,56 %",
+    "cambio_participacion_puntos": 9.12,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Barcelona": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Barcelona",
+    "tipo": "provincia",
+    "codigo": "08"
+   },
+   "participacion": "78,25 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 4133310,
+   "votantes": 3234356,
+   "votos_validos": 3207147,
+   "votos_en_blanco": 39085,
+   "votos_nulos": 27209,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 951757,
+     "voto_pct": 29.68,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -6.07
+    },
+    {
+     "candidatura": "ERC",
+     "nombre": "Esquerra Republicana de Catalunya",
+     "votos": 621012,
+     "voto_pct": 19.36,
+     "en_espana_pct": 3,
+     "cambio_desde_anterior_puntos": 7.03
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 550894,
+     "voto_pct": 17.18,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 3.43
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 328180,
+     "voto_pct": 10.23,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 2.67
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 312642,
+     "voto_pct": 9.75,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Junts",
+     "nombre": "Junts per Catalunya",
+     "votos": 282308,
+     "voto_pct": 8.8,
+     "en_espana_pct": 1.52,
+     "cambio_desde_anterior_puntos": -0.88
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 53423,
+     "voto_pct": 1.67,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Alhora",
+     "nombre": null,
+     "votos": 40980,
+     "voto_pct": 1.28,
+     "en_espana_pct": 0.19,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "D21",
+     "nombre": "Democracia para el Siglo 21",
+     "votos": 11384,
+     "voto_pct": 0.35,
+     "en_espana_pct": 0.19,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 15482,
+     "voto_pct": 0.48,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "66,25 %",
+    "cambio_participacion_puntos": 12,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Bizkaia": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Bizkaia",
+    "tipo": "provincia",
+    "codigo": "48"
+   },
+   "participacion": "80,04 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 909361,
+   "votantes": 727886,
+   "votos_validos": 722818,
+   "votos_en_blanco": 6338,
+   "votos_nulos": 5068,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 205995,
+     "voto_pct": 28.5,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 2.66
+    },
+    {
+     "candidatura": "EH Bildu",
+     "nombre": "Euskal Herria Bildu",
+     "votos": 204017,
+     "voto_pct": 28.23,
+     "en_espana_pct": 1.82,
+     "cambio_desde_anterior_puntos": 7.54
+    },
+    {
+     "candidatura": "EAJ-PNV",
+     "nombre": "Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco",
+     "votos": 149914,
+     "voto_pct": 20.74,
+     "en_espana_pct": 0.91,
+     "cambio_desde_anterior_puntos": -6.23
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 103256,
+     "voto_pct": 14.29,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 2.78
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 25208,
+     "voto_pct": 3.49,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 0.89
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 19310,
+     "voto_pct": 2.67,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 2725,
+     "voto_pct": 0.38,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 6055,
+     "voto_pct": 0.84,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "67,89 %",
+    "cambio_participacion_puntos": 12.16,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Burgos": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Burgos",
+    "tipo": "provincia",
+    "codigo": "09"
+   },
+   "participacion": "80,34 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 278688,
+   "votantes": 223891,
+   "votos_validos": 220961,
+   "votos_en_blanco": 4155,
+   "votos_nulos": 2930,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 88831,
+     "voto_pct": 40.2,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.53
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 77382,
+     "voto_pct": 35.02,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 0.57
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 37819,
+     "voto_pct": 17.12,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.36
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 6593,
+     "voto_pct": 2.98,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 2781,
+     "voto_pct": 1.26,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 945,
+     "voto_pct": 0.43,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2455,
+     "voto_pct": 1.11,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,05 %",
+    "cambio_participacion_puntos": 7.29,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Cáceres": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Cáceres",
+    "tipo": "provincia",
+    "codigo": "10"
+   },
+   "participacion": "79,68 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 321086,
+   "votantes": 255837,
+   "votos_validos": 251261,
+   "votos_en_blanco": 3320,
+   "votos_nulos": 4576,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 96047,
+     "voto_pct": 38.23,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -0.64
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 95708,
+     "voto_pct": 38.09,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 0.01
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 43715,
+     "voto_pct": 17.4,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.8
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 5268,
+     "voto_pct": 2.1,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 3176,
+     "voto_pct": 1.26,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1171,
+     "voto_pct": 0.47,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2856,
+     "voto_pct": 1.14,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,80 %",
+    "cambio_participacion_puntos": 5.88,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Cádiz": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Cádiz",
+    "tipo": "provincia",
+    "codigo": "11"
+   },
+   "participacion": "75,82 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 1007119,
+   "votantes": 763646,
+   "votos_validos": 756604,
+   "votos_en_blanco": 8902,
+   "votos_nulos": 7042,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 241889,
+     "voto_pct": 31.97,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -2.86
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 195205,
+     "voto_pct": 25.8,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -7.37
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 149781,
+     "voto_pct": 19.8,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.61
+    },
+    {
+     "candidatura": "Adelante Andalucía",
+     "nombre": null,
+     "votos": 117288,
+     "voto_pct": 15.5,
+     "en_espana_pct": 1.91,
+     "cambio_desde_anterior_puntos": 14.07
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 21244,
+     "voto_pct": 2.81,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 14768,
+     "voto_pct": 1.95,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1594,
+     "voto_pct": 0.21,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 5933,
+     "voto_pct": 0.78,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "65,05 %",
+    "cambio_participacion_puntos": 10.78,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Cantabria": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Cantabria",
+    "tipo": "comunidad autónoma",
+    "codigo": "06"
+   },
+   "participacion": "81,20 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 473214,
+   "votantes": 384233,
+   "votos_validos": 378554,
+   "votos_en_blanco": 6295,
+   "votos_nulos": 5679,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 164195,
+     "voto_pct": 43.37,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 1.27
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 131289,
+     "voto_pct": 34.68,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 1.35
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 62788,
+     "voto_pct": 16.59,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 2.52
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 9612,
+     "voto_pct": 2.54,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1754,
+     "voto_pct": 0.46,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2621,
+     "voto_pct": 0.69,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "75,38 %",
+    "cambio_participacion_puntos": 5.82,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Castellón": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Castellón",
+    "tipo": "provincia",
+    "codigo": "12"
+   },
+   "participacion": "80,97 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 435069,
+   "votantes": 352258,
+   "votos_validos": 348174,
+   "votos_en_blanco": 4584,
+   "votos_nulos": 4084,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 117506,
+     "voto_pct": 33.75,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -1.49
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 103030,
+     "voto_pct": 29.59,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -3.02
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 70908,
+     "voto_pct": 20.37,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.46
+    },
+    {
+     "candidatura": "Compromís-EUPV-Podem",
+     "nombre": null,
+     "votos": 40258,
+     "voto_pct": 11.56,
+     "en_espana_pct": 1.4,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 7287,
+     "voto_pct": 2.09,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 4601,
+     "voto_pct": 1.32,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,86 %",
+    "cambio_participacion_puntos": 7.11,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Ceuta": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Ceuta",
+    "tipo": "ciudad autónoma",
+    "codigo": "18"
+   },
+   "participacion": "74,03 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 62253,
+   "votantes": 46088,
+   "votos_validos": 45701,
+   "votos_en_blanco": 467,
+   "votos_nulos": 387,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 20407,
+     "voto_pct": 44.65,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 5.88
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 17221,
+     "voto_pct": 37.68,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 3.68
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 6921,
+     "voto_pct": 15.14,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": -8.15
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 301,
+     "voto_pct": 0.66,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 220,
+     "voto_pct": 0.48,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 164,
+     "voto_pct": 0.36,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "55,66 %",
+    "cambio_participacion_puntos": 18.37,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Ciudad Real": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Ciudad Real",
+    "tipo": "provincia",
+    "codigo": "13"
+   },
+   "participacion": "81,01 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 385603,
+   "votantes": 312385,
+   "votos_validos": 306955,
+   "votos_en_blanco": 5309,
+   "votos_nulos": 5430,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 130827,
+     "voto_pct": 42.62,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 2.05
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 100872,
+     "voto_pct": 32.86,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -2.51
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 60371,
+     "voto_pct": 19.67,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.38
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 7259,
+     "voto_pct": 2.36,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 975,
+     "voto_pct": 0.32,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 1342,
+     "voto_pct": 0.44,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "74,37 %",
+    "cambio_participacion_puntos": 6.64,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Córdoba": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Córdoba",
+    "tipo": "provincia",
+    "codigo": "14"
+   },
+   "participacion": "80,63 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 627856,
+   "votantes": 506230,
+   "votos_validos": 499549,
+   "votos_en_blanco": 5738,
+   "votos_nulos": 6681,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 183775,
+     "voto_pct": 36.79,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -1.16
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 138949,
+     "voto_pct": 27.81,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -4.3
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 89237,
+     "voto_pct": 17.86,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.91
+    },
+    {
+     "candidatura": "Adelante Andalucía",
+     "nombre": null,
+     "votos": 48715,
+     "voto_pct": 9.75,
+     "en_espana_pct": 1.91,
+     "cambio_desde_anterior_puntos": 9.75
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 17172,
+     "voto_pct": 3.44,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 10362,
+     "voto_pct": 2.07,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1179,
+     "voto_pct": 0.24,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 4422,
+     "voto_pct": 0.89,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "72,42 %",
+    "cambio_participacion_puntos": 8.21,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Cuenca": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Cuenca",
+    "tipo": "provincia",
+    "codigo": "16"
+   },
+   "participacion": "82,23 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 147729,
+   "votantes": 121483,
+   "votos_validos": 119685,
+   "votos_en_blanco": 1869,
+   "votos_nulos": 1798,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 47174,
+     "voto_pct": 39.42,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.39
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 41932,
+     "voto_pct": 35.04,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -2.3
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 23917,
+     "voto_pct": 19.98,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.42
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 2187,
+     "voto_pct": 1.83,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 1333,
+     "voto_pct": 1.11,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 408,
+     "voto_pct": 0.34,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 865,
+     "voto_pct": 0.72,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "76,89 %",
+    "cambio_participacion_puntos": 5.34,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Gipuzkoa": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Gipuzkoa",
+    "tipo": "provincia",
+    "codigo": "20"
+   },
+   "participacion": "79,09 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 561862,
+   "votantes": 444369,
+   "votos_validos": 442035,
+   "votos_en_blanco": 3429,
+   "votos_nulos": 2334,
+   "resultados": [
+    {
+     "candidatura": "EH Bildu",
+     "nombre": "Euskal Herria Bildu",
+     "votos": 170527,
+     "voto_pct": 38.58,
+     "en_espana_pct": 1.82,
+     "cambio_desde_anterior_puntos": 7.32
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 111646,
+     "voto_pct": 25.26,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 1.98
+    },
+    {
+     "candidatura": "EAJ-PNV",
+     "nombre": "Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco",
+     "votos": 80427,
+     "voto_pct": 18.19,
+     "en_espana_pct": 0.91,
+     "cambio_desde_anterior_puntos": -4.47
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 48664,
+     "voto_pct": 11.01,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 2.41
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 11602,
+     "voto_pct": 2.62,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 0.56
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 9497,
+     "voto_pct": 2.15,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1668,
+     "voto_pct": 0.38,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 4575,
+     "voto_pct": 1.03,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "67,37 %",
+    "cambio_participacion_puntos": 11.72,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Girona": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Girona",
+    "tipo": "provincia",
+    "codigo": "17"
+   },
+   "participacion": "74,03 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 545079,
+   "votantes": 403535,
+   "votos_validos": 398261,
+   "votos_en_blanco": 4894,
+   "votos_nulos": 5274,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 113122,
+     "voto_pct": 28.4,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -0.5
+    },
+    {
+     "candidatura": "ERC",
+     "nombre": "Esquerra Republicana de Catalunya",
+     "votos": 81338,
+     "voto_pct": 20.42,
+     "en_espana_pct": 3,
+     "cambio_desde_anterior_puntos": 5.7
+    },
+    {
+     "candidatura": "Junts",
+     "nombre": "Junts per Catalunya",
+     "votos": 70905,
+     "voto_pct": 17.8,
+     "en_espana_pct": 1.52,
+     "cambio_desde_anterior_puntos": -1.81
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 49878,
+     "voto_pct": 12.52,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 2.84
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 49119,
+     "voto_pct": 12.33,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 5.3
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 16773,
+     "voto_pct": 4.21,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Alhora",
+     "nombre": null,
+     "votos": 6959,
+     "voto_pct": 1.75,
+     "en_espana_pct": 0.19,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 5273,
+     "voto_pct": 1.32,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "62,18 %",
+    "cambio_participacion_puntos": 11.85,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Granada": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Granada",
+    "tipo": "provincia",
+    "codigo": "18"
+   },
+   "participacion": "80,22 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 728604,
+   "votantes": 584509,
+   "votos_validos": 578347,
+   "votos_en_blanco": 5975,
+   "votos_nulos": 6162,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 201709,
+     "voto_pct": 34.88,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -2.17
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 172788,
+     "voto_pct": 29.88,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -3.12
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 121281,
+     "voto_pct": 20.97,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.82
+    },
+    {
+     "candidatura": "Adelante Andalucía",
+     "nombre": null,
+     "votos": 46051,
+     "voto_pct": 7.96,
+     "en_espana_pct": 1.91,
+     "cambio_desde_anterior_puntos": 7.96
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 13363,
+     "voto_pct": 2.31,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 11504,
+     "voto_pct": 1.99,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1653,
+     "voto_pct": 0.29,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 4023,
+     "voto_pct": 0.7,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "70,89 %",
+    "cambio_participacion_puntos": 9.34,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Guadalajara": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Guadalajara",
+    "tipo": "provincia",
+    "codigo": "19"
+   },
+   "participacion": "82,34 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 202542,
+   "votantes": 166775,
+   "votos_validos": 164375,
+   "votos_en_blanco": 2627,
+   "votos_nulos": 2400,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 59291,
+     "voto_pct": 36.07,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.31
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 52797,
+     "voto_pct": 32.12,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -0.83
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 37405,
+     "voto_pct": 22.76,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.48
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 6020,
+     "voto_pct": 3.66,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 3721,
+     "voto_pct": 2.26,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 846,
+     "voto_pct": 0.51,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 1668,
+     "voto_pct": 1.01,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "74,03 %",
+    "cambio_participacion_puntos": 8.31,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Huelva": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Huelva",
+    "tipo": "provincia",
+    "codigo": "21"
+   },
+   "participacion": "77,15 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 399667,
+   "votantes": 308350,
+   "votos_validos": 303873,
+   "votos_en_blanco": 3709,
+   "votos_nulos": 4477,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 103287,
+     "voto_pct": 33.99,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -2.47
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 97525,
+     "voto_pct": 32.09,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -3.86
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 61988,
+     "voto_pct": 20.4,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 5.76
+    },
+    {
+     "candidatura": "Adelante Andalucía",
+     "nombre": null,
+     "votos": 21972,
+     "voto_pct": 7.23,
+     "en_espana_pct": 1.91,
+     "cambio_desde_anterior_puntos": 7.23
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 7620,
+     "voto_pct": 2.51,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 5188,
+     "voto_pct": 1.71,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 771,
+     "voto_pct": 0.25,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 1813,
+     "voto_pct": 0.6,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "65,98 %",
+    "cambio_participacion_puntos": 11.17,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Huesca": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Huesca",
+    "tipo": "provincia",
+    "codigo": "22"
+   },
+   "participacion": "78,68 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 166250,
+   "votantes": 130803,
+   "votos_validos": 129270,
+   "votos_en_blanco": 2308,
+   "votos_nulos": 1533,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 49058,
+     "voto_pct": 37.95,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.35
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 44357,
+     "voto_pct": 34.31,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 0.77
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 21930,
+     "voto_pct": 16.96,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.29
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 7844,
+     "voto_pct": 6.07,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 1684,
+     "voto_pct": 1.3,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 522,
+     "voto_pct": 0.4,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 1567,
+     "voto_pct": 1.21,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "72,73 %",
+    "cambio_participacion_puntos": 5.95,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Jaén": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Jaén",
+    "tipo": "provincia",
+    "codigo": "23"
+   },
+   "participacion": "81,05 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 500514,
+   "votantes": 405654,
+   "votos_validos": 400275,
+   "votos_en_blanco": 4251,
+   "votos_nulos": 5379,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 145634,
+     "voto_pct": 36.38,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.98
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 136908,
+     "voto_pct": 34.2,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -2.09
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 80313,
+     "voto_pct": 20.06,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 5.3
+    },
+    {
+     "candidatura": "Adelante Andalucía",
+     "nombre": null,
+     "votos": 14798,
+     "voto_pct": 3.7,
+     "en_espana_pct": 1.91,
+     "cambio_desde_anterior_puntos": 3.7
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 8009,
+     "voto_pct": 2,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 6429,
+     "voto_pct": 1.61,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1178,
+     "voto_pct": 0.29,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2755,
+     "voto_pct": 0.69,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,71 %",
+    "cambio_participacion_puntos": 7.34,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/La Rioja": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "La Rioja",
+    "tipo": "comunidad autónoma",
+    "codigo": "17"
+   },
+   "participacion": "82,00 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 238501,
+   "votantes": 195570,
+   "votos_validos": 193011,
+   "votos_en_blanco": 2939,
+   "votos_nulos": 2559,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 75654,
+     "voto_pct": 39.2,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -6.48
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 71070,
+     "voto_pct": 36.82,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 1.1
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 34072,
+     "voto_pct": 17.65,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 7.91
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 4387,
+     "voto_pct": 2.27,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 1901,
+     "voto_pct": 0.98,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 602,
+     "voto_pct": 0.31,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2386,
+     "voto_pct": 1.24,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "74,86 %",
+    "cambio_participacion_puntos": 7.14,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Las Palmas": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Las Palmas",
+    "tipo": "provincia",
+    "codigo": "35"
+   },
+   "participacion": "73,38 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 873421,
+   "votantes": 640958,
+   "votos_validos": 634288,
+   "votos_en_blanco": 4980,
+   "votos_nulos": 6670,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 183235,
+     "voto_pct": 28.89,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -4.3
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 178195,
+     "voto_pct": 28.09,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 2.24
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 121091,
+     "voto_pct": 19.09,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.47
+    },
+    {
+     "candidatura": "CCa",
+     "nombre": "Coalición Canaria-Municipalistas Primero Canarias",
+     "votos": 69624,
+     "voto_pct": 10.98,
+     "en_espana_pct": 0.46,
+     "cambio_desde_anterior_puntos": 4.65
+    },
+    {
+     "candidatura": "UPC",
+     "nombre": "Unidad del Pueblo Canario (NC-BC, Podemos, IU, Sumar)",
+     "votos": 47309,
+     "voto_pct": 7.46,
+     "en_espana_pct": 0.27,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 18102,
+     "voto_pct": 2.85,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 11752,
+     "voto_pct": 1.85,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "63,12 %",
+    "cambio_participacion_puntos": 10.26,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/León": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "León",
+    "tipo": "provincia",
+    "codigo": "24"
+   },
+   "participacion": "79,26 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 370883,
+   "votantes": 293951,
+   "votos_validos": 290425,
+   "votos_en_blanco": 4526,
+   "votos_nulos": 3526,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 115155,
+     "voto_pct": 39.65,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 2.67
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 106084,
+     "voto_pct": 36.53,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 2.9
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 49233,
+     "voto_pct": 16.95,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4.06
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 6045,
+     "voto_pct": 2.08,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 3053,
+     "voto_pct": 1.05,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1000,
+     "voto_pct": 0.34,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 5329,
+     "voto_pct": 1.83,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,14 %",
+    "cambio_participacion_puntos": 6.12,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Lleida": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Lleida",
+    "tipo": "provincia",
+    "codigo": "25"
+   },
+   "participacion": "73,16 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 304384,
+   "votantes": 222691,
+   "votos_validos": 219963,
+   "votos_en_blanco": 2958,
+   "votos_nulos": 2728,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 60244,
+     "voto_pct": 27.39,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -2.07
+    },
+    {
+     "candidatura": "ERC",
+     "nombre": "Esquerra Republicana de Catalunya",
+     "votos": 51467,
+     "voto_pct": 23.4,
+     "en_espana_pct": 3,
+     "cambio_desde_anterior_puntos": 4.76
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 37510,
+     "voto_pct": 17.05,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 4.23
+    },
+    {
+     "candidatura": "Junts",
+     "nombre": "Junts per Catalunya",
+     "votos": 34823,
+     "voto_pct": 15.83,
+     "en_espana_pct": 1.52,
+     "cambio_desde_anterior_puntos": -2.21
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 22493,
+     "voto_pct": 10.23,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.42
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 5517,
+     "voto_pct": 2.51,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Alhora",
+     "nombre": null,
+     "votos": 2632,
+     "voto_pct": 1.2,
+     "en_espana_pct": 0.19,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 2319,
+     "voto_pct": 1.05,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "61,94 %",
+    "cambio_participacion_puntos": 11.22,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Lugo": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Lugo",
+    "tipo": "provincia",
+    "codigo": "27"
+   },
+   "participacion": "78,97 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 264095,
+   "votantes": 208566,
+   "votos_validos": 205879,
+   "votos_en_blanco": 2503,
+   "votos_nulos": 2687,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 102807,
+     "voto_pct": 49.94,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.4
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 61268,
+     "voto_pct": 29.76,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -0.57
+    },
+    {
+     "candidatura": "BNG",
+     "nombre": "Bloque Nacionalista Galego",
+     "votos": 24284,
+     "voto_pct": 11.8,
+     "en_espana_pct": 1.01,
+     "cambio_desde_anterior_puntos": 3.06
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 11447,
+     "voto_pct": 5.56,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 1.29
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 1550,
+     "voto_pct": 0.75,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 1311,
+     "voto_pct": 0.64,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 313,
+     "voto_pct": 0.15,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 396,
+     "voto_pct": 0.19,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,32 %",
+    "cambio_participacion_puntos": 5.66,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Madrid": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Madrid",
+    "tipo": "comunidad autónoma",
+    "codigo": "13"
+   },
+   "participacion": "83,04 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 5036939,
+   "votantes": 4182646,
+   "votos_validos": 4146288,
+   "votos_en_blanco": 55898,
+   "votos_nulos": 36358,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 1660453,
+     "voto_pct": 40.05,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.47
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 1044641,
+     "voto_pct": 25.19,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -2.7
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 669480,
+     "voto_pct": 16.15,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 2.12
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 513897,
+     "voto_pct": 12.39,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 62033,
+     "voto_pct": 1.5,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "D21",
+     "nombre": "Democracia para el Siglo 21",
+     "votos": 41878,
+     "voto_pct": 1.01,
+     "en_espana_pct": 0.19,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 41526,
+     "voto_pct": 1,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 56482,
+     "voto_pct": 1.36,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "74,15 %",
+    "cambio_participacion_puntos": 8.89,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Málaga": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Málaga",
+    "tipo": "provincia",
+    "codigo": "29"
+   },
+   "participacion": "77,45 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 1218883,
+   "votantes": 944056,
+   "votos_validos": 934443,
+   "votos_en_blanco": 10356,
+   "votos_nulos": 9613,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 332746,
+     "voto_pct": 35.61,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -2.74
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 219759,
+     "voto_pct": 23.52,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -6.81
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 204825,
+     "voto_pct": 21.92,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 5.44
+    },
+    {
+     "candidatura": "Adelante Andalucía",
+     "nombre": null,
+     "votos": 103562,
+     "voto_pct": 11.08,
+     "en_espana_pct": 1.91,
+     "cambio_desde_anterior_puntos": 11.08
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 26617,
+     "voto_pct": 2.85,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 25630,
+     "voto_pct": 2.74,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 2273,
+     "voto_pct": 0.24,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 8675,
+     "voto_pct": 0.93,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "67,26 %",
+    "cambio_participacion_puntos": 10.2,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Melilla": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Melilla",
+    "tipo": "ciudad autónoma",
+    "codigo": "19"
+   },
+   "participacion": "70,61 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 57120,
+   "votantes": 40335,
+   "votos_validos": 39972,
+   "votos_en_blanco": 439,
+   "votos_nulos": 363,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 19990,
+     "voto_pct": 50.01,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 24.65
+    },
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 15308,
+     "voto_pct": 38.3,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -10.9
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 3681,
+     "voto_pct": 9.21,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": -6.78
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 423,
+     "voto_pct": 1.06,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 131,
+     "voto_pct": 0.33,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "49,81 %",
+    "cambio_participacion_puntos": 20.8,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Murcia": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Murcia",
+    "tipo": "comunidad autónoma",
+    "codigo": "14"
+   },
+   "participacion": "80,23 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 1099642,
+   "votantes": 882247,
+   "votos_validos": 872788,
+   "votos_en_blanco": 9653,
+   "votos_nulos": 9459,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 352523,
+     "voto_pct": 40.39,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.86
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 229612,
+     "voto_pct": 26.31,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 1.05
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 217539,
+     "voto_pct": 24.92,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 3.08
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 32263,
+     "voto_pct": 3.7,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 18881,
+     "voto_pct": 2.16,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 3228,
+     "voto_pct": 0.37,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 9089,
+     "voto_pct": 1.04,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "70,79 %",
+    "cambio_participacion_puntos": 9.44,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Navarra": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Navarra",
+    "tipo": "comunidad autónoma",
+    "codigo": "15"
+   },
+   "participacion": "79,97 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 500309,
+   "votantes": 400084,
+   "votos_validos": 396061,
+   "votos_en_blanco": 5841,
+   "votos_nulos": 4023,
+   "resultados": [
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 125518,
+     "voto_pct": 31.69,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 4.3
+    },
+    {
+     "candidatura": "UPN-PP",
+     "nombre": "Unión del Pueblo Navarro-Partido Popular",
+     "votos": 118540,
+     "voto_pct": 29.93,
+     "en_espana_pct": 0.42,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "EH Bildu",
+     "nombre": "Euskal Herria Bildu",
+     "votos": 85558,
+     "voto_pct": 21.6,
+     "en_espana_pct": 1.82,
+     "cambio_desde_anterior_puntos": 4.29
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 32022,
+     "voto_pct": 8.09,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 2.41
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 13789,
+     "voto_pct": 3.48,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "GBAI",
+     "nombre": "Geroa Bai",
+     "votos": 6090,
+     "voto_pct": 1.54,
+     "en_espana_pct": 0.02,
+     "cambio_desde_anterior_puntos": -1.36
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 3019,
+     "voto_pct": 0.76,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1457,
+     "voto_pct": 0.37,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 4227,
+     "voto_pct": 1.07,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "69,86 %",
+    "cambio_participacion_puntos": 10.11,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Ourense": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Ourense",
+    "tipo": "provincia",
+    "codigo": "32"
+   },
+   "participacion": "78,05 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 249100,
+   "votantes": 194425,
+   "votos_validos": 192385,
+   "votos_en_blanco": 2355,
+   "votos_nulos": 2040,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 96775,
+     "voto_pct": 50.3,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 0.36
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 56507,
+     "voto_pct": 29.37,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -1.01
+    },
+    {
+     "candidatura": "BNG",
+     "nombre": "Bloque Nacionalista Galego",
+     "votos": 22282,
+     "voto_pct": 11.58,
+     "en_espana_pct": 1.01,
+     "cambio_desde_anterior_puntos": 3.21
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 11065,
+     "voto_pct": 5.75,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 1.09
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 1312,
+     "voto_pct": 0.68,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 1249,
+     "voto_pct": 0.65,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 253,
+     "voto_pct": 0.13,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 587,
+     "voto_pct": 0.31,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "72,07 %",
+    "cambio_participacion_puntos": 5.98,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Palencia": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Palencia",
+    "tipo": "provincia",
+    "codigo": "34"
+   },
+   "participacion": "81,11 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 128716,
+   "votantes": 104398,
+   "votos_validos": 103062,
+   "votos_en_blanco": 1761,
+   "votos_nulos": 1336,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 43753,
+     "voto_pct": 42.45,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 0.4
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 35412,
+     "voto_pct": 34.36,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -0.31
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 17426,
+     "voto_pct": 16.91,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 4
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 2102,
+     "voto_pct": 2.04,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 1157,
+     "voto_pct": 1.12,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 344,
+     "voto_pct": 0.33,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 1107,
+     "voto_pct": 1.07,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "74,78 %",
+    "cambio_participacion_puntos": 6.33,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Pontevedra": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Pontevedra",
+    "tipo": "provincia",
+    "codigo": "36"
+   },
+   "participacion": "80,20 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 776203,
+   "votantes": 622497,
+   "votos_validos": 615373,
+   "votos_en_blanco": 7078,
+   "votos_nulos": 7124,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 240551,
+     "voto_pct": 39.09,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": -0.55
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 195824,
+     "voto_pct": 31.82,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": 0.34
+    },
+    {
+     "candidatura": "BNG",
+     "nombre": "Bloque Nacionalista Galego",
+     "votos": 105141,
+     "voto_pct": 17.09,
+     "en_espana_pct": 1.01,
+     "cambio_desde_anterior_puntos": 7.64
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 42628,
+     "voto_pct": 6.93,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 2.19
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 13161,
+     "voto_pct": 2.14,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 6114,
+     "voto_pct": 0.99,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 1635,
+     "voto_pct": 0.27,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 3241,
+     "voto_pct": 0.53,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,68 %",
+    "cambio_participacion_puntos": 6.52,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  },
+  "provincias/Salamanca": {
+   "escrutinio": "provisional",
+   "lugar": {
+    "nombre": "Salamanca",
+    "tipo": "provincia",
+    "codigo": "37"
+   },
+   "participacion": "80,95 %",
+   "participacion_en_espana": "79,52 %",
+   "censo": 268151,
+   "votantes": 217068,
+   "votos_validos": 214495,
+   "votos_en_blanco": 3395,
+   "votos_nulos": 2573,
+   "resultados": [
+    {
+     "candidatura": "PP",
+     "nombre": "Partido Popular",
+     "votos": 101267,
+     "voto_pct": 47.21,
+     "en_espana_pct": 32.53,
+     "cambio_desde_anterior_puntos": 0.19
+    },
+    {
+     "candidatura": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "votos": 64277,
+     "voto_pct": 29.97,
+     "en_espana_pct": 28.88,
+     "cambio_desde_anterior_puntos": -0.44
+    },
+    {
+     "candidatura": "Vox",
+     "nombre": null,
+     "votos": 37424,
+     "voto_pct": 17.45,
+     "en_espana_pct": 16.1,
+     "cambio_desde_anterior_puntos": 2.73
+    },
+    {
+     "candidatura": "Frente Amplio",
+     "nombre": null,
+     "votos": 3843,
+     "voto_pct": 1.79,
+     "en_espana_pct": 5.07,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "SALF",
+     "nombre": "Se Acabó La Fiesta",
+     "votos": 2100,
+     "voto_pct": 0.98,
+     "en_espana_pct": 1.64,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Podemos",
+     "nombre": null,
+     "votos": 698,
+     "voto_pct": 0.33,
+     "en_espana_pct": 0.32,
+     "cambio_desde_anterior_puntos": null
+    },
+    {
+     "candidatura": "Otros",
+     "nombre": "Resto de candidaturas",
+     "votos": 1491,
+     "voto_pct": 0.7,
+     "en_espana_pct": null,
+     "cambio_desde_anterior_puntos": null
+    }
+   ],
+   "comparado_con": {
+    "elecciones": "2023-07-23",
+    "participacion": "73,98 %",
+    "cambio_participacion_puntos": 6.97,
+    "como_se_compara": "Cada candidatura con la de la misma sigla en 2023; las nuevas o con otro nombre no tienen comparación. Las cifras de 2023 también van sin el voto exterior, para comparar sobre el mismo censo."
+   },
+   "avisos": [
+    "Escrutinio provisional de la noche electoral (99,99 % escrutado, datos del 30 de noviembre de 2026), del Ministerio del Interior: sin el voto de los residentes en el extranjero y con la participación sobre el censo de residentes en España. Los definitivos los proclaman las juntas electorales tras el escrutinio general."
+   ],
+   "como_leer": "El porcentaje de voto es sobre el voto válido. Las candidaturas de un mismo partido en distintos territorios (PSC, confluencias) van sumadas bajo la sigla nacional. Aquí no se dan escaños: se reparten por provincia.",
+   "fuente": {
+    "nombre": "Ministerio del Interior, escrutinio provisional (web oficial de resultados)",
+    "url": "https://resultados.29neleccionesgenerales.es/"
+   }
+  }
+ },
+ "fallidos": {}
+}

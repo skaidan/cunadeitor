@@ -319,6 +319,14 @@
     "n_fallos": 0,
     "fallos": {}
    }
+  },
+  "elecciones": {
+   "recogida": {
+    "ultima_ejecucion": "2026-12-23",
+    "ultima_sin_fallos": "2026-12-23",
+    "n_fallos": 0,
+    "fallos": {}
+   }
   }
  },
  "mcp": {
