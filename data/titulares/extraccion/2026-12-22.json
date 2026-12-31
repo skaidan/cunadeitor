@@ -268,5 +268,160 @@
     "matiz": "exacta"
    }
   ]
+ },
+ "9ee16e101a83": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "ff32231e0aac": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "b58ca739f7a6": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "3404962dbccb": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "100672af9a50": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "0235a1bfdedc": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "0e6ff3cdfc49": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "eb21622725d2": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "0552af9c4f55": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "8e69c10f7420": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "8f141854ab67": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "b2b4bbaa77f7": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "8a0b0492873d": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "decfaf38f80d": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "e262aa29bf92": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "f9cc5b41835d": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "e5402b46140b": {
+  "cifras": [],
+  "motivo": "emisión del Tesoro prevista",
+  "categoria": "decision"
+ },
+ "b8fd6f283692": {
+  "cifras": [],
+  "motivo": "presupuesto municipal",
+  "categoria": "gasto_publico"
+ },
+ "51b38e50eb87": {
+  "cifras": [],
+  "motivo": "cuota mínima de autónomos",
+  "categoria": "decision"
+ },
+ "a331b6b763e9": {
+  "cifras": [],
+  "motivo": "estafa",
+  "categoria": "suceso"
+ },
+ "8062eba60dbb": {
+  "cifras": [],
+  "motivo": "estafa",
+  "categoria": "suceso"
+ },
+ "0bd567e229ee": {
+  "cifras": [],
+  "motivo": "ayuda a investigación",
+  "categoria": "gasto_publico"
+ },
+ "c1642bf50866": {
+  "cifras": [],
+  "motivo": "indemnización empresa",
+  "categoria": "empresa"
+ },
+ "dec80f4a6c70": {
+  "cifras": [],
+  "motivo": "indemnización empresa",
+  "categoria": "empresa"
+ },
+ "03ae0a7ceb0c": {
+  "cifras": [],
+  "motivo": "exportaciones autonómicas, sin indicador asociado",
+  "categoria": "sin_indicador"
+ },
+ "3628f62ccf8f": {
+  "cifras": [],
+  "motivo": "exportaciones autonómicas, sin indicador asociado",
+  "categoria": "sin_indicador"
+ },
+ "203aab1f1ca6": {
+  "cifras": [],
+  "motivo": "presupuestos autonómicos",
+  "categoria": "gasto_publico"
+ },
+ "cc5a3c52909a": {
+  "cifras": [],
+  "motivo": "compra pública de vacunas",
+  "categoria": "gasto_publico"
+ },
+ "610737e841f0": {
+  "cifras": [],
+  "motivo": "adjudicación municipal",
+  "categoria": "gasto_publico"
+ },
+ "a1a5e6ed5931": {
+  "cifras": [],
+  "motivo": "vandalismo",
+  "categoria": "suceso"
+ },
+ "b06c9f300a80": {
+  "cifras": [],
+  "motivo": "ayudas públicas",
+  "categoria": "gasto_publico"
  }
 }

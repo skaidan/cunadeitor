@@ -10,5 +10,340 @@
  "f029ff36b07d": {
   "cifras": [],
   "motivo": "sin indicador oficial comparable (lotería, presupuesto, suceso, empresa u otra cifra no oficial)"
+ },
+ "443dca9c1698": {
+  "cifras": [
+   {
+    "cita": "crecimiento del PIB en el tercer trimestre",
+    "dato": "PIB",
+    "valor": 0.7,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube",
+    "desde": "trimestre anterior",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "87d553280b5f": {
+  "cifras": [
+   {
+    "cita": "crecimiento del PIB en el tercer trimestre",
+    "dato": "PIB",
+    "valor": 0.7,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube",
+    "desde": "trimestre anterior",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "4b99a5bda181": {
+  "cifras": [
+   {
+    "cita": "crecimiento del PIB en el tercer trimestre",
+    "dato": "PIB",
+    "valor": 0.7,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube",
+    "desde": "trimestre anterior",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "41406d1f0d42": {
+  "cifras": [
+   {
+    "cita": "crecimiento del PIB en el tercer trimestre",
+    "dato": "PIB",
+    "valor": 0.7,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube",
+    "desde": "trimestre anterior",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "4347870b8953": {
+  "cifras": [
+   {
+    "cita": "crecimiento de la economía en tercer trimestre, hasta el 0,7 %",
+    "dato": "PIB",
+    "valor": 0.7,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube",
+    "desde": "trimestre anterior",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "72985b33e044": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "9d96ab7e41b3": {
+  "cifras": [],
+  "motivo": "precio de venta de dispositivos del Congreso",
+  "categoria": "gasto_publico"
+ },
+ "07cef97ead2a": {
+  "cifras": [],
+  "motivo": "precio de venta de dispositivos del Congreso",
+  "categoria": "gasto_publico"
+ },
+ "42f31e66cfbe": {
+  "cifras": [],
+  "motivo": "niños vulnerables, sin indicador claro",
+  "categoria": "sin_indicador"
+ },
+ "df5222f87a9f": {
+  "cifras": [],
+  "motivo": "licitación pública",
+  "categoria": "gasto_publico"
+ },
+ "0d8ed38fdb42": {
+  "cifras": [],
+  "motivo": "licitación pública",
+  "categoria": "gasto_publico"
+ },
+ "ebc00208f89d": {
+  "cifras": [],
+  "motivo": "trama de exámenes",
+  "categoria": "suceso"
+ },
+ "429a185b4621": {
+  "cifras": [],
+  "motivo": "trama de exámenes",
+  "categoria": "suceso"
+ },
+ "0593e0737ac1": {
+  "cifras": [],
+  "motivo": "Ibex 35",
+  "categoria": "empresa"
+ },
+ "700d42e0a71e": {
+  "cifras": [],
+  "motivo": "Ibex 35",
+  "categoria": "empresa"
+ },
+ "2965697ffd83": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "f8cbda42ff49": {
+  "cifras": [],
+  "motivo": "licitación pública",
+  "categoria": "gasto_publico"
+ },
+ "e6864d1fa460": {
+  "cifras": [],
+  "motivo": "licitación pública",
+  "categoria": "gasto_publico"
+ },
+ "677cfea19913": {
+  "cifras": [],
+  "motivo": "desplazamientos previstos por Tráfico",
+  "categoria": "sin_cifra"
+ },
+ "3e020adaf4d7": {
+  "cifras": [],
+  "motivo": "desplazamientos previstos por Tráfico",
+  "categoria": "sin_cifra"
+ },
+ "5b025467bd9b": {
+  "cifras": [],
+  "motivo": "desplazamientos previstos por Tráfico",
+  "categoria": "sin_cifra"
+ },
+ "5606e293e6bd": {
+  "cifras": [],
+  "motivo": "inversión municipal",
+  "categoria": "gasto_publico"
+ },
+ "e13c13fb2fe3": {
+  "cifras": [],
+  "motivo": "inversión municipal",
+  "categoria": "gasto_publico"
+ },
+ "cc4d0e594bd3": {
+  "cifras": [],
+  "motivo": "presupuesto municipal",
+  "categoria": "gasto_publico"
+ },
+ "898ea642ad39": {
+  "cifras": [],
+  "motivo": "presupuesto municipal",
+  "categoria": "gasto_publico"
+ },
+ "8145031c07f2": {
+  "cifras": [],
+  "motivo": "presupuesto municipal",
+  "categoria": "gasto_publico"
+ },
+ "d116ae1b07f7": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "1455334a14e7": {
+  "cifras": [],
+  "motivo": "premio de lotería",
+  "categoria": "empresa"
+ },
+ "04f11ce04dfd": {
+  "cifras": [],
+  "motivo": "ayudas públicas",
+  "categoria": "gasto_publico"
+ },
+ "2be0965c84cd": {
+  "cifras": [],
+  "motivo": "precio de roscón, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "b30c9434b8ae": {
+  "cifras": [],
+  "motivo": "precio de roscón, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "e125b80e5b71": {
+  "cifras": [],
+  "motivo": "viviendas protegidas",
+  "categoria": "gasto_publico"
+ },
+ "52272f2fa826": {
+  "cifras": [],
+  "motivo": "viviendas protegidas",
+  "categoria": "gasto_publico"
+ },
+ "95481459a78a": {
+  "cifras": [],
+  "motivo": "valor de ámbar gris",
+  "categoria": "sin_indicador"
+ },
+ "36137a230de7": {
+  "cifras": [],
+  "motivo": "costas judiciales",
+  "categoria": "suceso"
+ },
+ "9852b1651c93": {
+  "cifras": [],
+  "motivo": "ayudas a taxistas",
+  "categoria": "gasto_publico"
+ },
+ "c21551f66cce": {
+  "cifras": [],
+  "motivo": "ayudas a taxistas",
+  "categoria": "gasto_publico"
+ },
+ "435181c270b4": {
+  "cifras": [],
+  "motivo": "estafa",
+  "categoria": "suceso"
+ },
+ "473dc9742b8e": {
+  "cifras": [],
+  "motivo": "estafa",
+  "categoria": "suceso"
+ },
+ "89462b7cc112": {
+  "cifras": [],
+  "motivo": "viviendas millonarias, sin indicador",
+  "categoria": "sin_indicador"
+ },
+ "899ad97d511d": {
+  "cifras": [],
+  "motivo": "seguimiento de huelga, sin indicador",
+  "categoria": "sin_indicador"
+ },
+ "1d85c42744fb": {
+  "cifras": [],
+  "motivo": "seguimiento de huelga, sin indicador",
+  "categoria": "sin_indicador"
+ },
+ "3d4f887b2d9b": {
+  "cifras": [],
+  "motivo": "licitación pública",
+  "categoria": "gasto_publico"
+ },
+ "3d08ead2a13c": {
+  "cifras": [],
+  "motivo": "licitación pública",
+  "categoria": "gasto_publico"
+ },
+ "e647666055fb": {
+  "cifras": [],
+  "motivo": "precios de cofradías",
+  "categoria": "sin_indicador"
+ },
+ "df9e9f8c8762": {
+  "cifras": [],
+  "motivo": "precios de cofradías",
+  "categoria": "sin_indicador"
+ },
+ "5ff5135cd6a0": {
+  "cifras": [],
+  "motivo": "inversión en viviendas",
+  "categoria": "gasto_publico"
+ },
+ "c866e2db8470": {
+  "cifras": [],
+  "motivo": "inversión en viviendas",
+  "categoria": "gasto_publico"
+ },
+ "a49cdfc650ea": {
+  "cifras": [],
+  "motivo": "incidencias por temporal",
+  "categoria": "sin_indicador"
+ },
+ "9c40e48fe74a": {
+  "cifras": [],
+  "motivo": "terremoto",
+  "categoria": "sin_indicador"
+ },
+ "a8c91b8ea5ca": {
+  "cifras": [],
+  "motivo": "terremoto",
+  "categoria": "sin_indicador"
+ },
+ "d41785f3b6ab": {
+  "cifras": [],
+  "motivo": "listado de películas",
+  "categoria": "sin_cifra"
+ },
+ "bfaffa9a2853": {
+  "cifras": [],
+  "motivo": "oferta de empleo público autonómica",
+  "categoria": "decision"
+ },
+ "1a021de9e885": {
+  "cifras": [],
+  "motivo": "oferta de empleo público autonómica",
+  "categoria": "decision"
+ },
+ "30f7cc4ad6a8": {
+  "cifras": [],
+  "motivo": "oferta de empleo público autonómica",
+  "categoria": "decision"
+ },
+ "1e24e976bd2b": {
+  "cifras": [],
+  "motivo": "oferta de empleo público autonómica",
+  "categoria": "decision"
+ },
+ "b37c4b583416": {
+  "cifras": [],
+  "motivo": "oferta de empleo público autonómica",
+  "categoria": "decision"
+ },
+ "8be572175498": {
+  "cifras": [],
+  "motivo": "oferta de empleo público autonómica",
+  "categoria": "decision"
  }
 }
