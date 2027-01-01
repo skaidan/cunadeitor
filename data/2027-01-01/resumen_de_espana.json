@@ -251,29 +251,29 @@
   }
  ],
  "como_seguir": "Pasa `seccion` para el resumen y los datos principales de una. `buscar_indicadores` encuentra cualquier indicador.",
- "datos_actualizados": "2027-01-01T05:20:43.000Z",
+ "datos_actualizados": "2027-01-01T14:37:21.000Z",
  "enlace": "https://comovaespana.es",
  "como_citar": "Datos oficiales de España, con la fuente indicada en cada cifra, vía ¿Cómo va España? (https://comovaespana.es).",
  "lo_ultimo": {
-  "titular": "Importe de los contratos públicos adjudicados: 19.507,6 millones € en diciembre de 2026",
+  "titular": "Puntos de recarga de coches eléctricos: 36.530 puntos en enero de 2027",
   "metodo": "plantillas",
   "version_editorial": 3,
-  "generado": "2027-01-01T09:39:16.413Z",
+  "generado": "2027-01-01T14:47:18.944Z",
   "puntos": [
    {
-    "texto": "Importe de los contratos públicos adjudicados: 19.507,6 millones € en diciembre de 2026. El dato anterior (noviembre de 2026) era de 10.005,2 millones €. Lo que suman, sin IVA, los contratos públicos adjudicados ese mes por todas las administraciones y sus organismos y empresas, sin los contratos menores.",
-    "indicador": "contratos-adjudicados-importe",
-    "periodo": "2026-12",
-    "texto_periodo": "diciembre de 2026",
+    "texto": "Puntos de recarga de coches eléctricos: 36.530 puntos en enero de 2027. El dato anterior (diciembre de 2026) era de 36.530 puntos. Puntos de recarga de acceso público para coches eléctricos (cada punto puede cargar un coche a la vez) en cada provincia.",
+    "indicador": "puntos-recarga",
+    "periodo": "2027-01",
+    "texto_periodo": "enero de 2027",
     "fuente": {
-     "name": "Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos)",
-     "url": "https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx"
+     "name": "Ministerio para la Transición Ecológica, registro de puntos de recarga (Punto de Acceso Nacional de la DGT)",
+     "url": "https://nap.dgt.es/datex2/v3/miterd/EnergyInfrastructureTablePublication/"
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2027-01-01T05:32:22.000Z",
-    "recogido": "2027-01-01T05:16:03.000Z",
-    "valido_hasta": "2027-01-02T05:32:22.000Z"
+    "observado_en_web": "2027-01-01T14:43:53.000Z",
+    "recogido": "2027-01-01T14:37:21.000Z",
+    "valido_hasta": "2027-01-02T14:43:53.000Z"
    },
    {
     "texto": "La inflación fue del 3,5 % en diciembre de 2026 (avance). En diciembre de 2025, el dato era del 2,9 %. El IPC mide la variación de los precios respecto al mismo mes del año anterior. Una tasa positiva menor no significa que los precios hayan bajado.",
@@ -306,7 +306,7 @@
     "valido_hasta": "2027-01-08T05:32:22.000Z"
    },
    {
-    "texto": "La gasolina 95 costaba de media 1,469 €/litro el 1 de enero de 2027. El 1 de enero de 2026, el dato era de 1,433 €/litro. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
+    "texto": "La gasolina 95 costaba de media 1,476 €/litro el 1 de enero de 2027. Se ha corregido el valor del mismo periodo: antes figuraba 1,469 €/litro. El 1 de enero de 2026, el dato era de 1,433 €/litro. Es la media simple de los precios con impuestos que las gasolineras comunican al Ministerio para la Transición Ecológica.",
     "indicador": "gasolina-95-estaciones",
     "periodo": "2027-01-01",
     "texto_periodo": "1 de enero de 2027",
@@ -316,8 +316,8 @@
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2027-01-01T05:32:22.000Z",
-    "recogido": "2027-01-01T04:42:57.000Z",
+    "observado_en_web": "2027-01-01T14:45:03.233Z",
+    "recogido": "2027-01-01T14:31:37.000Z",
     "valido_hasta": "2027-01-04T00:00:00.000Z"
    },
    {
@@ -336,17 +336,17 @@
     "valido_hasta": "2027-01-05T14:44:29.000Z"
    },
    {
-    "texto": "El precio mayorista de la electricidad fue de 30,19 €/MWh el 1 de enero de 2027. El 1 de enero de 2026, el dato era de 81,87 €/MWh. Es la media diaria del mercado diario peninsular, zona española de OMIE. No es el precio de la factura doméstica, que incluye otros componentes.",
-    "indicador": "precio-electricidad",
-    "periodo": "2027-01-01",
-    "texto_periodo": "1 de enero de 2027",
+    "texto": "El euríbor a 12 meses se situó en el 3,373 % el 29 de diciembre de 2026. El 29 de diciembre de 2025, el dato era del 2,258 %. Es una observación diaria, no la media mensual que se emplea como referencia en muchas hipotecas.",
+    "indicador": "euribor-12m-diario",
+    "periodo": "2026-12-29",
+    "texto_periodo": "29 de diciembre de 2026",
     "fuente": {
-     "name": "OMIE, operador del mercado ibérico de electricidad",
-     "url": "https://www.omie.es/es/market-results/daily/daily-market/daily-hourly-price"
+     "name": "Banco de España, tipos de interés (cuadro 1.7)",
+     "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/ti_1_7.csv"
     },
     "estado": null,
     "publicado_fuente": null,
-    "observado_en_web": "2027-01-01T05:32:22.000Z",
+    "observado_en_web": "2026-12-30T14:47:28.000Z",
     "recogido": "2027-01-01T04:26:19.136Z",
     "valido_hasta": "2027-01-04T00:00:00.000Z"
    }
