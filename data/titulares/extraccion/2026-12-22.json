@@ -423,5 +423,115 @@
   "cifras": [],
   "motivo": "ayudas públicas",
   "categoria": "gasto_publico"
+ },
+ "0afb335d2f03": {
+  "cifras": [],
+  "motivo": "cifra de un suceso (usuarios sin luz)",
+  "categoria": "suceso"
+ },
+ "21dc4abc34c4": {
+  "cifras": [],
+  "motivo": "cifra de un suceso (usuarios sin luz)",
+  "categoria": "suceso"
+ },
+ "659480c5c6f3": {
+  "cifras": [],
+  "motivo": "fenómeno meteorológico, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "b105cc7bee0c": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "677d018bad5d": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "00374ada922c": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "b941e44546a6": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "4edece614b69": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "b3370f987dd6": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "c4c3d65ffc4a": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "031ae11205d3": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "7b684e82090a": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "388d7dd65bd4": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "48cb7ea90211": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "eaceee2690a4": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "b025d098ab4c": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "eebbe12a9fe2": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "ce25a7f846fd": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "ecec2d721851": {
+  "cifras": [],
+  "motivo": "magnitud de un terremoto, sin indicador oficial",
+  "categoria": "sin_indicador"
+ },
+ "5cc11dcc0958": {
+  "cifras": [],
+  "motivo": "víctimas de un suceso en Perú",
+  "categoria": "extranjero"
+ },
+ "f596fce8a151": {
+  "cifras": [],
+  "motivo": "víctimas de una explosión en Serbia",
+  "categoria": "extranjero"
+ },
+ "3abfdc8f1a0a": {
+  "cifras": [],
+  "motivo": "víctimas de una explosión en Serbia",
+  "categoria": "extranjero"
  }
 }
