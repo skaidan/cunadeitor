@@ -1,0 +1,30 @@
+{
+ "fecha": "2027-01-01",
+ "seccion_i_total": 3,
+ "seccion_i": [
+  {
+   "identificador": "BOE-A-2027-1",
+   "titulo": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Grado y su inscripción en el Registro de Universidades, Centros y Títulos.",
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Títulos académicos",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-1"
+  },
+  {
+   "identificador": "BOE-A-2027-2",
+   "titulo": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Máster y su inscripción en el Registro de Universidades, Centros y Títulos.",
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Títulos académicos",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-2"
+  },
+  {
+   "identificador": "BOE-A-2027-3",
+   "titulo": "Resolución de 23 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Doctor o Doctora y su inscripción en el Registro de Universidades, Centros y Títulos.",
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Títulos académicos",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-3"
+  }
+ ],
+ "nombramientos_encontradas": 18,
+ "nombramientos_devueltas": 18,
+ "nombramientos": []
+}

@@ -1,0 +1,797 @@
+{
+ "seguimiento": {
+  "situacion": "Gobierno en funciones desde el 30 de noviembre de 2026 (día 33). Las elecciones fueron el 29 de noviembre de 2026: van 33 días sin Gobierno nuevo. El marcador empezará a contar el día en que tome posesión el presidente.",
+  "pasos": [
+   {
+    "paso": "Elecciones generales",
+    "fecha": "2026-11-29",
+    "estado": "hecho"
+   },
+   {
+    "paso": "El Gobierno pasa a estar en funciones",
+    "fecha": "2026-11-30",
+    "estado": "hecho"
+   },
+   {
+    "paso": "Resultados definitivos de la Junta Electoral Central",
+    "fecha": null,
+    "estado": "es el paso en curso"
+   },
+   {
+    "paso": "Constitución de las Cortes",
+    "fecha": "2026-12-23",
+    "estado": "hecho"
+   },
+   {
+    "paso": "Ronda de consultas del Rey",
+    "fecha": "2026-12-29",
+    "estado": "hecho"
+   },
+   {
+    "paso": "Votación de investidura",
+    "fecha": null,
+    "estado": "pendiente"
+   },
+   {
+    "paso": "Nombramiento y toma de posesión del presidente",
+    "fecha": null,
+    "estado": "pendiente"
+   },
+   {
+    "paso": "Nombramiento de los ministros y primer Consejo",
+    "fecha": null,
+    "estado": "pendiente"
+   }
+  ],
+  "dias_en_funciones": 33,
+  "dias_hasta_tener_gobierno": {
+   "ahora": {
+    "elecciones": "2026",
+    "dias": 33,
+    "terminado": false
+   },
+   "antes": [
+    {
+     "elecciones": "2015-16",
+     "dias": 316,
+     "nota": "Con la repetición de elecciones del 26 de junio de 2016."
+    },
+    {
+     "elecciones": "2019",
+     "dias": 255,
+     "nota": "Con la repetición de elecciones del 10 de noviembre de 2019."
+    },
+    {
+     "elecciones": "2023",
+     "dias": 117,
+     "nota": null
+    },
+    {
+     "elecciones": "1996",
+     "dias": 63,
+     "nota": null
+    },
+    {
+     "elecciones": "2000",
+     "dias": 46,
+     "nota": null
+    },
+    {
+     "elecciones": "1989",
+     "dias": 38,
+     "nota": null
+    },
+    {
+     "elecciones": "1982",
+     "dias": 35,
+     "nota": null
+    },
+    {
+     "elecciones": "1993",
+     "dias": 34,
+     "nota": null
+    },
+    {
+     "elecciones": "2004",
+     "dias": 34,
+     "nota": null
+    },
+    {
+     "elecciones": "2008",
+     "dias": 34,
+     "nota": null
+    },
+    {
+     "elecciones": "1986",
+     "dias": 32,
+     "nota": null
+    },
+    {
+     "elecciones": "2011",
+     "dias": 31,
+     "nota": null
+    },
+    {
+     "elecciones": "1979",
+     "dias": 29,
+     "nota": null
+    }
+   ],
+   "como_se_cuenta": "Días desde las elecciones hasta la toma de posesión del presidente del Gobierno.",
+   "fuente": {
+    "nombre": "BOE: reales decretos de convocatoria y de nombramiento del presidente del Gobierno"
+   }
+  },
+  "marcador": {
+   "que_es": "El punto de partida: el último dato publicado. Empieza a contar el día en que tome posesión el presidente.",
+   "datos": [
+    {
+     "id": "tasa-paro",
+     "nombre": "Tasa de paro",
+     "texto": "10,18 % (tercer trimestre de 2026)",
+     "valor": 10.18,
+     "unidad": "%",
+     "periodo": "2026-Q3",
+     "fuente": "INE, Encuesta de Población Activa"
+    },
+    {
+     "id": "afiliados-ss",
+     "nombre": "Afiliados a la Seguridad Social",
+     "texto": "22,6 M (noviembre de 2026)",
+     "valor": 22613129,
+     "unidad": "personas",
+     "periodo": "2026-11",
+     "fuente": "Ministerio de Inclusión, Seguridad Social y Migraciones, serie de afiliación media por regímenes"
+    },
+    {
+     "id": "paro-registrado",
+     "nombre": "Paro registrado",
+     "texto": "2,4 M (noviembre de 2026)",
+     "valor": 2418399,
+     "unidad": "personas",
+     "periodo": "2026-11",
+     "fuente": "SEPE (el último mes, de sus datos de avance; la serie larga, vía Banco de España, Boletín Estadístico 24.15)"
+    },
+    {
+     "id": "ipc-general",
+     "nombre": "Inflación (IPC)",
+     "texto": "3,5 % (diciembre de 2026, avance)",
+     "valor": 3.5,
+     "unidad": "%",
+     "periodo": "2026-12",
+     "fuente": "INE, Índice de Precios de Consumo"
+    },
+    {
+     "id": "pib-variacion-anual",
+     "nombre": "Crecimiento del PIB",
+     "texto": "2,7 % (tercer trimestre de 2026, provisional)",
+     "valor": 2.7451,
+     "unidad": "%",
+     "periodo": "2026-Q3",
+     "fuente": "INE, Contabilidad Nacional Trimestral; por comunidad, estimación de la AIReF (METCAP)"
+    },
+    {
+     "id": "deuda-pib",
+     "nombre": "Deuda pública",
+     "texto": "100,3 % (tercer trimestre de 2026)",
+     "valor": 100.3,
+     "unidad": "% del PIB",
+     "periodo": "2026-Q3",
+     "fuente": "Banco de España, deuda según el Protocolo de Déficit Excesivo"
+    },
+    {
+     "id": "deficit-pib",
+     "nombre": "Déficit público",
+     "texto": "-2,4 % (2025)",
+     "valor": -2.4,
+     "unidad": "% del PIB",
+     "periodo": "2025",
+     "fuente": "Eurostat (notificación del Protocolo de Déficit Excesivo); el último año, IGAE (contabilidad nacional trimestral de las administraciones públicas)"
+    },
+    {
+     "id": "salario-minimo",
+     "nombre": "Salario mínimo (SMI)",
+     "texto": "1.286 €/mes (enero de 2027)",
+     "valor": 1286,
+     "unidad": "€/mes",
+     "periodo": "2027-01",
+     "fuente": "Ministerio de Trabajo (vía Banco de España, Boletín Estadístico 24.25); los meses más recientes, cuantía vigente del real decreto del año (BOE)"
+    },
+    {
+     "id": "pension-media",
+     "nombre": "Pensión media",
+     "texto": "1.379 €/mes (diciembre de 2026)",
+     "valor": 1379.33,
+     "unidad": "€/mes",
+     "periodo": "2026-12",
+     "fuente": "Seguridad Social (la serie nacional, vía Banco de España, Boletín Estadístico 24.21; el último mes y los territorios, de su estadística mensual)"
+    },
+    {
+     "id": "alquiler-fotocasa",
+     "nombre": "Alquiler anunciado, según el Índice Inmobiliario Fotocasa",
+     "texto": "14,80 €/m² (noviembre de 2026)",
+     "valor": 14.8,
+     "unidad": "€/m² al mes",
+     "periodo": "2026-11",
+     "fuente": "Índice Inmobiliario Fotocasa"
+    },
+    {
+     "id": "precio-vivienda-m2",
+     "nombre": "Precio de la vivienda por metro cuadrado",
+     "texto": "2.355 €/m² (segundo trimestre de 2026)",
+     "valor": 2355,
+     "unidad": "€/m²",
+     "periodo": "2026-Q2",
+     "fuente": "Ministerio de Vivienda y Agenda Urbana, valor tasado de la vivienda libre"
+    },
+    {
+     "id": "euribor-12m",
+     "nombre": "Euríbor a 12 meses",
+     "texto": "3,314 % (noviembre de 2026)",
+     "valor": 3.3139048,
+     "unidad": "%",
+     "periodo": "2026-11",
+     "fuente": "Banco Central Europeo"
+    }
+   ]
+  },
+  "aviso": "Los datos dicen qué ha pasado, no por qué: los de cada área no dependen solo del Gobierno ni de su ministerio (influyen las comunidades autónomas, la UE, la economía y la época del año). No atribuyas causas."
+ },
+ "escanos": {
+  "legislatura": "XVI",
+  "estado": "provisional",
+  "nota": "Escaños tras el escrutinio general de las elecciones del 29 de noviembre de 2026, ya con el voto exterior, que dio al PSOE el último escaño de A Coruña (la noche electoral era del BNG). Las Cortes se constituyeron el 23 de diciembre de 2026. Los votos y sus porcentajes son aún los del escrutinio provisional, sin el voto exterior, hasta que la Junta Electoral Central publique los definitivos en el BOE.",
+  "escanos": 350,
+  "mayoria_absoluta": 176,
+  "participacion": "79,52 % de los residentes en España (escrutinio provisional de Interior, sin el voto exterior)",
+  "fuente": {
+   "nombre": "Escrutinio general (escaños) y Ministerio del Interior (votos provisionales), recogidos por datosclaros.es",
+   "url": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
+  },
+  "reparto": [
+   {
+    "partido": "PP",
+    "escanos": 132,
+    "voto_pct": 32.53,
+    "cambio_de_escanos": -5
+   },
+   {
+    "partido": "PSOE",
+    "escanos": 117,
+    "voto_pct": 28.87,
+    "cambio_de_escanos": -4
+   },
+   {
+    "partido": "Vox",
+    "escanos": 52,
+    "voto_pct": 16.1,
+    "cambio_de_escanos": 19
+   },
+   {
+    "partido": "ERC",
+    "escanos": 11,
+    "voto_pct": 3,
+    "cambio_de_escanos": 4
+   },
+   {
+    "partido": "Frente Amplio",
+    "escanos": 10,
+    "voto_pct": 5.07,
+    "cambio_de_escanos": null
+   },
+   {
+    "partido": "EH Bildu",
+    "escanos": 7,
+    "voto_pct": 1.81,
+    "cambio_de_escanos": 1
+   },
+   {
+    "partido": "Junts",
+    "escanos": 5,
+    "voto_pct": 1.51,
+    "cambio_de_escanos": -2
+   },
+   {
+    "partido": "Adelante Andalucía",
+    "escanos": 4,
+    "voto_pct": 1.91,
+    "cambio_de_escanos": 4
+   },
+   {
+    "partido": "Compromís-EUPV-Podem",
+    "escanos": 3,
+    "voto_pct": 1.39,
+    "cambio_de_escanos": null
+   },
+   {
+    "partido": "BNG",
+    "escanos": 2,
+    "voto_pct": 1.01,
+    "cambio_de_escanos": 1
+   },
+   {
+    "partido": "EAJ-PNV",
+    "escanos": 3,
+    "voto_pct": 0.9,
+    "cambio_de_escanos": -2
+   },
+   {
+    "partido": "CCa",
+    "escanos": 2,
+    "voto_pct": 0.45,
+    "cambio_de_escanos": 1
+   },
+   {
+    "partido": "UPN-PP",
+    "escanos": 2,
+    "voto_pct": 0.41,
+    "cambio_de_escanos": 1
+   }
+  ]
+ },
+ "gobierno": {
+  "situacion": "Gobierno en funciones desde el 30 de noviembre de 2026. Elecciones generales del 29 de noviembre de 2026 (artículo 101 de la Constitución). Sigue en funciones hasta que tome posesión el nuevo Gobierno.",
+  "investido": false,
+  "presidente": {
+   "nombre": "Pedro Sánchez Pérez-Castejón",
+   "cargo": "Presidente del Gobierno",
+   "partido": "PSOE",
+   "en_el_cargo_desde": "2018-06-02",
+   "biografia_oficial": "https://www.lamoncloa.gob.es/presidente/biografia/Paginas/index.aspx"
+  },
+  "ministros": [
+   {
+    "nombre": "Carlos Cuerpo Caballero",
+    "cargo": "Vicepresidente primero y ministro de Economía, Comercio y Empresa",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Yolanda Díaz Pérez",
+    "cargo": "Vicepresidenta segunda y ministra de Trabajo y Economía Social",
+    "partido": "Sumar"
+   },
+   {
+    "nombre": "Sara Aagesen Muñoz",
+    "cargo": "Vicepresidenta tercera y ministra para la Transición Ecológica y el Reto Demográfico",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "José Manuel Albares Bueno",
+    "cargo": "Ministro de Asuntos Exteriores, Unión Europea y Cooperación",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Félix Bolaños García",
+    "cargo": "Ministro de la Presidencia, Justicia y Relaciones con las Cortes",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Margarita Robles Fernández",
+    "cargo": "Ministra de Defensa",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Arcadi España García",
+    "cargo": "Ministro de Hacienda",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Fernando Grande-Marlaska Gómez",
+    "cargo": "Ministro del Interior",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Milagros Tolón Jaime",
+    "cargo": "Ministra de Educación, Formación Profesional y Deportes",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Jordi Hereu Boher",
+    "cargo": "Ministro de Industria y Turismo",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Luis Planas Puchades",
+    "cargo": "Ministro de Agricultura, Pesca y Alimentación",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Ángel Víctor Torres Pérez",
+    "cargo": "Ministro de Política Territorial y Memoria Democrática",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Isabel Rodríguez García",
+    "cargo": "Ministra de Vivienda y Agenda Urbana",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Ernest Urtasun Domènech",
+    "cargo": "Ministro de Cultura",
+    "partido": "Comuns"
+   },
+   {
+    "nombre": "Mónica García Gómez",
+    "cargo": "Ministra de Sanidad",
+    "partido": "MM"
+   },
+   {
+    "nombre": "Pablo Bustinduy Amador",
+    "cargo": "Ministro de Derechos Sociales, Consumo y Agenda 2030",
+    "partido": "Sumar"
+   },
+   {
+    "nombre": "Diana Morant Ripoll",
+    "cargo": "Ministra de Ciencia, Innovación y Universidades",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Ana Redondo García",
+    "cargo": "Ministra de Igualdad",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Elma Saiz Delgado",
+    "cargo": "Ministra de Inclusión, Seguridad Social y Migraciones y portavoz del Gobierno",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Óscar López Águeda",
+    "cargo": "Ministro para la Transformación Digital y de la Función Pública",
+    "partido": "PSOE"
+   },
+   {
+    "nombre": "Sira Rego",
+    "cargo": "Ministra de Juventud e Infancia",
+    "partido": "IU"
+   }
+  ]
+ },
+ "comunidades": {
+  "comprobado_el": "2026-12-01",
+  "fuente": {
+   "nombre": "Elaboración propia a partir de las webs de los gobiernos autonómicos y del BOE"
+  },
+  "gobiernos": [
+   {
+    "comunidad": "Andalucía",
+    "presidente": "Juan Manuel Moreno Bonilla",
+    "partido": "PP",
+    "preside_desde": "2019-01-18",
+    "partidos_en_el_gobierno": [
+     "PP",
+     "Vox"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2026-05-17",
+    "fuente_toma_de_posesion": "https://www.juntadeandalucia.es/presidencia/portavoz/gobiernoaldia/217395/JuanmaMorenoPresidentedelaJuntadeAndalucia"
+   },
+   {
+    "comunidad": "Aragón",
+    "presidente": "Jorge Azcón Navarro",
+    "partido": "PP",
+    "preside_desde": "2023-08-11",
+    "partidos_en_el_gobierno": [
+     "PP",
+     "Vox"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2026-02-08",
+    "fuente_toma_de_posesion": "https://www.aragonhoy.es/amp/presidencia-de-gobierno/jorge-azcon-toma-posesion-nuevo-presidente-aragon-92734"
+   },
+   {
+    "comunidad": "Principado de Asturias",
+    "presidente": "Adrián Barbón Rodríguez",
+    "partido": "PSOE",
+    "preside_desde": "2019-07-20",
+    "partidos_en_el_gobierno": [
+     "PSOE",
+     "IU"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://transparencia.asturias.es/documents/2213862/2403821/AdrianBarbonRodriguez2019.pdf/1464f10f-bf28-2022-cde4-07e979c1b3c5?t=1686571522754"
+   },
+   {
+    "comunidad": "Illes Balears",
+    "presidente": "Margarita Prohens Rigo",
+    "partido": "PP",
+    "preside_desde": "2023-07-07",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://www.caib.es/pidip2front/ficha_convocatoria.xhtml?lang=es&urlSemantica=10082683"
+   },
+   {
+    "comunidad": "Canarias",
+    "presidente": "Fernando Clavijo Batlle",
+    "partido": "CC",
+    "preside_desde": "2023-07-14",
+    "partidos_en_el_gobierno": [
+     "CC",
+     "PP"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://www3.gobiernodecanarias.org/noticias/fernando-clavijo-aboga-por-construir-un-futuro-mejor-para-canarias/"
+   },
+   {
+    "comunidad": "Cantabria",
+    "presidente": "María José Sáenz de Buruaga Gómez",
+    "partido": "PP",
+    "preside_desde": "2023-07-05",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://efe.com/cantabria/2023-07-05/buruaga-jura-el-cargo-de-presidenta-de-cantabria/"
+   },
+   {
+    "comunidad": "Castilla y León",
+    "presidente": "Alfonso Fernández Mañueco",
+    "partido": "PP",
+    "preside_desde": "2019-07-12",
+    "partidos_en_el_gobierno": [
+     "PP",
+     "Vox"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2026-03-15",
+    "fuente_toma_de_posesion": "https://www.ppcyl.es/wp-content/uploads/2020/07/Discurso-Toma-de-Posesi%C3%B3n-AFM-12-7-19.pdf"
+   },
+   {
+    "comunidad": "Castilla-La Mancha",
+    "presidente": "Emiliano García-Page Sánchez",
+    "partido": "PSOE",
+    "preside_desde": "2015-07-04",
+    "partidos_en_el_gobierno": [
+     "PSOE"
+    ],
+    "tipo_de_gobierno": "mayoría absoluta",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://compromisos.castillalamancha.es/legislatura/0/area/5/subarea/26"
+   },
+   {
+    "comunidad": "Cataluña",
+    "presidente": "Salvador Illa Roca",
+    "partido": "PSC",
+    "preside_desde": "2024-08-10",
+    "partidos_en_el_gobierno": [
+     "PSC"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2024-05-12",
+    "fuente_toma_de_posesion": "https://govern.cat/govern/docs/2024/08/10/14/49/1440128b-adbe-4ccd-a7e4-45638e2d4a30.pdf"
+   },
+   {
+    "comunidad": "Comunitat Valenciana",
+    "presidente": "Juan Francisco Pérez Llorca",
+    "partido": "PP",
+    "preside_desde": "2025-12-02",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://www.cortsvalencianes.es/es/actividad/actualidad/noticia/juanfran-perez-llorca-nuevo-presidente-de-generalitat"
+   },
+   {
+    "comunidad": "Extremadura",
+    "presidente": "María Guardiola Martín",
+    "partido": "PP",
+    "preside_desde": "2023-07-17",
+    "partidos_en_el_gobierno": [
+     "PP",
+     "Vox"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2025-12-21",
+    "fuente_toma_de_posesion": "https://www.juntaex.es/w/maria-guardiola-toma-posesion-como-presidenta-de-la-junta-de-extremadura"
+   },
+   {
+    "comunidad": "Galicia",
+    "presidente": "Alfonso Rueda Valenzuela",
+    "partido": "PP",
+    "preside_desde": "2022-05-14",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "mayoría absoluta",
+    "ultimas_elecciones": "2024-02-18",
+    "fuente_toma_de_posesion": "https://www.xunta.gal/documents/35297/40363/140522%2BIntervencionTomaPosesionRueda.pdf?version=1.0"
+   },
+   {
+    "comunidad": "Comunidad de Madrid",
+    "presidente": "Isabel Díaz Ayuso",
+    "partido": "PP",
+    "preside_desde": "2019-08-19",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "mayoría absoluta",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://www.comunidad.madrid/agenda-gobierno/2019/08/19/diaz-ayuso-toma-posesion-presidenta-comunidad-madrid"
+   },
+   {
+    "comunidad": "Región de Murcia",
+    "presidente": "Fernando López Miras",
+    "partido": "PP",
+    "preside_desde": "2017-05-03",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://archivogeneral.carm.es/archivoGeneral/arg.detalle_documento?idDetalle=6101036"
+   },
+   {
+    "comunidad": "Comunidad Foral de Navarra",
+    "presidente": "María Chivite Navascués",
+    "partido": "PSOE",
+    "preside_desde": "2019-08-06",
+    "partidos_en_el_gobierno": [
+     "PSOE",
+     "Geroa Bai",
+     "Contigo Navarra"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://gobiernoabierto.navarra.es/sites/default/files/assets/files/miembro-gobierno/organos-colegiados/transparencia/chivite_navascues_maria_oc.pdf"
+   },
+   {
+    "comunidad": "País Vasco",
+    "presidente": "Imanol Pradales Gil",
+    "partido": "PNV",
+    "preside_desde": "2024-06-22",
+    "partidos_en_el_gobierno": [
+     "PNV",
+     "PSOE"
+    ],
+    "tipo_de_gobierno": "coalición",
+    "ultimas_elecciones": "2024-04-21",
+    "fuente_toma_de_posesion": "https://www.euskadi.eus/contenidos/informacion/catalogo_cargos_publicos/es_def/adjuntos/20241009_CPA_ES.pdf"
+   },
+   {
+    "comunidad": "La Rioja",
+    "presidente": "Gonzalo Capellán de Miguel",
+    "partido": "PP",
+    "preside_desde": "2023-06-30",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "mayoría absoluta",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://actualidad.larioja.org/noticia?n=not-gonzalo-capellan-augura-un-2025-espectacular-para-una-comunidad-que-ha-adquirido-un-ritmo-impa"
+   },
+   {
+    "comunidad": "Ceuta",
+    "presidente": "Juan Jesús Vivas Lara",
+    "partido": "PP",
+    "preside_desde": "2001-02-10",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "minoría",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://elpais.com/diario/2001/02/11/espana/981846014_850215.html"
+   },
+   {
+    "comunidad": "Melilla",
+    "presidente": "Juan José Imbroda Ortiz",
+    "partido": "PP",
+    "preside_desde": "2023-07-08",
+    "partidos_en_el_gobierno": [
+     "PP"
+    ],
+    "tipo_de_gobierno": "mayoría absoluta",
+    "ultimas_elecciones": "2023-05-28",
+    "fuente_toma_de_posesion": "https://www.melilla.es/melillaPortal/RecursosWeb/DOCUMENTOS/1/0_28585_1.pdf"
+   }
+  ]
+ },
+ "normas": {
+  "encontradas": 4,
+  "normas": [
+   {
+    "titulo": "Real Decreto-ley 47/2026, de 21 de diciembre, de medidas urgentes en materia económica y empresarial",
+    "fecha": "2026-12-21",
+    "enlace": "https://comovaespana.es/leyes/BOE-A-2026-26785/"
+   },
+   {
+    "titulo": "Real Decreto-ley 48/2026, de 21 de diciembre, para garantizar la prestación del servicio público encomendado a la Corporación Radio Televisión Española, S.A., S.M.E",
+    "fecha": "2026-12-21",
+    "enlace": "https://comovaespana.es/leyes/BOE-A-2026-26786/"
+   },
+   {
+    "titulo": "Real Decreto-ley 49/2026, de 21 de diciembre, por el que se adoptan y se prorrogan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio",
+    "fecha": "2026-12-21",
+    "enlace": "https://comovaespana.es/leyes/BOE-A-2026-26787/"
+   },
+   {
+    "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social",
+    "fecha": "2026-12-15",
+    "enlace": "https://comovaespana.es/leyes/BOE-A-2026-26373/"
+   }
+  ]
+ },
+ "votaciones_xvi": {
+  "encontradas": 0,
+  "votaciones": []
+ },
+ "cis_actual": {
+  "barometro": {
+   "estudio": "3587",
+   "titulo": "Barómetro de noviembre 2026",
+   "fecha": "2026-11-17",
+   "publicado": "2026-11-23",
+   "trabajo_de_campo": "2026-11-10 a 2026-11-17",
+   "muestra": 8034,
+   "documento_oficial": "https://www.cis.es/documents/d/cis/es3587mar_a-pdf"
+  },
+  "problemas": [
+   {
+    "problema": "La vivienda",
+    "clave": "vivienda",
+    "lo_citan_pct": 59.5,
+    "en_primer_lugar_pct": 33.3
+   },
+   {
+    "problema": "La crisis económica, los problemas de índole económica",
+    "clave": "economia",
+    "lo_citan_pct": 24.7,
+    "en_primer_lugar_pct": 7.2
+   },
+   {
+    "problema": "Los problemas relacionados con la calidad del empleo",
+    "clave": "los-problemas-relacionados-con-la-calidad-del-empleo",
+    "lo_citan_pct": 23.9,
+    "en_primer_lugar_pct": 4.9
+   },
+   {
+    "problema": "La inmigración",
+    "clave": "inmigracion",
+    "lo_citan_pct": 23.1,
+    "en_primer_lugar_pct": 5.7
+   },
+   {
+    "problema": "Los problemas políticos en general",
+    "clave": "los-problemas-politicos-en-general",
+    "lo_citan_pct": 13.2,
+    "en_primer_lugar_pct": 6.9
+   },
+   {
+    "problema": "La sanidad",
+    "clave": "sanidad",
+    "lo_citan_pct": 12.7,
+    "en_primer_lugar_pct": 1.3
+   },
+   {
+    "problema": "El Gobierno y partidos o políticos/as concretos/as",
+    "clave": "el-gobierno-y-partidos-o-politicos-as-concretos-as",
+    "lo_citan_pct": 12.4,
+    "en_primer_lugar_pct": 10.1
+   },
+   {
+    "problema": "El paro",
+    "clave": "paro",
+    "lo_citan_pct": 9.1,
+    "en_primer_lugar_pct": 2.7
+   },
+   {
+    "problema": "El mal comportamiento de los/as políticos/as",
+    "clave": "el-mal-comportamiento-de-los-as-politicos-as",
+    "lo_citan_pct": 8.8,
+    "en_primer_lugar_pct": 4.5
+   },
+   {
+    "problema": "Los extremismos",
+    "clave": "los-extremismos",
+    "lo_citan_pct": 8,
+    "en_primer_lugar_pct": 3.3
+   }
+  ]
+ }
+}

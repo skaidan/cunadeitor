@@ -99,5 +99,13 @@
    "https://comovaespana.es/indicador/intereses-deuda-pib/",
    "https://comovaespana.es/indicador/deuda-comunidades-pib/"
   ]
+ },
+ "https://www.cnmc.es/prensa/peajes-electricos-20261229": {
+  "organismo": "CNMC",
+  "informe": "La CNMC aprueba los precios de los peajes de electricidad para 2027",
+  "visto": "2026-12-29T09:56:14Z",
+  "datos_relacionados": [
+   "https://comovaespana.es/indicador/precio-luz-hogares-redes/"
+  ]
  }
 }

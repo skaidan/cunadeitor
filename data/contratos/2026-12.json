@@ -1,0 +1,778 @@
+{
+ "guardado": "2027-01-01",
+ "resumen": {
+  "convocatorias_por_ano": [
+   {
+    "ano": 2023,
+    "total": 66655,
+    "estatales": 1954,
+    "autonomicas": 15541,
+    "locales": 47281
+   },
+   {
+    "ano": 2024,
+    "total": 67299,
+    "estatales": 1692,
+    "autonomicas": 15160,
+    "locales": 48286
+   },
+   {
+    "ano": 2025,
+    "total": 70015,
+    "estatales": 2021,
+    "autonomicas": 15369,
+    "locales": 50294
+   },
+   {
+    "ano": 2026,
+    "total": 72141,
+    "estatales": 2083,
+    "autonomicas": 15418,
+    "locales": 52243
+   },
+   {
+    "ano": 2027,
+    "total": 0,
+    "estatales": 0,
+    "autonomicas": 0,
+    "locales": 0
+   }
+  ],
+  "recogido": "2027-01-01"
+ },
+ "doce_meses": {
+  "periodo": "de enero de 2026 a diciembre de 2026",
+  "adjudicado": {
+   "adjudicaciones": 281475,
+   "importe": 113797453606.14,
+   "importe_texto": "113.797 millones de euros"
+  },
+  "contratos_menores": {
+   "contratos": 478225,
+   "importe": 2207421826.84,
+   "importe_texto": "2.207 millones de euros"
+  },
+  "con_una_sola_oferta": "47,9 % de las adjudicaciones que dicen cuántas ofertas hubo",
+  "repartos_texto": "Por procedimiento, solo lo adjudicado sin los contratos menores (que no tienen procedimiento); por tipo de órgano y de contrato, todo, con los menores.",
+  "por_procedimiento": [
+   {
+    "nombre": "Abierto",
+    "adjudicaciones": 145843,
+    "importe": 77838402080.97,
+    "importe_texto": "77.838 millones de euros"
+   },
+   {
+    "nombre": "Negociado sin publicidad",
+    "adjudicaciones": 26206,
+    "importe": 22334287195.79,
+    "importe_texto": "22.334 millones de euros"
+   },
+   {
+    "nombre": "Abierto simplificado",
+    "adjudicaciones": 67985,
+    "importe": 5209185737.53,
+    "importe_texto": "5.209 millones de euros"
+   },
+   {
+    "nombre": "Restringido",
+    "adjudicaciones": 13820,
+    "importe": 2481454135.02,
+    "importe_texto": "2.481 millones de euros"
+   },
+   {
+    "nombre": "Otros",
+    "adjudicaciones": 10194,
+    "importe": 1306990469.11,
+    "importe_texto": "1.307 millones de euros"
+   },
+   {
+    "nombre": "Licitación con negociación",
+    "adjudicaciones": 1358,
+    "importe": 1206343472.21,
+    "importe_texto": "1.206 millones de euros"
+   },
+   {
+    "nombre": "Normas internas",
+    "adjudicaciones": 9245,
+    "importe": 1180139515.81,
+    "importe_texto": "1.180 millones de euros"
+   },
+   {
+    "nombre": "Negociado con publicidad",
+    "adjudicaciones": 634,
+    "importe": 1093665365.91,
+    "importe_texto": "1.094 millones de euros"
+   },
+   {
+    "nombre": "Derivado de acuerdo marco",
+    "adjudicaciones": 5885,
+    "importe": 693426296.13,
+    "importe_texto": "693 millones de euros"
+   },
+   {
+    "nombre": "Diálogo competitivo",
+    "adjudicaciones": 13,
+    "importe": 421739997.39,
+    "importe_texto": "422 millones de euros"
+   }
+  ],
+  "por_tipo_de_organo": [
+   {
+    "nombre": "Sin clasificar en la fuente",
+    "adjudicaciones": 72773,
+    "importe": 36440653964.21,
+    "importe_texto": "36.441 millones de euros"
+   },
+   {
+    "nombre": "Comunidades autónomas",
+    "adjudicaciones": 118003,
+    "importe": 23078669626.2,
+    "importe_texto": "23.079 millones de euros"
+   },
+   {
+    "nombre": "Administración General del Estado",
+    "adjudicaciones": 62969,
+    "importe": 20679779885.15,
+    "importe_texto": "20.680 millones de euros"
+   },
+   {
+    "nombre": "Entidades locales",
+    "adjudicaciones": 347348,
+    "importe": 17888172023.84,
+    "importe_texto": "17.888 millones de euros"
+   },
+   {
+    "nombre": "Empresas públicas del Estado",
+    "adjudicaciones": 23771,
+    "importe": 6664989872.69,
+    "importe_texto": "6.665 millones de euros"
+   },
+   {
+    "nombre": "Organismos del Estado",
+    "adjudicaciones": 29706,
+    "importe": 5632636625.4,
+    "importe_texto": "5.633 millones de euros"
+   },
+   {
+    "nombre": "Organismos autonómicos",
+    "adjudicaciones": 61430,
+    "importe": 2220523798.35,
+    "importe_texto": "2.221 millones de euros"
+   },
+   {
+    "nombre": "Organismos locales",
+    "adjudicaciones": 18125,
+    "importe": 1550424712.96,
+    "importe_texto": "1.550 millones de euros"
+   },
+   {
+    "nombre": "Empresas públicas locales",
+    "adjudicaciones": 6937,
+    "importe": 1037960019.45,
+    "importe_texto": "1.038 millones de euros"
+   },
+   {
+    "nombre": "Empresas públicas autonómicas",
+    "adjudicaciones": 6029,
+    "importe": 292703849.82,
+    "importe_texto": "293 millones de euros"
+   },
+   {
+    "nombre": "Entidades con derechos especiales",
+    "adjudicaciones": 2326,
+    "importe": 288609021.65,
+    "importe_texto": "289 millones de euros"
+   },
+   {
+    "nombre": "Otras entidades del sector público",
+    "adjudicaciones": 9650,
+    "importe": 193032099.41,
+    "importe_texto": "193 millones de euros"
+   },
+   {
+    "nombre": "Organismos de derecho público",
+    "adjudicaciones": 633,
+    "importe": 36719933.85,
+    "importe_texto": "36,7 millones de euros"
+   }
+  ],
+  "por_tipo_de_contrato": [
+   {
+    "nombre": "Servicios",
+    "adjudicaciones": 355386,
+    "importe": 48737602313.6,
+    "importe_texto": "48.738 millones de euros"
+   },
+   {
+    "nombre": "Suministros",
+    "adjudicaciones": 308766,
+    "importe": 37209703463.62,
+    "importe_texto": "37.210 millones de euros"
+   },
+   {
+    "nombre": "Obras",
+    "adjudicaciones": 67159,
+    "importe": 26016895851.63,
+    "importe_texto": "26.017 millones de euros"
+   },
+   {
+    "nombre": "Concesión de servicios",
+    "adjudicaciones": 2248,
+    "importe": 1917236374.39,
+    "importe_texto": "1.917 millones de euros"
+   },
+   {
+    "nombre": "Privado",
+    "adjudicaciones": 19203,
+    "importe": 809959942.47,
+    "importe_texto": "810 millones de euros"
+   },
+   {
+    "nombre": "Patrimonial",
+    "adjudicaciones": 3368,
+    "importe": 589006157.02,
+    "importe_texto": "589 millones de euros"
+   },
+   {
+    "nombre": "Administrativo especial",
+    "adjudicaciones": 2722,
+    "importe": 296188773.25,
+    "importe_texto": "296 millones de euros"
+   },
+   {
+    "nombre": "Otros",
+    "adjudicaciones": 706,
+    "importe": 261541418.42,
+    "importe_texto": "262 millones de euros"
+   }
+  ],
+  "textos": {
+   "fuente": {
+    "nombre": "Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos)",
+    "url": "https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx"
+   },
+   "enlace": "https://comovaespana.es/contratos-subvenciones/#doce-meses",
+   "como_citar": "Contratación pública, de enero de 2026 a diciembre de 2026. Fuente: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos), vía ¿Cómo va España? (https://comovaespana.es/contratos-subvenciones/#doce-meses)."
+  },
+  "recogido": "2027-01-01"
+ },
+ "mayores": {
+  "periodo": "de enero de 2026 a diciembre de 2026",
+  "contratos": [
+   {
+    "importe": 2565000000,
+    "importe_texto": "2.565 millones de euros",
+    "objeto": "Acuerdo marco para la adquisición conjunta España Polonia de aeronaves MRTT",
+    "organo": "Subdirección General de Gestión Económica de Programas de la Dirección General de Armamento y Material",
+    "empresas": "AIRBUS DEFENCE AND SPACE S.A.U.",
+    "fecha_de_adjudicacion": "2026-11-11",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X6sQyEznEIKHCIsjvJ3rhQ%3D%3D"
+   },
+   {
+    "importe": 2302768365.48,
+    "importe_texto": "2.303 millones de euros",
+    "objeto": "Adquisición de Sistemas PNT para la Obtención de la Capacidad de Posicionamiento, Navegación y Tiempo Robusta en las FAS.",
+    "organo": "Subdirección General de Adquisiciones de Armamento y Material DGAM",
+    "empresas": null,
+    "fecha_de_adjudicacion": "2026-12-23",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BMgbAyRdZEjgL1BHd3qjQA%3D%3D"
+   },
+   {
+    "importe": 1935000000,
+    "importe_texto": "1.935 millones de euros",
+    "objeto": "Acuerdo marco para la adquisición conjunta España Polonia de aeronaves MRTT",
+    "organo": "Subdirección General de Gestión Económica de Programas de la Dirección General de Armamento y Material",
+    "empresas": "AIRBUS DEFENCE AND SPACE S.A.U.",
+    "fecha_de_adjudicacion": "2026-11-11",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X6sQyEznEIKHCIsjvJ3rhQ%3D%3D"
+   },
+   {
+    "importe": 1438000000,
+    "importe_texto": "1.438 millones de euros",
+    "objeto": "20265210 Modernización y desarrollo evolutivo de plataformas aéreas",
+    "organo": "Dirección de Adquisiciones del Mando de Apoyo Logístico del Ejército del Aire y del Espacio",
+    "empresas": "Airbus Defence and Space, S.A.U",
+    "fecha_de_adjudicacion": "2026-12-29",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1Nlo316gm5O8ebB%2FXTwy0A%3D%3D"
+   },
+   {
+    "importe": 1218117153.18,
+    "importe_texto": "1.218 millones de euros",
+    "objeto": "Suministro de trenes de Alta Velocidad para servicios comerciales de Renfe Viajeros y sus piezas de parque",
+    "organo": "Dirección General de Renfe Viajeros Sociedad Mercantil Estatal, S.A.",
+    "empresas": "SIEMENS MOBILITY, SLU",
+    "fecha_de_adjudicacion": "2026-10-27",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dWAir59NsZPmnwcj%2BxbdTg%3D%3D"
+   },
+   {
+    "importe": 1160129055.78,
+    "importe_texto": "1.160 millones de euros",
+    "objeto": "Concesión de servicio público de transporte colectivo urbano por autobús de la ciudad de Zaragoza.",
+    "organo": "Gobierno de Zaragoza",
+    "empresas": "AVANZA ZARAGOZA, S.A.U.",
+    "fecha_de_adjudicacion": "2026-12-23",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=n2Ss33rl5KadkQsA7ROvsg%3D%3D"
+   },
+   {
+    "importe": 900000000,
+    "importe_texto": "900 millones de euros",
+    "objeto": "am de servicios de desarrollo y evolución de los sistemas de información",
+    "organo": "Agencia Digital de Andalucía",
+    "empresas": "FUJITSU TECHNOLOGY SOLUTIONS SA · ALTEN SOLUCIONES PRODUCTOS AUDITORIA E INGENIERIA SAU · NTT DATA SPAIN SL",
+    "fecha_de_adjudicacion": "2026-08",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=829662"
+   },
+   {
+    "importe": 830000000,
+    "importe_texto": "830 millones de euros",
+    "objeto": "Servicio de modernización y desarrollo evolutivo NH90",
+    "organo": "Subdirección General de Adquisiciones de Armamento y Material DGAM",
+    "empresas": "AIRBUS HELICOPTERS ESPAÑA S.A.U",
+    "fecha_de_adjudicacion": "2026-12-22",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gHSKkpEoWIPIGlsa0Wad%2Bw%3D%3D"
+   },
+   {
+    "importe": 538840792.83,
+    "importe_texto": "539 millones de euros",
+    "objeto": "Servicio de transporte público urbano colectivo del Ayuntamiento de la Villa de Bilbao (BILBOBUS)y servicios conexos",
+    "organo": "Ayuntamiento de Bilbao-Junta de Gobierno de la Villa de Bilbao",
+    "empresas": null,
+    "fecha_de_adjudicacion": "2026-08",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso700933/es_doc/index.html"
+   },
+   {
+    "importe": 460054335,
+    "importe_texto": "460 millones de euros",
+    "objeto": "Acuerdo Marco de Suministro de Energía Eléctrica de la REDEJA",
+    "organo": "Consejería de Economía, Hacienda , Fondos Europeos y Diálogo Social. Dirección General de Contratación",
+    "empresas": "IBERDROLA CLIENTES SAU",
+    "fecha_de_adjudicacion": "2026-07",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=571280"
+   },
+   {
+    "importe": 439010151.63,
+    "importe_texto": "439 millones de euros",
+    "objeto": "Contracte dels serveis de neteja urbana, recollida i transport de residus i servei de deixalleries en el terme municipal de Badalona",
+    "organo": "Ajuntament de Badalona",
+    "empresas": "FCC MEDIO AMBIENTE SAU",
+    "fecha_de_adjudicacion": "2026-04",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/54a159e3-44b8-4384-809a-b596fc4d8f03/300745681"
+   },
+   {
+    "importe": 413759993.29,
+    "importe_texto": "414 millones de euros",
+    "objeto": "Construcción de ampliación de la línea 11 del metro de Madrid. Tramo Plaza Elíptica - Conde de Casal",
+    "organo": "Consejería de Vivienda, Transportes e Infraestructuras",
+    "empresas": "UTE ACCIONA-DRAGADOS-ROVER INFRA.S.A.",
+    "fecha_de_adjudicacion": "2026-04",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/construccion-ampliacion-linea-11-metro-madrid-tramo-plaza-eliptica-conde-casal"
+   },
+   {
+    "importe": 380990754.87,
+    "importe_texto": "381 millones de euros",
+    "objeto": "Transport sanitari terrestre en les modalitats Urgent i No Urgent, en el territori de Catalunya, excepte el territori de l'Aran, amb cobertura ininterrompuda les 24 hores durant els 365 dies l'any. El",
+    "organo": "Sistema d'Emergències Mèdiques (SEM)",
+    "empresas": "UTE La Pau-Direxis Salud",
+    "fecha_de_adjudicacion": "2026-02",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/9fc2ba46-6981-47bb-9616-700960166e91/300534092"
+   },
+   {
+    "importe": 378642451.49,
+    "importe_texto": "379 millones de euros",
+    "objeto": "Redacción de proyectos y ejecución de obra para la construcción de la Ciudad de la Justicia de Madrid",
+    "organo": "Consejería de Presidencia, Justicia y Administración Local",
+    "empresas": "UTE: ACCIONA CONSTRUCCIÓN, S.A. Y DRAGADOS, S.A. (CIUDAD DE LA JUSTICIA LOTE 2)",
+    "fecha_de_adjudicacion": "2026-09",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/redaccion-proyectos-ejecucion-obra-construccion-ciudad-justicia-madrid-0"
+   },
+   {
+    "importe": 371841720,
+    "importe_texto": "372 millones de euros",
+    "objeto": "Diseño, fabricación, suministro, puesta en marcha y programa de optimización del ciclo de vida de nuevo material móvil de gálibo ancho de la red de Metro de Madrid&nbsp;",
+    "organo": "Metro de Madrid, S.A.",
+    "empresas": "CONSTRUCCIONES Y AUXILIAR DE FERROCARRILES, S.A",
+    "fecha_de_adjudicacion": "2026-07",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/diseno-fabricacion-suministro-puesta-marcha-programa-optimizacion-ciclo-vida-nuevo"
+   },
+   {
+    "importe": 349934114.98,
+    "importe_texto": "350 millones de euros",
+    "objeto": "Concesión de servicios para la remodelación y explotación de la Planta de Tratamiento de Residuos de Nostián (PTRNU).",
+    "organo": "Junta de Gobierno del Ayuntamiento de A Coruña",
+    "empresas": "VALORIZA SERVICIOS MEDIOAMBIENTALES, S.A.",
+    "fecha_de_adjudicacion": "2026-12-23",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1Q%2FMz639F3V4zIRvjBVCSw%3D%3D"
+   },
+   {
+    "importe": 347134707.9,
+    "importe_texto": "347 millones de euros",
+    "objeto": "Servicio de limpieza pública urbana, recogida y transporte de residuos en la ciudad de Vitoria-Gasteiz.",
+    "organo": "Ayuntamiento de Vitoria-Gasteiz-Junta de Gobierno Local",
+    "empresas": "ACCIONA SERVICIOS URBANOS S R L",
+    "fecha_de_adjudicacion": "2026-04",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso652974/es_doc/index.html"
+   },
+   {
+    "importe": 317858344.07,
+    "importe_texto": "318 millones de euros",
+    "objeto": "Transport sanitari terrestre en les modalitats Urgent i No Urgent, en el territori de Catalunya, excepte el territori de l'Aran, amb cobertura ininterrompuda les 24 hores durant els 365 dies l'any. El",
+    "organo": "Sistema d'Emergències Mèdiques (SEM)",
+    "empresas": "UTE TRANSPORT SANITARI DE BARCELONA",
+    "fecha_de_adjudicacion": "2026-02",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/9fc2ba46-6981-47bb-9616-700960166e91/300534092"
+   },
+   {
+    "importe": 308001143.52,
+    "importe_texto": "308 millones de euros",
+    "objeto": "Servicios postales de notificaciones administrativas y judiciales",
+    "organo": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
+    "empresas": "SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S.A., S.M.E.",
+    "fecha_de_adjudicacion": "2026-10-19",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HKqK6EdkkHTjHF5qKI4aaw%3D%3D"
+   },
+   {
+    "importe": 296128770.21,
+    "importe_texto": "296 millones de euros",
+    "objeto": "Servicio de Gestión Integral de Atención al Cliente y Restauración a Bordo en trenes de Renfe Viajeros",
+    "organo": "Dirección General de Renfe Viajeros Sociedad Mercantil Estatal, S.A.",
+    "empresas": "SERVEO SERVICIOS, S.A.U.",
+    "fecha_de_adjudicacion": "2026-03-26",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HEjhaeXpqbycTfjQf3USOg%3D%3D"
+   }
+  ],
+  "textos": {
+   "aviso": "Importes adjudicados sin IVA. En los acuerdos marco, el importe es el del lote entero. Si el adjudicatario es una persona, no se publica su nombre.",
+   "fuente": {
+    "nombre": "Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos)",
+    "url": "https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx"
+   }
+  },
+  "recogido": "2027-01-01"
+ },
+ "concesiones": {
+  "concesiones": [
+   {
+    "fecha": "2026-12-10",
+    "beneficiario": "GENERALITAT DE CATALUNYA",
+    "importe": 119471633,
+    "importe_texto": "119 millones de euros",
+    "convocatoria": "Real Decreto 851/2026, de 21 de octubre, por el que se regula la concesión de subvenciones directas a las comunidades autónomas que hayan declarado zonas de mercado residencial tensionado.",
+    "administracion": "estatal",
+    "organo": "MINISTERIO DE VIVIENDA Y AGENDA URBANA · DIRECCIÓN GENERAL DE VIVIENDA Y SUELO",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948784"
+   },
+   {
+    "fecha": "2026-12-16",
+    "beneficiario": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS, M.P.",
+    "importe": 84763565.48,
+    "importe_texto": "84,8 millones de euros",
+    "convocatoria": "CONVOCATORIA DE EXPRESIONES DE INTERÉS ACTUACIONES RELACIONADAS CON LAS INFRAESTRUCTURAS CIENTÍFICAS Y TÉCNICAS SINGULARES (ICTS) FINANCIADAS CON CARGO\nAL PROGRAMA FEDER PLURIRREGIONAL DE ESPAÑA 2021-2027",
+    "administracion": "estatal",
+    "organo": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES · SECRETARÍA GENERAL DE INVESTIGACIÓN",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947505"
+   },
+   {
+    "fecha": "2026-12-11",
+    "beneficiario": "DIPUTACION GENERAL DE ARAGON",
+    "importe": 43000000,
+    "importe_texto": "43,0 millones de euros",
+    "convocatoria": "Real Decreto 1061/2026, de 26 de noviembre, por el que se regula la concesión directa de una subvención a la Comunidad Autónoma de Aragón para la financiación de inversiones en la provincia de Teruel que favorezcan la generación de actividad económica",
+    "administracion": "estatal",
+    "organo": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA · DIRECCIÓN GENERAL DE COOPERACIÓN AUTONÓMICA Y LOCAL",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/950594"
+   },
+   {
+    "fecha": "2026-12-14",
+    "beneficiario": "SALCAI-UTINSA SA",
+    "importe": 31262825.69,
+    "importe_texto": "31,3 millones de euros",
+    "convocatoria": "APORTACIÓN DINERARIA A LAS OPERADORAS DE TRANSPORTE PÚBLICO REGULAR DE VIAJEROS PARA COMPENSAR LA GRATUIDAD DEL TRANSPORTE EN EL PERIODO 2026 SEGÚN ORDEN 313/2026 DE 4 DE NOVIEMBRE DEL GOBIERNO DE CANARIAS",
+    "administracion": "local",
+    "organo": "CABILDO INSULAR DE GRAN CANARIA · AUTORIDAD ÚNICA DEL TRANSPORTE",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948711"
+   },
+   {
+    "fecha": "2026-12-09",
+    "beneficiario": "GOBIERNO VASCO",
+    "importe": 31010079,
+    "importe_texto": "31,0 millones de euros",
+    "convocatoria": "Real Decreto 851/2026, de 21 de octubre, por el que se regula la concesión de subvenciones directas a las comunidades autónomas que hayan declarado zonas de mercado residencial tensionado.",
+    "administracion": "estatal",
+    "organo": "MINISTERIO DE VIVIENDA Y AGENDA URBANA · DIRECCIÓN GENERAL DE VIVIENDA Y SUELO",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948784"
+   },
+   {
+    "fecha": "2026-12-16",
+    "beneficiario": "CABILDO INSULAR DE LA PALMA",
+    "importe": 25000000,
+    "importe_texto": "25,0 millones de euros",
+    "convocatoria": "Subv directa Cabildo Insular Obras de reconstruccion infraestructuras publicas afectada por el volcán de La Palma",
+    "administracion": "autonómica",
+    "organo": "CANARIAS · CONSEJERÍA DE PRESIDENCIA, ADMINISTRACIONES PÚBLICAS, JUSTICIA Y SEGURIDAD",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949356"
+   },
+   {
+    "fecha": "2026-12-14",
+    "beneficiario": "GUAGUAS MUNICIPALES SA",
+    "importe": 23142844.05,
+    "importe_texto": "23,1 millones de euros",
+    "convocatoria": "APORTACIÓN DINERARIA A LAS OPERADORAS DE TRANSPORTE PÚBLICO REGULAR DE VIAJEROS PARA COMPENSAR LA GRATUIDAD DEL TRANSPORTE EN EL PERIODO 2026 SEGÚN ORDEN 313/2026 DE 4 DE NOVIEMBRE DEL GOBIERNO DE CANARIAS",
+    "administracion": "local",
+    "organo": "CABILDO INSULAR DE GRAN CANARIA · AUTORIDAD ÚNICA DEL TRANSPORTE",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948711"
+   },
+   {
+    "fecha": "2026-12-21",
+    "beneficiario": "CABILDO INSULAR GRAN CANARIA",
+    "importe": 19473000,
+    "importe_texto": "19,5 millones de euros",
+    "convocatoria": "Aportación dineraria a Cabildo de Gran Canaria para financiar el sistema de transporte terrestre público regular de viajeros del año 2026",
+    "administracion": "autonómica",
+    "organo": "CANARIAS · CONSEJERÍA DE OBRAS PÚBLICAS, VIVIENDA Y MOVILIDAD",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/951050"
+   },
+   {
+    "fecha": "2026-12-14",
+    "beneficiario": "CONS.C.EQUIP.EX.LAB.LLUM SINCROTRÓ",
+    "importe": 17295232.97,
+    "importe_texto": "17,3 millones de euros",
+    "convocatoria": "Aportación al Consorcio para la Construcción, Equipación y Explotación del Laboratorio de Luz de Sincrotrón (CELLS) para financiar sus gastos de funcionamiento e inversión 2026-2038",
+    "administracion": "autonómica",
+    "organo": "CATALUÑA · DEPARTAMENT DE RECERCA I UNIVERSITATS ",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948222"
+   },
+   {
+    "fecha": "2026-12-29",
+    "beneficiario": "CABILDO INSULAR DE LA PALMA",
+    "importe": 16291898.9,
+    "importe_texto": "16,3 millones de euros",
+    "convocatoria": "Convenio entre Administración General Estado, Ministeria Política Territorial y Memoria Democrática y Cabildo Insular de La Palma (Santa Cruz de Tenerife) subvención art. 35.1 del Real Decreto-ley 20/2021, de 5 de octubre",
+    "administracion": "estatal",
+    "organo": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA · DIRECCIÓN GENERAL DE COOPERACIÓN AUTONÓMICA Y LOCAL",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/952815"
+   },
+   {
+    "fecha": "2026-12-21",
+    "beneficiario": "CABILDO INSULAR TENERIFE",
+    "importe": 16090500,
+    "importe_texto": "16,1 millones de euros",
+    "convocatoria": "Aportación dineraria Tenerife para financiar el sistema de transporte del año 2026",
+    "administracion": "autonómica",
+    "organo": "CANARIAS · CONSEJERÍA DE OBRAS PÚBLICAS, VIVIENDA Y MOVILIDAD",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/951053"
+   },
+   {
+    "fecha": "2026-12-03",
+    "beneficiario": "AJUNTAMENT DE BARCELONA",
+    "importe": 15777360,
+    "importe_texto": "15,8 millones de euros",
+    "convocatoria": "Real Decreto 726/2026, de 9 de septiembre, por el que se regula la concesión directa de subvenciones en materia de vivienda durante el ejercicio presupuestario 2026",
+    "administracion": "estatal",
+    "organo": "MINISTERIO DE VIVIENDA Y AGENDA URBANA · DIRECCIÓN GENERAL DE VIVIENDA Y SUELO",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/939620"
+   },
+   {
+    "fecha": "2026-12-29",
+    "beneficiario": "DIPUTACION PROVINCIAL DE ALBACETE",
+    "importe": 14228752.53,
+    "importe_texto": "14,2 millones de euros",
+    "convocatoria": "Extracto de Resolución de 18 junio 2026, de la SEPT, por la que se aprueba la convocatoria de subvenciones para la recuperación de daños en infraestructuras municipales y red viaria provincial e insular previstas en aptdo. tercero del ACM 10 febrero 2026",
+    "administracion": "estatal",
+    "organo": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA · DIRECCIÓN GENERAL DE COOPERACIÓN AUTONÓMICA Y LOCAL",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/914306"
+   },
+   {
+    "fecha": "2026-12-04",
+    "beneficiario": "UNIVERSITAT DE VALENCIA (ESTUDI GENERAL DE VALENCIA)",
+    "importe": 13768705.4,
+    "importe_texto": "13,8 millones de euros",
+    "convocatoria": "RESOLUCIÓN DE LA DIRECCIÓN GENERAL DE UNIVERSIDADES POR LA CUAL SE EFECTÚA UNA TRANSFERENCIA PARA COMPENSAR A LAS UNIVERSIDADES PÚBLICAS DE LA COMUNITAT VALENCIANA DE LA REDUCCIÓN DEL PRECIO DEL CRÉDITO EN ENSEÑANZAS DE GRADO Y MÁSTER EN EL CURSO 2025-202",
+    "administracion": "autonómica",
+    "organo": "COMUNITAT VALENCIANA · SECRETARÍA AUTONÓMICA DE UNIVERSIDADES",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949551"
+   },
+   {
+    "fecha": "2026-12-09",
+    "beneficiario": "GOBIERNO DE NAVARRA",
+    "importe": 13376491,
+    "importe_texto": "13,4 millones de euros",
+    "convocatoria": "Real Decreto 851/2026, de 21 de octubre, por el que se regula la concesión de subvenciones directas a las comunidades autónomas que hayan declarado zonas de mercado residencial tensionado.",
+    "administracion": "estatal",
+    "organo": "MINISTERIO DE VIVIENDA Y AGENDA URBANA · DIRECCIÓN GENERAL DE VIVIENDA Y SUELO",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948784"
+   },
+   {
+    "fecha": "2026-12-04",
+    "beneficiario": "UNIVERSIDAD POLITECNICA DE VALENCIA",
+    "importe": 12559215.16,
+    "importe_texto": "12,6 millones de euros",
+    "convocatoria": "RESOLUCIÓN DE LA DIRECCIÓN GENERAL DE UNIVERSIDADES POR LA CUAL SE EFECTÚA UNA TRANSFERENCIA PARA COMPENSAR A LAS UNIVERSIDADES PÚBLICAS DE LA COMUNITAT VALENCIANA DE LA REDUCCIÓN DEL PRECIO DEL CRÉDITO EN ENSEÑANZAS DE GRADO Y MÁSTER EN EL CURSO 2025-202",
+    "administracion": "autonómica",
+    "organo": "COMUNITAT VALENCIANA · SECRETARÍA AUTONÓMICA DE UNIVERSIDADES",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949551"
+   },
+   {
+    "fecha": "2026-12-02",
+    "beneficiario": "FUND.PER A LA UNIV.OBERTA CATALUNYA",
+    "importe": 12400000,
+    "importe_texto": "12,4 millones de euros",
+    "convocatoria": "Subvención a la FUOC para la financiación del Plan de apoyo a la actividad del personal docente e investigador 2026",
+    "administracion": "autonómica",
+    "organo": "CATALUÑA · DEPARTAMENT DE RECERCA I UNIVERSITATS ",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/945963"
+   },
+   {
+    "fecha": "2026-12-14",
+    "beneficiario": "CONS.C.EQUIP.EX.LAB.LLUM SINCROTRÓ",
+    "importe": 12231697.97,
+    "importe_texto": "12,2 millones de euros",
+    "convocatoria": "Aportación al Consorcio para la Construcción, Equipación y Explotación del Laboratorio de Luz de Sincrotrón (CELLS) para financiar sus gastos de funcionamiento e inversión 2026-2038",
+    "administracion": "autonómica",
+    "organo": "CATALUÑA · DEPARTAMENT DE RECERCA I UNIVERSITATS ",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948222"
+   },
+   {
+    "fecha": "2026-12-29",
+    "beneficiario": "DIPUTACION PROVINCIAL DE CIUDAD REAL",
+    "importe": 11398669.26,
+    "importe_texto": "11,4 millones de euros",
+    "convocatoria": "Extracto de Resolución de 18 junio 2026, de la SEPT, por la que se aprueba la convocatoria de subvenciones para la recuperación de daños en infraestructuras municipales y red viaria provincial e insular previstas en aptdo. tercero del ACM 10 febrero 2026",
+    "administracion": "estatal",
+    "organo": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA · DIRECCIÓN GENERAL DE COOPERACIÓN AUTONÓMICA Y LOCAL",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/914306"
+   },
+   {
+    "fecha": "2026-12-23",
+    "beneficiario": "UNIVERSIDAD COMPLUTENSE DE MADRID",
+    "importe": 11179924.37,
+    "importe_texto": "11,2 millones de euros",
+    "convocatoria": "UCM SUBV. DIRECTA COMPEN. BEC. MINIST. MATRÍCULA 25-26. LO 2/2023.",
+    "administracion": "autonómica",
+    "organo": "COMUNIDAD DE MADRID · CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/951670"
+   }
+  ],
+  "textos": {
+   "fuente": {
+    "nombre": "Ministerio de Hacienda, Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es"
+   },
+   "aviso_legal": "https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal"
+  },
+  "recogido": "2027-01-01"
+ },
+ "beneficiarios": {
+  "ano": 2026,
+  "beneficiarios": [
+   {
+    "beneficiario": "UNIVERSITAT DE VALENCIA",
+    "importe": 473424344.21,
+    "importe_texto": "473 millones de euros"
+   },
+   {
+    "beneficiario": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVE STIGACIONES CIENTIFICAS",
+    "importe": 412922425.48,
+    "importe_texto": "413 millones de euros"
+   },
+   {
+    "beneficiario": "UNIVERSITAT POLITECNICA DE VALENCIA",
+    "importe": 371438502.4,
+    "importe_texto": "371 millones de euros"
+   },
+   {
+    "beneficiario": "ONUBA SUSTAINABLE FUELS, S.L.",
+    "importe": 303750000,
+    "importe_texto": "304 millones de euros"
+   },
+   {
+    "beneficiario": "UNIVERSIDAD DE ALICANTE",
+    "importe": 250592518.57,
+    "importe_texto": "251 millones de euros"
+   },
+   {
+    "beneficiario": "IBERDROLA HIDROGENO ESPAÑA SA",
+    "importe": 241920000,
+    "importe_texto": "242 millones de euros"
+   },
+   {
+    "beneficiario": "COMUNIDAD AUTONOMA DE CANARIAS",
+    "importe": 239634172.82,
+    "importe_texto": "240 millones de euros"
+   },
+   {
+    "beneficiario": "UNIVERSIDAD DE MURCIA",
+    "importe": 233886438.82,
+    "importe_texto": "234 millones de euros"
+   },
+   {
+    "beneficiario": "CEMEX ESPAÑA OPERACIONES, S.L.U.",
+    "importe": 200146751.23,
+    "importe_texto": "200 millones de euros"
+   },
+   {
+    "beneficiario": "REPSOL RENEWABLE AND CIRCULAR SOLUTIONS SA",
+    "importe": 183198645.5,
+    "importe_texto": "183 millones de euros"
+   },
+   {
+    "beneficiario": "UNIVERSIDAD DE LA LAGUNA",
+    "importe": 163416049.63,
+    "importe_texto": "163 millones de euros"
+   },
+   {
+    "beneficiario": "AUTORITAT TRANSPORT METROPOLITA CONSORCI PER LA COORDINACIO SISTEMA METROP TRANSPORT PUBLIC AREA BARCELONA",
+    "importe": 149301520,
+    "importe_texto": "149 millones de euros"
+   },
+   {
+    "beneficiario": "UNIVERSIDAD DE LAS PALMAS",
+    "importe": 143332887.73,
+    "importe_texto": "143 millones de euros"
+   },
+   {
+    "beneficiario": "UNIVERSITAT JAUME I DE CASTELLON CAV",
+    "importe": 139127306.09,
+    "importe_texto": "139 millones de euros"
+   },
+   {
+    "beneficiario": "GOTION SPAIN GREEN ENERGY, S.L",
+    "importe": 138223266.52,
+    "importe_texto": "138 millones de euros"
+   },
+   {
+    "beneficiario": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+    "importe": 135566843.64,
+    "importe_texto": "136 millones de euros"
+   },
+   {
+    "beneficiario": "CRUZ ROJA ESPAÑOLA",
+    "importe": 130555831.94,
+    "importe_texto": "131 millones de euros"
+   },
+   {
+    "beneficiario": "CONSORCIO REGIONAL DE TRANSPORTES PUBLICOS REGULARES DE MADRID COMUNIDAD DE MADRID",
+    "importe": 126894000,
+    "importe_texto": "127 millones de euros"
+   },
+   {
+    "beneficiario": "UNIVERSIDAD MIGUEL HERNANDEZ DE ELCHE",
+    "importe": 125430582.6,
+    "importe_texto": "125 millones de euros"
+   },
+   {
+    "beneficiario": "VOTORANTIM CEMENTOS ESPAÑA SA",
+    "importe": 119602017.5,
+    "importe_texto": "120 millones de euros"
+   }
+  ],
+  "textos": {
+   "fuente": {
+    "nombre": "Ministerio de Hacienda, Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es"
+   },
+   "aviso_legal": "https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal",
+   "como_citar": "Subvenciones públicas. Fuente: Ministerio de Hacienda, Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas, vía ¿Cómo va España? (https://comovaespana.es/contratos-subvenciones/)."
+  },
+  "recogido": "2027-01-01"
+ }
+}
