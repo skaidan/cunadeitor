@@ -211,7 +211,7 @@ class Paginas(unittest.TestCase):
         import elecciones, test_elecciones
         ine = json.loads((cls.root / "data/legislatura/municipios.json").read_text(encoding="utf-8"))[0]["codigo_ine"]
         cls.ine = ine
-        (cls.root / "data/elecciones").mkdir()
+        (cls.root / "data/elecciones").mkdir(exist_ok=True)
         (cls.root / "data/elecciones/2026-11-29.json").write_text(json.dumps({"escrutinio": "provisional", "recogido_el": "2026-12-23", "territorios": {
             "comunidades/Madrid": elecciones.validar(test_elecciones.resp("Madrid"), "comunidades", "Madrid"),
             "provincias/Madrid": elecciones.validar(test_elecciones.resp("Madrid", "provincia"), "provincias", "Madrid"),
