@@ -1,0 +1,711 @@
+{
+ "e34dceb7443b": {
+  "cifras": [
+   {
+    "cita": "La inflación se modera al 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "7724bdbdedca": {
+  "cifras": [
+   {
+    "cita": "La inflación se modera al 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "cbf9547ba70f": {
+  "cifras": [
+   {
+    "cita": "La inflación se modera al 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "fcf6169dbdfa": {
+  "cifras": [
+   {
+    "cita": "La inflación se modera al 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "40afaf8eab0c": {
+  "cifras": [
+   {
+    "cita": "La inflación se modera al 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "018c3c738395": {
+  "cifras": [
+   {
+    "cita": "La inflación se modera al 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "724de9e4f759": {
+  "cifras": [
+   {
+    "cita": "se modera al 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "85992806d62c": {
+  "cifras": [
+   {
+    "cita": "La inflación se modera al 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "ee3b1e135092": {
+  "cifras": [
+   {
+    "cita": "La inflación se modera al 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "cc8188d88721": {
+  "cifras": [
+   {
+    "cita": "termina el año en el 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "2da1a315fb9f": {
+  "cifras": [
+   {
+    "cita": "termina el año en el 3,5%",
+    "dato": "IPC (inflación)",
+    "valor": 3.5,
+    "unidad": "%",
+    "tipo": "nivel",
+    "matiz": "exacta"
+   }
+  ]
+ },
+ "658013956d41": {
+  "cifras": [
+   {
+    "cita": "La vivienda sube un 16,5%",
+    "dato": "precio de la vivienda",
+    "valor": 16.5,
+    "unidad": "%",
+    "tipo": "variacion",
+    "sentido": "sube",
+    "lugar": "Castilla-La Mancha",
+    "tipo_lugar": "comunidad"
+   }
+  ]
+ },
+ "966e94a28b4d": {
+  "cifras": [
+   {
+    "cita": "La temporalidad en el sector público baja al 30,6%",
+    "dato": "tasa de temporalidad en el sector público",
+    "valor": 30.6,
+    "unidad": "%",
+    "tipo": "nivel"
+   }
+  ]
+ },
+ "b2fc72e9f7db": {
+  "cifras": [
+   {
+    "cita": "El euríbor cierra 2026 en el 3,33%",
+    "dato": "euríbor",
+    "valor": 3.33,
+    "unidad": "%",
+    "tipo": "nivel"
+   }
+  ]
+ },
+ "a7ee772ae608": {
+  "cifras": [
+   {
+    "cita": "El euríbor cierra 2026 en el 3,33%",
+    "dato": "euríbor",
+    "valor": 3.33,
+    "unidad": "%",
+    "tipo": "nivel"
+   }
+  ]
+ },
+ "26a59a266101": {
+  "cifras": [],
+  "motivo": "economía sumergida regional",
+  "categoria": "sin_indicador"
+ },
+ "5f6ec2b2e44a": {
+  "cifras": [],
+  "motivo": "economía sumergida regional",
+  "categoria": "sin_indicador"
+ },
+ "71232a2c7c58": {
+  "cifras": [],
+  "motivo": "economía sumergida regional",
+  "categoria": "sin_indicador"
+ },
+ "1107c8f88521": {
+  "cifras": [],
+  "motivo": "producto hipotecario de una entidad",
+  "categoria": "decision"
+ },
+ "ecdd406c8c32": {
+  "cifras": [],
+  "motivo": "víctimas de violencia machista",
+  "categoria": "suceso"
+ },
+ "c3dda9fcdc1a": {
+  "cifras": [],
+  "motivo": "ayudas autonómicas",
+  "categoria": "gasto_publico"
+ },
+ "1ff7b6898b81": {
+  "cifras": [],
+  "motivo": "ayudas autonómicas",
+  "categoria": "gasto_publico"
+ },
+ "11d07eeff350": {
+  "cifras": [],
+  "motivo": "limitación de velocidad ferroviaria",
+  "categoria": "sin_indicador"
+ },
+ "3434d046c5c2": {
+  "cifras": [],
+  "motivo": "limitación de velocidad ferroviaria",
+  "categoria": "sin_indicador"
+ },
+ "968f933a546f": {
+  "cifras": [],
+  "motivo": "limitación de velocidad ferroviaria",
+  "categoria": "sin_indicador"
+ },
+ "d0d624897714": {
+  "cifras": [],
+  "motivo": "limitación de velocidad ferroviaria",
+  "categoria": "sin_indicador"
+ },
+ "3a380e0f50a8": {
+  "cifras": [],
+  "motivo": "limitación de velocidad ferroviaria",
+  "categoria": "sin_indicador"
+ },
+ "e8f16b802626": {
+  "cifras": [],
+  "motivo": "limitación de velocidad ferroviaria",
+  "categoria": "sin_indicador"
+ },
+ "1d3db2d24ef8": {
+  "cifras": [],
+  "motivo": "limitación de velocidad ferroviaria",
+  "categoria": "sin_indicador"
+ },
+ "e759c74c4653": {
+  "cifras": [],
+  "motivo": "limitación de velocidad ferroviaria",
+  "categoria": "sin_indicador"
+ },
+ "99242b008a6b": {
+  "cifras": [],
+  "motivo": "limitación de velocidad ferroviaria",
+  "categoria": "sin_indicador"
+ },
+ "a2f1382ea390": {
+  "cifras": [],
+  "motivo": "limitación de velocidad ferroviaria",
+  "categoria": "sin_indicador"
+ },
+ "00839e5006b6": {
+  "cifras": [],
+  "motivo": "SMS del servicio de salud",
+  "categoria": "sin_indicador"
+ },
+ "88449fb251a9": {
+  "cifras": [],
+  "motivo": "SMS del servicio de salud",
+  "categoria": "sin_indicador"
+ },
+ "3bf38faaf6bf": {
+  "cifras": [],
+  "motivo": "SMS del servicio de salud",
+  "categoria": "sin_indicador"
+ },
+ "a71e643572cb": {
+  "cifras": [],
+  "motivo": "tarifa regulada del gas",
+  "categoria": "decision"
+ },
+ "f6447f29e94d": {
+  "cifras": [],
+  "motivo": "tarifa regulada del gas",
+  "categoria": "decision"
+ },
+ "0b5957905104": {
+  "cifras": [],
+  "motivo": "tarifa regulada del gas",
+  "categoria": "decision"
+ },
+ "fa0efe305d38": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "62165604b903": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "2624f6f1402c": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "19e9c2c4f6c8": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "8bff77749411": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "28c07371ee9c": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "71f38f887153": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "24a77342625e": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "371243283e13": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "a24a0ccb4f97": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "385a2e48749a": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "f8eb6f795bce": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "885d6224d7fc": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "e2e5a79ed615": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "6e064d5f83d4": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "d9c7971d56cc": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "d70d099a8806": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "264a3200b7e7": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "a0339015223d": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "f6f641802049": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "3d7c2f1d675c": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "ee5417183ac8": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "6123e70d2871": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "0fc5902ec3ad": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "8f1d1062704e": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "9828b5c31a54": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "fa1e1735276b": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "53d8f7ded1e5": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "eb2d81d56a81": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "c5d02f091ec8": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "ff8b852901fa": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "962848b24ada": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "6f1c8be7b9f3": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "f1c64bd90bcd": {
+  "cifras": [],
+  "motivo": "presupuesto o inversión pública local",
+  "categoria": "gasto_publico"
+ },
+ "3dd877d718cc": {
+  "cifras": [],
+  "motivo": "ciberataques",
+  "categoria": "suceso"
+ },
+ "30e434af653b": {
+  "cifras": [],
+  "motivo": "ciberataques",
+  "categoria": "suceso"
+ },
+ "690a1364c8af": {
+  "cifras": [],
+  "motivo": "cuenta corriente mensual, sin indicador claro",
+  "categoria": "sin_indicador"
+ },
+ "ce8256a9a869": {
+  "cifras": [],
+  "motivo": "cuenta corriente mensual, sin indicador claro",
+  "categoria": "sin_indicador"
+ },
+ "397ac715591f": {
+  "cifras": [],
+  "motivo": "contrato o financiación de empresa",
+  "categoria": "empresa"
+ },
+ "47083adc67d2": {
+  "cifras": [],
+  "motivo": "contrato o financiación de empresa",
+  "categoria": "empresa"
+ },
+ "907d057cacfa": {
+  "cifras": [],
+  "motivo": "contrato o financiación de empresa",
+  "categoria": "empresa"
+ },
+ "b241927d18e1": {
+  "cifras": [],
+  "motivo": "contrato o financiación de empresa",
+  "categoria": "empresa"
+ },
+ "a2edf0cbdf0d": {
+  "cifras": [],
+  "motivo": "estimación de pérdidas de una organización agraria",
+  "categoria": "encuesta_prevision"
+ },
+ "9fb38cedcd07": {
+  "cifras": [],
+  "motivo": "premios de lotería",
+  "categoria": "empresa"
+ },
+ "15fcd6f8bb16": {
+  "cifras": [],
+  "motivo": "premios de lotería",
+  "categoria": "empresa"
+ },
+ "4b7f3b1948f7": {
+  "cifras": [],
+  "motivo": "premios de lotería",
+  "categoria": "empresa"
+ },
+ "71854023b77e": {
+  "cifras": [],
+  "motivo": "cuantía del Ingreso Mínimo Vital",
+  "categoria": "decision"
+ },
+ "1373415a5fcc": {
+  "cifras": [],
+  "motivo": "cuantía del Ingreso Mínimo Vital",
+  "categoria": "decision"
+ },
+ "e41fcc53f171": {
+  "cifras": [],
+  "motivo": "precios de un evento y luz por horas",
+  "categoria": "sin_indicador"
+ },
+ "31aecaaa6fed": {
+  "cifras": [],
+  "motivo": "precios de un evento y luz por horas",
+  "categoria": "sin_indicador"
+ },
+ "769dbcb37144": {
+  "cifras": [],
+  "motivo": "estafa",
+  "categoria": "suceso"
+ },
+ "c6fb9fa4baaa": {
+  "cifras": [],
+  "motivo": "estafa",
+  "categoria": "suceso"
+ },
+ "d6f946b170d5": {
+  "cifras": [],
+  "motivo": "fraude",
+  "categoria": "suceso"
+ },
+ "ba1860cad7c3": {
+  "cifras": [],
+  "motivo": "drones de Cuba",
+  "categoria": "extranjero"
+ },
+ "1899b647fab6": {
+  "cifras": [],
+  "motivo": "pensión individual",
+  "categoria": "sin_indicador"
+ },
+ "4cb2947bca51": {
+  "cifras": [],
+  "motivo": "pensión individual",
+  "categoria": "sin_indicador"
+ },
+ "e58d17320498": {
+  "cifras": [],
+  "motivo": "tarifas de taxi",
+  "categoria": "decision"
+ },
+ "34da2c7636d8": {
+  "cifras": [],
+  "motivo": "tarifas de taxi",
+  "categoria": "decision"
+ },
+ "44d48953a42a": {
+  "cifras": [],
+  "motivo": "donación privada",
+  "categoria": "sin_cifra"
+ },
+ "36ed19a8529a": {
+  "cifras": [],
+  "motivo": "donación privada",
+  "categoria": "sin_cifra"
+ },
+ "de34b4e9f3d1": {
+  "cifras": [],
+  "motivo": "revalorización de pensiones",
+  "categoria": "decision"
+ },
+ "5897ec3964a6": {
+  "cifras": [],
+  "motivo": "revalorización de pensiones",
+  "categoria": "decision"
+ },
+ "7fbd7a40b23d": {
+  "cifras": [],
+  "motivo": "tarifas de ITV",
+  "categoria": "decision"
+ },
+ "b48fd8d112a7": {
+  "cifras": [],
+  "motivo": "tarifas de ITV",
+  "categoria": "decision"
+ },
+ "1f938df33bd7": {
+  "cifras": [],
+  "motivo": "peajes",
+  "categoria": "decision"
+ },
+ "df1191e0fc89": {
+  "cifras": [],
+  "motivo": "peajes",
+  "categoria": "decision"
+ },
+ "7c94e98fc5c5": {
+  "cifras": [],
+  "motivo": "peajes",
+  "categoria": "decision"
+ },
+ "ce6e33e36da3": {
+  "cifras": [],
+  "motivo": "peajes",
+  "categoria": "decision"
+ },
+ "dda3e479770d": {
+  "cifras": [],
+  "motivo": "tarifas de Correos",
+  "categoria": "empresa"
+ },
+ "fe18bce6f239": {
+  "cifras": [],
+  "motivo": "bolsa",
+  "categoria": "empresa"
+ },
+ "a750931e07ae": {
+  "cifras": [],
+  "motivo": "bolsa",
+  "categoria": "empresa"
+ },
+ "a17752cd8a08": {
+  "cifras": [],
+  "motivo": "denuncia",
+  "categoria": "suceso"
+ },
+ "613576035464": {
+  "cifras": [],
+  "motivo": "denuncia",
+  "categoria": "suceso"
+ },
+ "76642446d6d7": {
+  "cifras": [],
+  "motivo": "salario mínimo fijado por decreto",
+  "categoria": "decision"
+ },
+ "4ac000041705": {
+  "cifras": [],
+  "motivo": "salario mínimo fijado por decreto",
+  "categoria": "decision"
+ },
+ "730b27d96562": {
+  "cifras": [],
+  "motivo": "coste estimado de hipotecas",
+  "categoria": "sin_indicador"
+ },
+ "12b71be927f5": {
+  "cifras": [],
+  "motivo": "coste estimado de hipotecas",
+  "categoria": "sin_indicador"
+ },
+ "5862e337c268": {
+  "cifras": [],
+  "motivo": "sorteo televisivo",
+  "categoria": "sin_cifra"
+ },
+ "444784516fcd": {
+  "cifras": [],
+  "motivo": "sorteo televisivo",
+  "categoria": "sin_cifra"
+ },
+ "3fddced88297": {
+  "cifras": [],
+  "motivo": "fianza judicial",
+  "categoria": "suceso"
+ },
+ "f2e0929cda7d": {
+  "cifras": [],
+  "motivo": "fianza judicial",
+  "categoria": "suceso"
+ },
+ "5e7a5cfc6251": {
+  "cifras": [],
+  "motivo": "robos",
+  "categoria": "suceso"
+ },
+ "8af9a8e2fce9": {
+  "cifras": [],
+  "motivo": "robos",
+  "categoria": "suceso"
+ }
+}
