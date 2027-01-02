@@ -2,196 +2,196 @@
  "scripts": {
   "oficial": {
    "boe": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "parametros_base": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "parametros": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "legislatura": {
    "linea_base": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "actual": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "territorios_base": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "territorios_hoy": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "estacionales": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "ids_territoriales": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "ue_base": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "ue_hoy": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "desgloses_base": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "desgloses_hoy": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "municipios_lista": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "municipios_base": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "municipios_hoy": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "balance_base": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "balance_hoy": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "politica_xv": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "politica_hoy": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "contexto": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "memoria": {
    "series_base": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "encuestas": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "previsiones": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "titulares": {
    "recogida": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "verificacion": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "bolsillo": {
    "hogares": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "comunidades": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "vida": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "sueldo": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "vivienda": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
@@ -216,7 +216,7 @@
     "fallos": {}
    },
    "alimentos-precios": {
-    "ultima_ejecucion": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
     "ultima_sin_fallos": "2026-12-21",
     "n_fallos": 1,
     "fallos": {
@@ -250,102 +250,102 @@
   },
   "votaciones": {
    "xv": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "xvi": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "informes": {
    "recogida": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "organismos": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "presupuestos": {
    "recogida": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "contratos": {
    "recogida": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "presidentes": {
    "recogida": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "europeo": {
    "resumen": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    },
    "votaciones": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "luz": {
    "recogida": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   },
   "elecciones": {
    "recogida": {
-    "ultima_ejecucion": "2027-01-01",
-    "ultima_sin_fallos": "2027-01-01",
+    "ultima_ejecucion": "2027-01-02",
+    "ultima_sin_fallos": "2027-01-02",
     "n_fallos": 0,
     "fallos": {}
    }
   }
  },
  "mcp": {
-  "consultado_el": "2027-01-01",
-  "datos_actualizados": "2027-01-01T05:20:43.000Z",
+  "consultado_el": "2027-01-02",
+  "datos_actualizados": "2027-01-02T05:03:07.000Z",
   "recogida": {
    "ultima_descarga_completa": {
-    "el": "1 de enero a las 06:53",
+    "el": "2 de enero a las 06:42",
     "al_dia": true
    },
    "titulares_recogidos": {
-    "el": "1 de enero a las 10:24",
+    "el": "2 de enero a las 10:23",
     "al_dia": true
    },
    "que_es": "Cada hora se comprueba que la recogida no se ha parado: los titulares, cada hora (aviso a las 3 horas), y la descarga de todos los datos, cada noche (aviso a las 30 horas)."
   },
-  "indicadores_que_no_estan_al_dia": 4,
+  "indicadores_que_no_estan_al_dia": 2,
   "datos_retenidos_ahora": 0
  }
 }

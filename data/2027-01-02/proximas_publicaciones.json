@@ -1,0 +1,757 @@
+{
+ "desde_hoy_hasta": "14 días",
+ "publicaciones": [
+  {
+   "fecha": "2027-01-04",
+   "hora": "09:00",
+   "que_se_publica": "Apartamentos, campings y casas rurales",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "viajeros-apartamentos",
+     "nombre": "Viajeros en apartamentos turísticos"
+    },
+    {
+     "id": "ocupacion-apartamentos",
+     "nombre": "Ocupación de apartamentos turísticos"
+    },
+    {
+     "id": "personal-apartamentos",
+     "nombre": "Empleados en apartamentos turísticos"
+    },
+    {
+     "id": "viajeros-campings",
+     "nombre": "Viajeros en campings"
+    },
+    {
+     "id": "ocupacion-campings",
+     "nombre": "Ocupación de campings"
+    },
+    {
+     "id": "personal-campings",
+     "nombre": "Empleados en campings"
+    },
+    {
+     "id": "viajeros-turismo-rural",
+     "nombre": "Viajeros en casas rurales"
+    },
+    {
+     "id": "ocupacion-turismo-rural",
+     "nombre": "Ocupación de casas rurales"
+    },
+    {
+     "id": "personal-turismo-rural",
+     "nombre": "Empleados en casas rurales"
+    },
+    {
+     "id": "pernoctaciones-apartamentos",
+     "nombre": "Noches en apartamentos turísticos"
+    },
+    {
+     "id": "pernoctaciones-campings",
+     "nombre": "Noches en campings"
+    },
+    {
+     "id": "pernoctaciones-turismo-rural",
+     "nombre": "Noches en casas rurales"
+    }
+   ],
+   "indicadores_en_total": 44,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Apartamentos, campings y casas rurales\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=apartamentos-campings-y-casas-rurales"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "09:00",
+   "que_se_publica": "Gasto de los turistas (EGATUR)",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "gasto-turistico",
+     "nombre": "Gasto de los turistas extranjeros"
+    },
+    {
+     "id": "gasto-turistas-britanicos",
+     "nombre": "Gasto de los turistas británicos"
+    },
+    {
+     "id": "gasto-medio-turistas-britanicos",
+     "nombre": "Gasto medio de los turistas británicos por viaje"
+    },
+    {
+     "id": "gasto-turistas-alemanes",
+     "nombre": "Gasto de los turistas alemanes"
+    },
+    {
+     "id": "gasto-medio-turistas-alemanes",
+     "nombre": "Gasto medio de los turistas alemanes por viaje"
+    },
+    {
+     "id": "gasto-turistas-franceses",
+     "nombre": "Gasto de los turistas franceses"
+    },
+    {
+     "id": "gasto-medio-turistas-franceses",
+     "nombre": "Gasto medio de los turistas franceses por viaje"
+    },
+    {
+     "id": "gasto-turistas-italianos",
+     "nombre": "Gasto de los turistas italianos"
+    },
+    {
+     "id": "gasto-medio-turistas-italianos",
+     "nombre": "Gasto medio de los turistas italianos por viaje"
+    },
+    {
+     "id": "gasto-turistas-nordicos",
+     "nombre": "Gasto de los turistas nórdicos"
+    },
+    {
+     "id": "gasto-medio-turistas-nordicos",
+     "nombre": "Gasto medio de los turistas nórdicos por viaje"
+    },
+    {
+     "id": "gasto-turistas-paquete",
+     "nombre": "Gasto de los turistas extranjeros en paquetes turísticos"
+    }
+   ],
+   "indicadores_en_total": 20,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Gasto de los turistas (EGATUR)\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=gasto-de-los-turistas-egatur"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "09:00",
+   "que_se_publica": "Turistas internacionales (FRONTUR)",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "turistas-internacionales",
+     "nombre": "Visitantes internacionales"
+    },
+    {
+     "id": "turistas-extranjeros",
+     "nombre": "Turistas internacionales"
+    },
+    {
+     "id": "turistas-britanicos",
+     "nombre": "Turistas británicos llegados a España"
+    },
+    {
+     "id": "turistas-alemanes",
+     "nombre": "Turistas alemanes llegados a España"
+    },
+    {
+     "id": "turistas-franceses",
+     "nombre": "Turistas franceses llegados a España"
+    },
+    {
+     "id": "turistas-italianos",
+     "nombre": "Turistas italianos llegados a España"
+    },
+    {
+     "id": "turistas-nordicos",
+     "nombre": "Turistas nórdicos llegados a España"
+    },
+    {
+     "id": "turistas-neerlandeses",
+     "nombre": "Turistas neerlandeses llegados a España"
+    },
+    {
+     "id": "turistas-belgas",
+     "nombre": "Turistas belgas llegados a España"
+    },
+    {
+     "id": "turistas-irlandeses",
+     "nombre": "Turistas irlandeses llegados a España"
+    },
+    {
+     "id": "turistas-portugueses",
+     "nombre": "Turistas portugueses llegados a España"
+    },
+    {
+     "id": "turistas-suizos",
+     "nombre": "Turistas suizos llegados a España"
+    }
+   ],
+   "indicadores_en_total": 32,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Turistas internacionales (FRONTUR)\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=turistas-internacionales-frontur"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "10:15",
+   "que_se_publica": "Balance del Banco de España",
+   "periodo": "noviembre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "banco-espana-balance",
+     "nombre": "Balance del Banco de España"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=balance-del-banco-de-espana"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "10:15",
+   "que_se_publica": "Crédito y depósitos de los bancos",
+   "periodo": "noviembre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "credito-hogares-saldo",
+     "nombre": "Crédito de los bancos a los hogares"
+    },
+    {
+     "id": "credito-empresas-saldo",
+     "nombre": "Crédito de los bancos a las empresas"
+    },
+    {
+     "id": "depositos-hogares-saldo",
+     "nombre": "Depósitos de los hogares en los bancos"
+    },
+    {
+     "id": "depositos-empresas-saldo",
+     "nombre": "Depósitos de las empresas en los bancos"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=credito-y-depositos-de-los-bancos"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "09:00",
+   "que_se_publica": "Paro registrado",
+   "periodo": "diciembre de 2026",
+   "organismo": "SEPE",
+   "indicadores": [
+    {
+     "id": "paro-registrado",
+     "nombre": "Paro registrado"
+    },
+    {
+     "id": "paro-registrado-mujeres",
+     "nombre": "Paro registrado, mujeres"
+    },
+    {
+     "id": "paro-registrado-hombres",
+     "nombre": "Paro registrado, hombres"
+    },
+    {
+     "id": "paro-registrado-menores-25",
+     "nombre": "Paro registrado de menores de 25 años"
+    },
+    {
+     "id": "paro-registrado-servicios",
+     "nombre": "Paro registrado en los servicios"
+    },
+    {
+     "id": "paro-registrado-industria",
+     "nombre": "Paro registrado en la industria"
+    },
+    {
+     "id": "paro-registrado-construccion",
+     "nombre": "Paro registrado en la construcción"
+    },
+    {
+     "id": "paro-registrado-agricultura",
+     "nombre": "Paro registrado en la agricultura"
+    },
+    {
+     "id": "paro-registrado-sin-empleo-anterior",
+     "nombre": "Parados registrados sin empleo anterior"
+    }
+   ],
+   "fecha_estimada": true,
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "nota": "El SEPE cuelga sus tablas unas horas después de la nota de prensa; la web lo recoge en cuanto están.",
+   "calendario_oficial": "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=paro-registrado"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "09:00",
+   "que_se_publica": "Afiliación a la Seguridad Social",
+   "periodo": "diciembre de 2026",
+   "organismo": "Seguridad Social",
+   "indicadores": [
+    {
+     "id": "afiliados-ss",
+     "nombre": "Afiliados a la Seguridad Social"
+    },
+    {
+     "id": "afiliados-mujeres",
+     "nombre": "Mujeres afiliadas a la Seguridad Social"
+    },
+    {
+     "id": "afiliados-extranjeros",
+     "nombre": "Afiliados extranjeros a la Seguridad Social"
+    },
+    {
+     "id": "afiliados-temporales",
+     "nombre": "Afiliados con contrato temporal"
+    },
+    {
+     "id": "afiliados-temporales-pct",
+     "nombre": "Afiliados con contrato temporal (% del Régimen General)"
+    },
+    {
+     "id": "afiliados-empleados-hogar",
+     "nombre": "Empleados de hogar afiliados a la Seguridad Social"
+    },
+    {
+     "id": "afiliados-agrario",
+     "nombre": "Asalariados del campo afiliados a la Seguridad Social"
+    },
+    {
+     "id": "cuidadores-no-profesionales",
+     "nombre": "Cuidadores familiares de dependientes que cotizan a la Seguridad Social"
+    }
+   ],
+   "fecha_estimada": true,
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8",
+   "avisame": "https://comovaespana.es/avisos/?tema=afiliacion-a-la-seguridad-social"
+  },
+  {
+   "fecha": "2027-01-08",
+   "hora": "09:00",
+   "que_se_publica": "Producción industrial",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "produccion-industrial",
+     "nombre": "Producción industrial, variación anual"
+    },
+    {
+     "id": "produccion-industrial-consumo",
+     "nombre": "Producción industrial de bienes de consumo, variación anual"
+    },
+    {
+     "id": "produccion-industrial-consumo-duradero",
+     "nombre": "Producción industrial de bienes de consumo duradero, variación anual"
+    },
+    {
+     "id": "produccion-industrial-consumo-no-duradero",
+     "nombre": "Producción industrial de bienes de consumo no duradero, variación anual"
+    },
+    {
+     "id": "produccion-industrial-equipo",
+     "nombre": "Producción industrial de bienes de equipo, variación anual"
+    },
+    {
+     "id": "produccion-industrial-intermedios",
+     "nombre": "Producción industrial de bienes intermedios, variación anual"
+    },
+    {
+     "id": "produccion-industrial-energia",
+     "nombre": "Producción industrial de energía, variación anual"
+    },
+    {
+     "id": "produccion-industrial-manufacturera",
+     "nombre": "Producción industrial de la industria manufacturera, variación anual"
+    },
+    {
+     "id": "produccion-industrial-extractivas",
+     "nombre": "Producción industrial de las industrias extractivas, variación anual"
+    },
+    {
+     "id": "produccion-industrial-electricidad-gas",
+     "nombre": "Producción industrial de electricidad y gas, variación anual"
+    },
+    {
+     "id": "produccion-industrial-agua-residuos",
+     "nombre": "Producción industrial de agua y residuos, variación anual"
+    },
+    {
+     "id": "produccion-industrial-otras-extractivas",
+     "nombre": "Producción industrial: otras industrias extractivas (canteras, arena, sal), variación anual"
+    }
+   ],
+   "indicadores_en_total": 37,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Producción industrial\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=produccion-industrial"
+  },
+  {
+   "fecha": "2027-01-11",
+   "hora": "10:15",
+   "que_se_publica": "Cuentas financieras",
+   "periodo": "tercer trimestre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "riqueza-neta-hogares",
+     "nombre": "Riqueza neta de los hogares"
+    },
+    {
+     "id": "riqueza-inmobiliaria-hogares",
+     "nombre": "Valor de las viviendas de los hogares"
+    },
+    {
+     "id": "riqueza-financiera-hogares",
+     "nombre": "Ahorros e inversiones de los hogares (activos financieros)"
+    },
+    {
+     "id": "riqueza-financiera-neta-hogares",
+     "nombre": "Riqueza financiera neta de los hogares"
+    },
+    {
+     "id": "ahorro-hogares-depositos",
+     "nombre": "Efectivo y depósitos de los hogares"
+    },
+    {
+     "id": "ahorro-hogares-fondos",
+     "nombre": "Fondos de inversión de los hogares"
+    },
+    {
+     "id": "ahorro-hogares-acciones",
+     "nombre": "Acciones y participaciones de los hogares"
+    },
+    {
+     "id": "ahorro-hogares-pensiones",
+     "nombre": "Planes de pensiones de los hogares"
+    },
+    {
+     "id": "ahorro-hogares-seguros",
+     "nombre": "Seguros de vida y de ahorro de los hogares"
+    },
+    {
+     "id": "ahorro-hogares-renta-pct",
+     "nombre": "Ahorros e inversiones de los hogares sobre su renta"
+    },
+    {
+     "id": "deuda-hogares-renta-trimestral",
+     "nombre": "Deuda de los hogares sobre su renta, cada trimestre"
+    },
+    {
+     "id": "prestamos-vivienda-hogares",
+     "nombre": "Préstamos para vivienda que deben los hogares"
+    }
+   ],
+   "indicadores_en_total": 13,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Cuentas financieras\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=cuentas-financieras"
+  },
+  {
+   "fecha": "2027-01-13",
+   "hora": "09:00",
+   "que_se_publica": "Producción de la construcción",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "produccion-construccion-edificios",
+     "nombre": "Producción de la construcción de edificios, variación anual"
+    },
+    {
+     "id": "produccion-construccion-ingenieria-civil",
+     "nombre": "Producción de la obra civil, variación anual"
+    },
+    {
+     "id": "produccion-construccion-especializada",
+     "nombre": "Producción de la construcción especializada, variación anual"
+    },
+    {
+     "id": "produccion-construccion",
+     "nombre": "Producción de la construcción, variación anual"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=produccion-de-la-construccion"
+  },
+  {
+   "fecha": "2027-01-14",
+   "hora": "09:00",
+   "que_se_publica": "IPC",
+   "periodo": "diciembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ipc-general",
+     "nombre": "Inflación (IPC)"
+    },
+    {
+     "id": "ipc-alimentos-sin-elaborar",
+     "nombre": "Precios de los alimentos sin elaborar"
+    },
+    {
+     "id": "ipc-alimentos-elaborados",
+     "nombre": "Precios de los alimentos elaborados"
+    },
+    {
+     "id": "ipc-alimentos-bebidas-tabaco",
+     "nombre": "Precios de los alimentos, las bebidas y el tabaco"
+    },
+    {
+     "id": "ipc-alimentos-frescos-energia",
+     "nombre": "Precios de los alimentos frescos y la energía"
+    },
+    {
+     "id": "ipc-bienes-industriales",
+     "nombre": "Precios de los bienes industriales"
+    },
+    {
+     "id": "ipc-bienes-industriales-sin-energia",
+     "nombre": "Precios de los bienes industriales sin la energía"
+    },
+    {
+     "id": "ipc-bienes-duraderos",
+     "nombre": "Precios de los bienes duraderos"
+    },
+    {
+     "id": "ipc-bienes-semiduraderos",
+     "nombre": "Precios de los bienes semiduraderos"
+    },
+    {
+     "id": "ipc-bienes-no-duraderos",
+     "nombre": "Precios de los bienes no duraderos"
+    },
+    {
+     "id": "ipc-servicios-sin-alquiler",
+     "nombre": "Precios de los servicios sin el alquiler de vivienda"
+    },
+    {
+     "id": "ipc-sin-energia",
+     "nombre": "Inflación sin la energía"
+    }
+   ],
+   "indicadores_en_total": 88,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"IPC\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=ipc"
+  },
+  {
+   "fecha": "2027-01-14",
+   "hora": "09:00",
+   "que_se_publica": "IPC armonizado (IPCA)",
+   "periodo": "diciembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "ipca-general",
+     "nombre": "Inflación armonizada (IPCA)"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=ipc-armonizado-ipca"
+  },
+  {
+   "fecha": "2027-01-14",
+   "hora": "09:00",
+   "que_se_publica": "Índice para actualizar los alquileres (IRAV)",
+   "periodo": "diciembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "irav",
+     "nombre": "Índice para actualizar los alquileres (IRAV)"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=indice-para-actualizar-los-alquileres-irav"
+  },
+  {
+   "fecha": "2027-01-15",
+   "hora": "09:00",
+   "que_se_publica": "Sociedades mercantiles",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "sociedades-creadas",
+     "nombre": "Empresas creadas"
+    },
+    {
+     "id": "capital-sociedades-creadas",
+     "nombre": "Capital de las empresas creadas"
+    },
+    {
+     "id": "sociedades-amplian-capital",
+     "nombre": "Empresas que amplían capital"
+    },
+    {
+     "id": "capital-ampliaciones",
+     "nombre": "Capital de las ampliaciones de empresas"
+    },
+    {
+     "id": "sociedades-reducen-capital",
+     "nombre": "Empresas que reducen capital"
+    },
+    {
+     "id": "capital-reducciones",
+     "nombre": "Capital de las reducciones de empresas"
+    },
+    {
+     "id": "saldo-sociedades-agricultura",
+     "nombre": "Empresas creadas menos disueltas en la agricultura, la ganadería y la pesca"
+    },
+    {
+     "id": "saldo-sociedades-industria-energia",
+     "nombre": "Empresas creadas menos disueltas en la industria y la energía"
+    },
+    {
+     "id": "saldo-sociedades-construccion",
+     "nombre": "Empresas creadas menos disueltas en la construcción"
+    },
+    {
+     "id": "saldo-sociedades-comercio",
+     "nombre": "Empresas creadas menos disueltas en el comercio"
+    },
+    {
+     "id": "saldo-sociedades-transporte",
+     "nombre": "Empresas creadas menos disueltas en el transporte y el almacenamiento"
+    },
+    {
+     "id": "saldo-sociedades-hosteleria",
+     "nombre": "Empresas creadas menos disueltas en la hostelería"
+    }
+   ],
+   "indicadores_en_total": 18,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Sociedades mercantiles\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=sociedades-mercantiles"
+  },
+  {
+   "fecha": "2027-01-15",
+   "hora": "09:00",
+   "que_se_publica": "Ventas de las empresas de servicios",
+   "periodo": "noviembre de 2026",
+   "organismo": "INE",
+   "indicadores": [
+    {
+     "id": "cifra-negocios-servicios",
+     "nombre": "Ventas de las empresas de servicios"
+    },
+    {
+     "id": "ventas-servicios-comercio",
+     "nombre": "Ventas del comercio, variación anual"
+    },
+    {
+     "id": "ventas-servicios-vehiculos",
+     "nombre": "Ventas de concesionarios y talleres de vehículos, variación anual"
+    },
+    {
+     "id": "ventas-servicios-comercio-mayor",
+     "nombre": "Ventas del comercio al por mayor, variación anual"
+    },
+    {
+     "id": "ventas-servicios-transporte",
+     "nombre": "Ventas del transporte y el almacenamiento, variación anual"
+    },
+    {
+     "id": "ventas-servicios-transporte-terrestre",
+     "nombre": "Ventas del transporte por carretera y tren, variación anual"
+    },
+    {
+     "id": "ventas-servicios-transporte-aereo",
+     "nombre": "Ventas del transporte aéreo, variación anual"
+    },
+    {
+     "id": "ventas-servicios-hosteleria",
+     "nombre": "Ventas de la hostelería, variación anual"
+    },
+    {
+     "id": "ventas-servicios-alojamiento",
+     "nombre": "Ventas de los hoteles y otros alojamientos, variación anual"
+    },
+    {
+     "id": "ventas-servicios-restauracion",
+     "nombre": "Ventas de los bares y restaurantes, variación anual"
+    },
+    {
+     "id": "ventas-servicios-informacion-comunicaciones",
+     "nombre": "Ventas de la información y las comunicaciones, variación anual"
+    },
+    {
+     "id": "ventas-servicios-telecomunicaciones",
+     "nombre": "Ventas de las telecomunicaciones, variación anual"
+    }
+   ],
+   "indicadores_en_total": 15,
+   "todos_sus_indicadores": "proximas_publicaciones({ indicador: \"Ventas de las empresas de servicios\" })",
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.ine.es/dynt3/Calendario/calenHTML.htm",
+   "avisame": "https://comovaespana.es/avisos/?tema=ventas-de-las-empresas-de-servicios"
+  },
+  {
+   "fecha": "2027-01-15",
+   "hora": "10:15",
+   "que_se_publica": "Fondos de inversión",
+   "periodo": "diciembre de 2026",
+   "organismo": "Banco de España",
+   "indicadores": [
+    {
+     "id": "fondos-inversion-patrimonio",
+     "nombre": "Patrimonio de los fondos de inversión"
+    },
+    {
+     "id": "fondos-inversion-suscripciones-netas",
+     "nombre": "Dinero que entra en los fondos de inversión"
+    }
+   ],
+   "la_web_lo_recoge": "a los pocos minutos de publicarse",
+   "calendario_oficial": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html",
+   "avisame": "https://comovaespana.es/avisos/?tema=fondos-de-inversion"
+  }
+ ],
+ "avisos": "Cualquiera puede pedir que se le avise cuando salga una publicación (por correo, en el navegador, por RSS o en su calendario) en https://comovaespana.es/avisos/; el enlace `avisame` de cada una lleva directo a la suya. Allí también se puede seguir un tema entero (empleo, vivienda, sanidad…) o cualquier dato suelto, tenga o no fecha en el calendario (`seguir_este_dato` en `consultar_indicador`), y elegir si llega al momento, en un resumen diario o con el boletín de los lunes.",
+ "hora": "Hora peninsular española.",
+ "calendarios_oficiales": [
+  {
+   "organismo": "Instituto Nacional de Estadística",
+   "url": "https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+  },
+  {
+   "organismo": "Banco de España",
+   "url": "https://www.bde.es/webbe/es/estadisticas/recursos/calendario-publicacion-estadisticas.html"
+  },
+  {
+   "organismo": "Servicio Público de Empleo Estatal, datos de avance",
+   "url": "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html"
+  },
+  {
+   "organismo": "Seguridad Social, estadísticas de afiliación",
+   "url": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8"
+  }
+ ],
+ "enlace": "https://comovaespana.es/calendario/",
+ "en_ingles": {
+  "enlace": "https://comovaespana.es/en/calendar/"
+ },
+ "otras_lenguas": {
+  "ca": {
+   "enlace": "https://comovaespana.es/ca/calendari/"
+  },
+  "gl": {
+   "enlace": "https://comovaespana.es/gl/calendario/"
+  },
+  "eu": {
+   "enlace": "https://comovaespana.es/eu/egutegia/"
+  }
+ },
+ "como_citar": "Calendario de publicaciones de los organismos oficiales, vía ¿Cómo va España? (https://comovaespana.es/calendario/).",
+ "nota_fechas_estimadas": "Las marcadas con `fecha_estimada` no salen de un calendario oficial: se calculan con la regla habitual de ese organismo."
+}

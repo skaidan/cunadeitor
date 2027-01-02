@@ -25,10 +25,10 @@
    },
    {
     "ano": 2026,
-    "total": 72141,
+    "total": 72145,
     "estatales": 2083,
-    "autonomicas": 15418,
-    "locales": 52243
+    "autonomicas": 15421,
+    "locales": 52244
    },
    {
     "ano": 2027,
@@ -38,7 +38,7 @@
     "locales": 0
    }
   ],
-  "recogido": "2027-01-01"
+  "recogido": "2027-01-02"
  },
  "doce_meses": {
   "periodo": "de enero de 2026 a diciembre de 2026",
@@ -254,7 +254,7 @@
    "enlace": "https://comovaespana.es/contratos-subvenciones/#doce-meses",
    "como_citar": "Contratación pública, de enero de 2026 a diciembre de 2026. Fuente: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos), vía ¿Cómo va España? (https://comovaespana.es/contratos-subvenciones/#doce-meses)."
   },
-  "recogido": "2027-01-01"
+  "recogido": "2027-01-02"
  },
  "mayores": {
   "periodo": "de enero de 2026 a diciembre de 2026",
@@ -447,7 +447,7 @@
     "url": "https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx"
    }
   },
-  "recogido": "2027-01-01"
+  "recogido": "2027-01-02"
  },
  "concesiones": {
   "concesiones": [
@@ -612,16 +612,6 @@
     "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949551"
    },
    {
-    "fecha": "2026-12-02",
-    "beneficiario": "FUND.PER A LA UNIV.OBERTA CATALUNYA",
-    "importe": 12400000,
-    "importe_texto": "12,4 millones de euros",
-    "convocatoria": "Subvención a la FUOC para la financiación del Plan de apoyo a la actividad del personal docente e investigador 2026",
-    "administracion": "autonómica",
-    "organo": "CATALUÑA · DEPARTAMENT DE RECERCA I UNIVERSITATS ",
-    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/945963"
-   },
-   {
     "fecha": "2026-12-14",
     "beneficiario": "CONS.C.EQUIP.EX.LAB.LLUM SINCROTRÓ",
     "importe": 12231697.97,
@@ -650,6 +640,16 @@
     "administracion": "autonómica",
     "organo": "COMUNIDAD DE MADRID · CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
     "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/951670"
+   },
+   {
+    "fecha": "2026-12-22",
+    "beneficiario": "CRUZ ROJA ESPAÑOLA",
+    "importe": 11095417.11,
+    "importe_texto": "11,1 millones de euros",
+    "convocatoria": "Orden de 23 de noviembre de 2026, de la Consejería de Desregulación, Familia y Ayudas Sociales de Castilla y León, por la que se convocan subvenciones, cofinanciadas por el Fondo Social Europeo PLUS (FSE+), de asistencia material básica (Programa básico)",
+    "administracion": "autonómica",
+    "organo": "CASTILLA Y LEÓN · CONSEJERÍA DE DESREGULACIÓN, FAMILIA Y AYUDAS SOCIALES",
+    "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/944270"
    }
   ],
   "textos": {
@@ -659,23 +659,23 @@
    },
    "aviso_legal": "https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal"
   },
-  "recogido": "2027-01-01"
+  "recogido": "2027-01-02"
  },
  "beneficiarios": {
   "ano": 2026,
   "beneficiarios": [
    {
-    "beneficiario": "UNIVERSITAT DE VALENCIA",
+    "beneficiario": "UNIVERSITAT DE VALÈNCIA - ESTUDI GENERAL",
     "importe": 473424344.21,
     "importe_texto": "473 millones de euros"
    },
    {
-    "beneficiario": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVE STIGACIONES CIENTIFICAS",
+    "beneficiario": "CONSEJO SUP.INVESTIG CIENTIFICAS",
     "importe": 412922425.48,
     "importe_texto": "413 millones de euros"
    },
    {
-    "beneficiario": "UNIVERSITAT POLITECNICA DE VALENCIA",
+    "beneficiario": "UNIVERSIDAD POLITECNICA DE VALENCIA",
     "importe": 371438502.4,
     "importe_texto": "371 millones de euros"
    },
@@ -705,7 +705,7 @@
     "importe_texto": "234 millones de euros"
    },
    {
-    "beneficiario": "CEMEX ESPAÑA OPERACIONES, S.L.U.",
+    "beneficiario": "CEMEX ESPAÑA OPERACIONES S.L.U",
     "importe": 200146751.23,
     "importe_texto": "200 millones de euros"
    },
@@ -725,12 +725,12 @@
     "importe_texto": "149 millones de euros"
    },
    {
-    "beneficiario": "UNIVERSIDAD DE LAS PALMAS",
+    "beneficiario": "UNIVERSIDAD LAS PALMAS GRAN CANARIA",
     "importe": 143332887.73,
     "importe_texto": "143 millones de euros"
    },
    {
-    "beneficiario": "UNIVERSITAT JAUME I DE CASTELLON CAV",
+    "beneficiario": "UNIVERSITAT JAUME I",
     "importe": 139127306.09,
     "importe_texto": "139 millones de euros"
    },
@@ -740,7 +740,7 @@
     "importe_texto": "138 millones de euros"
    },
    {
-    "beneficiario": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+    "beneficiario": "TRESOR GRAL GENERALITAT CATALUNYA",
     "importe": 135566843.64,
     "importe_texto": "136 millones de euros"
    },
@@ -773,6 +773,6 @@
    "aviso_legal": "https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal",
    "como_citar": "Subvenciones públicas. Fuente: Ministerio de Hacienda, Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas, vía ¿Cómo va España? (https://comovaespana.es/contratos-subvenciones/)."
   },
-  "recogido": "2027-01-01"
+  "recogido": "2027-01-02"
  }
 }
